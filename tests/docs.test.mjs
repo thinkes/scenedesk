@@ -85,7 +85,7 @@ export function cjkOutsideFences(patterns) {
   return found;
 }
 
-const RULEBOOK = ['AGENTS.md', 'README.md', 'docs/*.md', 'styles/*/STYLE.md', 'techniques/*/NOTE.md'];
+const RULEBOOK = ['AGENTS.md', 'README.md', 'README.zh-CN.md', 'docs/*.md', 'styles/*/STYLE.md', 'techniques/*/NOTE.md'];
 
 test('the rulebook has every document the router names', () => {
   for (const f of ['AGENTS.md', 'docs/directing.md', 'docs/film-language.md', 'docs/library.md', 'docs/technique.md', 'docs/images.md', 'docs/checks.md', 'docs/profiles.md']) {

@@ -1,5 +1,16 @@
 # scenedesk
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Docs: CC BY 4.0](https://img.shields.io/badge/Docs-CC%20BY%204.0-lightgrey.svg)](LICENSE-DOCS)
+[![Node >= 22](https://img.shields.io/badge/node-%3E%3D22-339933?logo=node.js&logoColor=white)](#requirements)
+[![Styles: 6](https://img.shields.io/badge/styles-6-0f766e)](#styles)
+[![Library: 105 items](https://img.shields.io/badge/library-105%20items-2563eb)](#the-library)
+[![Agent Skill](https://img.shields.io/badge/agent%20skill-Claude%20Code%20%7C%20Codex%20%7C%20Antigravity-6d28d9)](skill/README.md)
+[![GitHub Stars](https://img.shields.io/github/stars/thinkes/scenedesk?style=flat&logo=github)](https://github.com/thinkes/scenedesk/stargazers)
+[![Last Commit](https://img.shields.io/github/last-commit/thinkes/scenedesk)](https://github.com/thinkes/scenedesk/commits/main)
+
+**English** | [简体中文](README.zh-CN.md)
+
 scenedesk lets an AI agent make short explainer films in code: from a topic to a finished MP4 with narration,
 pictures, camera moves, transitions, sound, music, subtitles, a cover and credits.
 
