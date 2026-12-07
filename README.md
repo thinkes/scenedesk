@@ -6,7 +6,9 @@ pictures, camera moves, transitions, sound, music, subtitles, a cover and credit
 > **Work in progress.** scenedesk is under active development, and nothing in it is stable yet.
 
 A film is a folder: a treatment, a script, a timeline measured from the voice, and one JavaScript module per shot,
-drawn in a style (ink wash for stories of the past, stick-figure for modern ideas). One command, `scenedesk`, drives
+drawn in one of six styles (ink wash for stories of the past, stick-figure for modern ideas, sketchnote for books and
+methods, an archive light table for history from its records, coloured pencil for nature and the body, line-art
+cutaway for how machines work; see Styles below). One command, `scenedesk`, drives
 the whole chain: voice, pictures, animation, rendering, sound effects, music, mixing and mastering, subtitles, covers,
 checks and delivery. Every frame is a pure function of time, so a film rebuilds the same on any machine.
 
@@ -68,7 +70,11 @@ For the agent, the rulebook starts at [AGENTS.md](AGENTS.md). For people, the do
 <!-- styles:start -->
 | style | name | topics | techniques |
 |---|---|---|---|
+| `archive` | Archive light table | history told from its records, evidence and how we know, events and their dates, inventions and discoveries, letters, maps and photographs, a person traced through documents | side-by-side, counting, relation-map |
+| `coloured-pencil` | Coloured pencil | nature and how it works, animals and plants, the human body, the Earth, its layers and its water, weather and the seasons, life too small to see | side-by-side, counting, relation-map |
+| `cutaway` | Line-art cutaway | how machines and devices work, engines, motors, pumps and turbines, buildings, bridges and structures, inside everyday objects, how energy, fluids and signals flow, inventions and how they work | side-by-side, counting, relation-map |
 | `ink-wash` | Ink wash | Eastern stories, fables, people of the past, poetry, philosophy, history before photographs | side-by-side, counting, relation-map |
+| `sketchnote` | Sketchnote | books and their ideas, methods and how-tos, talks and lectures, frameworks and mental models, learning and work habits, a summary on one page | side-by-side, counting, relation-map |
 | `stick-figure` | Stick-figure explainer | modern psychology, relationships, choices and habits, everyday decisions, how groups behave, ideas that fit on a napkin | side-by-side, counting, relation-map |
 <!-- styles:end -->
 
@@ -77,12 +83,12 @@ For the agent, the rulebook starts at [AGENTS.md](AGENTS.md). For people, the do
 <!-- library:start -->
 | kind | items | by style |
 |---|---|---|
-| atmosphere | 6 | ink-wash 6, stick-figure 4 |
-| camera | 12 | ink-wash 12, stick-figure 12 |
-| light | 11 | ink-wash 11, stick-figure 9 |
-| recipe | 12 | ink-wash 12, stick-figure 10 |
+| atmosphere | 6 | archive 1, coloured-pencil 5, cutaway 1, ink-wash 6, stick-figure 4 |
+| camera | 13 | archive 12, coloured-pencil 12, cutaway 12, ink-wash 12, sketchnote 13, stick-figure 12 |
+| light | 11 | archive 7, coloured-pencil 7, cutaway 7, ink-wash 11, sketchnote 7, stick-figure 9 |
+| recipe | 16 | archive 10, coloured-pencil 11, cutaway 10, ink-wash 12, sketchnote 10, stick-figure 10 |
 | sound | 33 | any 33, ink-wash 1 |
-| transition | 14 | ink-wash 11, stick-figure 7 |
+| transition | 26 | archive 7, coloured-pencil 7, cutaway 6, ink-wash 11, sketchnote 7, stick-figure 7 |
 <!-- library:end -->
 
 `npm run gen:index` regenerates `library/index.json` and these tables. `scenedesk library gallery` makes a short

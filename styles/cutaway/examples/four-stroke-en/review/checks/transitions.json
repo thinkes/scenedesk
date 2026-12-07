@@ -1,0 +1,21 @@
+{
+  "name": "transitions",
+  "status": "pass",
+  "summary": "2 transition(s), at most 3 allowed, none over the hook or a key phrase",
+  "items": [
+    {
+      "kind": "transition",
+      "shot": "s02",
+      "transition": "split",
+      "means": "place",
+      "why": "the casing splits open onto the first stroke inside the cylinder"
+    },
+    {
+      "kind": "transition",
+      "shot": "s05",
+      "transition": "detail-view",
+      "means": "scale",
+      "why": "enlarging the timing gear pair that runs the valves at half speed"
+    }
+  ]
+}

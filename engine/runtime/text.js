@@ -30,7 +30,7 @@ export async function fontsLoaded() {
   if (failed) throw new Error(`a font did not load: ${failed.reason?.message ?? failed.reason}`);
 }
 
-const fontString = (size, family, weight = 400, italic = false) =>
+export const fontString = (size, family, weight = 400, italic = false) =>
   `${italic ? 'italic ' : ''}${weight} ${Math.max(1, size)}px "${family}", serif`;
 
 // The four corners of a box through the context's transform, as a box again.
@@ -115,6 +115,75 @@ export function drawText(ctx, opts) {
   });
   ctx.restore();
   return box;
+}
+
+/**
+ * Clip the context to the part of a text a pen has written by `p` (0 → 1): line after line, each from its start,
+ * or down a column of vertical writing (flow 'down', one character per line). Call inside save() / restore().
+ * @param {CanvasRenderingContext2D} ctx
+ * @param {object} spec what drawText takes
+ * @param {{ p?: number, flow?: 'across' | 'down' }} [how]
+ */
+export function clipWritten(ctx, spec, { p = 1, flow = 'across' } = {}) {
+  const { text, x, y, size, family, weight = 400, italic = false, align = 'center', baseline = 'middle', lineHeight = 1.25 } = spec;
+  const measured = measureText(ctx, { text, x, y, size, family, weight, italic, align, baseline, lineHeight });
+  ctx.save();
+  ctx.font = fontString(size, family, weight, italic);
+  ctx.textAlign = align;
+  ctx.textBaseline = baseline;
+  const spans = measured.lines.map((line, i) => {
+    const m = ctx.measureText(line);
+    const ly = measured.first + i * measured.step;
+    const pad = size * 0.25;
+    return { left: x - m.actualBoundingBoxLeft - pad, right: x + m.actualBoundingBoxRight + pad, top: ly - m.actualBoundingBoxAscent - pad, bottom: ly + m.actualBoundingBoxDescent + pad };
+  });
+  ctx.restore();
+  // how far the pen has gone: along the lines (their widths), or down the column (one unit a character)
+  const down = flow === 'down';
+  const lengths = spans.map((s) => (down ? 1 : Math.max(1, s.right - s.left)));
+  let left = p * lengths.reduce((a, b) => a + b, 0);
+  ctx.beginPath();
+  spans.forEach((s, i) => {
+    if (left <= 0) return;
+    const k = Math.min(1, left / lengths[i]);
+    left -= lengths[i];
+    if (down) ctx.rect(s.left, s.top, s.right - s.left, (s.bottom - s.top) * k);
+    else ctx.rect(s.left, s.top, (s.right - s.left) * k, s.bottom - s.top);
+  });
+  ctx.clip();
+}
+
+/**
+ * Draw text written in up to `p` (0 → 1), the way a pen writes it (see clipWritten). The text is recorded whole,
+ * with its progress, so the checks know what is being written. Styles with a writing of their own (ink wash) do
+ * not use this.
+ */
+export function drawTextWritten(ctx, spec, { p = 1, flow = 'across' } = {}) {
+  if (!(p < 1)) return drawText(ctx, spec);
+  if (!(p > 0)) return drawText(ctx, { ...spec, alpha: 0 });
+  ctx.save();
+  clipWritten(ctx, spec, { p, flow });
+  const box = drawText(ctx, spec);
+  ctx.restore();
+  return box;
+}
+
+/**
+ * Paint the lines of a text without recording it: for what goes with a text that is recorded once (a shadow, an
+ * outline), so the checks count the words once. Respects the contrast check's hidden texts.
+ */
+export function paintLines(ctx, spec) {
+  if (globalThis.__scenedesk?.hideTexts?.has?.(spec.id)) return;
+  const { text, x, y, size, family, weight = 400, italic = false, align = 'center', baseline = 'middle', lineHeight = 1.25, color = '#1b1a17', alpha = 1 } = spec;
+  const measured = measureText(ctx, { text, x, y, size, family, weight, italic, align, baseline, lineHeight });
+  ctx.save();
+  ctx.globalAlpha *= alpha;
+  ctx.font = fontString(size, family, weight, italic);
+  ctx.textAlign = align;
+  ctx.textBaseline = baseline;
+  ctx.fillStyle = color;
+  measured.lines.forEach((line, i) => ctx.fillText(line, x, measured.first + i * measured.step));
+  ctx.restore();
 }
 
 /**

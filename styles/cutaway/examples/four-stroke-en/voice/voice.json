@@ -1,0 +1,1206 @@
+{
+  "l01": {
+    "key": "b203e968809b379672c325b7b351f200decbf607b63da29b20fd002d3586cca7",
+    "provider": "system",
+    "model": "say:Daniel",
+    "voice": "Daniel",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 6.910104166666667,
+    "text": "Inside a four stroke engine, the piston makes four trips up and down, yet only one of them makes power.",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "Inside",
+          "start": 0,
+          "end": 0.4,
+          "prob": 0.83
+        },
+        {
+          "text": "a",
+          "start": 0.4,
+          "end": 0.62,
+          "prob": 0.979
+        },
+        {
+          "text": "four",
+          "start": 0.62,
+          "end": 0.88,
+          "prob": 0.439
+        },
+        {
+          "text": "stroke",
+          "start": 0.88,
+          "end": 1.2,
+          "prob": 0.802
+        },
+        {
+          "text": "engine,",
+          "start": 1.2,
+          "end": 1.84,
+          "prob": 0.996
+        },
+        {
+          "text": "the",
+          "start": 2.24,
+          "end": 2.32,
+          "prob": 0
+        },
+        {
+          "text": "piston",
+          "start": 2.32,
+          "end": 2.66,
+          "prob": 0.998
+        },
+        {
+          "text": "makes",
+          "start": 2.66,
+          "end": 3,
+          "prob": 0.997
+        },
+        {
+          "text": "four",
+          "start": 3,
+          "end": 3.36,
+          "prob": 0.902
+        },
+        {
+          "text": "trips",
+          "start": 3.36,
+          "end": 3.74,
+          "prob": 0.507
+        },
+        {
+          "text": "up",
+          "start": 3.74,
+          "end": 3.94,
+          "prob": 0.99
+        },
+        {
+          "text": "and",
+          "start": 3.94,
+          "end": 4.06,
+          "prob": 0.981
+        },
+        {
+          "text": "down,",
+          "start": 4.06,
+          "end": 4.44,
+          "prob": 0.978
+        },
+        {
+          "text": "yet",
+          "start": 4.82,
+          "end": 5.02,
+          "prob": 0.943
+        },
+        {
+          "text": "only",
+          "start": 5.02,
+          "end": 5.32,
+          "prob": 0.987
+        },
+        {
+          "text": "one",
+          "start": 5.32,
+          "end": 5.62,
+          "prob": 0.994
+        },
+        {
+          "text": "of",
+          "start": 5.62,
+          "end": 5.78,
+          "prob": 0.993
+        },
+        {
+          "text": "them",
+          "start": 5.78,
+          "end": 5.92,
+          "prob": 0.294
+        },
+        {
+          "text": "makes",
+          "start": 5.92,
+          "end": 6.16,
+          "prob": 0.979
+        },
+        {
+          "text": "power.",
+          "start": 6.16,
+          "end": 6.52,
+          "prob": 0.939
+        }
+      ]
+    }
+  },
+  "l02": {
+    "key": "f739a44ecadc98648c05fdc69ea17dd30fa7538bf4034107602da05c839c2799",
+    "provider": "system",
+    "model": "say:Daniel",
+    "voice": "Daniel",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 8.593541666666667,
+    "text": "In 1876, Nikolaus Otto solved how to make that single spark run smoothly. Cut the cylinder open to watch.",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "In",
+          "start": 0,
+          "end": 0.14,
+          "prob": 0.891
+        },
+        {
+          "text": "1876,",
+          "start": 0.14,
+          "end": 1.42,
+          "prob": 0.997
+        },
+        {
+          "text": "Nikolaus",
+          "start": 1.96,
+          "end": 2.6,
+          "prob": 0.463
+        },
+        {
+          "text": "Otto",
+          "start": 2.6,
+          "end": 2.8,
+          "prob": 0.872
+        },
+        {
+          "text": "solved",
+          "start": 2.8,
+          "end": 3.28,
+          "prob": 0.981
+        },
+        {
+          "text": "how",
+          "start": 3.28,
+          "end": 3.62,
+          "prob": 0.998
+        },
+        {
+          "text": "to",
+          "start": 3.62,
+          "end": 3.78,
+          "prob": 0
+        },
+        {
+          "text": "make",
+          "start": 3.78,
+          "end": 3.94,
+          "prob": 0.997
+        },
+        {
+          "text": "that",
+          "start": 3.94,
+          "end": 4.24,
+          "prob": 0.101
+        },
+        {
+          "text": "single",
+          "start": 4.24,
+          "end": 4.6,
+          "prob": 0.99
+        },
+        {
+          "text": "spark",
+          "start": 4.6,
+          "end": 4.94,
+          "prob": 0.987
+        },
+        {
+          "text": "run",
+          "start": 4.94,
+          "end": 5.38,
+          "prob": 0.987
+        },
+        {
+          "text": "smoothly.",
+          "start": 5.38,
+          "end": 5.94,
+          "prob": 0.997
+        },
+        {
+          "text": "Cut",
+          "start": 6.42,
+          "end": 6.64,
+          "prob": 0.933
+        },
+        {
+          "text": "the",
+          "start": 6.64,
+          "end": 6.82,
+          "prob": 0.377
+        },
+        {
+          "text": "cylinder",
+          "start": 6.82,
+          "end": 7.22,
+          "prob": 0.993
+        },
+        {
+          "text": "open",
+          "start": 7.22,
+          "end": 7.56,
+          "prob": 0.993
+        },
+        {
+          "text": "to",
+          "start": 7.56,
+          "end": 7.8,
+          "prob": 0.547
+        },
+        {
+          "text": "watch.",
+          "start": 7.8,
+          "end": 8.06,
+          "prob": 0.989
+        }
+      ]
+    }
+  },
+  "l03": {
+    "key": "4c155e598c4d8bc1b44f02dda9eef09aff0b11737cfa8263357086a34c0df959",
+    "provider": "system",
+    "model": "say:Daniel",
+    "voice": "Daniel",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 7.894145833333333,
+    "text": "Stroke one, intake: the intake valve opens and the piston drops, pulling a cool mist of air and fuel inside.",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "the",
+          "start": 1.04,
+          "end": 1.72,
+          "prob": 0
+        },
+        {
+          "text": "intake",
+          "start": 1.72,
+          "end": 2.4,
+          "prob": 0.99
+        },
+        {
+          "text": "valve",
+          "start": 2.4,
+          "end": 2.74,
+          "prob": 0.998
+        },
+        {
+          "text": "opens",
+          "start": 2.74,
+          "end": 3.2,
+          "prob": 0.99
+        },
+        {
+          "text": "and",
+          "start": 3.2,
+          "end": 3.46,
+          "prob": 0.981
+        },
+        {
+          "text": "the",
+          "start": 3.46,
+          "end": 3.56,
+          "prob": 0.347
+        },
+        {
+          "text": "piston",
+          "start": 3.56,
+          "end": 3.9,
+          "prob": 0.997
+        },
+        {
+          "text": "drops,",
+          "start": 3.9,
+          "end": 4.46,
+          "prob": 0.992
+        },
+        {
+          "text": "pulling",
+          "start": 5,
+          "end": 5.22,
+          "prob": 0.7
+        },
+        {
+          "text": "a",
+          "start": 5.22,
+          "end": 5.44,
+          "prob": 0.913
+        },
+        {
+          "text": "cool",
+          "start": 5.44,
+          "end": 5.66,
+          "prob": 0.943
+        },
+        {
+          "text": "mist",
+          "start": 5.66,
+          "end": 5.96,
+          "prob": 0.983
+        },
+        {
+          "text": "of",
+          "start": 5.96,
+          "end": 6.16,
+          "prob": 0.992
+        },
+        {
+          "text": "air",
+          "start": 6.16,
+          "end": 6.4,
+          "prob": 0.981
+        },
+        {
+          "text": "and",
+          "start": 6.4,
+          "end": 6.52,
+          "prob": 0.977
+        },
+        {
+          "text": "fuel",
+          "start": 6.52,
+          "end": 6.86,
+          "prob": 0.95
+        },
+        {
+          "text": "inside.",
+          "start": 6.86,
+          "end": 7.24,
+          "prob": 0.992
+        }
+      ]
+    }
+  },
+  "l04": {
+    "key": "662a24ca21d4d6c799cff86a43cd3e5a603eae3d70e3e7ffa24aa84683b87b44",
+    "provider": "system",
+    "model": "say:Daniel",
+    "voice": "Daniel",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 6.8956875,
+    "text": "Stroke two, compression: both valves shut, and the rising piston squeezes that mixture tight.",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "Stroke",
+          "start": 0,
+          "end": 0.5,
+          "prob": 0.526
+        },
+        {
+          "text": "two,",
+          "start": 0.5,
+          "end": 0.9,
+          "prob": 0.001
+        },
+        {
+          "text": "compression,",
+          "start": 1.24,
+          "end": 1.74,
+          "prob": 0.977
+        },
+        {
+          "text": "both",
+          "start": 2.3,
+          "end": 2.5,
+          "prob": 0.993
+        },
+        {
+          "text": "valves",
+          "start": 2.5,
+          "end": 2.9,
+          "prob": 0.302
+        },
+        {
+          "text": "shut,",
+          "start": 2.9,
+          "end": 3.28,
+          "prob": 0.989
+        },
+        {
+          "text": "and",
+          "start": 3.64,
+          "end": 3.78,
+          "prob": 0.992
+        },
+        {
+          "text": "the",
+          "start": 3.78,
+          "end": 3.88,
+          "prob": 0.031
+        },
+        {
+          "text": "rising",
+          "start": 3.88,
+          "end": 4.18,
+          "prob": 0.923
+        },
+        {
+          "text": "piston",
+          "start": 4.18,
+          "end": 4.66,
+          "prob": 0.997
+        },
+        {
+          "text": "squeezes",
+          "start": 4.66,
+          "end": 5.44,
+          "prob": 0.994
+        },
+        {
+          "text": "that",
+          "start": 5.44,
+          "end": 5.64,
+          "prob": 0.239
+        },
+        {
+          "text": "mixture",
+          "start": 5.64,
+          "end": 5.9,
+          "prob": 0.993
+        },
+        {
+          "text": "tight.",
+          "start": 5.9,
+          "end": 6.48,
+          "prob": 0.339
+        }
+      ]
+    }
+  },
+  "l05": {
+    "key": "592b7a88d20da49febc59bc19da3a36d59db33cf4867402f41da87a091dfa1dc",
+    "provider": "system",
+    "model": "say:Daniel",
+    "voice": "Daniel",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 7.7664375,
+    "text": "Stroke three, power: a spark ignites the compressed gas, driving the piston down to turn the crankshaft.",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "Stroke",
+          "start": 0,
+          "end": 0.52,
+          "prob": 0.641
+        },
+        {
+          "text": "three,",
+          "start": 0.52,
+          "end": 0.86,
+          "prob": 0
+        },
+        {
+          "text": "power,",
+          "start": 1.32,
+          "end": 1.72,
+          "prob": 0.618
+        },
+        {
+          "text": "a",
+          "start": 1.98,
+          "end": 2.1,
+          "prob": 0.945
+        },
+        {
+          "text": "spark",
+          "start": 2.1,
+          "end": 2.38,
+          "prob": 0.993
+        },
+        {
+          "text": "ignites",
+          "start": 2.38,
+          "end": 2.98,
+          "prob": 0.991
+        },
+        {
+          "text": "the",
+          "start": 2.98,
+          "end": 3.1,
+          "prob": 0.004
+        },
+        {
+          "text": "compressed",
+          "start": 3.1,
+          "end": 3.46,
+          "prob": 0.994
+        },
+        {
+          "text": "gas,",
+          "start": 3.46,
+          "end": 4.04,
+          "prob": 0.999
+        },
+        {
+          "text": "driving",
+          "start": 4.44,
+          "end": 4.76,
+          "prob": 0.959
+        },
+        {
+          "text": "the",
+          "start": 4.76,
+          "end": 5.04,
+          "prob": 0.49
+        },
+        {
+          "text": "piston",
+          "start": 5.04,
+          "end": 5.38,
+          "prob": 0.998
+        },
+        {
+          "text": "down",
+          "start": 5.38,
+          "end": 5.72,
+          "prob": 0.89
+        },
+        {
+          "text": "to",
+          "start": 5.72,
+          "end": 5.96,
+          "prob": 0.462
+        },
+        {
+          "text": "turn",
+          "start": 5.96,
+          "end": 6.24,
+          "prob": 0.466
+        },
+        {
+          "text": "the",
+          "start": 6.24,
+          "end": 6.42,
+          "prob": 0.55
+        },
+        {
+          "text": "crankshaft.",
+          "start": 6.42,
+          "end": 7.3,
+          "prob": 0.757
+        }
+      ]
+    }
+  },
+  "l06": {
+    "key": "b637e5d7dff983bb0e5419c44d21bad97f8e7cbde803eb56f4ff3bc67dfda777",
+    "provider": "system",
+    "model": "say:Daniel",
+    "voice": "Daniel",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 6.640270833333333,
+    "text": "Stroke four, exhaust: the exhaust valve opens and the piston pushes the hot spent gas out.",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "the",
+          "start": 1.34,
+          "end": 2.02,
+          "prob": 0
+        },
+        {
+          "text": "exhaust",
+          "start": 2.02,
+          "end": 2.7,
+          "prob": 0.912
+        },
+        {
+          "text": "valve",
+          "start": 2.7,
+          "end": 3.1,
+          "prob": 0.998
+        },
+        {
+          "text": "opens",
+          "start": 3.1,
+          "end": 3.56,
+          "prob": 0.991
+        },
+        {
+          "text": "and",
+          "start": 3.56,
+          "end": 3.82,
+          "prob": 0.99
+        },
+        {
+          "text": "the",
+          "start": 3.82,
+          "end": 3.92,
+          "prob": 0.325
+        },
+        {
+          "text": "piston",
+          "start": 3.92,
+          "end": 4.24,
+          "prob": 0.999
+        },
+        {
+          "text": "pushes",
+          "start": 4.24,
+          "end": 4.66,
+          "prob": 0.987
+        },
+        {
+          "text": "the",
+          "start": 4.66,
+          "end": 5,
+          "prob": 0.302
+        },
+        {
+          "text": "hot",
+          "start": 5,
+          "end": 5.24,
+          "prob": 0.625
+        },
+        {
+          "text": "spent",
+          "start": 5.24,
+          "end": 5.52,
+          "prob": 0.596
+        },
+        {
+          "text": "gas",
+          "start": 5.52,
+          "end": 5.86,
+          "prob": 0.996
+        },
+        {
+          "text": "out.",
+          "start": 5.86,
+          "end": 6.26,
+          "prob": 0.995
+        }
+      ]
+    }
+  },
+  "l07": {
+    "key": "04661c0569a7a4af15dc96630ff019ae7727a68a6f2dc0d51e31fe749a61de30",
+    "provider": "system",
+    "model": "say:Daniel",
+    "voice": "Daniel",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 8.523208333333333,
+    "text": "Because all four strokes take two full turns of the crankshaft, a pair of timing gears runs the valves at exactly half speed.",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "Because",
+          "start": 0,
+          "end": 0.28,
+          "prob": 0.401
+        },
+        {
+          "text": "all",
+          "start": 0.28,
+          "end": 0.6,
+          "prob": 0.998
+        },
+        {
+          "text": "four",
+          "start": 0.6,
+          "end": 0.88,
+          "prob": 0.598
+        },
+        {
+          "text": "strokes",
+          "start": 0.88,
+          "end": 1.22,
+          "prob": 0.979
+        },
+        {
+          "text": "take",
+          "start": 1.22,
+          "end": 1.7,
+          "prob": 0
+        },
+        {
+          "text": "two",
+          "start": 1.7,
+          "end": 1.96,
+          "prob": 0.004
+        },
+        {
+          "text": "full",
+          "start": 1.96,
+          "end": 2.26,
+          "prob": 0.979
+        },
+        {
+          "text": "turns",
+          "start": 2.26,
+          "end": 2.82,
+          "prob": 0.374
+        },
+        {
+          "text": "of",
+          "start": 2.82,
+          "end": 2.92,
+          "prob": 0.99
+        },
+        {
+          "text": "the",
+          "start": 2.92,
+          "end": 3.06,
+          "prob": 0.454
+        },
+        {
+          "text": "crankshaft,",
+          "start": 3.06,
+          "end": 3.98,
+          "prob": 0.764
+        },
+        {
+          "text": "a",
+          "start": 4.3,
+          "end": 4.46,
+          "prob": 0.936
+        },
+        {
+          "text": "pair",
+          "start": 4.46,
+          "end": 4.66,
+          "prob": 0.87
+        },
+        {
+          "text": "of",
+          "start": 4.66,
+          "end": 4.88,
+          "prob": 0.947
+        },
+        {
+          "text": "timing",
+          "start": 4.88,
+          "end": 5.32,
+          "prob": 0.512
+        },
+        {
+          "text": "gears",
+          "start": 5.32,
+          "end": 5.58,
+          "prob": 0.984
+        },
+        {
+          "text": "runs",
+          "start": 5.58,
+          "end": 5.92,
+          "prob": 0.906
+        },
+        {
+          "text": "the",
+          "start": 5.92,
+          "end": 6.18,
+          "prob": 0.493
+        },
+        {
+          "text": "valves",
+          "start": 6.18,
+          "end": 6.48,
+          "prob": 0.941
+        },
+        {
+          "text": "at",
+          "start": 6.48,
+          "end": 6.74,
+          "prob": 0.948
+        },
+        {
+          "text": "exactly",
+          "start": 6.74,
+          "end": 7.24,
+          "prob": 0.531
+        },
+        {
+          "text": "half",
+          "start": 7.24,
+          "end": 7.66,
+          "prob": 0.703
+        },
+        {
+          "text": "speed.",
+          "start": 7.66,
+          "end": 7.98,
+          "prob": 0.916
+        }
+      ]
+    }
+  },
+  "l08": {
+    "key": "b2740ef17288ea586dd1de7d5b2ac8c8f1f5c1ae517dfc3430c15f00985765ce",
+    "provider": "system",
+    "model": "say:Daniel",
+    "voice": "Daniel",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 7.906375,
+    "text": "Pull the engine apart and only five working groups appear: cylinder, piston, valves, springs and gears.",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "Pull",
+          "start": 0,
+          "end": 0.18,
+          "prob": 0.716
+        },
+        {
+          "text": "the",
+          "start": 0.18,
+          "end": 0.38,
+          "prob": 0.001
+        },
+        {
+          "text": "engine",
+          "start": 0.38,
+          "end": 0.68,
+          "prob": 0.989
+        },
+        {
+          "text": "apart",
+          "start": 0.68,
+          "end": 1.04,
+          "prob": 0.973
+        },
+        {
+          "text": "and",
+          "start": 1.04,
+          "end": 1.28,
+          "prob": 0.977
+        },
+        {
+          "text": "only",
+          "start": 1.28,
+          "end": 1.54,
+          "prob": 0.99
+        },
+        {
+          "text": "five",
+          "start": 1.54,
+          "end": 1.88,
+          "prob": 0.388
+        },
+        {
+          "text": "working",
+          "start": 1.88,
+          "end": 2.34,
+          "prob": 0.992
+        },
+        {
+          "text": "groups",
+          "start": 2.34,
+          "end": 2.76,
+          "prob": 0.993
+        },
+        {
+          "text": "appear,",
+          "start": 2.76,
+          "end": 3.06,
+          "prob": 0.992
+        },
+        {
+          "text": "cylinder,",
+          "start": 3.58,
+          "end": 4.02,
+          "prob": 0.903
+        },
+        {
+          "text": "piston,",
+          "start": 4.54,
+          "end": 4.9,
+          "prob": 0.997
+        },
+        {
+          "text": "valves,",
+          "start": 5.34,
+          "end": 5.86,
+          "prob": 0.983
+        },
+        {
+          "text": "springs",
+          "start": 6.32,
+          "end": 6.72,
+          "prob": 0.992
+        },
+        {
+          "text": "and",
+          "start": 6.72,
+          "end": 7,
+          "prob": 0.959
+        },
+        {
+          "text": "gears.",
+          "start": 7,
+          "end": 7.34,
+          "prob": 0.998
+        }
+      ]
+    }
+  },
+  "l09": {
+    "key": "5e50c0e4d0e22f0412a038c7a70fdafce80571b339c36fa91ea538b43b34a5c7",
+    "provider": "system",
+    "model": "say:Daniel",
+    "voice": "Daniel",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 8.152375,
+    "text": "Only one stroke in four pushes the wheels. The heavy flywheel stores that push, carrying the piston through the other three.",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "Only",
+          "start": 0,
+          "end": 0.24,
+          "prob": 0.31
+        },
+        {
+          "text": "one",
+          "start": 0.24,
+          "end": 0.52,
+          "prob": 0.867
+        },
+        {
+          "text": "stroke",
+          "start": 0.52,
+          "end": 0.92,
+          "prob": 0.909
+        },
+        {
+          "text": "in",
+          "start": 0.92,
+          "end": 1.2,
+          "prob": 0.936
+        },
+        {
+          "text": "four",
+          "start": 1.2,
+          "end": 1.48,
+          "prob": 0.532
+        },
+        {
+          "text": "pushes",
+          "start": 1.48,
+          "end": 1.76,
+          "prob": 0.436
+        },
+        {
+          "text": "the",
+          "start": 1.76,
+          "end": 2.12,
+          "prob": 0.001
+        },
+        {
+          "text": "wheels.",
+          "start": 2.12,
+          "end": 2.5,
+          "prob": 0.967
+        },
+        {
+          "text": "The",
+          "start": 3,
+          "end": 3.14,
+          "prob": 0.907
+        },
+        {
+          "text": "heavy",
+          "start": 3.14,
+          "end": 3.38,
+          "prob": 0.918
+        },
+        {
+          "text": "flywheel",
+          "start": 3.38,
+          "end": 3.96,
+          "prob": 0.872
+        },
+        {
+          "text": "stores",
+          "start": 3.96,
+          "end": 4.32,
+          "prob": 0.975
+        },
+        {
+          "text": "that",
+          "start": 4.32,
+          "end": 4.68,
+          "prob": 0.333
+        },
+        {
+          "text": "push,",
+          "start": 4.68,
+          "end": 5.02,
+          "prob": 0.919
+        },
+        {
+          "text": "carrying",
+          "start": 5.46,
+          "end": 5.88,
+          "prob": 0.97
+        },
+        {
+          "text": "the",
+          "start": 5.88,
+          "end": 6.2,
+          "prob": 0.496
+        },
+        {
+          "text": "piston",
+          "start": 6.2,
+          "end": 6.52,
+          "prob": 0.99
+        },
+        {
+          "text": "through",
+          "start": 6.52,
+          "end": 6.9,
+          "prob": 0.621
+        },
+        {
+          "text": "the",
+          "start": 6.9,
+          "end": 7.12,
+          "prob": 0.496
+        },
+        {
+          "text": "other",
+          "start": 7.12,
+          "end": 7.3,
+          "prob": 0.998
+        },
+        {
+          "text": "three.",
+          "start": 7.3,
+          "end": 7.62,
+          "prob": 0.472
+        }
+      ]
+    }
+  },
+  "l10": {
+    "key": "f1dc90ce0205f64733acc9fbf6e05b0c8a2c38786db312ca9d8b77a13f2e96ba",
+    "provider": "system",
+    "model": "say:Daniel",
+    "voice": "Daniel",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 6.373875,
+    "text": "Put the parts back together, and one tiny spark turns into steady, unbroken rotation.",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "Put",
+          "start": 0,
+          "end": 0.16,
+          "prob": 0.022
+        },
+        {
+          "text": "the",
+          "start": 0.16,
+          "end": 0.34,
+          "prob": 0.013
+        },
+        {
+          "text": "parts",
+          "start": 0.34,
+          "end": 0.7,
+          "prob": 0.977
+        },
+        {
+          "text": "back",
+          "start": 0.7,
+          "end": 0.98,
+          "prob": 0.998
+        },
+        {
+          "text": "together,",
+          "start": 0.98,
+          "end": 1.48,
+          "prob": 0.332
+        },
+        {
+          "text": "and",
+          "start": 1.9,
+          "end": 2.02,
+          "prob": 0.941
+        },
+        {
+          "text": "one",
+          "start": 2.02,
+          "end": 2.22,
+          "prob": 0.897
+        },
+        {
+          "text": "tiny",
+          "start": 2.22,
+          "end": 2.66,
+          "prob": 0.382
+        },
+        {
+          "text": "spark",
+          "start": 2.66,
+          "end": 3,
+          "prob": 0.966
+        },
+        {
+          "text": "turns",
+          "start": 3,
+          "end": 3.46,
+          "prob": 0.972
+        },
+        {
+          "text": "into",
+          "start": 3.46,
+          "end": 3.82,
+          "prob": 0.716
+        },
+        {
+          "text": "steady,",
+          "start": 3.82,
+          "end": 4.24,
+          "prob": 0.86
+        },
+        {
+          "text": "unbroken",
+          "start": 4.66,
+          "end": 5.12,
+          "prob": 0.988
+        },
+        {
+          "text": "rotation.",
+          "start": 5.12,
+          "end": 5.78,
+          "prob": 0.988
+        }
+      ]
+    }
+  }
+}

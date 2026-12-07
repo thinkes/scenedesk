@@ -1,0 +1,77 @@
+{
+  "slug": "archive",
+  "name": "Archive light table",
+  "topics": ["history told from its records", "evidence and how we know", "events and their dates", "inventions and discoveries", "letters, maps and photographs", "a person traced through documents"],
+  "showing": "Real material on an evenly lit light table: documents, photographs, slides and negatives slide onto it; a loupe is pressed down over a detail; reference tags, dates and sources are pinned beside it; a red grease pencil marks what matters",
+  "techniques": ["side-by-side", "counting", "relation-map"],
+  "palette": {
+    "paper": "#f4f1e8",
+    "ink": "#2a2620",
+    "ink2": "#4a453d",
+    "ink3": "#6b655b",
+    "ink4": "#aaa398",
+    "accent": "#b3261e",
+    "blue": "#2e4f7a",
+    "green": "#5f7f62",
+    "ochre": "#a8834f",
+    "sheet": "#ebe2cd",
+    "card": "#f2efe6",
+    "news": "#e0dccf",
+    "map": "#e8dcc0",
+    "manila": "#d8bf8c",
+    "print": "#f8f6f0",
+    "mount": "#e9e6df",
+    "glow": "#fbf6e4",
+    "film": "#5a3b22",
+    "negative": "#c7b293",
+    "tape": "#efe3b4",
+    "redaction": "#1a1816",
+    "snow": "#ffffff",
+    "petal": "#b3261e",
+    "leaf": "#6b655b"
+  },
+  "fonts": {
+    "en": { "title": "EB Garamond", "label": "Courier Prime", "subtitle": "Courier Prime", "seal": "EB Garamond" },
+    "zh": { "title": "LXGW WenKai", "label": "LXGW WenKai", "subtitle": "LXGW WenKai", "seal": "LXGW WenKai" },
+    "ja": { "title": "LXGW WenKai", "label": "LXGW WenKai", "subtitle": "LXGW WenKai", "seal": "LXGW WenKai" },
+    "default": { "title": "EB Garamond", "label": "Courier Prime", "subtitle": "Courier Prime", "seal": "EB Garamond" }
+  },
+  "transitions": {
+    "slide-change": { "means": ["place", "link"], "dur": 1.0, "sound": "paper" },
+    "light-dim": { "means": ["time", "chapter"], "dur": 1.4, "sound": "tap" },
+    "loupe-zoom": { "means": ["scale"], "dur": 1.0, "sound": "air" },
+    "match-cut": { "means": ["link"], "dur": 0.5 },
+    "zoom-through": { "means": ["scale"], "dur": 0.9, "sound": "air" },
+    "foreground-pass": { "means": ["place", "time"], "dur": 1.0, "sound": "paper" }
+  },
+  "depth": { "haze": 0.45, "maxPush": 0.13 },
+  "light": { "warm": "#f7dcae", "cool": "#cdd9e8", "presets": "library/light" },
+  "atmosphere": {
+    "dust": { "bed": "synth:room" },
+    "smoke": { "bed": "synth:room" }
+  },
+  "sound": {
+    "stings": { "perFilm": 2, "comic": false },
+    "bed": "synth:room",
+    "music": { "mood": "calm" },
+    "cues": {
+      "brush": { "sound": "synth:brush", "gainDb": -24, "minSpacing": 0.8 },
+      "paper": { "sound": "synth:paper", "gainDb": -19, "minSpacing": 0.5 },
+      "seal": { "sound": "synth:seal", "gainDb": -15, "minSpacing": 0.8 },
+      "tap": { "sound": "synth:tap", "gainDb": -22, "minSpacing": 0.12 },
+      "write": { "sound": "synth:tap", "gainDb": -27, "minSpacing": 0.6 },
+      "transition:slide-change": { "sound": "synth:paper", "gainDb": -17, "minSpacing": 1 },
+      "transition:light-dim": { "sound": "synth:tap", "gainDb": -21, "minSpacing": 1 },
+      "transition:loupe-zoom": { "sound": "synth:air", "gainDb": -22, "minSpacing": 1 },
+      "transition:zoom-through": { "sound": "synth:air", "gainDb": -21, "minSpacing": 1 },
+      "transition:foreground-pass": { "sound": "synth:paper", "gainDb": -20, "minSpacing": 1 },
+      "lightning": { "sound": "synth:thunder", "gainDb": -12, "minSpacing": 2, "layer": "sting" }
+    }
+  },
+  "art": {
+    "alpha": "key",
+    "balance": "found pictures first (museums' open collections, credited) on code-drawn documents, prints, slides and tools; generated pictures only as reconstructions, and labelled as such on the table",
+    "costNote": "Documents, prints, slides, tags and stamps are drawn by code; the real material is found in open collections at no cost. A generated picture is a reconstruction and is labelled as one."
+  },
+  "checks": { "image": { "cleanBorder": 0.9, "paletteP90": 24 } }
+}

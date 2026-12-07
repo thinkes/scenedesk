@@ -1,0 +1,1266 @@
+{
+  "l01": {
+    "key": "703669924943bddbb67582d981a180dc2733df53a9f078b101b9392c207939aa",
+    "provider": "system",
+    "model": "say:Daniel",
+    "voice": "Daniel",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 7.943395833333334,
+    "text": "In ten days of September 1854, cholera killed more than five hundred people on one street in London.",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "In",
+          "start": 0,
+          "end": 0.14,
+          "prob": 0.817
+        },
+        {
+          "text": "ten",
+          "start": 0.14,
+          "end": 0.38,
+          "prob": 0
+        },
+        {
+          "text": "days",
+          "start": 0.38,
+          "end": 0.66,
+          "prob": 0.997
+        },
+        {
+          "text": "of",
+          "start": 0.66,
+          "end": 0.88,
+          "prob": 0.997
+        },
+        {
+          "text": "September",
+          "start": 0.88,
+          "end": 1.44,
+          "prob": 0.741
+        },
+        {
+          "text": "1854,",
+          "start": 1.44,
+          "end": 3.08,
+          "prob": 0.696
+        },
+        {
+          "text": "cholera",
+          "start": 3.62,
+          "end": 4.08,
+          "prob": 0.904
+        },
+        {
+          "text": "killed",
+          "start": 4.08,
+          "end": 4.36,
+          "prob": 0.994
+        },
+        {
+          "text": "more",
+          "start": 4.36,
+          "end": 4.68,
+          "prob": 0.994
+        },
+        {
+          "text": "than",
+          "start": 4.68,
+          "end": 4.88,
+          "prob": 0.997
+        },
+        {
+          "text": "five",
+          "start": 4.88,
+          "end": 5.2,
+          "prob": 0.026
+        },
+        {
+          "text": "hundred",
+          "start": 5.2,
+          "end": 5.62,
+          "prob": 0.979
+        },
+        {
+          "text": "people",
+          "start": 5.62,
+          "end": 6.04,
+          "prob": 0.996
+        },
+        {
+          "text": "on",
+          "start": 6.04,
+          "end": 6.26,
+          "prob": 0.993
+        },
+        {
+          "text": "one",
+          "start": 6.26,
+          "end": 6.5,
+          "prob": 0.968
+        },
+        {
+          "text": "street",
+          "start": 6.5,
+          "end": 6.88,
+          "prob": 0.972
+        },
+        {
+          "text": "in",
+          "start": 6.88,
+          "end": 7.12,
+          "prob": 0.997
+        },
+        {
+          "text": "London.",
+          "start": 7.12,
+          "end": 7.38,
+          "prob": 0.975
+        }
+      ]
+    }
+  },
+  "l02": {
+    "key": "4e5d1eefb89c720a984e027893bf461b27554c8b2e2fb47b2b148aa3bbda328b",
+    "provider": "system",
+    "model": "say:Daniel",
+    "voice": "Daniel",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 5.9696875,
+    "text": "Almost every doctor blamed the foul night air. Physician John Snow suspected the water.",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "Almost",
+          "start": 0,
+          "end": 0.3,
+          "prob": 0.875
+        },
+        {
+          "text": "every",
+          "start": 0.3,
+          "end": 0.78,
+          "prob": 0.994
+        },
+        {
+          "text": "doctor",
+          "start": 0.78,
+          "end": 1.16,
+          "prob": 0.951
+        },
+        {
+          "text": "blamed",
+          "start": 1.16,
+          "end": 1.56,
+          "prob": 0.993
+        },
+        {
+          "text": "the",
+          "start": 1.56,
+          "end": 1.8,
+          "prob": 0.001
+        },
+        {
+          "text": "foul",
+          "start": 1.8,
+          "end": 2.12,
+          "prob": 0.565
+        },
+        {
+          "text": "night",
+          "start": 2.12,
+          "end": 2.38,
+          "prob": 0.957
+        },
+        {
+          "text": "air.",
+          "start": 2.38,
+          "end": 2.78,
+          "prob": 0.98
+        },
+        {
+          "text": "Physician",
+          "start": 3.06,
+          "end": 3.68,
+          "prob": 0.98
+        },
+        {
+          "text": "John",
+          "start": 3.68,
+          "end": 3.94,
+          "prob": 0.805
+        },
+        {
+          "text": "Snow",
+          "start": 3.94,
+          "end": 4.28,
+          "prob": 0.896
+        },
+        {
+          "text": "suspected",
+          "start": 4.28,
+          "end": 4.8,
+          "prob": 0.96
+        },
+        {
+          "text": "the",
+          "start": 4.8,
+          "end": 5.2,
+          "prob": 0.41
+        },
+        {
+          "text": "water.",
+          "start": 5.2,
+          "end": 5.5,
+          "prob": 0.988
+        }
+      ]
+    }
+  },
+  "l03": {
+    "key": "a510626d27ec0081ee8a1dee79cc08ac4b8523b4413b686f9061dfd9eadfbe25",
+    "provider": "system",
+    "model": "say:Daniel",
+    "voice": "Daniel",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 6.324479166666666,
+    "text": "He took the weekly death register, and marked every fatal home as a black bar on a map of Soho.",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "He",
+          "start": 0,
+          "end": 0.12,
+          "prob": 0.868
+        },
+        {
+          "text": "took",
+          "start": 0.12,
+          "end": 0.42,
+          "prob": 0.331
+        },
+        {
+          "text": "the",
+          "start": 0.42,
+          "end": 0.56,
+          "prob": 0.016
+        },
+        {
+          "text": "weekly",
+          "start": 0.56,
+          "end": 0.92,
+          "prob": 0.827
+        },
+        {
+          "text": "death",
+          "start": 0.92,
+          "end": 1.28,
+          "prob": 0.956
+        },
+        {
+          "text": "register,",
+          "start": 1.28,
+          "end": 1.9,
+          "prob": 0.993
+        },
+        {
+          "text": "and",
+          "start": 2.22,
+          "end": 2.38,
+          "prob": 0.929
+        },
+        {
+          "text": "marked",
+          "start": 2.38,
+          "end": 2.76,
+          "prob": 0.71
+        },
+        {
+          "text": "every",
+          "start": 2.76,
+          "end": 3.06,
+          "prob": 0.913
+        },
+        {
+          "text": "fatal",
+          "start": 3.06,
+          "end": 3.5,
+          "prob": 0.969
+        },
+        {
+          "text": "home",
+          "start": 3.5,
+          "end": 3.88,
+          "prob": 0.988
+        },
+        {
+          "text": "as",
+          "start": 3.88,
+          "end": 4.08,
+          "prob": 0.984
+        },
+        {
+          "text": "a",
+          "start": 4.08,
+          "end": 4.2,
+          "prob": 0.98
+        },
+        {
+          "text": "black",
+          "start": 4.2,
+          "end": 4.42,
+          "prob": 0.785
+        },
+        {
+          "text": "bar",
+          "start": 4.42,
+          "end": 4.76,
+          "prob": 0.86
+        },
+        {
+          "text": "on",
+          "start": 4.76,
+          "end": 5,
+          "prob": 0.989
+        },
+        {
+          "text": "a",
+          "start": 5,
+          "end": 5.08,
+          "prob": 0.99
+        },
+        {
+          "text": "map",
+          "start": 5.08,
+          "end": 5.32,
+          "prob": 0.997
+        },
+        {
+          "text": "of",
+          "start": 5.32,
+          "end": 5.48,
+          "prob": 0.997
+        },
+        {
+          "text": "Soho.",
+          "start": 5.48,
+          "end": 5.92,
+          "prob": 0.762
+        }
+      ]
+    }
+  },
+  "l04": {
+    "key": "8aa39cefdc167d7cf0d8c04280ae2a5c709f197b12323dae656056f69b559782",
+    "provider": "system",
+    "model": "say:Daniel",
+    "voice": "Daniel",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 6.503291666666667,
+    "text": "Look closely at the cluster. Almost every mark surrounded one iron water pump on Broad Street.",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "Look",
+          "start": 0,
+          "end": 0.2,
+          "prob": 0.944
+        },
+        {
+          "text": "closely",
+          "start": 0.2,
+          "end": 0.74,
+          "prob": 0.982
+        },
+        {
+          "text": "at",
+          "start": 0.74,
+          "end": 0.98,
+          "prob": 0.999
+        },
+        {
+          "text": "the",
+          "start": 0.98,
+          "end": 1.12,
+          "prob": 0.999
+        },
+        {
+          "text": "cluster.",
+          "start": 1.12,
+          "end": 1.58,
+          "prob": 0.999
+        },
+        {
+          "text": "Almost",
+          "start": 1.98,
+          "end": 2.28,
+          "prob": 0.982
+        },
+        {
+          "text": "every",
+          "start": 2.28,
+          "end": 2.76,
+          "prob": 0.997
+        },
+        {
+          "text": "mark",
+          "start": 2.76,
+          "end": 3.18,
+          "prob": 0.929
+        },
+        {
+          "text": "surrounded",
+          "start": 3.18,
+          "end": 3.76,
+          "prob": 0.985
+        },
+        {
+          "text": "one",
+          "start": 3.76,
+          "end": 4.06,
+          "prob": 0.777
+        },
+        {
+          "text": "iron",
+          "start": 4.06,
+          "end": 4.32,
+          "prob": 0.62
+        },
+        {
+          "text": "water",
+          "start": 4.32,
+          "end": 4.64,
+          "prob": 0.962
+        },
+        {
+          "text": "pump",
+          "start": 4.64,
+          "end": 5.04,
+          "prob": 0.971
+        },
+        {
+          "text": "on",
+          "start": 5.04,
+          "end": 5.26,
+          "prob": 0.998
+        },
+        {
+          "text": "Broad",
+          "start": 5.26,
+          "end": 5.54,
+          "prob": 0.934
+        },
+        {
+          "text": "Street.",
+          "start": 5.54,
+          "end": 5.94,
+          "prob": 0.978
+        }
+      ]
+    }
+  },
+  "l05": {
+    "key": "96823741a29c161b467ac26d75429b57c9bae9752826a212c5ba86c7bd644285",
+    "provider": "system",
+    "model": "say:Daniel",
+    "voice": "Daniel",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 7.710958333333333,
+    "text": "Still, the air theory only broke on two strange records. First: the Lion Brewery right on Broad Street.",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "Still,",
+          "start": 0,
+          "end": 0.44,
+          "prob": 0.862
+        },
+        {
+          "text": "the",
+          "start": 0.82,
+          "end": 0.92,
+          "prob": 0.001
+        },
+        {
+          "text": "air",
+          "start": 0.92,
+          "end": 1.14,
+          "prob": 0.897
+        },
+        {
+          "text": "theory",
+          "start": 1.14,
+          "end": 1.52,
+          "prob": 0.335
+        },
+        {
+          "text": "only",
+          "start": 1.52,
+          "end": 1.78,
+          "prob": 0.959
+        },
+        {
+          "text": "broke",
+          "start": 1.78,
+          "end": 2.12,
+          "prob": 0.99
+        },
+        {
+          "text": "on",
+          "start": 2.12,
+          "end": 2.44,
+          "prob": 0.963
+        },
+        {
+          "text": "two",
+          "start": 2.44,
+          "end": 2.66,
+          "prob": 0.275
+        },
+        {
+          "text": "strange",
+          "start": 2.66,
+          "end": 3.02,
+          "prob": 0.566
+        },
+        {
+          "text": "records.",
+          "start": 3.02,
+          "end": 3.68,
+          "prob": 0.961
+        },
+        {
+          "text": "First,",
+          "start": 4.26,
+          "end": 4.64,
+          "prob": 0.953
+        },
+        {
+          "text": "the",
+          "start": 5.14,
+          "end": 5.26,
+          "prob": 0.121
+        },
+        {
+          "text": "Lion",
+          "start": 5.26,
+          "end": 5.52,
+          "prob": 0.383
+        },
+        {
+          "text": "Brewery",
+          "start": 5.52,
+          "end": 6.06,
+          "prob": 0.852
+        },
+        {
+          "text": "right",
+          "start": 6.06,
+          "end": 6.28,
+          "prob": 0.854
+        },
+        {
+          "text": "on",
+          "start": 6.28,
+          "end": 6.48,
+          "prob": 0.972
+        },
+        {
+          "text": "Broad",
+          "start": 6.48,
+          "end": 6.74,
+          "prob": 0.915
+        },
+        {
+          "text": "Street.",
+          "start": 6.74,
+          "end": 7.14,
+          "prob": 0.96
+        }
+      ]
+    }
+  },
+  "l06": {
+    "key": "ccba27478aa49fc5d0ffba8923527214695dfb75ee63fe88b2e025fcd6659396",
+    "provider": "system",
+    "model": "say:Daniel",
+    "voice": "Daniel",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 7.9080208333333335,
+    "text": "More than seventy workers lived beside that pump, and not one of them died. They drank boiled beer instead of pump water.",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "More",
+          "start": 0,
+          "end": 0.18,
+          "prob": 0.872
+        },
+        {
+          "text": "than",
+          "start": 0.18,
+          "end": 0.44,
+          "prob": 0.048
+        },
+        {
+          "text": "seventy",
+          "start": 0.44,
+          "end": 0.92,
+          "prob": 0.05
+        },
+        {
+          "text": "workers",
+          "start": 0.92,
+          "end": 1.32,
+          "prob": 0.991
+        },
+        {
+          "text": "lived",
+          "start": 1.32,
+          "end": 1.7,
+          "prob": 0.977
+        },
+        {
+          "text": "beside",
+          "start": 1.7,
+          "end": 2.08,
+          "prob": 0.986
+        },
+        {
+          "text": "that",
+          "start": 2.08,
+          "end": 2.46,
+          "prob": 0.002
+        },
+        {
+          "text": "pump,",
+          "start": 2.46,
+          "end": 2.86,
+          "prob": 0.988
+        },
+        {
+          "text": "and",
+          "start": 3.18,
+          "end": 3.34,
+          "prob": 0.973
+        },
+        {
+          "text": "not",
+          "start": 3.34,
+          "end": 3.58,
+          "prob": 0.981
+        },
+        {
+          "text": "one",
+          "start": 3.58,
+          "end": 3.84,
+          "prob": 0.971
+        },
+        {
+          "text": "of",
+          "start": 3.84,
+          "end": 4,
+          "prob": 0.874
+        },
+        {
+          "text": "them",
+          "start": 4,
+          "end": 4.18,
+          "prob": 0.517
+        },
+        {
+          "text": "died.",
+          "start": 4.18,
+          "end": 4.5,
+          "prob": 0.988
+        },
+        {
+          "text": "They",
+          "start": 4.88,
+          "end": 5.04,
+          "prob": 0.951
+        },
+        {
+          "text": "drank",
+          "start": 5.04,
+          "end": 5.34,
+          "prob": 0.829
+        },
+        {
+          "text": "boiled",
+          "start": 5.34,
+          "end": 5.72,
+          "prob": 0.945
+        },
+        {
+          "text": "beer",
+          "start": 5.72,
+          "end": 6.08,
+          "prob": 0.909
+        },
+        {
+          "text": "instead",
+          "start": 6.08,
+          "end": 6.52,
+          "prob": 0.921
+        },
+        {
+          "text": "of",
+          "start": 6.52,
+          "end": 6.78,
+          "prob": 0.94
+        },
+        {
+          "text": "pump",
+          "start": 6.78,
+          "end": 7.04,
+          "prob": 0.126
+        },
+        {
+          "text": "water.",
+          "start": 7.04,
+          "end": 7.44,
+          "prob": 0.818
+        }
+      ]
+    }
+  },
+  "l07": {
+    "key": "b9a64569330d7ed8bd5ebd81183cc72edb49e7ac9fc22b702d4893eb210760a5",
+    "provider": "system",
+    "model": "say:Daniel",
+    "voice": "Daniel",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 9.0204375,
+    "text": "Second: a widow named Susannah Eley died miles away in Hampstead. She loved Broad Street water so much she had a cart bring it daily.",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "Second,",
+          "start": 0,
+          "end": 0.42,
+          "prob": 0.811
+        },
+        {
+          "text": "a",
+          "start": 0.9,
+          "end": 1.04,
+          "prob": 0.959
+        },
+        {
+          "text": "widow",
+          "start": 1.04,
+          "end": 1.26,
+          "prob": 0.993
+        },
+        {
+          "text": "named",
+          "start": 1.26,
+          "end": 1.58,
+          "prob": 0.998
+        },
+        {
+          "text": "Susannah",
+          "start": 1.58,
+          "end": 2.14,
+          "prob": 0.533
+        },
+        {
+          "text": "Eley",
+          "start": 2.14,
+          "end": 2.48,
+          "prob": 0.436
+        },
+        {
+          "text": "died",
+          "start": 2.48,
+          "end": 2.68,
+          "prob": 0.985
+        },
+        {
+          "text": "miles",
+          "start": 2.68,
+          "end": 3.1,
+          "prob": 0.996
+        },
+        {
+          "text": "away",
+          "start": 3.1,
+          "end": 3.48,
+          "prob": 0.998
+        },
+        {
+          "text": "in",
+          "start": 3.48,
+          "end": 3.72,
+          "prob": 0.993
+        },
+        {
+          "text": "Hampstead.",
+          "start": 3.72,
+          "end": 4.4,
+          "prob": 0.98
+        },
+        {
+          "text": "She",
+          "start": 4.66,
+          "end": 4.86,
+          "prob": 0.986
+        },
+        {
+          "text": "loved",
+          "start": 4.86,
+          "end": 5.12,
+          "prob": 0.998
+        },
+        {
+          "text": "Broad",
+          "start": 5.12,
+          "end": 5.48,
+          "prob": 0.124
+        },
+        {
+          "text": "Street",
+          "start": 5.48,
+          "end": 5.84,
+          "prob": 0.963
+        },
+        {
+          "text": "water",
+          "start": 5.84,
+          "end": 6.26,
+          "prob": 0.816
+        },
+        {
+          "text": "so",
+          "start": 6.26,
+          "end": 6.62,
+          "prob": 0.989
+        },
+        {
+          "text": "much",
+          "start": 6.62,
+          "end": 6.9,
+          "prob": 0.999
+        },
+        {
+          "text": "she",
+          "start": 6.9,
+          "end": 7.16,
+          "prob": 0.882
+        },
+        {
+          "text": "had",
+          "start": 7.16,
+          "end": 7.38,
+          "prob": 0.999
+        },
+        {
+          "text": "a",
+          "start": 7.38,
+          "end": 7.5,
+          "prob": 0.983
+        },
+        {
+          "text": "cart",
+          "start": 7.5,
+          "end": 7.76,
+          "prob": 0.976
+        },
+        {
+          "text": "bring",
+          "start": 7.76,
+          "end": 8.1,
+          "prob": 0.941
+        },
+        {
+          "text": "it",
+          "start": 8.1,
+          "end": 8.3,
+          "prob": 0.971
+        },
+        {
+          "text": "daily.",
+          "start": 8.3,
+          "end": 8.52,
+          "prob": 0.998
+        }
+      ]
+    }
+  },
+  "l08": {
+    "key": "98786b62aead93c8a42b2468371b59ade15210e7bb7ebc020f2f3fb4722be6f4",
+    "provider": "system",
+    "model": "say:Daniel",
+    "voice": "Daniel",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 6.410875,
+    "text": "On the evening of September 7, Snow laid his map and records before the parish guardians.",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "On",
+          "start": 0,
+          "end": 0.12,
+          "prob": 0.914
+        },
+        {
+          "text": "the",
+          "start": 0.12,
+          "end": 0.24,
+          "prob": 0.001
+        },
+        {
+          "text": "evening",
+          "start": 0.24,
+          "end": 0.52,
+          "prob": 0.99
+        },
+        {
+          "text": "of",
+          "start": 0.52,
+          "end": 0.8,
+          "prob": 0.988
+        },
+        {
+          "text": "September",
+          "start": 0.8,
+          "end": 1.08,
+          "prob": 0.003
+        },
+        {
+          "text": "7,",
+          "start": 1.08,
+          "end": 1.26,
+          "prob": 0.966
+        },
+        {
+          "text": "Snow",
+          "start": 2.44,
+          "end": 2.82,
+          "prob": 0.925
+        },
+        {
+          "text": "laid",
+          "start": 2.82,
+          "end": 3.12,
+          "prob": 0.831
+        },
+        {
+          "text": "his",
+          "start": 3.12,
+          "end": 3.3,
+          "prob": 0.985
+        },
+        {
+          "text": "map",
+          "start": 3.3,
+          "end": 3.54,
+          "prob": 0.99
+        },
+        {
+          "text": "and",
+          "start": 3.54,
+          "end": 3.7,
+          "prob": 0.985
+        },
+        {
+          "text": "records",
+          "start": 3.7,
+          "end": 4.16,
+          "prob": 0.964
+        },
+        {
+          "text": "before",
+          "start": 4.16,
+          "end": 4.54,
+          "prob": 0.984
+        },
+        {
+          "text": "the",
+          "start": 4.54,
+          "end": 4.8,
+          "prob": 0.045
+        },
+        {
+          "text": "parish",
+          "start": 4.8,
+          "end": 5.18,
+          "prob": 0.764
+        },
+        {
+          "text": "guardians.",
+          "start": 5.18,
+          "end": 5.62,
+          "prob": 0.844
+        }
+      ]
+    }
+  },
+  "l09": {
+    "key": "9067fab66b91a507ee50129014572a926ae65bfc541992a7dd73088a2d0716f0",
+    "provider": "system",
+    "model": "say:Daniel",
+    "voice": "Daniel",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 8.009916666666667,
+    "text": "The next morning, September 8, 1854, workers unscrewed the handle of the Broad Street pump.",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "The",
+          "start": 0,
+          "end": 0.12,
+          "prob": 0.903
+        },
+        {
+          "text": "next",
+          "start": 0.12,
+          "end": 0.4,
+          "prob": 0.982
+        },
+        {
+          "text": "morning,",
+          "start": 0.4,
+          "end": 0.92,
+          "prob": 0.998
+        },
+        {
+          "text": "September",
+          "start": 1.3,
+          "end": 1.52,
+          "prob": 0.001
+        },
+        {
+          "text": "8,",
+          "start": 1.52,
+          "end": 1.72,
+          "prob": 0.939
+        },
+        {
+          "text": "1854,",
+          "start": 2.92,
+          "end": 4.12,
+          "prob": 0.997
+        },
+        {
+          "text": "workers",
+          "start": 4.64,
+          "end": 4.96,
+          "prob": 0.974
+        },
+        {
+          "text": "unscrewed",
+          "start": 4.96,
+          "end": 5.74,
+          "prob": 0.995
+        },
+        {
+          "text": "the",
+          "start": 5.74,
+          "end": 5.84,
+          "prob": 0
+        },
+        {
+          "text": "handle",
+          "start": 5.84,
+          "end": 6.16,
+          "prob": 0.987
+        },
+        {
+          "text": "of",
+          "start": 6.16,
+          "end": 6.38,
+          "prob": 0.998
+        },
+        {
+          "text": "the",
+          "start": 6.38,
+          "end": 6.48,
+          "prob": 0.399
+        },
+        {
+          "text": "Broad",
+          "start": 6.48,
+          "end": 6.76,
+          "prob": 0.871
+        },
+        {
+          "text": "Street",
+          "start": 6.76,
+          "end": 7.14,
+          "prob": 0.973
+        },
+        {
+          "text": "pump.",
+          "start": 7.14,
+          "end": 7.56,
+          "prob": 0.662
+        }
+      ]
+    }
+  },
+  "l10": {
+    "key": "7283ada21a25e935de3010e1e3b13c6d2bf05f03c8185b8efaff663b2719e51b",
+    "provider": "system",
+    "model": "say:Daniel",
+    "voice": "Daniel",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 7.002354166666667,
+    "text": "Modern epidemiology began right there: not from a theory in the air, but from evidence laid out on a table.",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "Modern",
+          "start": 0,
+          "end": 0.28,
+          "prob": 0.969
+        },
+        {
+          "text": "epidemiology",
+          "start": 0.28,
+          "end": 1.26,
+          "prob": 0.986
+        },
+        {
+          "text": "began",
+          "start": 1.26,
+          "end": 1.64,
+          "prob": 0.995
+        },
+        {
+          "text": "right",
+          "start": 1.64,
+          "end": 2.04,
+          "prob": 0.996
+        },
+        {
+          "text": "there,",
+          "start": 2.04,
+          "end": 2.52,
+          "prob": 0.008
+        },
+        {
+          "text": "not",
+          "start": 2.76,
+          "end": 2.96,
+          "prob": 0.976
+        },
+        {
+          "text": "from",
+          "start": 2.96,
+          "end": 3.2,
+          "prob": 0.992
+        },
+        {
+          "text": "a",
+          "start": 3.2,
+          "end": 3.34,
+          "prob": 0.995
+        },
+        {
+          "text": "theory",
+          "start": 3.34,
+          "end": 3.7,
+          "prob": 0.333
+        },
+        {
+          "text": "in",
+          "start": 3.7,
+          "end": 3.88,
+          "prob": 0.988
+        },
+        {
+          "text": "the",
+          "start": 3.88,
+          "end": 4,
+          "prob": 0.186
+        },
+        {
+          "text": "air,",
+          "start": 4,
+          "end": 4.36,
+          "prob": 0.971
+        },
+        {
+          "text": "but",
+          "start": 4.62,
+          "end": 4.76,
+          "prob": 0.976
+        },
+        {
+          "text": "from",
+          "start": 4.76,
+          "end": 4.98,
+          "prob": 0.961
+        },
+        {
+          "text": "evidence",
+          "start": 4.98,
+          "end": 5.32,
+          "prob": 0.882
+        },
+        {
+          "text": "laid",
+          "start": 5.32,
+          "end": 5.74,
+          "prob": 0.783
+        },
+        {
+          "text": "out",
+          "start": 5.74,
+          "end": 5.96,
+          "prob": 0.828
+        },
+        {
+          "text": "on",
+          "start": 5.96,
+          "end": 6.12,
+          "prob": 0.911
+        },
+        {
+          "text": "a",
+          "start": 6.12,
+          "end": 6.24,
+          "prob": 0.899
+        },
+        {
+          "text": "table.",
+          "start": 6.24,
+          "end": 6.56,
+          "prob": 0.525
+        }
+      ]
+    }
+  }
+}

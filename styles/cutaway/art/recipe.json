@@ -1,0 +1,26 @@
+{
+  "note": "The line-art cutaway image recipe: how a subject becomes a prompt. Prompts are `${prefix} ${subject}. ${kinds[kind].suffix}`; a scene adds the words for its shot size and angle. Machines, parts, cutaways and diagrams are drawn by code; generate only what the solids cannot build (a hand, a person at work, an animal, a complex organic shape). Cut-outs are drawn on flat white and keyed to transparency.",
+  "prefix": "A clean technical line illustration, like a page from an engineering handbook: even dark ink lines of two weights, flat pale fills, no gradients, no texture, a three-quarter view:",
+  "kinds": {
+    "anchor": { "suffix": "Precise technical line art on pale drafting paper, flat colour fills, no shading gradients, no photographic detail.", "size": "1536x1024", "cutout": false },
+    "character": { "suffix": "A single person or animal, full body, isolated on plain flat white with a wide empty margin all round; even ink outlines and flat pale fills; no ground, no shadow, no background.", "size": "1024x1536", "cutout": true },
+    "prop": { "suffix": "A single object, isolated on plain flat white with a wide empty margin all round; even ink outlines and flat pale fills, a three-quarter view; no ground, no shadow, no background.", "size": "1024x1024", "cutout": true },
+    "icon": { "suffix": "A small simple line drawing, centred on plain flat white with a wide empty margin; even ink outlines; no ground, no background.", "size": "1024x1024", "cutout": true },
+    "scene": { "suffix": "A technical line illustration that fills the frame, even ink lines, flat pale fills, soft daylight colours.", "size": "1536x1024", "cutout": false }
+  },
+  "framing": {
+    "sizes": {
+      "wide": "a wide view, the subject small within its setting",
+      "medium": "a medium view, the subject filling half the frame",
+      "close": "a close view, the subject filling much of the frame",
+      "detail": "a detail view, very close, one part enlarged"
+    },
+    "angles": {
+      "eye": "a three-quarter view at eye level",
+      "high": "a three-quarter view from above",
+      "low": "a three-quarter view from below",
+      "top": "a plan view from directly overhead"
+    }
+  },
+  "avoid": ["photorealism", "3D rendering", "soft shading gradients", "painterly texture", "sketchy hatching", "watercolour", "neon colours", "anime style", "cartoon faces"]
+}

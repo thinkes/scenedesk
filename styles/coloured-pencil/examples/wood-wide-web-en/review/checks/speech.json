@@ -1,0 +1,15 @@
+{
+  "name": "speech",
+  "status": "warn",
+  "summary": "listen to 1 line(s): l01 expected \"fir\", heard \"fur\"",
+  "compared": "words",
+  "items": [
+    {
+      "line": "l01",
+      "expected": "fir",
+      "small": "satling",
+      "medium": "fur",
+      "inKeyPhrase": false
+    }
+  ]
+}

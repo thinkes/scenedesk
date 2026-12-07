@@ -1,0 +1,63 @@
+{
+  "name": "camera",
+  "status": "pass",
+  "summary": "8 move(s), all within 274 px/s",
+  "items": [
+    {
+      "kind": "move",
+      "shot": "s01",
+      "from": 0.96,
+      "to": 6.29,
+      "why": "then in, toward what the story is about"
+    },
+    {
+      "kind": "move",
+      "shot": "s02",
+      "from": 6.29,
+      "to": 12.13,
+      "why": "a breath of movement so the picture is alive"
+    },
+    {
+      "kind": "move",
+      "shot": "s03",
+      "from": 12.13,
+      "to": 14.63,
+      "why": "the eye finds the subject and rests on it"
+    },
+    {
+      "kind": "move",
+      "shot": "s04",
+      "from": 20.83,
+      "to": 33,
+      "why": "a breath of movement so the picture is alive"
+    },
+    {
+      "kind": "move",
+      "shot": "s05",
+      "from": 33,
+      "to": 35.5,
+      "why": "the eye finds the subject and rests on it"
+    },
+    {
+      "kind": "move",
+      "shot": "s06",
+      "from": 40.63,
+      "to": 47.96,
+      "why": "a breath of movement so the picture is alive"
+    },
+    {
+      "kind": "move",
+      "shot": "s07",
+      "from": 47.96,
+      "to": 55.83,
+      "why": "in on the small thing that will matter"
+    },
+    {
+      "kind": "move",
+      "shot": "s08",
+      "from": 57.63,
+      "to": 60.63,
+      "why": "back over the whole page: everything the film drew, seen together, is its summary"
+    }
+  ]
+}

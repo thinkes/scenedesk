@@ -1,0 +1,47 @@
+{
+  "id": "page-turn",
+  "kind": "transition",
+  "title": "Page turn",
+  "purpose": "The page lifts at its right edge and turns over; the next page is under it: a new chapter of the notes, or time gone by between two parts.",
+  "avoid": "Between parts of one page (pan along it instead), or more than about twice a minute: a page turn is a chapter break.",
+  "moods": [],
+  "means": [
+    "chapter",
+    "time"
+  ],
+  "engine": "page-turn",
+  "tags": [
+    "page",
+    "turn",
+    "chapter",
+    "notebook"
+  ],
+  "params": {
+    "dur": {
+      "type": "number",
+      "default": 1.1,
+      "min": 0.8,
+      "max": 1.6,
+      "help": "seconds"
+    },
+    "means": {
+      "type": "enum",
+      "default": "chapter",
+      "options": [
+        "chapter",
+        "time"
+      ],
+      "help": "what this cut means here"
+    },
+    "why": {
+      "type": "string",
+      "default": "",
+      "help": "why the cut means it, for the treatment"
+    }
+  },
+  "styles": [
+    "sketchnote"
+  ],
+  "licence": "MIT",
+  "author": "scenedesk contributors"
+}

@@ -1,0 +1,504 @@
+{
+ "rows": [
+  {
+   "n": 1,
+   "id": "s01",
+   "start": 0,
+   "end": 6.33,
+   "duration": 6.33,
+   "chapter": {
+    "id": "c1",
+    "title": "The illusion"
+   },
+   "scene": "bird",
+   "size": "wide",
+   "angle": "eye",
+   "narration": [
+    {
+     "id": "l01",
+     "text": "You can know the name of a bird in every language on earth, and still know nothing about the bird.",
+     "continues": false
+    }
+   ],
+   "screen": [
+    "Name ≠ Knowing"
+   ],
+   "camera": {
+    "move": "tilts up 6 px, pushes in 5%",
+    "why": [
+     {
+      "t": 0,
+      "why": "the whole place first, so the viewer knows where we are"
+     },
+     {
+      "t": 6.33,
+      "why": "then in, toward what the story is about"
+     }
+    ]
+   },
+   "light": {
+    "changes": "steady",
+    "why": [
+     {
+      "t": 0,
+      "why": "plain daylight: nothing to remark on"
+     }
+    ]
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": null,
+   "sound": {
+    "brush": 7,
+    "pen": 2,
+    "write": 5
+   },
+   "music": [
+    "score"
+   ]
+  },
+  {
+   "n": 2,
+   "id": "s02",
+   "start": 6.33,
+   "end": 12.14,
+   "duration": 5.81,
+   "chapter": {
+    "id": "c1",
+    "title": "The illusion"
+   },
+   "scene": "compare",
+   "size": "medium",
+   "angle": "eye",
+   "narration": [
+    {
+     "id": "l02",
+     "text": "Richard Feynman learned that from his father. Recognizing a word feels like knowing the thing.",
+     "continues": false
+    }
+   ],
+   "screen": [
+    "Knowing the name",
+    "Knowing the thing"
+   ],
+   "camera": {
+    "move": "pushes in 2%",
+    "why": [
+     {
+      "t": 6.33,
+      "why": "hold on the picture while it is spoken about"
+     },
+     {
+      "t": 12.14,
+      "why": "a breath of movement so the picture is alive"
+     }
+    ]
+   },
+   "light": {
+    "changes": "steady",
+    "why": []
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": null,
+   "sound": {
+    "brush": 5,
+    "write": 4,
+    "pen": 6
+   },
+   "music": [
+    "score"
+   ]
+  },
+  {
+   "n": 3,
+   "id": "s03",
+   "start": 12.14,
+   "end": 20.85,
+   "duration": 8.71,
+   "chapter": {
+    "id": "c1",
+    "title": "The illusion"
+   },
+   "scene": "highlight",
+   "size": "medium",
+   "angle": "eye",
+   "narration": [
+    {
+     "id": "l03",
+     "text": "Read a chapter twice, highlight every big term, and your brain nods along. Until someone asks you to explain it.",
+     "continues": false
+    }
+   ],
+   "screen": [
+    "Read",
+    "Highlight",
+    "Blank?"
+   ],
+   "camera": {
+    "move": "pans left 55 px, pushes in 4%",
+    "why": [
+     {
+      "t": 12.14,
+      "why": "just off the subject"
+     },
+     {
+      "t": 14.64,
+      "why": "the eye finds the subject and rests on it"
+     }
+    ]
+   },
+   "light": {
+    "changes": "steady",
+    "why": []
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": null,
+   "sound": {
+    "brush": 5,
+    "write": 4,
+    "pen": 1
+   },
+   "music": [
+    "score"
+   ]
+  },
+  {
+   "n": 4,
+   "id": "s04",
+   "start": 20.85,
+   "end": 33.03,
+   "duration": 12.18,
+   "chapter": {
+    "id": "c2",
+    "title": "The blank-page test"
+   },
+   "scene": "step1",
+   "size": "medium",
+   "angle": "eye",
+   "narration": [
+    {
+     "id": "l04",
+     "text": "So how do you test what you actually know? Shut the book and take a blank sheet.",
+     "continues": false
+    },
+    {
+     "id": "l05",
+     "text": "Step one: write the idea at the top, and explain it in plain words, as if to a twelve year old.",
+     "continues": false
+    }
+   ],
+   "screen": [
+    "1. Plain Words"
+   ],
+   "camera": {
+    "move": "pushes in 2%",
+    "why": [
+     {
+      "t": 20.85,
+      "why": "hold on the picture while it is spoken about"
+     },
+     {
+      "t": 33.03,
+      "why": "a breath of movement so the picture is alive"
+     }
+    ]
+   },
+   "light": {
+    "changes": "steady",
+    "why": []
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": {
+    "kind": "highlight-wipe",
+    "dur": 0.85,
+    "means": "chapter",
+    "why": "the illusion ends and the four-step test begins"
+   },
+   "sound": {
+    "transition:highlight-wipe": 1,
+    "brush": 4,
+    "pen": 3,
+    "write": 5,
+    "tap": 4
+   },
+   "music": [
+    "score"
+   ]
+  },
+  {
+   "n": 5,
+   "id": "s05",
+   "start": 33.03,
+   "end": 40.64,
+   "duration": 7.61,
+   "chapter": {
+    "id": "c2",
+    "title": "The blank-page test"
+   },
+   "scene": "gaps",
+   "size": "medium",
+   "angle": "eye",
+   "narration": [
+    {
+     "id": "l06",
+     "text": "Step two: notice where you stall, reach for jargon, or wave your hands. Those are the real gaps.",
+     "continues": false
+    }
+   ],
+   "screen": [
+    "2. Find Gaps",
+    "3 gaps in 8"
+   ],
+   "camera": {
+    "move": "pans right 55 px, pushes in 4%",
+    "why": [
+     {
+      "t": 33.03,
+      "why": "just off the subject"
+     },
+     {
+      "t": 35.53,
+      "why": "the eye finds the subject and rests on it"
+     }
+    ]
+   },
+   "light": {
+    "changes": "steady",
+    "why": []
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": null,
+   "sound": {
+    "tap": 7,
+    "write": 2,
+    "brush": 1,
+    "pen": 1
+   },
+   "music": [
+    "score"
+   ]
+  },
+  {
+   "n": 6,
+   "id": "s06",
+   "start": 40.64,
+   "end": 47.97,
+   "duration": 7.33,
+   "chapter": {
+    "id": "c2",
+    "title": "The blank-page test"
+   },
+   "scene": "loop",
+   "size": "wide",
+   "angle": "top",
+   "narration": [
+    {
+     "id": "l07",
+     "text": "Step three: return to the source, only for those gaps, until the missing pieces click into place.",
+     "continues": false
+    }
+   ],
+   "screen": [
+    "3. Re-read Source"
+   ],
+   "camera": {
+    "move": "pushes in 2%",
+    "why": [
+     {
+      "t": 40.64,
+      "why": "hold on the picture while it is spoken about"
+     },
+     {
+      "t": 47.97,
+      "why": "a breath of movement so the picture is alive"
+     }
+    ]
+   },
+   "light": {
+    "changes": "steady",
+    "why": []
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": null,
+   "sound": {
+    "tap": 1,
+    "write": 5,
+    "brush": 12,
+    "pen": 5
+   },
+   "music": [
+    "score"
+   ]
+  },
+  {
+   "n": 7,
+   "id": "s07",
+   "start": 47.97,
+   "end": 55.84,
+   "duration": 7.87,
+   "chapter": {
+    "id": "c2",
+    "title": "The blank-page test"
+   },
+   "scene": "simplify",
+   "size": "medium",
+   "angle": "eye",
+   "narration": [
+    {
+     "id": "l08",
+     "text": "Step four: strip the draft down again, with one clear example, until it fits on a single page.",
+     "continues": false
+    }
+   ],
+   "screen": [
+    "4. Simplify"
+   ],
+   "camera": {
+    "move": "pushes in 6%",
+    "why": [
+     {
+      "t": 47.97,
+      "why": "the subject small in its world"
+     },
+     {
+      "t": 55.84,
+      "why": "in on the small thing that will matter"
+     }
+    ]
+   },
+   "light": {
+    "changes": "steady",
+    "why": []
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": null,
+   "sound": {
+    "brush": 4,
+    "write": 5,
+    "tap": 2
+   },
+   "music": [
+    "score"
+   ]
+  },
+  {
+   "n": 8,
+   "id": "s08",
+   "start": 55.84,
+   "end": 74.04,
+   "duration": 18.2,
+   "chapter": {
+    "id": "c3",
+    "title": "The whole page"
+   },
+   "scene": "summary",
+   "size": "wide",
+   "angle": "eye",
+   "narration": [
+    {
+     "id": "l09",
+     "text": "At college, Feynman kept a notebook called Things I Do Not Know About. Every gap was a map of what to learn next.",
+     "continues": false
+    },
+    {
+     "id": "l10",
+     "text": "If you cannot say it simply, you do not own it yet. Pick one idea today, and test it on a blank page.",
+     "continues": false
+    }
+   ],
+   "screen": [
+    "TEST WHAT YOU KNOW",
+    "OWN IT"
+   ],
+   "camera": {
+    "move": "pulls out 62%",
+    "why": [
+     {
+      "t": 55.84,
+      "why": "on the last part of the page as it is drawn"
+     },
+     {
+      "t": 60.64,
+      "why": "back over the whole page: everything the film drew, seen together, is its summary"
+     }
+    ]
+   },
+   "light": {
+    "changes": "steady",
+    "why": [
+     {
+      "t": 55.84,
+      "why": "plain daylight: nothing to remark on"
+     }
+    ]
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": {
+    "kind": "pan-along",
+    "dur": 0.85,
+    "means": "place",
+    "why": "across the notebook sheet to reveal the full one-page summary"
+   },
+   "sound": {
+    "transition:pan-along": 1,
+    "brush": 10,
+    "pen": 3,
+    "write": 5,
+    "seal": 1
+   },
+   "music": [
+    "score"
+   ]
+  }
+ ],
+ "summary": {
+  "shots": 8,
+  "duration": 74.04,
+  "meanShot": 9.26,
+  "shortest": 5.81,
+  "longest": 18.2,
+  "sizes": {
+   "wide": 3,
+   "medium": 5
+  },
+  "angles": {
+   "eye": 7,
+   "top": 1
+  },
+  "transitions": 2,
+  "transitionsPerMinute": 1.62,
+  "unnarrated": [],
+  "unreasoned": []
+ }
+}

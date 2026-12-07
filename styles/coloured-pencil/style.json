@@ -1,0 +1,80 @@
+{
+  "slug": "coloured-pencil",
+  "name": "Coloured pencil",
+  "topics": ["nature and how it works", "animals and plants", "the human body", "the Earth, its layers and its water", "weather and the seasons", "life too small to see"],
+  "showing": "A graphite outline on cream drawing paper, then colour laid in hatching as the narration names each thing; worlds cut open (the ground, the sea, the body, a cell) and a camera that sinks through their layers; the paper's grain in every mark",
+  "techniques": ["side-by-side", "counting", "relation-map"],
+  "palette": {
+    "paper": "#f5efe0",
+    "ink": "#47433e",
+    "ink2": "#5b5650",
+    "ink3": "#736d65",
+    "ink4": "#b1aa9f",
+    "accent": "#c8502f",
+    "wash": "#e0a73a",
+    "leaf": "#5a8f3c",
+    "moss": "#93a83e",
+    "water": "#3f7db0",
+    "sky": "#8cb7d8",
+    "mist": "#a9b6c2",
+    "earth": "#8b5a35",
+    "bark": "#6e4a2e",
+    "sand": "#d8b86a",
+    "rock": "#8d857a",
+    "magma": "#cf4e2b",
+    "sun": "#efb22f",
+    "ochre": "#b98a2e",
+    "petal": "#d4708b",
+    "flesh": "#e6a189",
+    "blood": "#b3343a",
+    "violet": "#7c5ea8",
+    "snow": "#ffffff"
+  },
+  "fonts": {
+    "en": { "title": "Patrick Hand", "label": "Patrick Hand", "subtitle": "Patrick Hand", "seal": "Patrick Hand" },
+    "zh": { "title": "LXGW WenKai", "label": "LXGW WenKai", "subtitle": "LXGW WenKai", "seal": "LXGW WenKai" },
+    "ja": { "title": "LXGW WenKai", "label": "LXGW WenKai", "subtitle": "LXGW WenKai", "seal": "LXGW WenKai" },
+    "default": { "title": "Patrick Hand", "label": "Patrick Hand", "subtitle": "Patrick Hand", "seal": "Patrick Hand" }
+  },
+  "transitions": {
+    "sink": { "means": ["place", "scale"], "dur": 1.2, "sound": "air" },
+    "colour-wash": { "means": ["time", "chapter"], "dur": 1.1, "sound": "paper" },
+    "smudge": { "means": ["time", "link"], "dur": 1.0, "sound": "paper" },
+    "match-cut": { "means": ["link"], "dur": 0.5 },
+    "zoom-through": { "means": ["scale"], "dur": 0.9, "sound": "air" },
+    "foreground-pass": { "means": ["place", "time"], "dur": 1.0, "sound": "air" }
+  },
+  "depth": { "haze": 0.5, "maxPush": 0.13 },
+  "light": { "warm": "#fbdcae", "cool": "#c9d8ee", "presets": "library/light" },
+  "atmosphere": {
+    "snow": { "bed": "synth:wind" },
+    "rain": { "bed": "synth:rain" },
+    "petals": { "bed": "synth:wind" },
+    "mist": { "bed": "synth:wind" },
+    "dust": { "bed": "synth:room" }
+  },
+  "sound": {
+    "stings": { "perFilm": 2, "comic": false },
+    "bed": "synth:room",
+    "music": { "mood": "calm" },
+    "cues": {
+      "brush": { "sound": "synth:brush", "gainDb": -25, "minSpacing": 0.9 },
+      "colour": { "sound": "synth:paper", "gainDb": -27, "minSpacing": 0.8 },
+      "paper": { "sound": "synth:paper", "gainDb": -21, "minSpacing": 0.6 },
+      "seal": { "sound": "synth:tap", "gainDb": -18, "minSpacing": 0.8 },
+      "tap": { "sound": "synth:tap", "gainDb": -24, "minSpacing": 0.12 },
+      "transition:sink": { "sound": "synth:air", "gainDb": -21, "minSpacing": 1 },
+      "transition:colour-wash": { "sound": "synth:paper", "gainDb": -20, "minSpacing": 1 },
+      "transition:smudge": { "sound": "synth:paper", "gainDb": -23, "minSpacing": 1 },
+      "transition:zoom-through": { "sound": "synth:air", "gainDb": -21, "minSpacing": 1 },
+      "transition:foreground-pass": { "sound": "synth:air", "gainDb": -22, "minSpacing": 1 },
+      "lightning": { "sound": "synth:thunder", "gainDb": -12, "minSpacing": 2, "layer": "sting" }
+    }
+  },
+  "art": {
+    "alpha": "key",
+    "balance": "code-drawn cross-sections, plants, leaves, cells, cycles, water, sky and labels; generated coloured-pencil drawings for animals, organs and scenes the code cannot draw",
+    "costNote": "Cross-sections, plants and diagrams are drawn by code at no cost; an animal or an organ is one generated picture each, kept in the art bible and reused."
+  },
+  "checks": { "image": { "cleanBorder": 0.92, "paletteP90": 26 } }
+}

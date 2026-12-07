@@ -1,0 +1,21 @@
+{
+  "name": "transitions",
+  "status": "pass",
+  "summary": "2 transition(s), at most 3 allowed, none over the hook or a key phrase",
+  "items": [
+    {
+      "kind": "transition",
+      "shot": "s04",
+      "transition": "highlight-wipe",
+      "means": "chapter",
+      "why": "the illusion ends and the four-step test begins"
+    },
+    {
+      "kind": "transition",
+      "shot": "s08",
+      "transition": "pan-along",
+      "means": "place",
+      "why": "across the notebook sheet to reveal the full one-page summary"
+    }
+  ]
+}

@@ -24,7 +24,8 @@
   },
   "styles": [
     "ink-wash",
-    "stick-figure"
+    "stick-figure",
+    "coloured-pencil"
   ],
   "licence": "MIT",
   "author": "scenedesk contributors"

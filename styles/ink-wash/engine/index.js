@@ -386,3 +386,6 @@ export function inkWash(options = {}) {
   };
   return style;
 }
+
+// the style, for code that loads a style by its name (the gallery)
+export default inkWash;

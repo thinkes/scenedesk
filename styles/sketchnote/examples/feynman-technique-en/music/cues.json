@@ -1,0 +1,55 @@
+[
+  {
+    "id": "score",
+    "file": "music/score.wav",
+    "at": 0,
+    "from": 0,
+    "to": "film.end",
+    "fadeIn": 0,
+    "fadeOut": 0,
+    "gainDb": -5,
+    "why": "a score written to this film's timeline (5 sections), quiet under every line",
+    "meaning": "bright: light, playful, everyday life",
+    "composed": {
+      "mood": "bright",
+      "seed": 410822911,
+      "plan": [
+        {
+          "section": "open",
+          "from": 0,
+          "to": 0.5,
+          "lead": "pluck",
+          "drone": 0
+        },
+        {
+          "section": "chapter",
+          "from": 0.5,
+          "to": 20.85,
+          "lead": "pluck",
+          "drone": 3
+        },
+        {
+          "section": "chapter",
+          "from": 20.85,
+          "to": 55.84,
+          "lead": "flute",
+          "drone": 2
+        },
+        {
+          "section": "chapter",
+          "from": 55.84,
+          "to": 71.54,
+          "lead": "pluck",
+          "drone": 3
+        },
+        {
+          "section": "close",
+          "from": 71.54,
+          "to": 74.04,
+          "lead": "pluck",
+          "drone": 0
+        }
+      ]
+    }
+  }
+]

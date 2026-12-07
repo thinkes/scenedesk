@@ -1,0 +1,15 @@
+{
+  "name": "speech",
+  "status": "warn",
+  "summary": "listen to 1 line(s): l06 expected \"hot\", heard \"hard\" (a key phrase)",
+  "compared": "words",
+  "items": [
+    {
+      "line": "l06",
+      "expected": "hot",
+      "small": "hard",
+      "medium": "hard",
+      "inKeyPhrase": true
+    }
+  ]
+}

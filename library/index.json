@@ -5,7 +5,10 @@
   "title": "Dust in the light",
   "purpose": "Motes of dust floating in a shaft of light: an old room, the past, stillness.",
   "styles": [
-   "ink-wash"
+   "ink-wash",
+   "archive",
+   "coloured-pencil",
+   "cutaway"
   ],
   "moods": [],
   "means": [],
@@ -22,7 +25,8 @@
   "purpose": "Petals (spring, beauty, a short life) or leaves (autumn, the end of something) drifting down.",
   "styles": [
    "ink-wash",
-   "stick-figure"
+   "stick-figure",
+   "coloured-pencil"
   ],
   "moods": [],
   "means": [],
@@ -56,7 +60,8 @@
   "purpose": "Banks of mist drifting between the far layers: distance, mystery, mountains, morning.",
   "styles": [
    "ink-wash",
-   "stick-figure"
+   "stick-figure",
+   "coloured-pencil"
   ],
   "moods": [],
   "means": [],
@@ -73,7 +78,8 @@
   "purpose": "Rain through the scene, near and far: grief, a hard journey, a storm coming.",
   "styles": [
    "ink-wash",
-   "stick-figure"
+   "stick-figure",
+   "coloured-pencil"
   ],
   "moods": [],
   "means": [],
@@ -90,7 +96,8 @@
   "purpose": "Snow falling through the depth of the scene: winter, cold, hardship, silence.",
   "styles": [
    "ink-wash",
-   "stick-figure"
+   "stick-figure",
+   "coloured-pencil"
   ],
   "moods": [],
   "means": [],
@@ -107,7 +114,11 @@
   "purpose": "The whole place first, so the viewer knows where they are; then a slow push toward what the story is about.",
   "styles": [
    "ink-wash",
-   "stick-figure"
+   "stick-figure",
+   "sketchnote",
+   "archive",
+   "coloured-pencil",
+   "cutaway"
   ],
   "moods": [],
   "means": [],
@@ -124,7 +135,11 @@
   "purpose": "The camera keeps pace with something that moves (a rider, a boat, a bird), so it stays where the eye expects it.",
   "styles": [
    "ink-wash",
-   "stick-figure"
+   "stick-figure",
+   "sketchnote",
+   "archive",
+   "coloured-pencil",
+   "cutaway"
   ],
   "moods": [],
   "means": [],
@@ -141,7 +156,11 @@
   "purpose": "A held frame with a push so slight it is felt rather than seen: a still picture stays alive while the narration speaks.",
   "styles": [
    "ink-wash",
-   "stick-figure"
+   "stick-figure",
+   "sketchnote",
+   "archive",
+   "coloured-pencil",
+   "cutaway"
   ],
   "moods": [],
   "means": [],
@@ -158,7 +177,11 @@
   "purpose": "Back to a framing the film has used before (often the opening): the same view, now understood differently.",
   "styles": [
    "ink-wash",
-   "stick-figure"
+   "stick-figure",
+   "sketchnote",
+   "archive",
+   "coloured-pencil",
+   "cutaway"
   ],
   "moods": [],
   "means": [],
@@ -175,7 +198,11 @@
   "purpose": "A detail first, then the camera pulls back to show what it belongs to: the surprise is in the context.",
   "styles": [
    "ink-wash",
-   "stick-figure"
+   "stick-figure",
+   "sketchnote",
+   "archive",
+   "coloured-pencil",
+   "cutaway"
   ],
   "moods": [],
   "means": [],
@@ -191,7 +218,11 @@
   "purpose": "The camera rises: from the ground to the peaks, from the people to the sky; a lift of feeling, or the scale of the land.",
   "styles": [
    "ink-wash",
-   "stick-figure"
+   "stick-figure",
+   "sketchnote",
+   "archive",
+   "coloured-pencil",
+   "cutaway"
   ],
   "moods": [],
   "means": [],
@@ -208,7 +239,11 @@
   "purpose": "Push all the way in, bringing the subject to the centre: something small is about to matter.",
   "styles": [
    "ink-wash",
-   "stick-figure"
+   "stick-figure",
+   "sketchnote",
+   "archive",
+   "coloured-pencil",
+   "cutaway"
   ],
   "moods": [],
   "means": [],
@@ -225,7 +260,11 @@
   "purpose": "From the subject at the centre out to the whole: how small it is, how far it has come, how much is around it.",
   "styles": [
    "ink-wash",
-   "stick-figure"
+   "stick-figure",
+   "sketchnote",
+   "archive",
+   "coloured-pencil",
+   "cutaway"
   ],
   "moods": [],
   "means": [],
@@ -241,7 +280,11 @@
   "purpose": "The camera travels along the scroll and rests at each station: a journey, a sequence of places, steps of a story laid side by side.",
   "styles": [
    "ink-wash",
-   "stick-figure"
+   "stick-figure",
+   "sketchnote",
+   "archive",
+   "coloured-pencil",
+   "cutaway"
   ],
   "moods": [],
   "means": [],
@@ -258,7 +301,11 @@
   "purpose": "A short move that lands on the subject and settles, like an eye finding it: after a cut, or to hand the attention over.",
   "styles": [
    "ink-wash",
-   "stick-figure"
+   "stick-figure",
+   "sketchnote",
+   "archive",
+   "coloured-pencil",
+   "cutaway"
   ],
   "moods": [],
   "means": [],
@@ -274,7 +321,11 @@
   "purpose": "The camera sinks: from the sky to the ground, from the view to the people in it; a descent into detail or into thought.",
   "styles": [
    "ink-wash",
-   "stick-figure"
+   "stick-figure",
+   "sketchnote",
+   "archive",
+   "coloured-pencil",
+   "cutaway"
   ],
   "moods": [],
   "means": [],
@@ -285,13 +336,34 @@
   ]
  },
  {
+  "id": "summary-pull",
+  "kind": "camera",
+  "title": "Summary: pull back over the page",
+  "purpose": "At the end, the camera pulls back beyond the frame to show the whole page of notes: every part the film drew, seen together, is the summary.",
+  "styles": [
+   "sketchnote"
+  ],
+  "moods": [],
+  "means": [],
+  "tags": [
+   "pull",
+   "summary",
+   "page",
+   "end"
+  ]
+ },
+ {
   "id": "tilt-reveal",
   "kind": "camera",
   "title": "Tilt to reveal",
   "purpose": "Start on the ground or the water, then tilt up and settle on the subject: it is revealed where it stands.",
   "styles": [
    "ink-wash",
-   "stick-figure"
+   "stick-figure",
+   "sketchnote",
+   "archive",
+   "coloured-pencil",
+   "cutaway"
   ],
   "moods": [],
   "means": [],
@@ -363,7 +435,11 @@
   "purpose": "Cool, low light from the east that warms as the sun comes up: a beginning, hope, a new day.",
   "styles": [
    "ink-wash",
-   "stick-figure"
+   "stick-figure",
+   "sketchnote",
+   "archive",
+   "coloured-pencil",
+   "cutaway"
   ],
   "moods": [
    "hopeful",
@@ -383,7 +459,11 @@
   "purpose": "Plain daylight, high and almost neutral: the light that does not comment.",
   "styles": [
    "ink-wash",
-   "stick-figure"
+   "stick-figure",
+   "sketchnote",
+   "archive",
+   "coloured-pencil",
+   "cutaway"
   ],
   "moods": [
    "calm"
@@ -401,7 +481,11 @@
   "purpose": "Warm, low light from the west, the paper glowing and the edges darkening: an ending, memory, a day that is over.",
   "styles": [
    "ink-wash",
-   "stick-figure"
+   "stick-figure",
+   "sketchnote",
+   "archive",
+   "coloured-pencil",
+   "cutaway"
   ],
   "moods": [
    "sorrow",
@@ -421,7 +505,11 @@
   "purpose": "The frame dims and a soft pool of light stays on the subject: the attention goes where the light is.",
   "styles": [
    "ink-wash",
-   "stick-figure"
+   "stick-figure",
+   "sketchnote",
+   "archive",
+   "coloured-pencil",
+   "cutaway"
   ],
   "moods": [
    "tension",
@@ -441,7 +529,8 @@
   "purpose": "One flash of lightning in a storm-dark scene, with its thunder: shock, a sudden turn. It counts as a sting.",
   "styles": [
    "ink-wash",
-   "stick-figure"
+   "stick-figure",
+   "coloured-pencil"
   ],
   "moods": [
    "tension"
@@ -460,7 +549,10 @@
   "purpose": "Night with a lamp: dark paper and one warm pool on the subject, the rest falling away.",
   "styles": [
    "ink-wash",
-   "stick-figure"
+   "stick-figure",
+   "sketchnote",
+   "archive",
+   "cutaway"
   ],
   "moods": [
    "calm",
@@ -480,7 +572,11 @@
   "purpose": "Flat, cool light from a grey sky: quiet, plain, a little sad; the paper loses its relief.",
   "styles": [
    "ink-wash",
-   "stick-figure"
+   "stick-figure",
+   "sketchnote",
+   "archive",
+   "coloured-pencil",
+   "cutaway"
   ],
   "moods": [
    "sorrow"
@@ -499,7 +595,11 @@
   "purpose": "The edges darken a little and the eye goes to the middle. It stacks with any other light.",
   "styles": [
    "ink-wash",
-   "stick-figure"
+   "stick-figure",
+   "sketchnote",
+   "archive",
+   "coloured-pencil",
+   "cutaway"
   ],
   "moods": [],
   "means": [],
@@ -515,7 +615,11 @@
   "purpose": "The ending: a pull back to the whole scroll at dusk, the voice gone, only the bed left.",
   "styles": [
    "ink-wash",
-   "stick-figure"
+   "stick-figure",
+   "sketchnote",
+   "archive",
+   "coloured-pencil",
+   "cutaway"
   ],
   "moods": [],
   "means": [],
@@ -532,7 +636,11 @@
   "purpose": "Two views side by side, then a hard cut to the verdict, signed with a seal: the comparison, then its answer.",
   "styles": [
    "ink-wash",
-   "stick-figure"
+   "stick-figure",
+   "sketchnote",
+   "archive",
+   "coloured-pencil",
+   "cutaway"
   ],
   "moods": [],
   "means": [],
@@ -549,7 +657,11 @@
   "purpose": "Framing for the counting technique: a held, even frame where marks are counted out with soft taps.",
   "styles": [
    "ink-wash",
-   "stick-figure"
+   "stick-figure",
+   "sketchnote",
+   "archive",
+   "coloured-pencil",
+   "cutaway"
   ],
   "moods": [],
   "means": [],
@@ -566,7 +678,11 @@
   "purpose": "Two lines of action alternate, each keeping its side of the screen and its own light, so they can be compared.",
   "styles": [
    "ink-wash",
-   "stick-figure"
+   "stick-figure",
+   "sketchnote",
+   "archive",
+   "coloured-pencil",
+   "cutaway"
   ],
   "moods": [],
   "means": [],
@@ -577,13 +693,34 @@
   ]
  },
  {
+  "id": "exploded-view",
+  "kind": "recipe",
+  "title": "Take it apart",
+  "purpose": "Show the machine whole, then pull it apart along its axes while the narration names each part in turn, then put it back together: how it goes together, part by part.",
+  "styles": [
+   "cutaway"
+  ],
+  "moods": [],
+  "means": [],
+  "tags": [
+   "exploded",
+   "assembly",
+   "parts",
+   "technical"
+  ]
+ },
+ {
   "id": "freeze-annotate",
   "kind": "recipe",
   "title": "Freeze and annotate",
   "purpose": "The picture freezes and dims a little; code circles, points and labels what matters; then it runs on.",
   "styles": [
    "ink-wash",
-   "stick-figure"
+   "stick-figure",
+   "sketchnote",
+   "archive",
+   "coloured-pencil",
+   "cutaway"
   ],
   "moods": [],
   "means": [],
@@ -594,13 +731,34 @@
   ]
  },
  {
+  "id": "loupe-detail",
+  "kind": "recipe",
+  "title": "A detail under the loupe",
+  "purpose": "Evidence examined: the record is laid on the table and the camera settles on it, then the loupe goes down on the one detail the narration names, and its reference is pinned beside it.",
+  "styles": [
+   "archive"
+  ],
+  "moods": [],
+  "means": [],
+  "tags": [
+   "evidence",
+   "detail",
+   "loupe",
+   "archive"
+  ]
+ },
+ {
   "id": "montage",
   "kind": "recipe",
   "title": "Montage",
   "purpose": "A run of short shots for a process or passing years, cut on words or beats. It lists the pictures it needs, so the estimate shows their cost.",
   "styles": [
    "ink-wash",
-   "stick-figure"
+   "stick-figure",
+   "sketchnote",
+   "archive",
+   "coloured-pencil",
+   "cutaway"
   ],
   "moods": [],
   "means": [],
@@ -633,7 +791,11 @@
   "purpose": "The first shot: a wide view of the place pushes slowly in while the room tone fades up, so the viewer arrives before anything happens.",
   "styles": [
    "ink-wash",
-   "stick-figure"
+   "stick-figure",
+   "sketchnote",
+   "archive",
+   "coloured-pencil",
+   "cutaway"
   ],
   "moods": [],
   "means": [],
@@ -650,7 +812,8 @@
   "purpose": "After a weighty point, an empty landscape held for a breath with only the bed: time to feel what was said.",
   "styles": [
    "ink-wash",
-   "stick-figure"
+   "stick-figure",
+   "coloured-pencil"
   ],
   "moods": [],
   "means": [],
@@ -667,7 +830,11 @@
   "purpose": "A detail pulls back to the whole scene while the light comes up: the meaning of the detail arrives with its context.",
   "styles": [
    "ink-wash",
-   "stick-figure"
+   "stick-figure",
+   "sketchnote",
+   "archive",
+   "coloured-pencil",
+   "cutaway"
   ],
   "moods": [],
   "means": [],
@@ -675,6 +842,40 @@
    "reveal",
    "pull",
    "surprise"
+  ]
+ },
+ {
+  "id": "section-descent",
+  "kind": "recipe",
+  "title": "Down through the section",
+  "purpose": "Open on the surface the viewer knows (a field, the sea, a hand), then cut it open and sink through its layers to the one that matters: the hidden world under the familiar one.",
+  "styles": [
+   "coloured-pencil"
+  ],
+  "moods": [],
+  "means": [],
+  "tags": [
+   "section",
+   "descent",
+   "layers",
+   "nature"
+  ]
+ },
+ {
+  "id": "summary-page",
+  "kind": "recipe",
+  "title": "Close: the summary page",
+  "purpose": "The ending of a sketchnote film: the last box is filled with the one line to remember, then the camera pulls back over the whole page and holds while the music resolves.",
+  "styles": [
+   "sketchnote"
+  ],
+  "moods": [],
+  "means": [],
+  "tags": [
+   "end",
+   "summary",
+   "page",
+   "close"
   ]
  },
  {
@@ -700,7 +901,11 @@
   "purpose": "Warm light turns cool (or back), the picture holds, then a single stroke is drawn slowly: the moment luck changes.",
   "styles": [
    "ink-wash",
-   "stick-figure"
+   "stick-figure",
+   "sketchnote",
+   "archive",
+   "coloured-pencil",
+   "cutaway"
   ],
   "moods": [],
   "means": [],
@@ -1343,13 +1548,37 @@
   ]
  },
  {
+  "id": "colour-wash",
+  "kind": "transition",
+  "title": "Colour wash",
+  "purpose": "A slanted band of coloured-pencil hatching crosses the page and the next drawing is behind it: time has passed (a season, a day), or a new chapter.",
+  "styles": [
+   "coloured-pencil"
+  ],
+  "moods": [],
+  "means": [
+   "time",
+   "chapter"
+  ],
+  "tags": [
+   "colour",
+   "hatching",
+   "time",
+   "chapter"
+  ]
+ },
+ {
   "id": "cut",
   "kind": "transition",
   "title": "Cut",
   "purpose": "The plain cut: the default between shots of one scene, and the right cut whenever no other meaning is wanted.",
   "styles": [
    "ink-wash",
-   "stick-figure"
+   "stick-figure",
+   "sketchnote",
+   "archive",
+   "coloured-pencil",
+   "cutaway"
   ],
   "moods": [],
   "means": [
@@ -1364,13 +1593,35 @@
   ]
  },
  {
+  "id": "detail-view",
+  "kind": "transition",
+  "title": "Detail view",
+  "purpose": "A dash-dot detail circle on the drawing grows into the next, enlarged drawing of what it circled: from the whole machine to the part that does the work.",
+  "styles": [
+   "cutaway"
+  ],
+  "moods": [],
+  "means": [
+   "scale"
+  ],
+  "tags": [
+   "detail",
+   "enlarge",
+   "circle",
+   "technical"
+  ]
+ },
+ {
   "id": "foreground-pass",
   "kind": "transition",
   "title": "Foreground pass",
   "purpose": "A bank of mist close to the camera crosses the frame and the cut hides behind it: a journey to another place, or time moving on, without a visible seam.",
   "styles": [
    "ink-wash",
-   "stick-figure"
+   "stick-figure",
+   "sketchnote",
+   "archive",
+   "coloured-pencil"
   ],
   "moods": [],
   "means": [
@@ -1381,6 +1632,26 @@
    "pass",
    "mist",
    "wipe"
+  ]
+ },
+ {
+  "id": "highlight-wipe",
+  "kind": "transition",
+  "title": "Highlighter wipe",
+  "purpose": "A broad stroke of yellow highlighter crosses the page and the next picture is behind it: a hard contrast (but, instead, on the other hand), or a new chapter.",
+  "styles": [
+   "sketchnote"
+  ],
+  "moods": [],
+  "means": [
+   "contrast",
+   "chapter"
+  ],
+  "tags": [
+   "highlighter",
+   "wipe",
+   "contrast",
+   "marker"
   ]
  },
  {
@@ -1462,13 +1733,56 @@
   ]
  },
  {
+  "id": "light-dim",
+  "kind": "transition",
+  "title": "Dim the table",
+  "purpose": "The light table goes dim and comes up again on the next records: time has passed between them, or a new chapter of the record begins.",
+  "styles": [
+   "archive"
+  ],
+  "moods": [],
+  "means": [
+   "time",
+   "chapter"
+  ],
+  "tags": [
+   "dim",
+   "light",
+   "time",
+   "archive"
+  ]
+ },
+ {
+  "id": "loupe-zoom",
+  "kind": "transition",
+  "title": "Through the loupe",
+  "purpose": "A loupe ring opens from the middle of the table onto the next, closer picture: from the record to the detail that matters in it.",
+  "styles": [
+   "archive"
+  ],
+  "moods": [],
+  "means": [
+   "scale"
+  ],
+  "tags": [
+   "loupe",
+   "detail",
+   "zoom",
+   "archive"
+  ]
+ },
+ {
   "id": "match-cut",
   "kind": "transition",
   "title": "Match cut",
   "purpose": "A shape that is in both shots is held in the same place across the cut (a moon becomes a seal, a wheel a sun): the two things are linked.",
   "styles": [
    "ink-wash",
-   "stick-figure"
+   "stick-figure",
+   "sketchnote",
+   "archive",
+   "coloured-pencil",
+   "cutaway"
   ],
   "moods": [],
   "means": [
@@ -1500,6 +1814,46 @@
   ]
  },
  {
+  "id": "page-turn",
+  "kind": "transition",
+  "title": "Page turn",
+  "purpose": "The page lifts at its right edge and turns over; the next page is under it: a new chapter of the notes, or time gone by between two parts.",
+  "styles": [
+   "sketchnote"
+  ],
+  "moods": [],
+  "means": [
+   "chapter",
+   "time"
+  ],
+  "tags": [
+   "page",
+   "turn",
+   "chapter",
+   "notebook"
+  ]
+ },
+ {
+  "id": "pan-along",
+  "kind": "transition",
+  "title": "Pan along the page",
+  "purpose": "The camera runs along the same sheet to the next part of the page: the next step, or a thing that goes with the last, still on one page of notes.",
+  "styles": [
+   "sketchnote"
+  ],
+  "moods": [],
+  "means": [
+   "place",
+   "link"
+  ],
+  "tags": [
+   "pan",
+   "page",
+   "next",
+   "link"
+  ]
+ },
+ {
   "id": "paper-fade",
   "kind": "transition",
   "title": "Paper fade",
@@ -1516,6 +1870,26 @@
    "fade",
    "paper",
    "chapter"
+  ]
+ },
+ {
+  "id": "scan-line",
+  "kind": "transition",
+  "title": "Scan line",
+  "purpose": "A ruled line sweeps across the sheet and leaves the next drawing behind it: the next step of a process, a later state of the machine, or a new chapter.",
+  "styles": [
+   "cutaway"
+  ],
+  "moods": [],
+  "means": [
+   "time",
+   "chapter"
+  ],
+  "tags": [
+   "scan",
+   "sweep",
+   "next step",
+   "technical"
   ]
  },
  {
@@ -1538,6 +1912,46 @@
   ]
  },
  {
+  "id": "sink-through",
+  "kind": "transition",
+  "title": "Sink through",
+  "purpose": "This picture rises out of the frame and the layer under it comes up: down into the ground, into the sea, under the skin; the place beneath, or a smaller scale.",
+  "styles": [
+   "coloured-pencil"
+  ],
+  "moods": [],
+  "means": [
+   "place",
+   "scale"
+  ],
+  "tags": [
+   "sink",
+   "layer",
+   "down",
+   "section"
+  ]
+ },
+ {
+  "id": "slide-change",
+  "kind": "transition",
+  "title": "Slide the papers",
+  "purpose": "The records on the light table are slid off and the next ones slid on, the table itself still: another place in the story, or a record that answers the last.",
+  "styles": [
+   "archive"
+  ],
+  "moods": [],
+  "means": [
+   "place",
+   "link"
+  ],
+  "tags": [
+   "papers",
+   "slide",
+   "table",
+   "archive"
+  ]
+ },
+ {
   "id": "slide-over",
   "kind": "transition",
   "title": "Slide over",
@@ -1554,6 +1968,46 @@
    "slide",
    "push",
    "place"
+  ]
+ },
+ {
+  "id": "smudge",
+  "kind": "transition",
+  "title": "Smudge",
+  "purpose": "The drawing is rubbed soft as the next one comes up through it: a gentle passage of time, or one thing becoming another (a seed into a tree, a cell into two).",
+  "styles": [
+   "coloured-pencil"
+  ],
+  "moods": [],
+  "means": [
+   "time",
+   "link"
+  ],
+  "tags": [
+   "smudge",
+   "blur",
+   "dissolve",
+   "becoming"
+  ]
+ },
+ {
+  "id": "split",
+  "kind": "transition",
+  "title": "Split open",
+  "purpose": "The drawing opens along its middle, the cut edges lined like a section, and the next drawing is inside it: a place within the last one (the casing opened onto its works).",
+  "styles": [
+   "cutaway"
+  ],
+  "moods": [],
+  "means": [
+   "place"
+  ],
+  "tags": [
+   "split",
+   "open",
+   "inside",
+   "section",
+   "technical"
   ]
  },
  {
@@ -1583,7 +2037,11 @@
   "purpose": "The camera pushes into one element until it fills the frame, and the next shot begins inside it: a change of scale, from the world to the detail.",
   "styles": [
    "ink-wash",
-   "stick-figure"
+   "stick-figure",
+   "sketchnote",
+   "archive",
+   "coloured-pencil",
+   "cutaway"
   ],
   "moods": [],
   "means": [

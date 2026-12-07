@@ -32,6 +32,38 @@
     "licence": "OFL-1.1"
   },
   {
+    "id": "fonts/caveat",
+    "url": "https://raw.githubusercontent.com/google/fonts/7af0d90b4d532ffa4b041937b560c6df4e7b1e95/ofl/caveat/Caveat%5Bwght%5D.ttf",
+    "sha256": "0bdb6b660482d31531b3945849fba5916b3ef8695da7024a9e6b9ee3c4157988",
+    "dest": "fonts/Caveat-VariableFont_wght.ttf",
+    "bytes": 403648,
+    "licence": "OFL-1.1"
+  },
+  {
+    "id": "fonts/courier-prime-regular",
+    "url": "https://raw.githubusercontent.com/google/fonts/7af0d90b4d532ffa4b041937b560c6df4e7b1e95/ofl/courierprime/CourierPrime-Regular.ttf",
+    "sha256": "72f793376f8e2841656bf21d77a5de010f2929bd6956a22ee848ad0c7eb978af",
+    "dest": "fonts/CourierPrime-Regular.ttf",
+    "bytes": 71188,
+    "licence": "OFL-1.1"
+  },
+  {
+    "id": "fonts/barlow-semi-condensed-medium",
+    "url": "https://raw.githubusercontent.com/google/fonts/7af0d90b4d532ffa4b041937b560c6df4e7b1e95/ofl/barlowsemicondensed/BarlowSemiCondensed-Medium.ttf",
+    "sha256": "4998b693a190b76f2b11315844345a8546c1e2e6a320905507a9eed04edf8b48",
+    "dest": "fonts/BarlowSemiCondensed-Medium.ttf",
+    "bytes": 105560,
+    "licence": "OFL-1.1"
+  },
+  {
+    "id": "fonts/patrick-hand-regular",
+    "url": "https://raw.githubusercontent.com/google/fonts/7af0d90b4d532ffa4b041937b560c6df4e7b1e95/ofl/patrickhand/PatrickHand-Regular.ttf",
+    "sha256": "0f173b3e6cb6d1af25babf7f0057c5ac4ee11f9992b0469bb817e967ef4ad0fc",
+    "dest": "fonts/PatrickHand-Regular.ttf",
+    "bytes": 214772,
+    "licence": "OFL-1.1"
+  },
+  {
     "id": "ocr/det",
     "url": "https://www.modelscope.cn/models/RapidAI/RapidOCR/resolve/v3.10.0/onnx/PP-OCRv6/det/PP-OCRv6_det_small.onnx",
     "sha256": "090f04abcd9d9a7498bc4ebf677e4cb9bdce1fe4197ddb7e529f1ef44e1ff94f",

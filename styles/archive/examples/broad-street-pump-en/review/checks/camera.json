@@ -1,0 +1,63 @@
+{
+  "name": "camera",
+  "status": "pass",
+  "summary": "8 move(s), all within 274 px/s",
+  "items": [
+    {
+      "kind": "move",
+      "shot": "s01",
+      "from": 0.96,
+      "to": 8.71,
+      "why": "then in, toward what the story is about"
+    },
+    {
+      "kind": "move",
+      "shot": "s02",
+      "from": 8.71,
+      "to": 14.75,
+      "why": "a breath of movement so the picture is alive"
+    },
+    {
+      "kind": "move",
+      "shot": "s03",
+      "from": 14.75,
+      "to": 17.25,
+      "why": "the eye finds the subject and rests on it"
+    },
+    {
+      "kind": "move",
+      "shot": "s04",
+      "from": 21.5,
+      "to": 28.04,
+      "why": "a breath of movement so the picture is alive"
+    },
+    {
+      "kind": "move",
+      "shot": "s05",
+      "from": 28.04,
+      "to": 30.54,
+      "why": "the eye finds the subject and rests on it"
+    },
+    {
+      "kind": "move",
+      "shot": "s06",
+      "from": 44,
+      "to": 53.42,
+      "why": "a breath of movement so the picture is alive"
+    },
+    {
+      "kind": "move",
+      "shot": "s07",
+      "from": 53.42,
+      "to": 68.21,
+      "why": "in on the small thing that will matter"
+    },
+    {
+      "kind": "move",
+      "shot": "s08",
+      "from": 69.21,
+      "to": 77.25,
+      "why": "pull back: now we see what it belongs to"
+    }
+  ]
+}

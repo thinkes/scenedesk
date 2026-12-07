@@ -1,0 +1,70 @@
+{
+  "slug": "sketchnote",
+  "name": "Sketchnote",
+  "topics": ["books and their ideas", "methods and how-tos", "talks and lectures", "frameworks and mental models", "learning and work habits", "a summary on one page"],
+  "showing": "A fineliner on dot-grid paper; the camera follows the pen across one page; boxes, arrows, icons and lettering grow stroke by stroke; grey marker shadows, a yellow highlighter and one accent colour; the film ends on the whole page as its summary",
+  "techniques": ["side-by-side", "counting", "relation-map"],
+  "palette": {
+    "paper": "#fbfaf4",
+    "ink": "#232328",
+    "ink2": "#44444b",
+    "ink3": "#5e5e67",
+    "ink4": "#b5b5bc",
+    "accent": "#1d7287",
+    "highlight": "#ffd84a",
+    "shade": "#cdcdcf",
+    "grid": "#c8c6bc",
+    "snow": "#ffffff",
+    "petal": "#1d7287",
+    "leaf": "#5e5e67",
+    "ochre": "#cdcdcf"
+  },
+  "fonts": {
+    "en": { "title": "Caveat", "label": "Caveat", "subtitle": "Caveat", "seal": "Caveat" },
+    "zh": { "title": "LXGW WenKai", "label": "LXGW WenKai", "subtitle": "LXGW WenKai", "seal": "LXGW WenKai" },
+    "ja": { "title": "LXGW WenKai", "label": "LXGW WenKai", "subtitle": "LXGW WenKai", "seal": "LXGW WenKai" },
+    "default": { "title": "Caveat", "label": "Caveat", "subtitle": "Caveat", "seal": "Caveat" }
+  },
+  "transitions": {
+    "page-turn": { "means": ["chapter", "time"], "dur": 1.1, "sound": "paper" },
+    "pan-along": { "means": ["place", "link"], "dur": 0.9, "sound": "air" },
+    "highlight-wipe": { "means": ["contrast", "chapter"], "dur": 0.9, "sound": "brush" },
+    "match-cut": { "means": ["link"], "dur": 0.5 },
+    "zoom-through": { "means": ["scale"], "dur": 0.9, "sound": "air" },
+    "foreground-pass": { "means": ["place", "time"], "dur": 1.0, "sound": "air" }
+  },
+  "depth": { "haze": 0.5, "maxPush": 0.13 },
+  "light": { "warm": "#fbe2b4", "cool": "#cfdcec", "presets": "library/light" },
+  "atmosphere": {
+    "snow": { "bed": "synth:wind" },
+    "rain": { "bed": "synth:rain" },
+    "petals": { "bed": "synth:wind" },
+    "mist": { "bed": "synth:wind" },
+    "smoke": { "bed": "synth:room" },
+    "dust": { "bed": "synth:room" }
+  },
+  "sound": {
+    "stings": { "perFilm": 2, "comic": false },
+    "bed": "synth:room",
+    "music": { "mood": "bright" },
+    "cues": {
+      "brush": { "sound": "synth:brush", "gainDb": -25, "minSpacing": 0.9 },
+      "ink": { "sound": "synth:tap", "gainDb": -23, "minSpacing": 0.5 },
+      "paper": { "sound": "synth:paper", "gainDb": -22, "minSpacing": 0.6 },
+      "seal": { "sound": "synth:seal", "gainDb": -17, "minSpacing": 0.8 },
+      "tap": { "sound": "synth:tap", "gainDb": -24, "minSpacing": 0.12 },
+      "transition:page-turn": { "sound": "synth:paper", "gainDb": -18, "minSpacing": 1 },
+      "transition:pan-along": { "sound": "synth:air", "gainDb": -24, "minSpacing": 1 },
+      "transition:highlight-wipe": { "sound": "synth:brush", "gainDb": -20, "minSpacing": 1 },
+      "transition:zoom-through": { "sound": "synth:air", "gainDb": -21, "minSpacing": 1 },
+      "transition:foreground-pass": { "sound": "synth:air", "gainDb": -22, "minSpacing": 1 },
+      "lightning": { "sound": "synth:thunder", "gainDb": -12, "minSpacing": 2, "layer": "sting" }
+    }
+  },
+  "art": {
+    "alpha": "key",
+    "balance": "code-drawn boxes, banners, lists, arrows, icons, people, lettering and transitions; generated pictures only for an object or a scene the fineliner cannot draw",
+    "costNote": "Most films need no generated pictures at all: every part of a sketchnote is drawn by code at no cost."
+  },
+  "checks": { "image": { "cleanBorder": 0.95, "paletteP90": 22 } }
+}

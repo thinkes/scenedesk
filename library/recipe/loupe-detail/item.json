@@ -1,0 +1,25 @@
+{
+  "id": "loupe-detail",
+  "kind": "recipe",
+  "title": "A detail under the loupe",
+  "purpose": "Evidence examined: the record is laid on the table and the camera settles on it, then the loupe goes down on the one detail the narration names, and its reference is pinned beside it.",
+  "avoid": "For a record whose whole is the point; for a detail the narration does not name; more than two or three times in a film.",
+  "moods": [],
+  "uses": [
+    "settle-on",
+    "hold-breathe",
+    "focus-pool"
+  ],
+  "tags": [
+    "evidence",
+    "detail",
+    "loupe",
+    "archive"
+  ],
+  "params": {},
+  "styles": [
+    "archive"
+  ],
+  "licence": "MIT",
+  "author": "scenedesk contributors"
+}

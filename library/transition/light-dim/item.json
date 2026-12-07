@@ -1,0 +1,47 @@
+{
+  "id": "light-dim",
+  "kind": "transition",
+  "title": "Dim the table",
+  "purpose": "The light table goes dim and comes up again on the next records: time has passed between them, or a new chapter of the record begins.",
+  "avoid": "More than once or twice in a film; between records of the same moment; ever fast (it is a slow breath, not a flash).",
+  "moods": [],
+  "means": [
+    "time",
+    "chapter"
+  ],
+  "engine": "light-dim",
+  "tags": [
+    "dim",
+    "light",
+    "time",
+    "archive"
+  ],
+  "params": {
+    "dur": {
+      "type": "number",
+      "default": 1.4,
+      "min": 1,
+      "max": 2.4,
+      "help": "seconds"
+    },
+    "means": {
+      "type": "enum",
+      "default": "time",
+      "options": [
+        "time",
+        "chapter"
+      ],
+      "help": "what this cut means here"
+    },
+    "why": {
+      "type": "string",
+      "default": "",
+      "help": "why the cut means it, for the treatment"
+    }
+  },
+  "styles": [
+    "archive"
+  ],
+  "licence": "MIT",
+  "author": "scenedesk contributors"
+}

@@ -103,7 +103,8 @@ Shots and techniques draw only through the style's kit, so the style decides how
 the style's colours. Then `stroke(points, o)`, `text(id, str, o)`, `asset(name, o)` (a picture from `art/manifest.json`), `mark(kind, o)` (arrow,
 circle, underline, seal, cross, bracket, dot), `wash(o)`, `path(points, o)`, `raw(fn, o)`, `cue(type, value)`, plus the
 style's helpers (ink wash: `mountains`, `tree`, `rocks`, `house`, `bridge`, `wall`, `water`, `boat`, `clouds`, `moon`,
-`sun`, `birds`, `grass`, `figure`, `horse`; each needs a `key`). Every call takes a depth `z` (1 the subject plane;
+`sun`, `birds`, `grass`, `figure`, `horse`; every other style lists its own in section 5 of its `STYLE.md`; each needs
+a `key`). Every call takes a depth `z` (1 the subject plane;
 farther is paler and softer in ink wash) and, while it is being drawn, a progress `p` or `progress`; a call that starts
 being drawn reports a sound event (`brush`, `write`, `ink`, `paper`, `seal`, `tap`). Words and numbers are always
 `kit.text`; `vertical: true` writes a column of Chinese or Japanese, one character under the next, and its `write`

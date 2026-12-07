@@ -1,0 +1,52 @@
+{
+  "id": "summary-pull",
+  "kind": "camera",
+  "title": "Summary: pull back over the page",
+  "purpose": "At the end, the camera pulls back beyond the frame to show the whole page of notes: every part the film drew, seen together, is the summary.",
+  "avoid": "Before the page is full; on a style whose paper does not reach past the frame (ink wash, stick-figure); twice in a film.",
+  "moods": [],
+  "tags": [
+    "pull",
+    "summary",
+    "page",
+    "end"
+  ],
+  "params": {
+    "amount": {
+      "type": "number",
+      "default": 0.8,
+      "min": 0.2,
+      "max": 1.6,
+      "help": "how far back: the page is shown at 1 / (1 + amount) of its size"
+    },
+    "x": {
+      "type": "number",
+      "default": 0,
+      "help": "scene units from the frame centre to the centre of the page"
+    },
+    "y": {
+      "type": "number",
+      "default": 0,
+      "help": "scene units from the frame centre to the centre of the page"
+    },
+    "delay": {
+      "type": "number",
+      "default": 0.5,
+      "min": 0,
+      "max": 6,
+      "help": "seconds held on the last part before the pull"
+    },
+    "move": {
+      "type": "number",
+      "default": 2.8,
+      "min": 1.2,
+      "max": 6,
+      "help": "seconds the pull takes"
+    }
+  },
+  "styles": [
+    "sketchnote"
+  ],
+  "licence": "MIT",
+  "author": "scenedesk contributors"
+}

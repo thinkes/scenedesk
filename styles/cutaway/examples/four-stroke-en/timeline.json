@@ -1,0 +1,1114 @@
+{
+  "version": 1,
+  "duration": 80.47,
+  "gaps": {
+    "lead": 0.5,
+    "line": 0.25,
+    "chapter": 0.8,
+    "tail": 2.2
+  },
+  "lines": [
+    {
+      "id": "l01",
+      "chapter": "c1",
+      "text": "Inside a four stroke engine, the piston makes four trips up and down, yet only one of them makes power.",
+      "start": 0.5,
+      "end": 7.22,
+      "audio": "voice/l01.wav",
+      "in": 0,
+      "words": [
+        {
+          "text": "Inside",
+          "start": 0.5,
+          "end": 0.9
+        },
+        {
+          "text": "a",
+          "start": 0.9,
+          "end": 1.12
+        },
+        {
+          "text": "four",
+          "start": 1.12,
+          "end": 1.38
+        },
+        {
+          "text": "stroke",
+          "start": 1.38,
+          "end": 1.7
+        },
+        {
+          "text": "engine",
+          "start": 1.7,
+          "end": 2.34
+        },
+        {
+          "text": "the",
+          "start": 2.74,
+          "end": 2.82
+        },
+        {
+          "text": "piston",
+          "start": 2.82,
+          "end": 3.16
+        },
+        {
+          "text": "makes",
+          "start": 3.16,
+          "end": 3.5
+        },
+        {
+          "text": "four",
+          "start": 3.5,
+          "end": 3.86
+        },
+        {
+          "text": "trips",
+          "start": 3.86,
+          "end": 4.24
+        },
+        {
+          "text": "up",
+          "start": 4.24,
+          "end": 4.44
+        },
+        {
+          "text": "and",
+          "start": 4.44,
+          "end": 4.56
+        },
+        {
+          "text": "down",
+          "start": 4.56,
+          "end": 4.94
+        },
+        {
+          "text": "yet",
+          "start": 5.32,
+          "end": 5.52
+        },
+        {
+          "text": "only",
+          "start": 5.52,
+          "end": 5.82
+        },
+        {
+          "text": "one",
+          "start": 5.82,
+          "end": 6.12
+        },
+        {
+          "text": "of",
+          "start": 6.12,
+          "end": 6.28
+        },
+        {
+          "text": "them",
+          "start": 6.28,
+          "end": 6.42
+        },
+        {
+          "text": "makes",
+          "start": 6.42,
+          "end": 6.66
+        },
+        {
+          "text": "power",
+          "start": 6.66,
+          "end": 7.02
+        }
+      ]
+    },
+    {
+      "id": "l02",
+      "chapter": "c1",
+      "text": "In 1876, Nikolaus Otto solved how to make that single spark run smoothly. Cut the cylinder open to watch.",
+      "start": 7.72,
+      "end": 16.1,
+      "audio": "voice/l02.wav",
+      "in": 0,
+      "words": [
+        {
+          "text": "In",
+          "start": 7.72,
+          "end": 7.86
+        },
+        {
+          "text": "1876",
+          "start": 7.86,
+          "end": 9.14
+        },
+        {
+          "text": "Nikolaus",
+          "start": 9.68,
+          "end": 10.32
+        },
+        {
+          "text": "Otto",
+          "start": 10.32,
+          "end": 10.52
+        },
+        {
+          "text": "solved",
+          "start": 10.52,
+          "end": 11
+        },
+        {
+          "text": "how",
+          "start": 11,
+          "end": 11.34
+        },
+        {
+          "text": "to",
+          "start": 11.34,
+          "end": 11.5
+        },
+        {
+          "text": "make",
+          "start": 11.5,
+          "end": 11.66
+        },
+        {
+          "text": "that",
+          "start": 11.66,
+          "end": 11.96
+        },
+        {
+          "text": "single",
+          "start": 11.96,
+          "end": 12.32
+        },
+        {
+          "text": "spark",
+          "start": 12.32,
+          "end": 12.66
+        },
+        {
+          "text": "run",
+          "start": 12.66,
+          "end": 13.1
+        },
+        {
+          "text": "smoothly",
+          "start": 13.1,
+          "end": 13.66
+        },
+        {
+          "text": "Cut",
+          "start": 14.14,
+          "end": 14.36
+        },
+        {
+          "text": "the",
+          "start": 14.36,
+          "end": 14.54
+        },
+        {
+          "text": "cylinder",
+          "start": 14.54,
+          "end": 14.94
+        },
+        {
+          "text": "open",
+          "start": 14.94,
+          "end": 15.28
+        },
+        {
+          "text": "to",
+          "start": 15.28,
+          "end": 15.52
+        },
+        {
+          "text": "watch",
+          "start": 15.52,
+          "end": 15.78
+        }
+      ]
+    },
+    {
+      "id": "l03",
+      "chapter": "c1",
+      "text": "Stroke one, intake: the intake valve opens and the piston drops, pulling a cool mist of air and fuel inside.",
+      "start": 16.6,
+      "end": 24.27,
+      "audio": "voice/l03.wav",
+      "in": 0,
+      "words": [
+        {
+          "text": "Stroke",
+          "start": 16.6,
+          "end": 17.016
+        },
+        {
+          "text": "one",
+          "start": 17.016,
+          "end": 17.224
+        },
+        {
+          "text": "intake",
+          "start": 17.224,
+          "end": 17.64
+        },
+        {
+          "text": "the",
+          "start": 17.64,
+          "end": 18.32
+        },
+        {
+          "text": "intake",
+          "start": 18.32,
+          "end": 19
+        },
+        {
+          "text": "valve",
+          "start": 19,
+          "end": 19.34
+        },
+        {
+          "text": "opens",
+          "start": 19.34,
+          "end": 19.8
+        },
+        {
+          "text": "and",
+          "start": 19.8,
+          "end": 20.06
+        },
+        {
+          "text": "the",
+          "start": 20.06,
+          "end": 20.16
+        },
+        {
+          "text": "piston",
+          "start": 20.16,
+          "end": 20.5
+        },
+        {
+          "text": "drops",
+          "start": 20.5,
+          "end": 21.06
+        },
+        {
+          "text": "pulling",
+          "start": 21.6,
+          "end": 21.82
+        },
+        {
+          "text": "a",
+          "start": 21.82,
+          "end": 22.04
+        },
+        {
+          "text": "cool",
+          "start": 22.04,
+          "end": 22.26
+        },
+        {
+          "text": "mist",
+          "start": 22.26,
+          "end": 22.56
+        },
+        {
+          "text": "of",
+          "start": 22.56,
+          "end": 22.76
+        },
+        {
+          "text": "air",
+          "start": 22.76,
+          "end": 23
+        },
+        {
+          "text": "and",
+          "start": 23,
+          "end": 23.12
+        },
+        {
+          "text": "fuel",
+          "start": 23.12,
+          "end": 23.46
+        },
+        {
+          "text": "inside",
+          "start": 23.46,
+          "end": 23.84
+        }
+      ]
+    },
+    {
+      "id": "l04",
+      "chapter": "c2",
+      "text": "Stroke two, compression: both valves shut, and the rising piston squeezes that mixture tight.",
+      "start": 25.07,
+      "end": 31.77,
+      "audio": "voice/l04.wav",
+      "in": 0,
+      "words": [
+        {
+          "text": "Stroke",
+          "start": 25.07,
+          "end": 25.57
+        },
+        {
+          "text": "two",
+          "start": 25.57,
+          "end": 25.97
+        },
+        {
+          "text": "compression",
+          "start": 26.31,
+          "end": 26.81
+        },
+        {
+          "text": "both",
+          "start": 27.37,
+          "end": 27.57
+        },
+        {
+          "text": "valves",
+          "start": 27.57,
+          "end": 27.97
+        },
+        {
+          "text": "shut",
+          "start": 27.97,
+          "end": 28.35
+        },
+        {
+          "text": "and",
+          "start": 28.71,
+          "end": 28.85
+        },
+        {
+          "text": "the",
+          "start": 28.85,
+          "end": 28.95
+        },
+        {
+          "text": "rising",
+          "start": 28.95,
+          "end": 29.25
+        },
+        {
+          "text": "piston",
+          "start": 29.25,
+          "end": 29.73
+        },
+        {
+          "text": "squeezes",
+          "start": 29.73,
+          "end": 30.51
+        },
+        {
+          "text": "that",
+          "start": 30.51,
+          "end": 30.71
+        },
+        {
+          "text": "mixture",
+          "start": 30.71,
+          "end": 30.97
+        },
+        {
+          "text": "tight",
+          "start": 30.97,
+          "end": 31.55
+        }
+      ]
+    },
+    {
+      "id": "l05",
+      "chapter": "c2",
+      "text": "Stroke three, power: a spark ignites the compressed gas, driving the piston down to turn the crankshaft.",
+      "start": 32.02,
+      "end": 39.59,
+      "audio": "voice/l05.wav",
+      "in": 0,
+      "words": [
+        {
+          "text": "Stroke",
+          "start": 32.02,
+          "end": 32.54
+        },
+        {
+          "text": "three",
+          "start": 32.54,
+          "end": 32.88
+        },
+        {
+          "text": "power",
+          "start": 33.34,
+          "end": 33.74
+        },
+        {
+          "text": "a",
+          "start": 34,
+          "end": 34.12
+        },
+        {
+          "text": "spark",
+          "start": 34.12,
+          "end": 34.4
+        },
+        {
+          "text": "ignites",
+          "start": 34.4,
+          "end": 35
+        },
+        {
+          "text": "the",
+          "start": 35,
+          "end": 35.12
+        },
+        {
+          "text": "compressed",
+          "start": 35.12,
+          "end": 35.48
+        },
+        {
+          "text": "gas",
+          "start": 35.48,
+          "end": 36.06
+        },
+        {
+          "text": "driving",
+          "start": 36.46,
+          "end": 36.78
+        },
+        {
+          "text": "the",
+          "start": 36.78,
+          "end": 37.06
+        },
+        {
+          "text": "piston",
+          "start": 37.06,
+          "end": 37.4
+        },
+        {
+          "text": "down",
+          "start": 37.4,
+          "end": 37.74
+        },
+        {
+          "text": "to",
+          "start": 37.74,
+          "end": 37.98
+        },
+        {
+          "text": "turn",
+          "start": 37.98,
+          "end": 38.26
+        },
+        {
+          "text": "the",
+          "start": 38.26,
+          "end": 38.44
+        },
+        {
+          "text": "crankshaft",
+          "start": 38.44,
+          "end": 39.32
+        }
+      ]
+    },
+    {
+      "id": "l06",
+      "chapter": "c2",
+      "text": "Stroke four, exhaust: the exhaust valve opens and the piston pushes the hot spent gas out.",
+      "start": 40.09,
+      "end": 46.53,
+      "audio": "voice/l06.wav",
+      "in": 0,
+      "words": [
+        {
+          "text": "Stroke",
+          "start": 40.09,
+          "end": 40.563
+        },
+        {
+          "text": "four",
+          "start": 40.563,
+          "end": 40.878
+        },
+        {
+          "text": "exhaust",
+          "start": 40.878,
+          "end": 41.43
+        },
+        {
+          "text": "the",
+          "start": 41.43,
+          "end": 42.11
+        },
+        {
+          "text": "exhaust",
+          "start": 42.11,
+          "end": 42.79
+        },
+        {
+          "text": "valve",
+          "start": 42.79,
+          "end": 43.19
+        },
+        {
+          "text": "opens",
+          "start": 43.19,
+          "end": 43.65
+        },
+        {
+          "text": "and",
+          "start": 43.65,
+          "end": 43.91
+        },
+        {
+          "text": "the",
+          "start": 43.91,
+          "end": 44.01
+        },
+        {
+          "text": "piston",
+          "start": 44.01,
+          "end": 44.33
+        },
+        {
+          "text": "pushes",
+          "start": 44.33,
+          "end": 44.75
+        },
+        {
+          "text": "the",
+          "start": 44.75,
+          "end": 45.09
+        },
+        {
+          "text": "hot",
+          "start": 45.09,
+          "end": 45.33
+        },
+        {
+          "text": "spent",
+          "start": 45.33,
+          "end": 45.61
+        },
+        {
+          "text": "gas",
+          "start": 45.61,
+          "end": 45.95
+        },
+        {
+          "text": "out",
+          "start": 45.95,
+          "end": 46.35
+        }
+      ]
+    },
+    {
+      "id": "l07",
+      "chapter": "c2",
+      "text": "Because all four strokes take two full turns of the crankshaft, a pair of timing gears runs the valves at exactly half speed.",
+      "start": 46.78,
+      "end": 55.1,
+      "audio": "voice/l07.wav",
+      "in": 0,
+      "words": [
+        {
+          "text": "Because",
+          "start": 46.78,
+          "end": 47.06
+        },
+        {
+          "text": "all",
+          "start": 47.06,
+          "end": 47.38
+        },
+        {
+          "text": "four",
+          "start": 47.38,
+          "end": 47.66
+        },
+        {
+          "text": "strokes",
+          "start": 47.66,
+          "end": 48
+        },
+        {
+          "text": "take",
+          "start": 48,
+          "end": 48.48
+        },
+        {
+          "text": "two",
+          "start": 48.48,
+          "end": 48.74
+        },
+        {
+          "text": "full",
+          "start": 48.74,
+          "end": 49.04
+        },
+        {
+          "text": "turns",
+          "start": 49.04,
+          "end": 49.6
+        },
+        {
+          "text": "of",
+          "start": 49.6,
+          "end": 49.7
+        },
+        {
+          "text": "the",
+          "start": 49.7,
+          "end": 49.84
+        },
+        {
+          "text": "crankshaft",
+          "start": 49.84,
+          "end": 50.76
+        },
+        {
+          "text": "a",
+          "start": 51.08,
+          "end": 51.24
+        },
+        {
+          "text": "pair",
+          "start": 51.24,
+          "end": 51.44
+        },
+        {
+          "text": "of",
+          "start": 51.44,
+          "end": 51.66
+        },
+        {
+          "text": "timing",
+          "start": 51.66,
+          "end": 52.1
+        },
+        {
+          "text": "gears",
+          "start": 52.1,
+          "end": 52.36
+        },
+        {
+          "text": "runs",
+          "start": 52.36,
+          "end": 52.7
+        },
+        {
+          "text": "the",
+          "start": 52.7,
+          "end": 52.96
+        },
+        {
+          "text": "valves",
+          "start": 52.96,
+          "end": 53.26
+        },
+        {
+          "text": "at",
+          "start": 53.26,
+          "end": 53.52
+        },
+        {
+          "text": "exactly",
+          "start": 53.52,
+          "end": 54.02
+        },
+        {
+          "text": "half",
+          "start": 54.02,
+          "end": 54.44
+        },
+        {
+          "text": "speed",
+          "start": 54.44,
+          "end": 54.76
+        }
+      ]
+    },
+    {
+      "id": "l08",
+      "chapter": "c3",
+      "text": "Pull the engine apart and only five working groups appear: cylinder, piston, valves, springs and gears.",
+      "start": 55.7,
+      "end": 63.4,
+      "audio": "voice/l08.wav",
+      "in": 0,
+      "words": [
+        {
+          "text": "Pull",
+          "start": 55.7,
+          "end": 55.88
+        },
+        {
+          "text": "the",
+          "start": 55.88,
+          "end": 56.08
+        },
+        {
+          "text": "engine",
+          "start": 56.08,
+          "end": 56.38
+        },
+        {
+          "text": "apart",
+          "start": 56.38,
+          "end": 56.74
+        },
+        {
+          "text": "and",
+          "start": 56.74,
+          "end": 56.98
+        },
+        {
+          "text": "only",
+          "start": 56.98,
+          "end": 57.24
+        },
+        {
+          "text": "five",
+          "start": 57.24,
+          "end": 57.58
+        },
+        {
+          "text": "working",
+          "start": 57.58,
+          "end": 58.04
+        },
+        {
+          "text": "groups",
+          "start": 58.04,
+          "end": 58.46
+        },
+        {
+          "text": "appear",
+          "start": 58.46,
+          "end": 58.76
+        },
+        {
+          "text": "cylinder",
+          "start": 59.28,
+          "end": 59.72
+        },
+        {
+          "text": "piston",
+          "start": 60.24,
+          "end": 60.6
+        },
+        {
+          "text": "valves",
+          "start": 61.04,
+          "end": 61.56
+        },
+        {
+          "text": "springs",
+          "start": 62.02,
+          "end": 62.42
+        },
+        {
+          "text": "and",
+          "start": 62.42,
+          "end": 62.7
+        },
+        {
+          "text": "gears",
+          "start": 62.7,
+          "end": 63.04
+        }
+      ]
+    },
+    {
+      "id": "l09",
+      "chapter": "c3",
+      "text": "Only one stroke in four pushes the wheels. The heavy flywheel stores that push, carrying the piston through the other three.",
+      "start": 63.65,
+      "end": 71.6,
+      "audio": "voice/l09.wav",
+      "in": 0,
+      "words": [
+        {
+          "text": "Only",
+          "start": 63.65,
+          "end": 63.89
+        },
+        {
+          "text": "one",
+          "start": 63.89,
+          "end": 64.17
+        },
+        {
+          "text": "stroke",
+          "start": 64.17,
+          "end": 64.57
+        },
+        {
+          "text": "in",
+          "start": 64.57,
+          "end": 64.85
+        },
+        {
+          "text": "four",
+          "start": 64.85,
+          "end": 65.13
+        },
+        {
+          "text": "pushes",
+          "start": 65.13,
+          "end": 65.41
+        },
+        {
+          "text": "the",
+          "start": 65.41,
+          "end": 65.77
+        },
+        {
+          "text": "wheels",
+          "start": 65.77,
+          "end": 66.15
+        },
+        {
+          "text": "The",
+          "start": 66.65,
+          "end": 66.79
+        },
+        {
+          "text": "heavy",
+          "start": 66.79,
+          "end": 67.03
+        },
+        {
+          "text": "flywheel",
+          "start": 67.03,
+          "end": 67.61
+        },
+        {
+          "text": "stores",
+          "start": 67.61,
+          "end": 67.97
+        },
+        {
+          "text": "that",
+          "start": 67.97,
+          "end": 68.33
+        },
+        {
+          "text": "push",
+          "start": 68.33,
+          "end": 68.67
+        },
+        {
+          "text": "carrying",
+          "start": 69.11,
+          "end": 69.53
+        },
+        {
+          "text": "the",
+          "start": 69.53,
+          "end": 69.85
+        },
+        {
+          "text": "piston",
+          "start": 69.85,
+          "end": 70.17
+        },
+        {
+          "text": "through",
+          "start": 70.17,
+          "end": 70.55
+        },
+        {
+          "text": "the",
+          "start": 70.55,
+          "end": 70.77
+        },
+        {
+          "text": "other",
+          "start": 70.77,
+          "end": 70.95
+        },
+        {
+          "text": "three",
+          "start": 70.95,
+          "end": 71.27
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "chapter": "c3",
+      "text": "Put the parts back together, and one tiny spark turns into steady, unbroken rotation.",
+      "start": 72.1,
+      "end": 78.27,
+      "audio": "voice/l10.wav",
+      "in": 0,
+      "words": [
+        {
+          "text": "Put",
+          "start": 72.1,
+          "end": 72.26
+        },
+        {
+          "text": "the",
+          "start": 72.26,
+          "end": 72.44
+        },
+        {
+          "text": "parts",
+          "start": 72.44,
+          "end": 72.8
+        },
+        {
+          "text": "back",
+          "start": 72.8,
+          "end": 73.08
+        },
+        {
+          "text": "together",
+          "start": 73.08,
+          "end": 73.58
+        },
+        {
+          "text": "and",
+          "start": 74,
+          "end": 74.12
+        },
+        {
+          "text": "one",
+          "start": 74.12,
+          "end": 74.32
+        },
+        {
+          "text": "tiny",
+          "start": 74.32,
+          "end": 74.76
+        },
+        {
+          "text": "spark",
+          "start": 74.76,
+          "end": 75.1
+        },
+        {
+          "text": "turns",
+          "start": 75.1,
+          "end": 75.56
+        },
+        {
+          "text": "into",
+          "start": 75.56,
+          "end": 75.92
+        },
+        {
+          "text": "steady",
+          "start": 75.92,
+          "end": 76.34
+        },
+        {
+          "text": "unbroken",
+          "start": 76.76,
+          "end": 77.22
+        },
+        {
+          "text": "rotation",
+          "start": 77.22,
+          "end": 77.88
+        }
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": "c1",
+      "title": "One stroke in four",
+      "start": 0.5,
+      "end": 24.27
+    },
+    {
+      "id": "c2",
+      "title": "The four strokes",
+      "start": 25.07,
+      "end": 55.1
+    },
+    {
+      "id": "c3",
+      "title": "Together again",
+      "start": 55.7,
+      "end": 78.27
+    }
+  ],
+  "marks": [
+    {
+      "line": "l01",
+      "kind": "hook",
+      "phrase": "only one of them makes power",
+      "start": 5.52,
+      "end": 7.02
+    },
+    {
+      "line": "l02",
+      "kind": "key",
+      "phrase": "Cut the cylinder open",
+      "start": 14.14,
+      "end": 15.28
+    },
+    {
+      "line": "l03",
+      "kind": "key",
+      "phrase": "air and fuel inside",
+      "start": 22.76,
+      "end": 23.84
+    },
+    {
+      "line": "l04",
+      "kind": "key",
+      "phrase": "squeezes that mixture tight",
+      "start": 29.73,
+      "end": 31.55
+    },
+    {
+      "line": "l05",
+      "kind": "key",
+      "phrase": "driving the piston down",
+      "start": 36.46,
+      "end": 37.74
+    },
+    {
+      "line": "l06",
+      "kind": "key",
+      "phrase": "pushes the hot spent gas out",
+      "start": 44.33,
+      "end": 46.35
+    },
+    {
+      "line": "l07",
+      "kind": "key",
+      "phrase": "exactly half speed",
+      "start": 53.52,
+      "end": 54.76
+    },
+    {
+      "line": "l08",
+      "kind": "key",
+      "phrase": "only five working groups",
+      "start": 56.98,
+      "end": 58.46
+    },
+    {
+      "line": "l09",
+      "kind": "key",
+      "phrase": "carrying the piston through the other three",
+      "start": 69.11,
+      "end": 71.27
+    },
+    {
+      "line": "l10",
+      "kind": "key",
+      "phrase": "steady, unbroken rotation",
+      "start": 75.92,
+      "end": 77.88
+    }
+  ]
+}

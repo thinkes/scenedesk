@@ -1,0 +1,47 @@
+{
+  "id": "colour-wash",
+  "kind": "transition",
+  "title": "Colour wash",
+  "purpose": "A slanted band of coloured-pencil hatching crosses the page and the next drawing is behind it: time has passed (a season, a day), or a new chapter.",
+  "avoid": "Between two moments of the same process; with weather already crossing the frame; more than about twice a minute.",
+  "moods": [],
+  "means": [
+    "time",
+    "chapter"
+  ],
+  "engine": "colour-wash",
+  "tags": [
+    "colour",
+    "hatching",
+    "time",
+    "chapter"
+  ],
+  "params": {
+    "dur": {
+      "type": "number",
+      "default": 1.1,
+      "min": 0.8,
+      "max": 1.8,
+      "help": "seconds"
+    },
+    "means": {
+      "type": "enum",
+      "default": "time",
+      "options": [
+        "time",
+        "chapter"
+      ],
+      "help": "what this cut means here"
+    },
+    "why": {
+      "type": "string",
+      "default": "",
+      "help": "why the cut means it, for the treatment"
+    }
+  },
+  "styles": [
+    "coloured-pencil"
+  ],
+  "licence": "MIT",
+  "author": "scenedesk contributors"
+}

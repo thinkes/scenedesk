@@ -1,0 +1,1160 @@
+{
+  "version": 1,
+  "duration": 74.04,
+  "gaps": {
+    "lead": 0.5,
+    "line": 0.25,
+    "chapter": 0.8,
+    "tail": 2.5
+  },
+  "lines": [
+    {
+      "id": "l01",
+      "chapter": "c1",
+      "text": "You can know the name of a bird in every language on earth, and still know nothing about the bird.",
+      "start": 0.5,
+      "end": 5.83,
+      "audio": "voice/l01.wav",
+      "in": 0,
+      "words": [
+        {
+          "text": "You",
+          "start": 0.5,
+          "end": 0.62
+        },
+        {
+          "text": "can",
+          "start": 0.62,
+          "end": 0.84
+        },
+        {
+          "text": "know",
+          "start": 0.84,
+          "end": 1.12
+        },
+        {
+          "text": "the",
+          "start": 1.12,
+          "end": 1.24
+        },
+        {
+          "text": "name",
+          "start": 1.24,
+          "end": 1.48
+        },
+        {
+          "text": "of",
+          "start": 1.48,
+          "end": 1.66
+        },
+        {
+          "text": "a",
+          "start": 1.66,
+          "end": 1.76
+        },
+        {
+          "text": "bird",
+          "start": 1.76,
+          "end": 1.98
+        },
+        {
+          "text": "in",
+          "start": 1.98,
+          "end": 2.16
+        },
+        {
+          "text": "every",
+          "start": 2.16,
+          "end": 2.4
+        },
+        {
+          "text": "language",
+          "start": 2.4,
+          "end": 2.84
+        },
+        {
+          "text": "on",
+          "start": 2.84,
+          "end": 3.14
+        },
+        {
+          "text": "earth",
+          "start": 3.14,
+          "end": 3.38
+        },
+        {
+          "text": "and",
+          "start": 3.72,
+          "end": 3.94
+        },
+        {
+          "text": "still",
+          "start": 3.94,
+          "end": 4.26
+        },
+        {
+          "text": "know",
+          "start": 4.26,
+          "end": 4.5
+        },
+        {
+          "text": "nothing",
+          "start": 4.5,
+          "end": 4.82
+        },
+        {
+          "text": "about",
+          "start": 4.82,
+          "end": 5.12
+        },
+        {
+          "text": "the",
+          "start": 5.12,
+          "end": 5.38
+        },
+        {
+          "text": "bird",
+          "start": 5.38,
+          "end": 5.64
+        }
+      ]
+    },
+    {
+      "id": "l02",
+      "chapter": "c1",
+      "text": "Richard Feynman learned that from his father. Recognizing a word feels like knowing the thing.",
+      "start": 6.33,
+      "end": 11.89,
+      "audio": "voice/l02.wav",
+      "in": 0,
+      "words": [
+        {
+          "text": "Richard",
+          "start": 6.33,
+          "end": 6.61
+        },
+        {
+          "text": "Feynman",
+          "start": 6.61,
+          "end": 7.19
+        },
+        {
+          "text": "learned",
+          "start": 7.19,
+          "end": 7.49
+        },
+        {
+          "text": "that",
+          "start": 7.49,
+          "end": 7.75
+        },
+        {
+          "text": "from",
+          "start": 7.75,
+          "end": 7.97
+        },
+        {
+          "text": "his",
+          "start": 7.97,
+          "end": 8.17
+        },
+        {
+          "text": "father",
+          "start": 8.17,
+          "end": 8.59
+        },
+        {
+          "text": "Recognizing",
+          "start": 9.21,
+          "end": 9.73
+        },
+        {
+          "text": "a",
+          "start": 9.73,
+          "end": 9.91
+        },
+        {
+          "text": "word",
+          "start": 9.91,
+          "end": 10.13
+        },
+        {
+          "text": "feels",
+          "start": 10.13,
+          "end": 10.49
+        },
+        {
+          "text": "like",
+          "start": 10.49,
+          "end": 10.89
+        },
+        {
+          "text": "knowing",
+          "start": 10.89,
+          "end": 11.13
+        },
+        {
+          "text": "the",
+          "start": 11.13,
+          "end": 11.39
+        },
+        {
+          "text": "thing",
+          "start": 11.39,
+          "end": 11.61
+        }
+      ]
+    },
+    {
+      "id": "l03",
+      "chapter": "c1",
+      "text": "Read a chapter twice, highlight every big term, and your brain nods along. Until someone asks you to explain it.",
+      "start": 12.14,
+      "end": 20.15,
+      "audio": "voice/l03.wav",
+      "in": 0,
+      "words": [
+        {
+          "text": "Read",
+          "start": 12.14,
+          "end": 12.36
+        },
+        {
+          "text": "a",
+          "start": 12.36,
+          "end": 12.52
+        },
+        {
+          "text": "chapter",
+          "start": 12.52,
+          "end": 12.84
+        },
+        {
+          "text": "twice",
+          "start": 12.84,
+          "end": 13.68
+        },
+        {
+          "text": "highlight",
+          "start": 13.94,
+          "end": 14.24
+        },
+        {
+          "text": "every",
+          "start": 14.24,
+          "end": 14.7
+        },
+        {
+          "text": "big",
+          "start": 14.7,
+          "end": 14.98
+        },
+        {
+          "text": "term",
+          "start": 14.98,
+          "end": 15.46
+        },
+        {
+          "text": "and",
+          "start": 15.84,
+          "end": 16.04
+        },
+        {
+          "text": "your",
+          "start": 16.04,
+          "end": 16.22
+        },
+        {
+          "text": "brain",
+          "start": 16.22,
+          "end": 16.5
+        },
+        {
+          "text": "nods",
+          "start": 16.5,
+          "end": 16.92
+        },
+        {
+          "text": "along",
+          "start": 16.92,
+          "end": 17.22
+        },
+        {
+          "text": "Until",
+          "start": 17.62,
+          "end": 17.96
+        },
+        {
+          "text": "someone",
+          "start": 17.96,
+          "end": 18.46
+        },
+        {
+          "text": "asks",
+          "start": 18.46,
+          "end": 18.82
+        },
+        {
+          "text": "you",
+          "start": 18.82,
+          "end": 19.1
+        },
+        {
+          "text": "to",
+          "start": 19.1,
+          "end": 19.2
+        },
+        {
+          "text": "explain",
+          "start": 19.2,
+          "end": 19.64
+        },
+        {
+          "text": "it",
+          "start": 19.64,
+          "end": 19.98
+        }
+      ]
+    },
+    {
+      "id": "l04",
+      "chapter": "c2",
+      "text": "So how do you test what you actually know? Shut the book and take a blank sheet.",
+      "start": 20.85,
+      "end": 25.7,
+      "audio": "voice/l04.wav",
+      "in": 0,
+      "words": [
+        {
+          "text": "So",
+          "start": 20.85,
+          "end": 21.07
+        },
+        {
+          "text": "how",
+          "start": 21.07,
+          "end": 21.35
+        },
+        {
+          "text": "do",
+          "start": 21.35,
+          "end": 21.57
+        },
+        {
+          "text": "you",
+          "start": 21.57,
+          "end": 21.75
+        },
+        {
+          "text": "test",
+          "start": 21.75,
+          "end": 22.11
+        },
+        {
+          "text": "what",
+          "start": 22.11,
+          "end": 22.35
+        },
+        {
+          "text": "you",
+          "start": 22.35,
+          "end": 22.55
+        },
+        {
+          "text": "actually",
+          "start": 22.55,
+          "end": 22.89
+        },
+        {
+          "text": "know",
+          "start": 22.89,
+          "end": 23.29
+        },
+        {
+          "text": "Shut",
+          "start": 23.61,
+          "end": 23.85
+        },
+        {
+          "text": "the",
+          "start": 23.85,
+          "end": 24.05
+        },
+        {
+          "text": "book",
+          "start": 24.05,
+          "end": 24.25
+        },
+        {
+          "text": "and",
+          "start": 24.25,
+          "end": 24.47
+        },
+        {
+          "text": "take",
+          "start": 24.47,
+          "end": 24.71
+        },
+        {
+          "text": "a",
+          "start": 24.71,
+          "end": 24.85
+        },
+        {
+          "text": "blank",
+          "start": 24.85,
+          "end": 25.07
+        },
+        {
+          "text": "sheet",
+          "start": 25.07,
+          "end": 25.45
+        }
+      ]
+    },
+    {
+      "id": "l05",
+      "chapter": "c2",
+      "text": "Step one: write the idea at the top, and explain it in plain words, as if to a twelve year old.",
+      "start": 25.95,
+      "end": 32.78,
+      "audio": "voice/l05.wav",
+      "in": 0,
+      "words": [
+        {
+          "text": "Step",
+          "start": 25.95,
+          "end": 26.21
+        },
+        {
+          "text": "one",
+          "start": 26.21,
+          "end": 26.67
+        },
+        {
+          "text": "write",
+          "start": 26.99,
+          "end": 27.21
+        },
+        {
+          "text": "the",
+          "start": 27.21,
+          "end": 27.41
+        },
+        {
+          "text": "idea",
+          "start": 27.41,
+          "end": 27.87
+        },
+        {
+          "text": "at",
+          "start": 27.87,
+          "end": 28.07
+        },
+        {
+          "text": "the",
+          "start": 28.07,
+          "end": 28.17
+        },
+        {
+          "text": "top",
+          "start": 28.17,
+          "end": 28.49
+        },
+        {
+          "text": "and",
+          "start": 28.81,
+          "end": 28.97
+        },
+        {
+          "text": "explain",
+          "start": 28.97,
+          "end": 29.43
+        },
+        {
+          "text": "it",
+          "start": 29.43,
+          "end": 29.71
+        },
+        {
+          "text": "in",
+          "start": 29.71,
+          "end": 29.83
+        },
+        {
+          "text": "plain",
+          "start": 29.83,
+          "end": 30.09
+        },
+        {
+          "text": "words",
+          "start": 30.09,
+          "end": 30.69
+        },
+        {
+          "text": "as",
+          "start": 31.05,
+          "end": 31.23
+        },
+        {
+          "text": "if",
+          "start": 31.23,
+          "end": 31.41
+        },
+        {
+          "text": "to",
+          "start": 31.41,
+          "end": 31.55
+        },
+        {
+          "text": "a",
+          "start": 31.55,
+          "end": 31.67
+        },
+        {
+          "text": "twelve",
+          "start": 31.67,
+          "end": 32.05
+        },
+        {
+          "text": "year",
+          "start": 32.05,
+          "end": 32.25
+        },
+        {
+          "text": "old",
+          "start": 32.25,
+          "end": 32.61
+        }
+      ]
+    },
+    {
+      "id": "l06",
+      "chapter": "c2",
+      "text": "Step two: notice where you stall, reach for jargon, or wave your hands. Those are the real gaps.",
+      "start": 33.03,
+      "end": 40.39,
+      "audio": "voice/l06.wav",
+      "in": 0,
+      "words": [
+        {
+          "text": "Step",
+          "start": 33.03,
+          "end": 33.31
+        },
+        {
+          "text": "two",
+          "start": 33.31,
+          "end": 33.79
+        },
+        {
+          "text": "notice",
+          "start": 34.07,
+          "end": 34.39
+        },
+        {
+          "text": "where",
+          "start": 34.39,
+          "end": 34.79
+        },
+        {
+          "text": "you",
+          "start": 34.79,
+          "end": 35.01
+        },
+        {
+          "text": "stall",
+          "start": 35.01,
+          "end": 35.37
+        },
+        {
+          "text": "reach",
+          "start": 35.75,
+          "end": 36.09
+        },
+        {
+          "text": "for",
+          "start": 36.09,
+          "end": 36.33
+        },
+        {
+          "text": "jargon",
+          "start": 36.33,
+          "end": 36.91
+        },
+        {
+          "text": "or",
+          "start": 37.19,
+          "end": 37.37
+        },
+        {
+          "text": "wave",
+          "start": 37.37,
+          "end": 37.61
+        },
+        {
+          "text": "your",
+          "start": 37.61,
+          "end": 37.83
+        },
+        {
+          "text": "hands",
+          "start": 37.83,
+          "end": 38.33
+        },
+        {
+          "text": "Those",
+          "start": 38.81,
+          "end": 39.07
+        },
+        {
+          "text": "are",
+          "start": 39.07,
+          "end": 39.31
+        },
+        {
+          "text": "the",
+          "start": 39.31,
+          "end": 39.43
+        },
+        {
+          "text": "real",
+          "start": 39.43,
+          "end": 39.67
+        },
+        {
+          "text": "gaps",
+          "start": 39.67,
+          "end": 40.05
+        }
+      ]
+    },
+    {
+      "id": "l07",
+      "chapter": "c2",
+      "text": "Step three: return to the source, only for those gaps, until the missing pieces click into place.",
+      "start": 40.64,
+      "end": 47.72,
+      "audio": "voice/l07.wav",
+      "in": 0,
+      "words": [
+        {
+          "text": "Step",
+          "start": 40.64,
+          "end": 40.92
+        },
+        {
+          "text": "three",
+          "start": 40.92,
+          "end": 41.42
+        },
+        {
+          "text": "return",
+          "start": 41.8,
+          "end": 42.08
+        },
+        {
+          "text": "to",
+          "start": 42.08,
+          "end": 42.42
+        },
+        {
+          "text": "the",
+          "start": 42.42,
+          "end": 42.58
+        },
+        {
+          "text": "source",
+          "start": 42.58,
+          "end": 43
+        },
+        {
+          "text": "only",
+          "start": 43.44,
+          "end": 43.7
+        },
+        {
+          "text": "for",
+          "start": 43.7,
+          "end": 43.96
+        },
+        {
+          "text": "those",
+          "start": 43.96,
+          "end": 44.18
+        },
+        {
+          "text": "gaps",
+          "start": 44.18,
+          "end": 44.6
+        },
+        {
+          "text": "until",
+          "start": 45.06,
+          "end": 45.26
+        },
+        {
+          "text": "the",
+          "start": 45.26,
+          "end": 45.54
+        },
+        {
+          "text": "missing",
+          "start": 45.54,
+          "end": 45.82
+        },
+        {
+          "text": "pieces",
+          "start": 45.82,
+          "end": 46.28
+        },
+        {
+          "text": "click",
+          "start": 46.28,
+          "end": 46.64
+        },
+        {
+          "text": "into",
+          "start": 46.64,
+          "end": 46.96
+        },
+        {
+          "text": "place",
+          "start": 46.96,
+          "end": 47.36
+        }
+      ]
+    },
+    {
+      "id": "l08",
+      "chapter": "c2",
+      "text": "Step four: strip the draft down again, with one clear example, until it fits on a single page.",
+      "start": 47.97,
+      "end": 55.14,
+      "audio": "voice/l08.wav",
+      "in": 0,
+      "words": [
+        {
+          "text": "Step",
+          "start": 47.97,
+          "end": 48.27
+        },
+        {
+          "text": "four",
+          "start": 48.27,
+          "end": 48.75
+        },
+        {
+          "text": "strip",
+          "start": 49.09,
+          "end": 49.39
+        },
+        {
+          "text": "the",
+          "start": 49.39,
+          "end": 49.63
+        },
+        {
+          "text": "draft",
+          "start": 49.63,
+          "end": 50.01
+        },
+        {
+          "text": "down",
+          "start": 50.01,
+          "end": 50.35
+        },
+        {
+          "text": "again",
+          "start": 50.35,
+          "end": 50.75
+        },
+        {
+          "text": "with",
+          "start": 51.15,
+          "end": 51.31
+        },
+        {
+          "text": "one",
+          "start": 51.31,
+          "end": 51.57
+        },
+        {
+          "text": "clear",
+          "start": 51.57,
+          "end": 51.87
+        },
+        {
+          "text": "example",
+          "start": 51.87,
+          "end": 52.51
+        },
+        {
+          "text": "until",
+          "start": 52.93,
+          "end": 53.23
+        },
+        {
+          "text": "it",
+          "start": 53.23,
+          "end": 53.49
+        },
+        {
+          "text": "fits",
+          "start": 53.49,
+          "end": 53.75
+        },
+        {
+          "text": "on",
+          "start": 53.75,
+          "end": 54.01
+        },
+        {
+          "text": "a",
+          "start": 54.01,
+          "end": 54.13
+        },
+        {
+          "text": "single",
+          "start": 54.13,
+          "end": 54.41
+        },
+        {
+          "text": "page",
+          "start": 54.41,
+          "end": 54.81
+        }
+      ]
+    },
+    {
+      "id": "l09",
+      "chapter": "c3",
+      "text": "At college, Feynman kept a notebook called Things I Do Not Know About. Every gap was a map of what to learn next.",
+      "start": 55.84,
+      "end": 63.55,
+      "audio": "voice/l09.wav",
+      "in": 0,
+      "words": [
+        {
+          "text": "At",
+          "start": 55.84,
+          "end": 55.98
+        },
+        {
+          "text": "college",
+          "start": 55.98,
+          "end": 56.44
+        },
+        {
+          "text": "Feynman",
+          "start": 56.88,
+          "end": 57.38
+        },
+        {
+          "text": "kept",
+          "start": 57.38,
+          "end": 57.68
+        },
+        {
+          "text": "a",
+          "start": 57.68,
+          "end": 57.9
+        },
+        {
+          "text": "notebook",
+          "start": 57.9,
+          "end": 58.16
+        },
+        {
+          "text": "called",
+          "start": 58.16,
+          "end": 58.64
+        },
+        {
+          "text": "Things",
+          "start": 58.64,
+          "end": 59.02
+        },
+        {
+          "text": "I",
+          "start": 59.02,
+          "end": 59.32
+        },
+        {
+          "text": "Do",
+          "start": 59.32,
+          "end": 59.52
+        },
+        {
+          "text": "Not",
+          "start": 59.52,
+          "end": 59.72
+        },
+        {
+          "text": "Know",
+          "start": 59.72,
+          "end": 60
+        },
+        {
+          "text": "About",
+          "start": 60,
+          "end": 60.32
+        },
+        {
+          "text": "Every",
+          "start": 60.78,
+          "end": 61.06
+        },
+        {
+          "text": "gap",
+          "start": 61.06,
+          "end": 61.38
+        },
+        {
+          "text": "was",
+          "start": 61.38,
+          "end": 61.64
+        },
+        {
+          "text": "a",
+          "start": 61.64,
+          "end": 61.76
+        },
+        {
+          "text": "map",
+          "start": 61.76,
+          "end": 61.94
+        },
+        {
+          "text": "of",
+          "start": 61.94,
+          "end": 62.14
+        },
+        {
+          "text": "what",
+          "start": 62.14,
+          "end": 62.34
+        },
+        {
+          "text": "to",
+          "start": 62.34,
+          "end": 62.54
+        },
+        {
+          "text": "learn",
+          "start": 62.54,
+          "end": 62.78
+        },
+        {
+          "text": "next",
+          "start": 62.78,
+          "end": 63.22
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "chapter": "c3",
+      "text": "If you cannot say it simply, you do not own it yet. Pick one idea today, and test it on a blank page.",
+      "start": 64.15,
+      "end": 71.54,
+      "audio": "voice/l10.wav",
+      "in": 0,
+      "words": [
+        {
+          "text": "If",
+          "start": 64.15,
+          "end": 64.31
+        },
+        {
+          "text": "you",
+          "start": 64.31,
+          "end": 64.45
+        },
+        {
+          "text": "cannot",
+          "start": 64.45,
+          "end": 64.75
+        },
+        {
+          "text": "say",
+          "start": 64.75,
+          "end": 65.13
+        },
+        {
+          "text": "it",
+          "start": 65.13,
+          "end": 65.29
+        },
+        {
+          "text": "simply",
+          "start": 65.29,
+          "end": 65.69
+        },
+        {
+          "text": "you",
+          "start": 66.15,
+          "end": 66.27
+        },
+        {
+          "text": "do",
+          "start": 66.27,
+          "end": 66.47
+        },
+        {
+          "text": "not",
+          "start": 66.47,
+          "end": 66.67
+        },
+        {
+          "text": "own",
+          "start": 66.67,
+          "end": 66.91
+        },
+        {
+          "text": "it",
+          "start": 66.91,
+          "end": 67.05
+        },
+        {
+          "text": "yet",
+          "start": 67.05,
+          "end": 67.39
+        },
+        {
+          "text": "Pick",
+          "start": 67.83,
+          "end": 68.01
+        },
+        {
+          "text": "one",
+          "start": 68.01,
+          "end": 68.35
+        },
+        {
+          "text": "idea",
+          "start": 68.35,
+          "end": 68.63
+        },
+        {
+          "text": "today",
+          "start": 68.63,
+          "end": 69.41
+        },
+        {
+          "text": "and",
+          "start": 69.69,
+          "end": 69.79
+        },
+        {
+          "text": "test",
+          "start": 69.79,
+          "end": 70.11
+        },
+        {
+          "text": "it",
+          "start": 70.11,
+          "end": 70.29
+        },
+        {
+          "text": "on",
+          "start": 70.29,
+          "end": 70.45
+        },
+        {
+          "text": "a",
+          "start": 70.45,
+          "end": 70.55
+        },
+        {
+          "text": "blank",
+          "start": 70.55,
+          "end": 70.79
+        },
+        {
+          "text": "page",
+          "start": 70.79,
+          "end": 71.25
+        }
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": "c1",
+      "title": "The illusion",
+      "start": 0.5,
+      "end": 20.15
+    },
+    {
+      "id": "c2",
+      "title": "The blank-page test",
+      "start": 20.85,
+      "end": 55.14
+    },
+    {
+      "id": "c3",
+      "title": "The whole page",
+      "start": 55.84,
+      "end": 71.54
+    }
+  ],
+  "marks": [
+    {
+      "line": "l01",
+      "kind": "hook",
+      "phrase": "still know nothing about the bird",
+      "start": 3.94,
+      "end": 5.64
+    },
+    {
+      "line": "l02",
+      "kind": "key",
+      "phrase": "feels like knowing the thing",
+      "start": 10.13,
+      "end": 11.61
+    },
+    {
+      "line": "l03",
+      "kind": "key",
+      "phrase": "asks you to explain it",
+      "start": 18.46,
+      "end": 19.98
+    },
+    {
+      "line": "l05",
+      "kind": "key",
+      "phrase": "explain it in plain words",
+      "start": 28.97,
+      "end": 30.69
+    },
+    {
+      "line": "l06",
+      "kind": "key",
+      "phrase": "Those are the real gaps",
+      "start": 38.81,
+      "end": 40.05
+    },
+    {
+      "line": "l08",
+      "kind": "key",
+      "phrase": "fits on a single page",
+      "start": 53.49,
+      "end": 54.81
+    },
+    {
+      "line": "l09",
+      "kind": "key",
+      "phrase": "Things I Do Not Know About",
+      "start": 58.64,
+      "end": 60.32
+    },
+    {
+      "line": "l10",
+      "kind": "key",
+      "phrase": "test it on a blank page",
+      "start": 69.79,
+      "end": 71.25
+    }
+  ]
+}

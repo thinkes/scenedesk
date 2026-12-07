@@ -1,0 +1,47 @@
+{
+  "id": "slide-change",
+  "kind": "transition",
+  "title": "Slide the papers",
+  "purpose": "The records on the light table are slid off and the next ones slid on, the table itself still: another place in the story, or a record that answers the last.",
+  "avoid": "For time passing (dim the light instead), or between two looks at the same record.",
+  "moods": [],
+  "means": [
+    "place",
+    "link"
+  ],
+  "engine": "slide-change",
+  "tags": [
+    "papers",
+    "slide",
+    "table",
+    "archive"
+  ],
+  "params": {
+    "dur": {
+      "type": "number",
+      "default": 1,
+      "min": 0.7,
+      "max": 1.6,
+      "help": "seconds"
+    },
+    "means": {
+      "type": "enum",
+      "default": "place",
+      "options": [
+        "place",
+        "link"
+      ],
+      "help": "what this cut means here"
+    },
+    "why": {
+      "type": "string",
+      "default": "",
+      "help": "why the cut means it, for the treatment"
+    }
+  },
+  "styles": [
+    "archive"
+  ],
+  "licence": "MIT",
+  "author": "scenedesk contributors"
+}

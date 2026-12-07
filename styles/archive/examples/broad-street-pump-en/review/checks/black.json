@@ -1,0 +1,6 @@
+{
+  "name": "black",
+  "status": "pass",
+  "summary": "no black spans of 0.2 s or more",
+  "items": []
+}

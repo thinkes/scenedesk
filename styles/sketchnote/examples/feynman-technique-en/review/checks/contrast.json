@@ -1,0 +1,358 @@
+{
+  "name": "contrast",
+  "status": "pass",
+  "summary": "39 text(s), each with enough contrast",
+  "items": [
+    {
+      "id": "s1-ban:text",
+      "text": "THE ILLUSION",
+      "role": "title",
+      "t": 3.85,
+      "ratio": 5.11,
+      "need": 3,
+      "status": "pass"
+    },
+    {
+      "id": "s1-t0:title",
+      "text": "English",
+      "role": "label",
+      "t": 4.06,
+      "ratio": 6.17,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "s1-t1:title",
+      "text": "Latin",
+      "role": "label",
+      "t": 4.35,
+      "ratio": 6.52,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "s1-t2:title",
+      "text": "Japanese",
+      "role": "label",
+      "t": 4.6,
+      "ratio": 6.31,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "s1-cloud:title",
+      "text": "Name ≠ Knowing",
+      "role": "label",
+      "t": 5.15,
+      "ratio": 8.01,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "side-by-side:left:title",
+      "text": "Knowing the name",
+      "role": "label",
+      "t": 10.15,
+      "ratio": 9.16,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "s2-lt",
+      "text": "Familiar words",
+      "role": "label",
+      "t": 10.5,
+      "ratio": 7.23,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "side-by-side:right:title",
+      "text": "Knowing the thing",
+      "role": "label",
+      "t": 10.65,
+      "ratio": 9.12,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "s2-rt",
+      "text": "How it works",
+      "role": "label",
+      "t": 11.54,
+      "ratio": 7.63,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "s3-page:title",
+      "text": "Highlighted notes",
+      "role": "label",
+      "t": 17.17,
+      "ratio": 7.45,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "s3-l1",
+      "text": "Complex jargon",
+      "role": "label",
+      "t": 17.67,
+      "ratio": 6.86,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "s3-l2",
+      "text": "Familiar definitions",
+      "role": "label",
+      "t": 17.98,
+      "ratio": 7.78,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "s3-blank:title",
+      "text": "Explain it?",
+      "role": "label",
+      "t": 18.77,
+      "ratio": 8.13,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "s4-ban:text",
+      "text": "THE BLANK-PAGE TEST",
+      "role": "title",
+      "t": 27.71,
+      "ratio": 5.06,
+      "need": 3,
+      "status": "pass"
+    },
+    {
+      "id": "s4-b1:title",
+      "text": "Write in plain words",
+      "role": "label",
+      "t": 29.21,
+      "ratio": 7.68,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "s4-n1:n",
+      "text": "1",
+      "role": "label",
+      "t": 28.56,
+      "ratio": 5.05,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "s4-bul:t0",
+      "text": "No textbook open",
+      "role": "label",
+      "t": 30.5,
+      "ratio": 6.87,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "s4-bul:t1",
+      "text": "No borrowed jargon",
+      "role": "label",
+      "t": 30.81,
+      "ratio": 7.96,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "s4-bul:t2",
+      "text": "Clear to a twelve-year-old",
+      "role": "label",
+      "t": 31.85,
+      "ratio": 7.93,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "s5-hd",
+      "text": "Spot the real gaps",
+      "role": "title",
+      "t": 37.54,
+      "ratio": 8.78,
+      "need": 3,
+      "status": "pass"
+    },
+    {
+      "id": "count:label",
+      "text": "The exact spots you stalled",
+      "role": "label",
+      "t": 39,
+      "ratio": 8.29,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "s5-n2:n",
+      "text": "2",
+      "role": "label",
+      "t": 37.1,
+      "ratio": null,
+      "need": 4.5,
+      "status": "n/a"
+    },
+    {
+      "id": "s6-hd",
+      "text": "Go back only for the gaps",
+      "role": "title",
+      "t": 45.04,
+      "ratio": 8.24,
+      "need": 3,
+      "status": "pass"
+    },
+    {
+      "id": "s6-n3:n",
+      "text": "3",
+      "role": "label",
+      "t": 44.54,
+      "ratio": 5.04,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "map:explain",
+      "text": "Explain",
+      "role": "label",
+      "t": 44.9,
+      "ratio": 7.42,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "map:gaps",
+      "text": "Spot gaps",
+      "role": "label",
+      "t": 45.29,
+      "ratio": 7.3,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "map:source",
+      "text": "Source",
+      "role": "label",
+      "t": 45.75,
+      "ratio": 7.32,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "map:click",
+      "text": "Click",
+      "role": "label",
+      "t": 46.25,
+      "ratio": 7.47,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "s7-hd",
+      "text": "Strip down to one page",
+      "role": "title",
+      "t": 52.67,
+      "ratio": 8.67,
+      "need": 3,
+      "status": "pass"
+    },
+    {
+      "id": "s7-m:title",
+      "text": "Long rough draft",
+      "role": "label",
+      "t": 52.92,
+      "ratio": 6.75,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "s7-c:title",
+      "text": "One clear page",
+      "role": "label",
+      "t": 53.73,
+      "ratio": 7.2,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "s7-n4:n",
+      "text": "4",
+      "role": "label",
+      "t": 52.23,
+      "ratio": 5.49,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "s7-b:t0",
+      "text": "Plain words",
+      "role": "label",
+      "t": 54.02,
+      "ratio": 7.38,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "s7-b:t1",
+      "text": "One real example",
+      "role": "label",
+      "t": 54.48,
+      "ratio": 7.28,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "s8-ban:text",
+      "text": "TEST WHAT YOU KNOW",
+      "role": "title",
+      "t": 65.46,
+      "ratio": null,
+      "need": 3,
+      "status": "n/a"
+    },
+    {
+      "id": "s8-b1:title",
+      "text": "1. Plain Words",
+      "role": "label",
+      "t": 65.92,
+      "ratio": 6,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "s8-b2:title",
+      "text": "2. Spot Gaps",
+      "role": "label",
+      "t": 66.31,
+      "ratio": 6.23,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "s8-b3:title",
+      "text": "3. Re-read Source",
+      "role": "label",
+      "t": 66.71,
+      "ratio": null,
+      "need": 4.5,
+      "status": "n/a"
+    },
+    {
+      "id": "s8-b4:title",
+      "text": "4. One Page",
+      "role": "label",
+      "t": 67.1,
+      "ratio": null,
+      "need": 4.5,
+      "status": "n/a"
+    }
+  ]
+}

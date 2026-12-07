@@ -60,3 +60,29 @@ From the work above and the checks that caught real mistakes:
    `doctor` should say when the Python environment exists but cannot be run.
 9. **Gated mode has never been run with a person.** The first film made with a person at the four gates will find
    what one-sentence mode cannot: how the preview, the notes and the storyboard are used.
+
+## Phase 2, so far
+
+- **Items 1 and 2 are done in code.** A shared 2D base (`engine/runtime/sheet.js`, with `engine/runtime/lines.js`)
+  now carries every style but ink wash: paper laid per camera, transitions composed from two plates, light, air and
+  subtitles. Stick-figure moved onto it (its frames unchanged except that text is now written in, which fixes labels
+  appearing before they are spoken). Four styles are new: `sketchnote`, `archive` (light table), `coloured-pencil`
+  and `cutaway` (line-art), each with its engine, `style.json`, `STYLE.md`, image recipe, templates, gallery art,
+  tests, presets fixture and library set (seventeen new items: twelve transitions, a camera move and four recipes).
+  Previews are drawn in each style (`styles/<style>/gallery.js`, `library preview --style`). Four fonts joined setup
+  (Caveat, Courier Prime, Barlow Semi Condensed, Patrick Hand); an existing install fetches them with
+  `scenedesk setup --yes`.
+- **Example films for all four new styles are built and delivered in one-sentence mode**, and the stick-figure
+  example (`styles/stick-figure/examples/sunk-cost-en`) is rebuilt and delivered after the `write`-reveal fix:
+  `styles/sketchnote/examples/feynman-technique-en` (*How to Know If You Actually Understand Something*, 74.0 s),
+  `styles/archive/examples/broad-street-pump-en` (*The Map That Stopped a Plague*, 77.3 s),
+  `styles/coloured-pencil/examples/wood-wide-web-en` (*What Happens Under a Forest Floor*, 78.9 s), and
+  `styles/cutaway/examples/four-stroke-en` (*How One Spark Becomes Motion*, 80.5 s). Every film passed all checks
+  with zero failures; gates 1–4 are recorded as skipped (one-sentence mode) and **no person has watched or listened
+  to any of these films**. Local macOS `say` voice audio remains ignored and excluded from the repository per Apple's
+  macOS SLA. Making the cutaway example also caught and fixed three engine/check issues: `cutaway` `write` and
+  `scan-line` cues now use `synth:tap` rather than the 4 s clock loop `synth:tick`, `kit.detail` draws its label in
+  `ink` on a paper-filled accent box for reliable contrast, and `checks/contrast.mjs` measures a text at its actual
+  screen box at the reading moment rather than the stale box from when the span opened.
+- **Not done yet:** human review at gates 1–4 (and licensed or recorded voice audio before public release),
+  incremental renders, drafts, master mode, the similarity check, CI golden clips, and sound pack v2.

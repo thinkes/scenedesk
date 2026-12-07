@@ -1,16 +1,16 @@
-// A preview film: one library item at work on the gallery's test art (scene.js), for `scenedesk library preview`
-// and the gallery. preview.json names the item; the item is applied with its defaults through usePreset(), the
-// same way a film's film.js applies it.
-//   transition   a boat on the river, then the transition into a hut under a pine
-//   camera       the move over the long view, the subject the old man on the bank
+// A preview film: one library item at work on its style's gallery art (styles/<style>/gallery.js, copied in as
+// shots/scene.js), for `scenedesk library preview` and the gallery. preview.json names the item and the style; the
+// item is applied with its defaults through usePreset(), the same way a film's film.js applies it.
+//   transition   the scene a transition leaves (a), then the transition into the scene it arrives at (b)
+//   camera       the move over the long view and its subject
 //   light, atmosphere   the long view under it
 //   recipe       the recipe's shots in order, each with its own camera, light, time and marks
 import { defineFilm } from '/@scenedesk/engine/runtime/film.js';
 import { presetContext, usePreset } from '/@scenedesk/engine/runtime/library.js';
-import { inkWash } from '/@scenedesk/styles/ink-wash/engine/index.js';
 import { SUBJECT } from './shots/scene.js';
 
 const preview = await (await fetch('./preview.json')).json();
+const engine = await import(`/@scenedesk/styles/${preview.style ?? 'ink-wash'}/engine/index.js`);
 const timeline = await (await fetch('./timeline.json')).json();
 const settings = await (await fetch('/@settings')).json();
 const size = settings.size;
@@ -42,6 +42,7 @@ if (preview.kind === 'transition') {
     const seconds = part.seconds ?? even;
     t += seconds;
     const extra = { size: part.size ?? 'wide', from: String(from), to: String(Math.round(t * 1000) / 1000) };
+    if (part.part) extra.part = part.part;
     if (part.marks) extra.marks = part.marks.join(',');
     if (part.mark) extra.mark = part.mark;
     if (part.text?.text) extra.title = part.text.text;
@@ -59,4 +60,4 @@ if (preview.kind === 'transition') {
   shots = [{ id: 'shot', from: 0, module: scene('scroll'), scene: 'scroll', size: 'wide', angle: 'eye', [preview.kind]: value }];
 }
 
-defineFilm({ style: inkWash(), shots, timeline: { ...timeline, duration } });
+defineFilm({ style: engine.default(), shots, timeline: { ...timeline, duration } });

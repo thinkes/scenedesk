@@ -1,0 +1,70 @@
+{
+  "slug": "cutaway",
+  "name": "Line-art cutaway",
+  "topics": ["how machines and devices work", "engines, motors, pumps and turbines", "buildings, bridges and structures", "inside everyday objects", "how energy, fluids and signals flow", "inventions and how they work"],
+  "showing": "Clean technical line art on drafting paper: an object turned to a three-quarter view, opened by a cutaway or pulled apart into an exploded view, its parts named by numbered callouts; one coloured flow (air, fuel, water, current) traced through it; dimensions where size matters",
+  "techniques": ["side-by-side", "counting", "relation-map"],
+  "palette": {
+    "paper": "#f4f6f4",
+    "grid": "#cddcdd",
+    "ink": "#1d2731",
+    "ink2": "#3a4752",
+    "ink3": "#5d6974",
+    "ink4": "#a6b0b8",
+    "accent": "#d9572b",
+    "flow": "#d9572b",
+    "hot": "#d9572b",
+    "cold": "#2f72c2",
+    "current": "#e0a526",
+    "white": "#ffffff",
+    "steel": "#c6ced5",
+    "iron": "#8e979f",
+    "brass": "#dcb862",
+    "copper": "#cc7d4f",
+    "plastic": "#ebe6da",
+    "rubber": "#4c5258",
+    "glass": "#c4e3ec",
+    "wood": "#d8b98d"
+  },
+  "fonts": {
+    "en": { "title": "Barlow Semi Condensed", "label": "Barlow Semi Condensed", "subtitle": "Barlow Semi Condensed", "seal": "Barlow Semi Condensed" },
+    "zh": { "title": "LXGW WenKai", "label": "LXGW WenKai", "subtitle": "LXGW WenKai", "seal": "LXGW WenKai" },
+    "ja": { "title": "LXGW WenKai", "label": "LXGW WenKai", "subtitle": "LXGW WenKai", "seal": "LXGW WenKai" },
+    "default": { "title": "Barlow Semi Condensed", "label": "Barlow Semi Condensed", "subtitle": "Barlow Semi Condensed", "seal": "Barlow Semi Condensed" }
+  },
+  "transitions": {
+    "detail-view": { "means": ["scale"], "dur": 1.1, "sound": "air" },
+    "scan-line": { "means": ["time", "chapter"], "dur": 1.0, "sound": "tap" },
+    "split": { "means": ["place"], "dur": 1.1, "sound": "air" },
+    "match-cut": { "means": ["link"], "dur": 0.5 },
+    "zoom-through": { "means": ["scale"], "dur": 0.9, "sound": "air" }
+  },
+  "depth": { "haze": 0.3, "maxPush": 0.13 },
+  "light": { "warm": "#fbe4c6", "cool": "#d3e0ef", "presets": "library/light" },
+  "atmosphere": {
+    "dust": { "bed": "synth:room" }
+  },
+  "sound": {
+    "stings": { "perFilm": 2, "comic": false },
+    "bed": "synth:room",
+    "music": { "mood": "wonder" },
+    "cues": {
+      "brush": { "sound": "synth:brush", "gainDb": -28, "minSpacing": 0.9 },
+      "write": { "sound": "synth:tap", "gainDb": -30, "minSpacing": 0.5 },
+      "flow": { "sound": "synth:air", "gainDb": -27, "minSpacing": 1.2 },
+      "seal": { "sound": "synth:tap", "gainDb": -20, "minSpacing": 0.8 },
+      "tap": { "sound": "synth:tap", "gainDb": -24, "minSpacing": 0.12 },
+      "transition:detail-view": { "sound": "synth:air", "gainDb": -21, "minSpacing": 1 },
+      "transition:scan-line": { "sound": "synth:tap", "gainDb": -22, "minSpacing": 1 },
+      "transition:split": { "sound": "synth:air", "gainDb": -21, "minSpacing": 1 },
+      "transition:zoom-through": { "sound": "synth:air", "gainDb": -21, "minSpacing": 1 },
+      "lightning": { "sound": "synth:thunder", "gainDb": -12, "minSpacing": 2, "layer": "sting" }
+    }
+  },
+  "art": {
+    "alpha": "key",
+    "balance": "code-drawn machines, parts, cutaways, exploded views, flows, callouts and dimensions; generated line illustrations only for what the solids cannot build (a hand, a person at work, an animal, a complex organic shape)",
+    "costNote": "Machines are built from code-drawn solids at no cost; a person or an organic shape is one generated picture each, kept in the art bible and reused."
+  },
+  "checks": { "image": { "cleanBorder": 0.94, "paletteP90": 24 } }
+}

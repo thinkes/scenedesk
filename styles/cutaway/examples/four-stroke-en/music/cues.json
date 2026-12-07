@@ -1,0 +1,55 @@
+[
+  {
+    "id": "score",
+    "file": "music/score.wav",
+    "at": 0,
+    "from": 0,
+    "to": "film.end",
+    "fadeIn": 0,
+    "fadeOut": 0,
+    "gainDb": -5,
+    "why": "a score written to this film's timeline (5 sections), quiet under every line",
+    "meaning": "wonder: curiosity and discovery: science, nature, a reveal",
+    "composed": {
+      "mood": "wonder",
+      "seed": 18760509,
+      "plan": [
+        {
+          "section": "open",
+          "from": 0,
+          "to": 0.5,
+          "lead": "flute",
+          "drone": 0
+        },
+        {
+          "section": "chapter",
+          "from": 0.5,
+          "to": 25.07,
+          "lead": "flute",
+          "drone": 3
+        },
+        {
+          "section": "chapter",
+          "from": 25.07,
+          "to": 55.7,
+          "lead": "pluck",
+          "drone": 2
+        },
+        {
+          "section": "chapter",
+          "from": 55.7,
+          "to": 78.27,
+          "lead": "flute",
+          "drone": 3
+        },
+        {
+          "section": "close",
+          "from": 78.27,
+          "to": 80.47,
+          "lead": "flute",
+          "drone": 0
+        }
+      ]
+    }
+  }
+]

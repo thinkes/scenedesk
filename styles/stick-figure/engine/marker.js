@@ -2,68 +2,12 @@
 // hand's small wobble that is the same on every frame (keyed to the stroke, never random), and a line that is
 // drawn on as `progress` goes from 0 to 1. Also the marks (circle, underline, arrow, cross, bracket, dot, seal).
 import { rng } from '../../../engine/runtime/random.js';
+import { partial, resample, ring, trace, wobble } from '../../../engine/runtime/lines.js';
+
+export { partial, resample, ring };
 
 const clamp01 = (x) => (x <= 0 ? 0 : x >= 1 ? 1 : x);
 const easeOutBack = (x) => 1 + 2.70158 * (x - 1) ** 3 + 1.70158 * (x - 1) ** 2;
-
-/** A polyline cut to the share `progress` of its length. */
-export function partial(points, progress) {
-  if (progress >= 1) return points;
-  if (progress <= 0) return [points[0]];
-  const lengths = [0];
-  for (let i = 1; i < points.length; i++) lengths.push(lengths[i - 1] + Math.hypot(points[i][0] - points[i - 1][0], points[i][1] - points[i - 1][1]));
-  const target = lengths.at(-1) * progress;
-  const out = [points[0]];
-  for (let i = 1; i < points.length; i++) {
-    if (lengths[i] <= target) out.push(points[i]);
-    else {
-      const k = (target - lengths[i - 1]) / Math.max(1e-9, lengths[i] - lengths[i - 1]);
-      if (k <= 0) break;
-      out.push([points[i - 1][0] + (points[i][0] - points[i - 1][0]) * k, points[i - 1][1] + (points[i][1] - points[i - 1][1]) * k]);
-      break;
-    }
-  }
-  return out;
-}
-
-/** The polyline with a point at least every `step` units, so a long straight line can wobble. */
-export function resample(points, step) {
-  const out = [points[0]];
-  for (let i = 1; i < points.length; i++) {
-    const [x0, y0] = points[i - 1];
-    const [x1, y1] = points[i];
-    const n = Math.max(1, Math.ceil(Math.hypot(x1 - x0, y1 - y0) / step));
-    for (let k = 1; k <= n; k++) out.push([x0 + ((x1 - x0) * k) / n, y0 + ((y1 - y0) * k) / n]);
-  }
-  return out;
-}
-
-/** The hand's wobble: a slow sideways drift along the line, fixed by the key. Round shapes are left alone. */
-function wobble(points, key, amount) {
-  if (amount <= 0 || points.length < 2) return points;
-  const r = rng('marker', key);
-  const p1 = r.next() * 6.28;
-  const p2 = r.next() * 6.28;
-  return points.map(([x, y], i) => {
-    const ends = i === 0 || i === points.length - 1 ? 0.4 : 1;
-    return [x + amount * ends * Math.sin(i * 0.9 + p1), y + amount * ends * Math.sin(i * 1.3 + p2)];
-  });
-}
-
-/** Draw a smooth line through points (quadratic curves through the midpoints). */
-function trace(ctx, pts) {
-  ctx.beginPath();
-  ctx.moveTo(pts[0][0], pts[0][1]);
-  if (pts.length === 2) ctx.lineTo(pts[1][0], pts[1][1]);
-  else {
-    for (let i = 1; i < pts.length - 1; i++) {
-      const mx = (pts[i][0] + pts[i + 1][0]) / 2;
-      const my = (pts[i][1] + pts[i + 1][1]) / 2;
-      ctx.quadraticCurveTo(pts[i][0], pts[i][1], mx, my);
-    }
-    ctx.lineTo(pts.at(-1)[0], pts.at(-1)[1]);
-  }
-}
 
 /**
  * One marker line. o: { width, tone, color, progress, key, haze, dash, wobble }.
@@ -95,16 +39,6 @@ export function paintStroke(ctx, points, o, tokens) {
   trace(ctx, pts);
   ctx.stroke();
   ctx.restore();
-}
-
-/** A circle as a polyline, `turns` of a full turn from `start` (radians). */
-export function ring(x, y, rx, ry, { start = -Math.PI / 2, turns = 1, n = 36 } = {}) {
-  const pts = [];
-  for (let i = 0; i <= n; i++) {
-    const a = start + (i / n) * Math.PI * 2 * turns;
-    pts.push([x + Math.cos(a) * rx, y + Math.sin(a) * ry]);
-  }
-  return pts;
 }
 
 /**

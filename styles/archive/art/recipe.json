@@ -1,0 +1,26 @@
+{
+  "note": "The archive image recipe: generated pictures are reconstructions, never stand-ins for real records. Real material comes from museums' open collections (`scenedesk art find` / `take`) and keeps its provenance. A generated picture is drawn as an illustrator's reconstruction and a film labels it on the table as one (a typed tag: reconstruction). Prompts are `${prefix} ${subject}. ${kinds[kind].suffix}`; a scene adds the words for its shot size and angle.",
+  "prefix": "A muted reconstruction drawing in graphite and soft grey wash on a plain sheet of paper, as a museum's illustrator would make it, plainly a drawing and not a photograph:",
+  "kinds": {
+    "anchor": { "suffix": "Careful graphite line and soft wash, muted sepia and grey, no strong colours, generous margins, the look of a page from an archive's reconstruction file.", "size": "1536x1024", "cutout": false },
+    "character": { "suffix": "A single person in period dress, full body, isolated on plain flat white paper with a wide empty margin all round; graphite and grey wash, no ground, no shadow, no background.", "size": "1024x1536", "cutout": true },
+    "prop": { "suffix": "A single object drawn in graphite with a little grey wash, isolated on plain flat white paper with a wide empty margin all round; no ground, no shadow, no background.", "size": "1024x1024", "cutout": true },
+    "icon": { "suffix": "A small simple drawing in a few graphite lines, centred on plain flat white paper with a wide empty margin; no ground, no background.", "size": "1024x1024", "cutout": true },
+    "scene": { "suffix": "A reconstruction of a scene drawn in graphite and soft wash that fills the frame, muted sepia and grey, quiet and factual.", "size": "1536x1024", "cutout": false }
+  },
+  "framing": {
+    "sizes": {
+      "wide": "a wide view, the people small within the scene",
+      "medium": "a medium view, the person seen from the knees up",
+      "close": "a close view, the face or hands filling much of the frame",
+      "detail": "an intimate detail of a single object, very close"
+    },
+    "angles": {
+      "eye": "seen at eye level",
+      "high": "seen from above, looking down",
+      "low": "seen from below, looking up",
+      "top": "seen from directly overhead"
+    }
+  },
+  "avoid": ["a photograph", "photorealism", "a fake document", "a fake signature", "a stamp or a seal", "film grain imitating an old photograph", "saturated colour", "3D rendering", "anime style"]
+}

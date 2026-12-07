@@ -1,0 +1,58 @@
+{
+  "name": "render",
+  "status": "pass",
+  "summary": "all 10 pre-render checks pass (gpu)",
+  "items": [
+    {
+      "check": "load",
+      "ok": true,
+      "detail": "no page errors, console errors or failed requests"
+    },
+    {
+      "check": "ready",
+      "ok": true,
+      "detail": "film.ready resolved"
+    },
+    {
+      "check": "first-frame",
+      "ok": true,
+      "detail": "frame 0 luma spread 3.11 (mean 237.3)"
+    },
+    {
+      "check": "repeatable",
+      "ok": true,
+      "detail": "t=6.500 drew the same pixels twice"
+    },
+    {
+      "check": "workers",
+      "ok": true,
+      "detail": "a second browser drew the same pixels"
+    },
+    {
+      "check": "fonts",
+      "ok": true,
+      "detail": "1 font face(s) loaded"
+    },
+    {
+      "check": "glyphs",
+      "ok": true,
+      "detail": "every drawn character is in its font",
+      "texts": []
+    },
+    {
+      "check": "webgl",
+      "ok": true,
+      "detail": "no WebGL context was lost"
+    },
+    {
+      "check": "random",
+      "ok": true,
+      "detail": "render() never called Math.random"
+    },
+    {
+      "check": "network",
+      "ok": true,
+      "detail": "nothing went outside the local server"
+    }
+  ]
+}

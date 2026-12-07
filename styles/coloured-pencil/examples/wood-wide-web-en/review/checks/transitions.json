@@ -1,0 +1,21 @@
+{
+  "name": "transitions",
+  "status": "pass",
+  "summary": "2 transition(s), at most 3 allowed, none over the hook or a key phrase",
+  "items": [
+    {
+      "kind": "transition",
+      "shot": "s02",
+      "transition": "sink",
+      "means": "place",
+      "why": "sinking beneath the forest floor into the hidden layers of soil and roots"
+    },
+    {
+      "kind": "transition",
+      "shot": "s04",
+      "transition": "colour-wash",
+      "means": "chapter",
+      "why": "into the underground trade: sugars going down and water coming up"
+    }
+  ]
+}

@@ -20,7 +20,10 @@
     }
   },
   "styles": [
-    "ink-wash"
+    "ink-wash",
+    "archive",
+    "coloured-pencil",
+    "cutaway"
   ],
   "licence": "MIT",
   "author": "scenedesk contributors"

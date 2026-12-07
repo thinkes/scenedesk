@@ -1,0 +1,26 @@
+{
+  "name": "cutaway",
+  "title": "cutaway",
+  "language": "en",
+  "style": "cutaway",
+  "profile": null,
+  "preset": "16:9",
+  "fps": 24,
+  "seed": 23,
+  "raster": null,
+  "voice": null,
+  "size": [
+    480,
+    270
+  ],
+  "images": {
+    "provider": null,
+    "model": null
+  },
+  "budget": {
+    "images": 10,
+    "voice": 3,
+    "currency": "USD"
+  },
+  "checks": {}
+}

@@ -1,0 +1,142 @@
+{
+  "name": "contrast",
+  "status": "pass",
+  "summary": "15 text(s), each with enough contrast",
+  "items": [
+    {
+      "id": "s1-note:text",
+      "text": "shaded sapling",
+      "role": "label",
+      "t": 8.69,
+      "ratio": 4.89,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "s2-st:label0:text",
+      "text": "leaf litter",
+      "role": "label",
+      "t": 20.69,
+      "ratio": null,
+      "need": 4.5,
+      "status": "n/a"
+    },
+    {
+      "id": "s2-st:label1:text",
+      "text": "topsoil",
+      "role": "label",
+      "t": 20.85,
+      "ratio": null,
+      "need": 4.5,
+      "status": "n/a"
+    },
+    {
+      "id": "s2-st:label2:text",
+      "text": "subsoil",
+      "role": "label",
+      "t": 21.1,
+      "ratio": null,
+      "need": 4.5,
+      "status": "n/a"
+    },
+    {
+      "id": "s2-st:label3:text",
+      "text": "bedrock",
+      "role": "label",
+      "t": 21.9,
+      "ratio": null,
+      "need": 4.5,
+      "status": "n/a"
+    },
+    {
+      "id": "s2-fn:text",
+      "text": "mycorrhizal fungi",
+      "role": "label",
+      "t": 23.1,
+      "ratio": null,
+      "need": 4.5,
+      "status": "n/a"
+    },
+    {
+      "id": "count:label",
+      "text": "8 to 9 in 10 land plants",
+      "role": "label",
+      "t": 30.56,
+      "ratio": 5.39,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "s4-nt1:text",
+      "text": "Carbon sugars down",
+      "role": "label",
+      "t": 37.6,
+      "ratio": 5.3,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "s4-nt2:text",
+      "text": "Water & phosphorus up",
+      "role": "label",
+      "t": 38.71,
+      "ratio": 5.17,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "side-by-side:left:title",
+      "text": "Paper birch (sunlit)",
+      "role": "label",
+      "t": 46.56,
+      "ratio": 5.1,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "side-by-side:right:title",
+      "text": "Douglas fir (shaded)",
+      "role": "label",
+      "t": 47.1,
+      "ratio": 5.07,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "s5-lbl:text",
+      "text": "Carbon via shared fungi (Simard, 1997)",
+      "role": "label",
+      "t": 48.96,
+      "ratio": 4.84,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "s6-n1:text",
+      "text": "chloroplast",
+      "role": "label",
+      "t": 57.25,
+      "ratio": 5.14,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "s6-n2:text",
+      "text": "cell wall",
+      "role": "label",
+      "t": 57.65,
+      "ratio": 5.02,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "s6-n3:text",
+      "text": "water vacuole",
+      "role": "label",
+      "t": 58.04,
+      "ratio": 5.26,
+      "need": 4.5,
+      "status": "pass"
+    }
+  ]
+}

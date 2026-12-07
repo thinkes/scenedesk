@@ -1,0 +1,31 @@
+{
+  "name": "feynman-technique-en",
+  "title": "How to Know If You Actually Understand Something",
+  "language": "en",
+  "style": "sketchnote",
+  "profile": null,
+  "preset": "16:9",
+  "fps": 24,
+  "seed": 410822911,
+  "raster": "gpu",
+  "voice": {
+    "provider": "system",
+    "voice": "Daniel",
+    "settings": {
+      "rate": 145
+    }
+  },
+  "images": {
+    "provider": null,
+    "model": null
+  },
+  "budget": {
+    "images": 10,
+    "voice": 3,
+    "currency": "USD"
+  },
+  "checks": {},
+  "gaps": {
+    "tail": 2.5
+  }
+}

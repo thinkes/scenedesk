@@ -1,0 +1,26 @@
+{
+  "note": "The coloured-pencil image recipe: how a subject becomes a prompt. Prompts are `${prefix} ${subject}. ${kinds[kind].suffix}`; a scene adds the words for its shot size and angle. Cross-sections, plants and diagrams are drawn by code; generate an animal, an organ or a scene the code cannot draw. Cut-outs are drawn on flat white and keyed to transparency.",
+  "prefix": "A naturalist's coloured-pencil drawing on cream drawing paper: a careful graphite outline, colour laid in visible hatching, the paper's grain showing through, soft natural colours:",
+  "kinds": {
+    "anchor": { "suffix": "Hand-drawn with coloured pencils, visible hatching strokes, no smooth gradients, no photographic detail, the look of a page from a nature journal.", "size": "1536x1024", "cutout": false },
+    "character": { "suffix": "A single animal or person, full body, isolated on plain flat white paper with a wide empty margin all round; graphite outline and coloured-pencil hatching, no ground, no shadow, no background.", "size": "1024x1536", "cutout": true },
+    "prop": { "suffix": "A single object, organ or specimen, isolated on plain flat white paper with a wide empty margin all round; graphite outline and coloured-pencil hatching; no ground, no shadow, no background.", "size": "1024x1024", "cutout": true },
+    "icon": { "suffix": "A small simple drawing in graphite with a little coloured-pencil hatching, centred on plain flat white paper with a wide empty margin; no ground, no background.", "size": "1024x1024", "cutout": true },
+    "scene": { "suffix": "A landscape or a cut-open world drawn in coloured pencil that fills the frame, visible hatching, soft natural light.", "size": "1536x1024", "cutout": false }
+  },
+  "framing": {
+    "sizes": {
+      "wide": "a wide view, the subject small within its world",
+      "medium": "a medium view, the subject filling half the frame",
+      "close": "a close view, the subject filling much of the frame",
+      "detail": "an intimate detail, very close, as under a hand lens"
+    },
+    "angles": {
+      "eye": "seen at eye level",
+      "high": "seen from above, looking down",
+      "low": "seen from below, looking up",
+      "top": "seen from directly overhead"
+    }
+  },
+  "avoid": ["photorealism", "3D rendering", "smooth airbrushed gradients", "digital painting", "watercolour washes", "thick black outlines", "neon colours", "anime style", "cartoon eyes"]
+}

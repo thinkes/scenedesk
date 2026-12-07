@@ -1,0 +1,26 @@
+{
+  "id": "exploded-view",
+  "kind": "recipe",
+  "title": "Take it apart",
+  "purpose": "Show the machine whole, then pull it apart along its axes while the narration names each part in turn, then put it back together: how it goes together, part by part.",
+  "avoid": "For a machine of more than six parts, or when the parts are not named; cutting it open in the same shot.",
+  "moods": [],
+  "uses": [
+    "settle-on",
+    "hold-breathe",
+    "scale-out",
+    "day"
+  ],
+  "tags": [
+    "exploded",
+    "assembly",
+    "parts",
+    "technical"
+  ],
+  "params": {},
+  "styles": [
+    "cutaway"
+  ],
+  "licence": "MIT",
+  "author": "scenedesk contributors"
+}

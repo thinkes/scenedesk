@@ -1,0 +1,26 @@
+{
+  "name": "presets-sketch",
+  "title": "presets-sketch",
+  "language": "en",
+  "style": "sketchnote",
+  "profile": null,
+  "preset": "16:9",
+  "fps": 24,
+  "seed": 5,
+  "raster": null,
+  "voice": null,
+  "size": [
+    480,
+    270
+  ],
+  "images": {
+    "provider": null,
+    "model": null
+  },
+  "budget": {
+    "images": 10,
+    "voice": 3,
+    "currency": "USD"
+  },
+  "checks": {}
+}

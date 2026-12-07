@@ -1,0 +1,21 @@
+{
+  "name": "transitions",
+  "status": "pass",
+  "summary": "2 transition(s), at most 3 allowed, none over the hook or a key phrase",
+  "items": [
+    {
+      "kind": "transition",
+      "shot": "s04",
+      "transition": "loupe-zoom",
+      "means": "scale",
+      "why": "into the loupe: the Broad Street pump at the centre of the Soho deaths"
+    },
+    {
+      "kind": "transition",
+      "shot": "s07",
+      "transition": "light-dim",
+      "means": "chapter",
+      "why": "evening of September 7, 1854: Snow presents his records to the parish board"
+    }
+  ]
+}

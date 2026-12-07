@@ -1,0 +1,13 @@
+{
+  "name": "hook",
+  "status": "info",
+  "summary": "hook ends at 6.9 s",
+  "items": [
+    {
+      "line": "l01",
+      "phrase": "Almost no sunlight reaches its needles",
+      "ends": 6.9,
+      "maxSeconds": null
+    }
+  ]
+}

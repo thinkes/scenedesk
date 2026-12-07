@@ -1,0 +1,21 @@
+{
+  "title": "How to Know If You Actually Understand Something",
+  "language": "en",
+  "chapters": [
+    { "id": "c1", "title": "The illusion" },
+    { "id": "c2", "title": "The blank-page test" },
+    { "id": "c3", "title": "The whole page" }
+  ],
+  "lines": [
+    { "id": "l01", "chapter": "c1", "text": "You can know the name of a bird in every language on earth, and still know nothing about the bird.", "marks": [{ "kind": "hook", "phrase": "still know nothing about the bird" }], "screen": ["Name ≠ Knowing"], "pauseAfter": 0.5 },
+    { "id": "l02", "chapter": "c1", "text": "Richard Feynman learned that from his father. Recognizing a word feels like knowing the thing.", "marks": [{ "kind": "key", "phrase": "feels like knowing the thing" }], "screen": ["Knowing the name", "Knowing the thing"] },
+    { "id": "l03", "chapter": "c1", "text": "Read a chapter twice, highlight every big term, and your brain nods along. Until someone asks you to explain it.", "marks": [{ "kind": "key", "phrase": "asks you to explain it" }], "screen": ["Read", "Highlight", "Blank?"], "pauseAfter": 0.7 },
+    { "id": "l04", "chapter": "c2", "text": "So how do you test what you actually know? Shut the book and take a blank sheet." },
+    { "id": "l05", "chapter": "c2", "text": "Step one: write the idea at the top, and explain it in plain words, as if to a twelve year old.", "marks": [{ "kind": "key", "phrase": "explain it in plain words" }], "screen": ["1. Plain Words"] },
+    { "id": "l06", "chapter": "c2", "text": "Step two: notice where you stall, reach for jargon, or wave your hands. Those are the real gaps.", "marks": [{ "kind": "key", "phrase": "Those are the real gaps" }], "screen": ["2. Find Gaps", "3 gaps in 8"] },
+    { "id": "l07", "chapter": "c2", "text": "Step three: return to the source, only for those gaps, until the missing pieces click into place.", "screen": ["3. Re-read Source"] },
+    { "id": "l08", "chapter": "c2", "text": "Step four: strip the draft down again, with one clear example, until it fits on a single page.", "marks": [{ "kind": "key", "phrase": "fits on a single page" }], "screen": ["4. Simplify"], "pauseAfter": 0.7 },
+    { "id": "l09", "chapter": "c3", "text": "At college, Feynman kept a notebook called Things I Do Not Know About. Every gap was a map of what to learn next.", "marks": [{ "kind": "key", "phrase": "Things I Do Not Know About" }], "screen": ["TEST WHAT YOU KNOW"], "pauseAfter": 0.6 },
+    { "id": "l10", "chapter": "c3", "text": "If you cannot say it simply, you do not own it yet. Pick one idea today, and test it on a blank page.", "marks": [{ "kind": "key", "phrase": "test it on a blank page" }], "screen": ["OWN IT"] }
+  ]
+}

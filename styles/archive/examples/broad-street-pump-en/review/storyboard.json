@@ -1,0 +1,550 @@
+{
+ "rows": [
+  {
+   "n": 1,
+   "id": "s01",
+   "start": 0,
+   "end": 8.74,
+   "duration": 8.74,
+   "chapter": {
+    "id": "c1",
+    "title": "The register"
+   },
+   "scene": "register",
+   "size": "wide",
+   "angle": "top",
+   "narration": [
+    {
+     "id": "l01",
+     "text": "In ten days of September 1854, cholera killed more than five hundred people on one street in London.",
+     "continues": false
+    }
+   ],
+   "screen": [
+    "SEP 1854 · SOHO"
+   ],
+   "camera": {
+    "move": "pushes in 5%",
+    "why": [
+     {
+      "t": 0,
+      "why": "the whole place first, so the viewer knows where we are"
+     },
+     {
+      "t": 8.74,
+      "why": "then in, toward what the story is about"
+     }
+    ]
+   },
+   "light": {
+    "changes": "steady",
+    "why": [
+     {
+      "t": 0,
+      "why": "overcast: flat and cool, nothing shines"
+     }
+    ]
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [
+    {
+     "kind": "dust",
+     "why": "dust in the light: an old, still place"
+    }
+   ],
+   "transition": null,
+   "sound": {
+    "paper": 3,
+    "write": 4,
+    "brush": 1,
+    "pen": 1
+   },
+   "music": [
+    "score"
+   ]
+  },
+  {
+   "n": 2,
+   "id": "s02",
+   "start": 8.74,
+   "end": 14.78,
+   "duration": 6.04,
+   "chapter": {
+    "id": "c1",
+    "title": "The register"
+   },
+   "scene": "theories",
+   "size": "medium",
+   "angle": "top",
+   "narration": [
+    {
+     "id": "l02",
+     "text": "Almost every doctor blamed the foul night air. Physician John Snow suspected the water.",
+     "continues": false
+    }
+   ],
+   "screen": [
+    "Bad Air",
+    "Water"
+   ],
+   "camera": {
+    "move": "pushes in 2%",
+    "why": [
+     {
+      "t": 8.74,
+      "why": "hold on the picture while it is spoken about"
+     },
+     {
+      "t": 14.78,
+      "why": "a breath of movement so the picture is alive"
+     }
+    ]
+   },
+   "light": {
+    "changes": "steady",
+    "why": [
+     {
+      "t": 8.74,
+      "why": "overcast: flat and cool, nothing shines"
+     }
+    ]
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": null,
+   "sound": {
+    "brush": 1,
+    "write": 2,
+    "paper": 2,
+    "tap": 1
+   },
+   "music": [
+    "score"
+   ]
+  },
+  {
+   "n": 3,
+   "id": "s03",
+   "start": 14.78,
+   "end": 21.51,
+   "duration": 6.73,
+   "chapter": {
+    "id": "c1",
+    "title": "The register"
+   },
+   "scene": "soho-map",
+   "size": "wide",
+   "angle": "top",
+   "narration": [
+    {
+     "id": "l03",
+     "text": "He took the weekly death register, and marked every fatal home as a black bar on a map of Soho.",
+     "continues": false
+    }
+   ],
+   "screen": [
+    "SOHO · 1854"
+   ],
+   "camera": {
+    "move": "pans left 55 px, pushes in 4%",
+    "why": [
+     {
+      "t": 14.78,
+      "why": "just off the subject"
+     },
+     {
+      "t": 17.28,
+      "why": "the eye finds the subject and rests on it"
+     }
+    ]
+   },
+   "light": {
+    "changes": "changes",
+    "why": [
+     {
+      "t": 14.78,
+      "why": "the whole picture"
+     },
+     {
+      "t": 15.98,
+      "why": "the light gathers on what matters"
+     }
+    ]
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": null,
+   "sound": {
+    "paper": 3,
+    "write": 2,
+    "pen": 1
+   },
+   "music": [
+    "score"
+   ]
+  },
+  {
+   "n": 4,
+   "id": "s04",
+   "start": 21.51,
+   "end": 28.06,
+   "duration": 6.55,
+   "chapter": {
+    "id": "c2",
+    "title": "The evidence"
+   },
+   "scene": "pump-loupe",
+   "size": "close",
+   "angle": "top",
+   "narration": [
+    {
+     "id": "l04",
+     "text": "Look closely at the cluster. Almost every mark surrounded one iron water pump on Broad Street.",
+     "continues": false
+    }
+   ],
+   "screen": [
+    "BROAD ST. PUMP"
+   ],
+   "camera": {
+    "move": "pushes in 1%",
+    "why": [
+     {
+      "t": 21.51,
+      "why": "hold on the picture while it is spoken about"
+     },
+     {
+      "t": 28.06,
+      "why": "a breath of movement so the picture is alive"
+     }
+    ]
+   },
+   "light": {
+    "changes": "changes",
+    "why": [
+     {
+      "t": 21.51,
+      "why": "the whole picture"
+     },
+     {
+      "t": 22.71,
+      "why": "the light gathers on what matters"
+     }
+    ]
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": {
+    "kind": "loupe-zoom",
+    "dur": 1,
+    "means": "scale",
+    "why": "into the loupe: the Broad Street pump at the centre of the Soho deaths"
+   },
+   "sound": {
+    "transition:loupe-zoom": 1,
+    "brush": 1,
+    "tap": 1,
+    "paper": 1,
+    "write": 1
+   },
+   "music": [
+    "score"
+   ]
+  },
+  {
+   "n": 5,
+   "id": "s05",
+   "start": 28.06,
+   "end": 44.03,
+   "duration": 15.97,
+   "chapter": {
+    "id": "c2",
+    "title": "The evidence"
+   },
+   "scene": "brewery",
+   "size": "medium",
+   "angle": "top",
+   "narration": [
+    {
+     "id": "l05",
+     "text": "Still, the air theory only broke on two strange records. First: the Lion Brewery right on Broad Street.",
+     "continues": false
+    },
+    {
+     "id": "l06",
+     "text": "More than seventy workers lived beside that pump, and not one of them died. They drank boiled beer instead of pump water.",
+     "continues": false
+    }
+   ],
+   "screen": [
+    "70+ workers · 0 deaths"
+   ],
+   "camera": {
+    "move": "pans right 55 px, pushes in 4%",
+    "why": [
+     {
+      "t": 28.06,
+      "why": "just off the subject"
+     },
+     {
+      "t": 30.56,
+      "why": "the eye finds the subject and rests on it"
+     }
+    ]
+   },
+   "light": {
+    "changes": "steady",
+    "why": [
+     {
+      "t": 28.06,
+      "why": "plain daylight: nothing to remark on"
+     }
+    ]
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": null,
+   "sound": {
+    "paper": 1,
+    "write": 4,
+    "tap": 7,
+    "seal": 1
+   },
+   "music": [
+    "score"
+   ]
+  },
+  {
+   "n": 6,
+   "id": "s06",
+   "start": 44.03,
+   "end": 53.45,
+   "duration": 9.42,
+   "chapter": {
+    "id": "c2",
+    "title": "The evidence"
+   },
+   "scene": "hampstead",
+   "size": "medium",
+   "angle": "top",
+   "narration": [
+    {
+     "id": "l07",
+     "text": "Second: a widow named Susannah Eley died miles away in Hampstead. She loved Broad Street water so much she had a cart bring it daily.",
+     "continues": false
+    }
+   ],
+   "screen": [
+    "Hampstead · 2 Sep 1854"
+   ],
+   "camera": {
+    "move": "pushes in 2%",
+    "why": [
+     {
+      "t": 44.03,
+      "why": "hold on the picture while it is spoken about"
+     },
+     {
+      "t": 53.45,
+      "why": "a breath of movement so the picture is alive"
+     }
+    ]
+   },
+   "light": {
+    "changes": "changes",
+    "why": [
+     {
+      "t": 44.03,
+      "why": "the whole picture"
+     },
+     {
+      "t": 45.23,
+      "why": "the light gathers on what matters"
+     }
+    ]
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": null,
+   "sound": {
+    "paper": 3,
+    "write": 5,
+    "tap": 3,
+    "pen": 1
+   },
+   "music": [
+    "score"
+   ]
+  },
+  {
+   "n": 7,
+   "id": "s07",
+   "start": 53.45,
+   "end": 68.25,
+   "duration": 14.8,
+   "chapter": {
+    "id": "c3",
+    "title": "The handle"
+   },
+   "scene": "guardians",
+   "size": "medium",
+   "angle": "top",
+   "narration": [
+    {
+     "id": "l08",
+     "text": "On the evening of September 7, Snow laid his map and records before the parish guardians.",
+     "continues": false
+    },
+    {
+     "id": "l09",
+     "text": "The next morning, September 8, 1854, workers unscrewed the handle of the Broad Street pump.",
+     "continues": false
+    }
+   ],
+   "screen": [
+    "REMOVED · 8 SEP 1854"
+   ],
+   "camera": {
+    "move": "pushes in 6%",
+    "why": [
+     {
+      "t": 53.45,
+      "why": "the subject small in its world"
+     },
+     {
+      "t": 68.25,
+      "why": "in on the small thing that will matter"
+     }
+    ]
+   },
+   "light": {
+    "changes": "steady",
+    "why": [
+     {
+      "t": 53.45,
+      "why": "plain daylight: nothing to remark on"
+     }
+    ]
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": {
+    "kind": "light-dim",
+    "dur": 1.2,
+    "means": "chapter",
+    "why": "evening of September 7, 1854: Snow presents his records to the parish board"
+   },
+   "sound": {
+    "transition:light-dim": 1,
+    "paper": 2,
+    "tap": 2,
+    "write": 5,
+    "seal": 1
+   },
+   "music": [
+    "score"
+   ]
+  },
+  {
+   "n": 8,
+   "id": "s08",
+   "start": 68.25,
+   "end": 77.26,
+   "duration": 9.01,
+   "chapter": {
+    "id": "c3",
+    "title": "The handle"
+   },
+   "scene": "proven",
+   "size": "wide",
+   "angle": "top",
+   "narration": [
+    {
+     "id": "l10",
+     "text": "Modern epidemiology began right there: not from a theory in the air, but from evidence laid out on a table.",
+     "continues": false
+    }
+   ],
+   "screen": [
+    "PROVEN"
+   ],
+   "camera": {
+    "move": "pulls out 6%",
+    "why": [
+     {
+      "t": 68.25,
+      "why": "close on the detail, before we know what it is part of"
+     },
+     {
+      "t": 77.26,
+      "why": "pull back: now we see what it belongs to"
+     }
+    ]
+   },
+   "light": {
+    "changes": "steady",
+    "why": [
+     {
+      "t": 68.25,
+      "why": "plain daylight: nothing to remark on"
+     }
+    ]
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": null,
+   "sound": {
+    "paper": 4,
+    "tap": 5,
+    "write": 1,
+    "seal": 1
+   },
+   "music": [
+    "score"
+   ]
+  }
+ ],
+ "summary": {
+  "shots": 8,
+  "duration": 77.26,
+  "meanShot": 9.66,
+  "shortest": 6.04,
+  "longest": 15.97,
+  "sizes": {
+   "wide": 3,
+   "medium": 4,
+   "close": 1
+  },
+  "angles": {
+   "top": 8
+  },
+  "transitions": 2,
+  "transitionsPerMinute": 1.55,
+  "unnarrated": [],
+  "unreasoned": []
+ }
+}

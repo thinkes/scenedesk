@@ -1,0 +1,19 @@
+| name | status | summary |
+|---|---|---|
+| hook | info | hook ends at 6.9 s |
+| contrast | pass | 15 text(s), each with enough contrast |
+| reading | pass | 15 text(s), each on screen long enough to read |
+| camera | pass | 7 move(s), all within 274 px/s |
+| framing | pass | 0 cut(s) within a scene, none a jump |
+| transitions | pass | 2 transition(s), at most 3 allowed, none over the hook or a key phrase |
+| subtitles | pass | 28 cues; no overlaps, none empty, every line within the limit |
+| speech | warn | listen to 1 line(s): l01 expected "fir", heard "fur" |
+| credits | pass | nothing on screen names a tool, and the credits name everything used |
+| render | pass | all 10 pre-render checks pass (gpu) |
+| loudness | pass | -14.1 LUFS (target -14), true peak -2.3 dBTP (ceiling -1), range 1.9 LU |
+| black | pass | no black spans of 0.2 s or more |
+| colour | pass | BT.709, limited range, 4:2:0 |
+| images | info | no pictures in art/manifest.json |
+| sound | warn | 10 sounds in the 10 s from 17.7 s: crowded |
+| flashes | pass | no more than three flashes in any second |
+| cover | pass | the cover is inside the safe area in 16:9 |

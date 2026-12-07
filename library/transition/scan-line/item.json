@@ -1,0 +1,47 @@
+{
+  "id": "scan-line",
+  "kind": "transition",
+  "title": "Scan line",
+  "purpose": "A ruled line sweeps across the sheet and leaves the next drawing behind it: the next step of a process, a later state of the machine, or a new chapter.",
+  "avoid": "For a closer look at the same part (use a detail view); more than twice in a film.",
+  "moods": [],
+  "means": [
+    "time",
+    "chapter"
+  ],
+  "engine": "scan-line",
+  "tags": [
+    "scan",
+    "sweep",
+    "next step",
+    "technical"
+  ],
+  "params": {
+    "dur": {
+      "type": "number",
+      "default": 1,
+      "min": 0.6,
+      "max": 1.6,
+      "help": "seconds"
+    },
+    "means": {
+      "type": "enum",
+      "default": "time",
+      "options": [
+        "time",
+        "chapter"
+      ],
+      "help": "what this cut means here"
+    },
+    "why": {
+      "type": "string",
+      "default": "",
+      "help": "why the cut means it, for the treatment"
+    }
+  },
+  "styles": [
+    "cutaway"
+  ],
+  "licence": "MIT",
+  "author": "scenedesk contributors"
+}

@@ -372,9 +372,9 @@ test('assets.json lists the fonts, the speech models and the OCR models the plan
   const dest = (id) => ASSETS.find((entry) => entry.id === id)?.dest;
   assert.deepEqual(
     ASSETS.filter((entry) => entry.id.startsWith('fonts/')).map((entry) => entry.id).sort(),
-    ['fonts/eb-garamond-italic', 'fonts/eb-garamond-regular', 'fonts/lxgw-wenkai-regular', 'fonts/ma-shan-zheng-regular'],
+    ['fonts/barlow-semi-condensed-medium', 'fonts/caveat', 'fonts/courier-prime-regular', 'fonts/eb-garamond-italic', 'fonts/eb-garamond-regular', 'fonts/lxgw-wenkai-regular', 'fonts/ma-shan-zheng-regular', 'fonts/patrick-hand-regular'],
   );
-  for (const id of ['eb-garamond-regular', 'eb-garamond-italic', 'lxgw-wenkai-regular', 'ma-shan-zheng-regular']) {
+  for (const id of ['eb-garamond-regular', 'eb-garamond-italic', 'lxgw-wenkai-regular', 'ma-shan-zheng-regular', 'caveat', 'courier-prime-regular', 'barlow-semi-condensed-medium', 'patrick-hand-regular']) {
     assert.match(dest(`fonts/${id}`), /^fonts\/[^/]+\.ttf$/, id);
   }
   for (const size of ['small', 'medium']) {

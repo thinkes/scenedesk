@@ -1,0 +1,536 @@
+{
+ "rows": [
+  {
+   "n": 1,
+   "id": "s01",
+   "start": 0,
+   "end": 16.6,
+   "duration": 16.6,
+   "chapter": {
+    "id": "c1",
+    "title": "One stroke in four"
+   },
+   "scene": "cylinder",
+   "size": "wide",
+   "angle": "high",
+   "narration": [
+    {
+     "id": "l01",
+     "text": "Inside a four stroke engine, the piston makes four trips up and down, yet only one of them makes power.",
+     "continues": false
+    },
+    {
+     "id": "l02",
+     "text": "In 1876, Nikolaus Otto solved how to make that single spark run smoothly. Cut the cylinder open to watch.",
+     "continues": false
+    }
+   ],
+   "screen": [
+    "FOUR-STROKE CYCLE"
+   ],
+   "camera": {
+    "move": "tilts down 25 px, pushes in 5%",
+    "why": [
+     {
+      "t": 0,
+      "why": "the whole place first, so the viewer knows where we are"
+     },
+     {
+      "t": 16.6,
+      "why": "then in, toward what the story is about"
+     }
+    ]
+   },
+   "light": {
+    "changes": "steady",
+    "why": [
+     {
+      "t": 0,
+      "why": "plain daylight: nothing to remark on"
+     }
+    ]
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": null,
+   "sound": {
+    "brush": 5,
+    "pen": 6,
+    "write": 4
+   },
+   "music": [
+    "score"
+   ]
+  },
+  {
+   "n": 2,
+   "id": "s02",
+   "start": 16.6,
+   "end": 25.07,
+   "duration": 8.47,
+   "chapter": {
+    "id": "c1",
+    "title": "One stroke in four"
+   },
+   "scene": "intake",
+   "size": "medium",
+   "angle": "high",
+   "narration": [
+    {
+     "id": "l03",
+     "text": "Stroke one, intake: the intake valve opens and the piston drops, pulling a cool mist of air and fuel inside.",
+     "continues": false
+    }
+   ],
+   "screen": [
+    "1 intake",
+    "air + fuel"
+   ],
+   "camera": {
+    "move": "pushes in 2%",
+    "why": [
+     {
+      "t": 16.6,
+      "why": "hold on the picture while it is spoken about"
+     },
+     {
+      "t": 25.07,
+      "why": "a breath of movement so the picture is alive"
+     }
+    ]
+   },
+   "light": {
+    "changes": "steady",
+    "why": [
+     {
+      "t": 16.6,
+      "why": "plain daylight: nothing to remark on"
+     }
+    ]
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": {
+    "kind": "split",
+    "dur": 1,
+    "means": "place",
+    "why": "the casing splits open onto the first stroke inside the cylinder"
+   },
+   "sound": {
+    "transition:split": 1,
+    "brush": 1,
+    "flow": 1,
+    "pen": 4,
+    "write": 2
+   },
+   "music": [
+    "score"
+   ]
+  },
+  {
+   "n": 3,
+   "id": "s03",
+   "start": 25.07,
+   "end": 32.02,
+   "duration": 6.95,
+   "chapter": {
+    "id": "c2",
+    "title": "The four strokes"
+   },
+   "scene": "compress",
+   "size": "medium",
+   "angle": "high",
+   "narration": [
+    {
+     "id": "l04",
+     "text": "Stroke two, compression: both valves shut, and the rising piston squeezes that mixture tight.",
+     "continues": false
+    }
+   ],
+   "screen": [
+    "10 : 1 ratio"
+   ],
+   "camera": {
+    "move": "pans left 50 px, pushes in 4%",
+    "why": [
+     {
+      "t": 25.07,
+      "why": "just off the subject"
+     },
+     {
+      "t": 27.57,
+      "why": "the eye finds the subject and rests on it"
+     }
+    ]
+   },
+   "light": {
+    "changes": "steady",
+    "why": [
+     {
+      "t": 25.07,
+      "why": "plain daylight: nothing to remark on"
+     }
+    ]
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": null,
+   "sound": {
+    "pen": 5,
+    "write": 3,
+    "brush": 1
+   },
+   "music": [
+    "score"
+   ]
+  },
+  {
+   "n": 4,
+   "id": "s04",
+   "start": 32.02,
+   "end": 46.78,
+   "duration": 14.76,
+   "chapter": {
+    "id": "c2",
+    "title": "The four strokes"
+   },
+   "scene": "power",
+   "size": "medium",
+   "angle": "high",
+   "narration": [
+    {
+     "id": "l05",
+     "text": "Stroke three, power: a spark ignites the compressed gas, driving the piston down to turn the crankshaft.",
+     "continues": false
+    },
+    {
+     "id": "l06",
+     "text": "Stroke four, exhaust: the exhaust valve opens and the piston pushes the hot spent gas out.",
+     "continues": false
+    }
+   ],
+   "screen": [
+    "spark",
+    "power stroke",
+    "hot exhaust"
+   ],
+   "camera": {
+    "move": "pushes in 2%",
+    "why": [
+     {
+      "t": 32.02,
+      "why": "hold on the picture while it is spoken about"
+     },
+     {
+      "t": 46.78,
+      "why": "a breath of movement so the picture is alive"
+     }
+    ]
+   },
+   "light": {
+    "changes": "changes",
+    "why": [
+     {
+      "t": 32.02,
+      "why": "the whole picture"
+     },
+     {
+      "t": 33.22,
+      "why": "the light gathers on what matters"
+     }
+    ]
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": null,
+   "sound": {
+    "flow": 3,
+    "pen": 6,
+    "write": 3
+   },
+   "music": [
+    "score"
+   ]
+  },
+  {
+   "n": 5,
+   "id": "s05",
+   "start": 46.78,
+   "end": 55.7,
+   "duration": 8.92,
+   "chapter": {
+    "id": "c2",
+    "title": "The four strokes"
+   },
+   "scene": "timing",
+   "size": "close",
+   "angle": "high",
+   "narration": [
+    {
+     "id": "l07",
+     "text": "Because all four strokes take two full turns of the crankshaft, a pair of timing gears runs the valves at exactly half speed.",
+     "continues": false
+    }
+   ],
+   "screen": [
+    "2 : 1 timing gears"
+   ],
+   "camera": {
+    "move": "pans left 38 px, tilts down 22 px, pushes in 6%",
+    "why": [
+     {
+      "t": 46.78,
+      "why": "the subject small in its world"
+     },
+     {
+      "t": 55.7,
+      "why": "in on the small thing that will matter"
+     }
+    ]
+   },
+   "light": {
+    "changes": "steady",
+    "why": [
+     {
+      "t": 46.78,
+      "why": "plain daylight: nothing to remark on"
+     }
+    ]
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": {
+    "kind": "detail-view",
+    "dur": 1,
+    "means": "scale",
+    "why": "enlarging the timing gear pair that runs the valves at half speed"
+   },
+   "sound": {
+    "transition:detail-view": 1,
+    "brush": 5,
+    "pen": 4,
+    "write": 2
+   },
+   "music": [
+    "score"
+   ]
+  },
+  {
+   "n": 6,
+   "id": "s06",
+   "start": 55.7,
+   "end": 63.65,
+   "duration": 7.95,
+   "chapter": {
+    "id": "c3",
+    "title": "Together again"
+   },
+   "scene": "exploded",
+   "size": "wide",
+   "angle": "high",
+   "narration": [
+    {
+     "id": "l08",
+     "text": "Pull the engine apart and only five working groups appear: cylinder, piston, valves, springs and gears.",
+     "continues": false
+    }
+   ],
+   "screen": [
+    "1 cylinder",
+    "2 piston",
+    "3 valves",
+    "4 gears",
+    "5 case"
+   ],
+   "camera": {
+    "move": "pushes in 2%",
+    "why": [
+     {
+      "t": 55.7,
+      "why": "hold on the picture while it is spoken about"
+     },
+     {
+      "t": 63.65,
+      "why": "a breath of movement so the picture is alive"
+     }
+    ]
+   },
+   "light": {
+    "changes": "steady",
+    "why": [
+     {
+      "t": 55.7,
+      "why": "plain daylight: nothing to remark on"
+     }
+    ]
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": null,
+   "sound": {
+    "brush": 5,
+    "pen": 10,
+    "write": 5
+   },
+   "music": [
+    "score"
+   ]
+  },
+  {
+   "n": 7,
+   "id": "s07",
+   "start": 63.65,
+   "end": 72.1,
+   "duration": 8.45,
+   "chapter": {
+    "id": "c3",
+    "title": "Together again"
+   },
+   "scene": "ratio",
+   "size": "medium",
+   "angle": "high",
+   "narration": [
+    {
+     "id": "l09",
+     "text": "Only one stroke in four pushes the wheels. The heavy flywheel stores that push, carrying the piston through the other three.",
+     "continues": false
+    }
+   ],
+   "screen": [
+    "1 power stroke in 4"
+   ],
+   "camera": {
+    "move": "pans right 50 px, pushes in 4%",
+    "why": [
+     {
+      "t": 63.65,
+      "why": "just off the subject"
+     },
+     {
+      "t": 66.15,
+      "why": "the eye finds the subject and rests on it"
+     }
+    ]
+   },
+   "light": {
+    "changes": "steady",
+    "why": [
+     {
+      "t": 63.65,
+      "why": "plain daylight: nothing to remark on"
+     }
+    ]
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": null,
+   "sound": {
+    "tap": 4,
+    "brush": 2,
+    "write": 2,
+    "pen": 2
+   },
+   "music": [
+    "score"
+   ]
+  },
+  {
+   "n": 8,
+   "id": "s08",
+   "start": 72.1,
+   "end": 80.47,
+   "duration": 8.37,
+   "chapter": {
+    "id": "c3",
+    "title": "Together again"
+   },
+   "scene": "assembled",
+   "size": "wide",
+   "angle": "high",
+   "narration": [
+    {
+     "id": "l10",
+     "text": "Put the parts back together, and one tiny spark turns into steady, unbroken rotation.",
+     "continues": false
+    }
+   ],
+   "screen": [
+    "720 DEG"
+   ],
+   "camera": {
+    "move": "tilts up 4 px, pulls out 6%",
+    "why": [
+     {
+      "t": 72.1,
+      "why": "close on the detail, before we know what it is part of"
+     },
+     {
+      "t": 80.47,
+      "why": "pull back: now we see what it belongs to"
+     }
+    ]
+   },
+   "light": {
+    "changes": "steady",
+    "why": [
+     {
+      "t": 72.1,
+      "why": "plain daylight: nothing to remark on"
+     }
+    ]
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": null,
+   "sound": {
+    "seal": 1
+   },
+   "music": [
+    "score"
+   ]
+  }
+ ],
+ "summary": {
+  "shots": 8,
+  "duration": 80.47,
+  "meanShot": 10.06,
+  "shortest": 6.95,
+  "longest": 16.6,
+  "sizes": {
+   "wide": 3,
+   "medium": 4,
+   "close": 1
+  },
+  "angles": {
+   "high": 8
+  },
+  "transitions": 2,
+  "transitionsPerMinute": 1.49,
+  "unnarrated": [],
+  "unreasoned": []
+ }
+}

@@ -1,0 +1,26 @@
+{
+  "note": "The sketchnote image recipe: how a subject becomes a prompt. Prompts are `${prefix} ${subject}. ${kinds[kind].suffix}`; a scene adds the words for its shot size and angle. Most films need none of this: boxes, icons, people and lettering are drawn by code. Cut-outs are drawn on flat white and keyed to transparency.",
+  "prefix": "A sketchnote doodle drawn with a black fineliner on plain white paper, with flat grey marker shading and a single teal accent colour used sparingly:",
+  "kinds": {
+    "anchor": { "suffix": "Thin even fineliner lines, flat grey marker shadows offset down and to the right, no gradients, generous white space, the look of a page from a visual notebook.", "size": "1536x1024", "cutout": false },
+    "character": { "suffix": "A single simple cartoon person drawn with a fineliner, full body, isolated on plain flat white paper with a wide empty margin all round; flat colour, no ground, no shadow, no background.", "size": "1024x1536", "cutout": true },
+    "prop": { "suffix": "A single everyday object drawn in a few fineliner lines with a little flat grey shading, isolated on plain flat white paper with a wide empty margin all round; no ground, no shadow, no background.", "size": "1024x1024", "cutout": true },
+    "icon": { "suffix": "A small simple pictogram in a few bold fineliner lines, centred on plain flat white paper with a wide empty margin; no ground, no background.", "size": "1024x1024", "cutout": true },
+    "scene": { "suffix": "A simple scene drawn with a fineliner that fills the frame, flat grey shading and one teal accent, plenty of white space.", "size": "1536x1024", "cutout": false }
+  },
+  "framing": {
+    "sizes": {
+      "wide": "a wide view, the whole scene small on the page",
+      "medium": "a medium view, the person seen from the knees up",
+      "close": "a close view, the face or hands filling much of the frame",
+      "detail": "an intimate detail of a single object, very close"
+    },
+    "angles": {
+      "eye": "seen at eye level",
+      "high": "seen from above, looking down",
+      "low": "seen from below, looking up",
+      "top": "seen from directly overhead"
+    }
+  },
+  "avoid": ["photorealism", "3D rendering", "gradients", "painterly texture", "more than one accent colour", "thick uneven outlines", "detailed faces", "anime style", "a dot grid or lined paper in the picture"]
+}

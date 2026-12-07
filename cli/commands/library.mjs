@@ -163,7 +163,7 @@ export const run = command('library', USAGE, { positionals: [1, Infinity], optio
   }
   if (sub === 'preview') {
     if (!rest[0]) throw new UsageError('say which item');
-    const p = await previewItem(rest[0], { kind: values.kind, style: values.style ?? 'ink-wash', roots });
+    const p = await previewItem(rest[0], { kind: values.kind, style: values.style, roots });
     const files = p.kind === 'sound' ? [join(p.dir, p.audio)] : [join(p.dir, p.clip), join(p.dir, p.poster)];
     stdout.write(`${p.kind} ${p.id}: ${p.built ? 'made' : 'already made'}\n${files.map((f) => `  ${f}\n`).join('')}`);
     for (const c of (p.checks ?? []).filter((x) => x.status === 'fail')) stdout.write(`  check ${c.name}: ${c.summary}\n`);

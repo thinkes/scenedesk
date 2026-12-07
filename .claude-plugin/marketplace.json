@@ -2,7 +2,9 @@
   "$schema": "https://www.schemastore.org/claude-code-marketplace.json",
   "name": "scenedesk",
   "description": "scenedesk: make short explainer films in code, driven by an AI agent.",
-  "owner": { "name": "scenedesk contributors" },
+  "owner": {
+    "name": "scenedesk contributors"
+  },
   "plugins": [
     {
       "name": "scenedesk",
@@ -10,7 +12,7 @@
       "description": "Make short explainer films in code: from a topic to a finished MP4 with narration, pictures, camera moves, transitions, sound, music, subtitles and a cover.",
       "version": "0.1.0",
       "license": "MIT",
-      "keywords": ["video", "film", "explainer", "animation", "ink-wash", "stick-figure"]
+      "keywords": ["video", "film", "explainer", "animation", "ink-wash", "stick-figure", "sketchnote", "archive", "coloured-pencil", "cutaway"]
     }
   ]
 }

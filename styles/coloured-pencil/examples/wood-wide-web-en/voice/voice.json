@@ -1,0 +1,1284 @@
+{
+  "l01": {
+    "key": "41c506d4cdc05cbecceadd1b923e2102529e3f22cd876237f176cbee3ffcb6d1",
+    "provider": "system",
+    "model": "say:Daniel",
+    "voice": "Daniel",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 7.059854166666667,
+    "text": "Walk into a dense forest and look down at a tiny fir sapling. Almost no sunlight reaches its needles.",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "Walk",
+          "start": 0,
+          "end": 0.22,
+          "prob": 0.77
+        },
+        {
+          "text": "into",
+          "start": 0.22,
+          "end": 0.54,
+          "prob": 0.99
+        },
+        {
+          "text": "a",
+          "start": 0.54,
+          "end": 0.72,
+          "prob": 0.999
+        },
+        {
+          "text": "dense",
+          "start": 0.72,
+          "end": 0.96,
+          "prob": 0.999
+        },
+        {
+          "text": "forest",
+          "start": 0.96,
+          "end": 1.4,
+          "prob": 0.999
+        },
+        {
+          "text": "and",
+          "start": 1.4,
+          "end": 1.68,
+          "prob": 0.993
+        },
+        {
+          "text": "look",
+          "start": 1.68,
+          "end": 1.92,
+          "prob": 0.998
+        },
+        {
+          "text": "down",
+          "start": 1.92,
+          "end": 2.22,
+          "prob": 0.998
+        },
+        {
+          "text": "at",
+          "start": 2.22,
+          "end": 2.42,
+          "prob": 0.997
+        },
+        {
+          "text": "a",
+          "start": 2.42,
+          "end": 2.54,
+          "prob": 0.997
+        },
+        {
+          "text": "tiny",
+          "start": 2.54,
+          "end": 2.82,
+          "prob": 0.998
+        },
+        {
+          "text": "fir",
+          "start": 2.82,
+          "end": 3.14,
+          "prob": 0.582
+        },
+        {
+          "text": "sapling.",
+          "start": 3.14,
+          "end": 3.72,
+          "prob": 0.802
+        },
+        {
+          "text": "Almost",
+          "start": 4.12,
+          "end": 4.42,
+          "prob": 0.979
+        },
+        {
+          "text": "no",
+          "start": 4.42,
+          "end": 4.86,
+          "prob": 0.998
+        },
+        {
+          "text": "sunlight",
+          "start": 4.86,
+          "end": 5.28,
+          "prob": 0.996
+        },
+        {
+          "text": "reaches",
+          "start": 5.28,
+          "end": 5.78,
+          "prob": 0.998
+        },
+        {
+          "text": "its",
+          "start": 5.78,
+          "end": 6.06,
+          "prob": 0.983
+        },
+        {
+          "text": "needles.",
+          "start": 6.06,
+          "end": 6.38,
+          "prob": 0.339
+        }
+      ]
+    }
+  },
+  "l02": {
+    "key": "a78472ccb280bdc932de52d93b684a98702180109167081ae0581fa1126882f6",
+    "provider": "system",
+    "model": "say:Daniel",
+    "voice": "Daniel",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 5.1098333333333334,
+    "text": "Without light to make sugar, that seedling should starve. Yet it keeps growing.",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "Without",
+          "start": 0,
+          "end": 0.26,
+          "prob": 0.49
+        },
+        {
+          "text": "light",
+          "start": 0.26,
+          "end": 0.6,
+          "prob": 0.99
+        },
+        {
+          "text": "to",
+          "start": 0.6,
+          "end": 0.8,
+          "prob": 0.001
+        },
+        {
+          "text": "make",
+          "start": 0.8,
+          "end": 1,
+          "prob": 0.994
+        },
+        {
+          "text": "sugar,",
+          "start": 1,
+          "end": 1.36,
+          "prob": 0.992
+        },
+        {
+          "text": "that",
+          "start": 1.78,
+          "end": 1.9,
+          "prob": 0.97
+        },
+        {
+          "text": "seedling",
+          "start": 1.9,
+          "end": 2.4,
+          "prob": 0.987
+        },
+        {
+          "text": "should",
+          "start": 2.4,
+          "end": 2.68,
+          "prob": 0.987
+        },
+        {
+          "text": "starve.",
+          "start": 2.68,
+          "end": 3.18,
+          "prob": 0.97
+        },
+        {
+          "text": "Yet",
+          "start": 3.48,
+          "end": 3.72,
+          "prob": 0.972
+        },
+        {
+          "text": "it",
+          "start": 3.72,
+          "end": 3.9,
+          "prob": 0.95
+        },
+        {
+          "text": "keeps",
+          "start": 3.9,
+          "end": 4.2,
+          "prob": 0.994
+        },
+        {
+          "text": "growing.",
+          "start": 4.2,
+          "end": 4.58,
+          "prob": 0.999
+        }
+      ]
+    }
+  },
+  "l03": {
+    "key": "826999b86f61eed3f89030e076703f03654db05b01e4d478d8da002a67939388",
+    "provider": "system",
+    "model": "say:Daniel",
+    "voice": "Daniel",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 4.492770833333333,
+    "text": "To see why, cut the forest floor open and sink beneath the roots.",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "To",
+          "start": 0,
+          "end": 0.12,
+          "prob": 0.158
+        },
+        {
+          "text": "see",
+          "start": 0.12,
+          "end": 0.32,
+          "prob": 0.957
+        },
+        {
+          "text": "why,",
+          "start": 0.32,
+          "end": 0.76,
+          "prob": 0.991
+        },
+        {
+          "text": "cut",
+          "start": 1.16,
+          "end": 1.34,
+          "prob": 0.923
+        },
+        {
+          "text": "the",
+          "start": 1.34,
+          "end": 1.54,
+          "prob": 0.001
+        },
+        {
+          "text": "forest",
+          "start": 1.54,
+          "end": 1.96,
+          "prob": 0.963
+        },
+        {
+          "text": "floor",
+          "start": 1.96,
+          "end": 2.3,
+          "prob": 0.994
+        },
+        {
+          "text": "open",
+          "start": 2.3,
+          "end": 2.66,
+          "prob": 0.994
+        },
+        {
+          "text": "and",
+          "start": 2.66,
+          "end": 2.86,
+          "prob": 0.969
+        },
+        {
+          "text": "sink",
+          "start": 2.86,
+          "end": 3.12,
+          "prob": 0.993
+        },
+        {
+          "text": "beneath",
+          "start": 3.12,
+          "end": 3.4,
+          "prob": 0.988
+        },
+        {
+          "text": "the",
+          "start": 3.4,
+          "end": 3.7,
+          "prob": 0.254
+        },
+        {
+          "text": "roots.",
+          "start": 3.7,
+          "end": 3.96,
+          "prob": 0.96
+        }
+      ]
+    }
+  },
+  "l04": {
+    "key": "48235cee548660ce14249f0d0baad25f8d6c632643f54d630a09c724eccd70f3",
+    "provider": "system",
+    "model": "say:Daniel",
+    "voice": "Daniel",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 7.4674375,
+    "text": "Under the leaf litter and dark topsoil, microscopic fungal threads wrap around the root tips of almost every tree.",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "Under",
+          "start": 0,
+          "end": 0.22,
+          "prob": 0.566
+        },
+        {
+          "text": "the",
+          "start": 0.22,
+          "end": 0.38,
+          "prob": 0.002
+        },
+        {
+          "text": "leaf",
+          "start": 0.38,
+          "end": 0.6,
+          "prob": 0.992
+        },
+        {
+          "text": "litter",
+          "start": 0.6,
+          "end": 0.94,
+          "prob": 0.965
+        },
+        {
+          "text": "and",
+          "start": 0.94,
+          "end": 1.2,
+          "prob": 0.972
+        },
+        {
+          "text": "dark",
+          "start": 1.2,
+          "end": 1.44,
+          "prob": 0.992
+        },
+        {
+          "text": "topsoil,",
+          "start": 1.44,
+          "end": 2.3,
+          "prob": 0.497
+        },
+        {
+          "text": "microscopic",
+          "start": 2.5,
+          "end": 3.1,
+          "prob": 0.979
+        },
+        {
+          "text": "fungal",
+          "start": 3.1,
+          "end": 3.9,
+          "prob": 0.929
+        },
+        {
+          "text": "threads",
+          "start": 3.9,
+          "end": 4.32,
+          "prob": 0.53
+        },
+        {
+          "text": "wrap",
+          "start": 4.32,
+          "end": 4.5,
+          "prob": 0.884
+        },
+        {
+          "text": "around",
+          "start": 4.5,
+          "end": 4.86,
+          "prob": 0.987
+        },
+        {
+          "text": "the",
+          "start": 4.86,
+          "end": 5.06,
+          "prob": 0.338
+        },
+        {
+          "text": "root",
+          "start": 5.06,
+          "end": 5.28,
+          "prob": 0.975
+        },
+        {
+          "text": "tips",
+          "start": 5.28,
+          "end": 5.66,
+          "prob": 0.54
+        },
+        {
+          "text": "of",
+          "start": 5.66,
+          "end": 5.84,
+          "prob": 0.99
+        },
+        {
+          "text": "almost",
+          "start": 5.84,
+          "end": 6.12,
+          "prob": 0.957
+        },
+        {
+          "text": "every",
+          "start": 6.12,
+          "end": 6.54,
+          "prob": 0.976
+        },
+        {
+          "text": "tree.",
+          "start": 6.54,
+          "end": 7,
+          "prob": 0.651
+        }
+      ]
+    }
+  },
+  "l05": {
+    "key": "f859267e0237059161555d69d21fdb106d6947e34a5238fce6dee1b001edb641",
+    "provider": "system",
+    "model": "say:Daniel",
+    "voice": "Daniel",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 5.96975,
+    "text": "Among all land plants, eight to nine in ten share this ancient partnership with root fungi.",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "Among",
+          "start": 0,
+          "end": 0.16,
+          "prob": 0.927
+        },
+        {
+          "text": "all",
+          "start": 0.16,
+          "end": 0.42,
+          "prob": 0.989
+        },
+        {
+          "text": "land",
+          "start": 0.42,
+          "end": 0.72,
+          "prob": 0.99
+        },
+        {
+          "text": "plants,",
+          "start": 0.72,
+          "end": 1.36,
+          "prob": 0.978
+        },
+        {
+          "text": "eight",
+          "start": 1.74,
+          "end": 1.92,
+          "prob": 0.22
+        },
+        {
+          "text": "to",
+          "start": 1.92,
+          "end": 2.1,
+          "prob": 0
+        },
+        {
+          "text": "nine",
+          "start": 2.1,
+          "end": 2.34,
+          "prob": 0.946
+        },
+        {
+          "text": "in",
+          "start": 2.34,
+          "end": 2.52,
+          "prob": 0.168
+        },
+        {
+          "text": "ten",
+          "start": 2.52,
+          "end": 2.76,
+          "prob": 0.029
+        },
+        {
+          "text": "share",
+          "start": 2.76,
+          "end": 3.1,
+          "prob": 0.987
+        },
+        {
+          "text": "this",
+          "start": 3.1,
+          "end": 3.36,
+          "prob": 0.013
+        },
+        {
+          "text": "ancient",
+          "start": 3.36,
+          "end": 3.7,
+          "prob": 0.979
+        },
+        {
+          "text": "partnership",
+          "start": 3.7,
+          "end": 4.36,
+          "prob": 0.99
+        },
+        {
+          "text": "with",
+          "start": 4.36,
+          "end": 4.72,
+          "prob": 0.98
+        },
+        {
+          "text": "root",
+          "start": 4.72,
+          "end": 5,
+          "prob": 0.572
+        },
+        {
+          "text": "fungi.",
+          "start": 5,
+          "end": 5.36,
+          "prob": 0.983
+        }
+      ]
+    }
+  },
+  "l06": {
+    "key": "b47aa06c0104ae40a54c20bb02af7dc3850e5d007da9b468f074aba57518ba14",
+    "provider": "system",
+    "model": "say:Daniel",
+    "voice": "Daniel",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 8.338125,
+    "text": "It is a trade. The tree sends carbon sugars down from its sunlit leaves. The fungi bring water and phosphorus up from the soil.",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "It",
+          "start": 0,
+          "end": 0.14,
+          "prob": 0.536
+        },
+        {
+          "text": "is",
+          "start": 0.14,
+          "end": 0.28,
+          "prob": 0.995
+        },
+        {
+          "text": "a",
+          "start": 0.28,
+          "end": 0.4,
+          "prob": 0.999
+        },
+        {
+          "text": "trade.",
+          "start": 0.4,
+          "end": 0.92,
+          "prob": 0.332
+        },
+        {
+          "text": "The",
+          "start": 1.14,
+          "end": 1.28,
+          "prob": 0.944
+        },
+        {
+          "text": "tree",
+          "start": 1.28,
+          "end": 1.56,
+          "prob": 0.555
+        },
+        {
+          "text": "sends",
+          "start": 1.56,
+          "end": 1.88,
+          "prob": 0.97
+        },
+        {
+          "text": "carbon",
+          "start": 1.88,
+          "end": 2.28,
+          "prob": 0.942
+        },
+        {
+          "text": "sugars",
+          "start": 2.28,
+          "end": 2.68,
+          "prob": 0.976
+        },
+        {
+          "text": "down",
+          "start": 2.68,
+          "end": 3.14,
+          "prob": 0.988
+        },
+        {
+          "text": "from",
+          "start": 3.14,
+          "end": 3.38,
+          "prob": 0.99
+        },
+        {
+          "text": "its",
+          "start": 3.38,
+          "end": 3.58,
+          "prob": 0.93
+        },
+        {
+          "text": "sunlit",
+          "start": 3.58,
+          "end": 4,
+          "prob": 0.844
+        },
+        {
+          "text": "leaves.",
+          "start": 4,
+          "end": 4.44,
+          "prob": 0.996
+        },
+        {
+          "text": "The",
+          "start": 4.88,
+          "end": 4.98,
+          "prob": 0.97
+        },
+        {
+          "text": "fungi",
+          "start": 4.98,
+          "end": 5.34,
+          "prob": 0.961
+        },
+        {
+          "text": "bring",
+          "start": 5.34,
+          "end": 5.7,
+          "prob": 0.996
+        },
+        {
+          "text": "water",
+          "start": 5.7,
+          "end": 6.1,
+          "prob": 0.995
+        },
+        {
+          "text": "and",
+          "start": 6.1,
+          "end": 6.36,
+          "prob": 0.993
+        },
+        {
+          "text": "phosphorus",
+          "start": 6.36,
+          "end": 6.76,
+          "prob": 0.723
+        },
+        {
+          "text": "up",
+          "start": 6.76,
+          "end": 7.24,
+          "prob": 0.998
+        },
+        {
+          "text": "from",
+          "start": 7.24,
+          "end": 7.44,
+          "prob": 0.997
+        },
+        {
+          "text": "the",
+          "start": 7.44,
+          "end": 7.6,
+          "prob": 0.998
+        },
+        {
+          "text": "soil.",
+          "start": 7.6,
+          "end": 7.82,
+          "prob": 0.996
+        }
+      ]
+    }
+  },
+  "l07": {
+    "key": "d985999109c509fa1fbae2651164fd51c3ba659e966d99a7465e1c65f1fe9d5a",
+    "provider": "system",
+    "model": "say:Daniel",
+    "voice": "Daniel",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 10.532416666666666,
+    "text": "In 1997, ecologist Suzanne Simard tracked carbon in a Canadian forest. Sugars moved through shared fungi from sunlit birch to shaded fir.",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "In",
+          "start": 0,
+          "end": 0.14,
+          "prob": 0.878
+        },
+        {
+          "text": "1997,",
+          "start": 0.14,
+          "end": 1.48,
+          "prob": 0.997
+        },
+        {
+          "text": "ecologist",
+          "start": 1.98,
+          "end": 2.6,
+          "prob": 0.908
+        },
+        {
+          "text": "Suzanne",
+          "start": 2.6,
+          "end": 3,
+          "prob": 0.952
+        },
+        {
+          "text": "Simard",
+          "start": 3,
+          "end": 3.6,
+          "prob": 0.85
+        },
+        {
+          "text": "tracked",
+          "start": 3.6,
+          "end": 4.04,
+          "prob": 0.333
+        },
+        {
+          "text": "carbon",
+          "start": 4.04,
+          "end": 4.32,
+          "prob": 0.881
+        },
+        {
+          "text": "in",
+          "start": 4.32,
+          "end": 4.54,
+          "prob": 0.93
+        },
+        {
+          "text": "a",
+          "start": 4.54,
+          "end": 4.64,
+          "prob": 0.998
+        },
+        {
+          "text": "Canadian",
+          "start": 4.64,
+          "end": 5.12,
+          "prob": 0.974
+        },
+        {
+          "text": "forest.",
+          "start": 5.12,
+          "end": 5.66,
+          "prob": 0.959
+        },
+        {
+          "text": "Sugars",
+          "start": 6.12,
+          "end": 6.64,
+          "prob": 0.873
+        },
+        {
+          "text": "moved",
+          "start": 6.64,
+          "end": 6.84,
+          "prob": 0.994
+        },
+        {
+          "text": "through",
+          "start": 6.84,
+          "end": 7.2,
+          "prob": 0.132
+        },
+        {
+          "text": "shared",
+          "start": 7.2,
+          "end": 7.5,
+          "prob": 0.868
+        },
+        {
+          "text": "fungi",
+          "start": 7.5,
+          "end": 7.98,
+          "prob": 0.961
+        },
+        {
+          "text": "from",
+          "start": 7.98,
+          "end": 8.28,
+          "prob": 0.991
+        },
+        {
+          "text": "sunlit",
+          "start": 8.28,
+          "end": 8.78,
+          "prob": 0.901
+        },
+        {
+          "text": "birch",
+          "start": 8.78,
+          "end": 9.2,
+          "prob": 0.971
+        },
+        {
+          "text": "to",
+          "start": 9.2,
+          "end": 9.3,
+          "prob": 0.286
+        },
+        {
+          "text": "shaded",
+          "start": 9.3,
+          "end": 9.68,
+          "prob": 0.99
+        },
+        {
+          "text": "fir.",
+          "start": 9.68,
+          "end": 10.06,
+          "prob": 0.391
+        }
+      ]
+    }
+  },
+  "l08": {
+    "key": "ca7ce148404c50a7b7b89b8fdd8dba37a1f8b50b2f18888b823e3f6c90f9ca03",
+    "provider": "system",
+    "model": "say:Daniel",
+    "voice": "Daniel",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 8.860583333333333,
+    "text": "Inside each green leaf cell, sunlight turns carbon dioxide and water into sugar. That fuel feeds both canopy and soil.",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "Inside",
+          "start": 0,
+          "end": 0.32,
+          "prob": 0.874
+        },
+        {
+          "text": "each",
+          "start": 0.32,
+          "end": 0.72,
+          "prob": 0.998
+        },
+        {
+          "text": "green",
+          "start": 0.72,
+          "end": 1.08,
+          "prob": 0.975
+        },
+        {
+          "text": "leaf",
+          "start": 1.08,
+          "end": 1.4,
+          "prob": 0.983
+        },
+        {
+          "text": "cell,",
+          "start": 1.4,
+          "end": 1.86,
+          "prob": 0.994
+        },
+        {
+          "text": "sunlight",
+          "start": 2.16,
+          "end": 2.48,
+          "prob": 0.993
+        },
+        {
+          "text": "turns",
+          "start": 2.48,
+          "end": 3.18,
+          "prob": 0.333
+        },
+        {
+          "text": "carbon",
+          "start": 3.18,
+          "end": 3.5,
+          "prob": 0.994
+        },
+        {
+          "text": "dioxide",
+          "start": 3.5,
+          "end": 4.12,
+          "prob": 0.985
+        },
+        {
+          "text": "and",
+          "start": 4.12,
+          "end": 4.5,
+          "prob": 0.99
+        },
+        {
+          "text": "water",
+          "start": 4.5,
+          "end": 4.82,
+          "prob": 0.999
+        },
+        {
+          "text": "into",
+          "start": 4.82,
+          "end": 5.16,
+          "prob": 0.988
+        },
+        {
+          "text": "sugar.",
+          "start": 5.16,
+          "end": 5.6,
+          "prob": 0.996
+        },
+        {
+          "text": "That",
+          "start": 5.92,
+          "end": 6.18,
+          "prob": 0.83
+        },
+        {
+          "text": "fuel",
+          "start": 6.18,
+          "end": 6.56,
+          "prob": 0.956
+        },
+        {
+          "text": "feeds",
+          "start": 6.56,
+          "end": 6.98,
+          "prob": 0.99
+        },
+        {
+          "text": "both",
+          "start": 6.98,
+          "end": 7.32,
+          "prob": 0.998
+        },
+        {
+          "text": "canopy",
+          "start": 7.32,
+          "end": 7.74,
+          "prob": 0.94
+        },
+        {
+          "text": "and",
+          "start": 7.74,
+          "end": 8.08,
+          "prob": 0.993
+        },
+        {
+          "text": "soil.",
+          "start": 8.08,
+          "end": 8.36,
+          "prob": 0.994
+        }
+      ]
+    }
+  },
+  "l09": {
+    "key": "3c090781fb01121aa12e9bdc4c671c3e3b668c57ee0f88d0b9488fbbe95d5601",
+    "provider": "system",
+    "model": "say:Daniel",
+    "voice": "Daniel",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 9.82425,
+    "text": "A forest is not a row of separate poles. Above ground, trees reach for light; below ground, roots and fungi weave one living system.",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "A",
+          "start": 0,
+          "end": 0.08,
+          "prob": 0.824
+        },
+        {
+          "text": "forest",
+          "start": 0.08,
+          "end": 0.46,
+          "prob": 0.993
+        },
+        {
+          "text": "is",
+          "start": 0.46,
+          "end": 0.74,
+          "prob": 0.999
+        },
+        {
+          "text": "not",
+          "start": 0.74,
+          "end": 0.92,
+          "prob": 0.997
+        },
+        {
+          "text": "a",
+          "start": 0.92,
+          "end": 1.1,
+          "prob": 0.998
+        },
+        {
+          "text": "row",
+          "start": 1.1,
+          "end": 1.28,
+          "prob": 0.994
+        },
+        {
+          "text": "of",
+          "start": 1.28,
+          "end": 1.44,
+          "prob": 0.998
+        },
+        {
+          "text": "separate",
+          "start": 1.44,
+          "end": 1.84,
+          "prob": 0.959
+        },
+        {
+          "text": "poles.",
+          "start": 1.84,
+          "end": 2.46,
+          "prob": 0.987
+        },
+        {
+          "text": "Above",
+          "start": 2.92,
+          "end": 3.12,
+          "prob": 0.938
+        },
+        {
+          "text": "ground,",
+          "start": 3.12,
+          "end": 3.54,
+          "prob": 0.992
+        },
+        {
+          "text": "trees",
+          "start": 3.54,
+          "end": 4.44,
+          "prob": 0.332
+        },
+        {
+          "text": "reach",
+          "start": 4.44,
+          "end": 4.76,
+          "prob": 0.981
+        },
+        {
+          "text": "for",
+          "start": 4.76,
+          "end": 5,
+          "prob": 0.617
+        },
+        {
+          "text": "light,",
+          "start": 5,
+          "end": 5.34,
+          "prob": 0.997
+        },
+        {
+          "text": "below",
+          "start": 5.7,
+          "end": 5.92,
+          "prob": 0.938
+        },
+        {
+          "text": "ground,",
+          "start": 5.92,
+          "end": 6.56,
+          "prob": 0.997
+        },
+        {
+          "text": "roots",
+          "start": 6.92,
+          "end": 7.22,
+          "prob": 0.959
+        },
+        {
+          "text": "and",
+          "start": 7.22,
+          "end": 7.46,
+          "prob": 0.989
+        },
+        {
+          "text": "fungi",
+          "start": 7.46,
+          "end": 7.84,
+          "prob": 0.989
+        },
+        {
+          "text": "weave",
+          "start": 7.84,
+          "end": 8.18,
+          "prob": 0.984
+        },
+        {
+          "text": "one",
+          "start": 8.18,
+          "end": 8.48,
+          "prob": 0.986
+        },
+        {
+          "text": "living",
+          "start": 8.48,
+          "end": 8.78,
+          "prob": 0.994
+        },
+        {
+          "text": "system.",
+          "start": 8.78,
+          "end": 9.32,
+          "prob": 0.996
+        }
+      ]
+    }
+  },
+  "l10": {
+    "key": "afa605ee23ef27ab451b1d70b6b5e658c4010e1e475555914a1e21ef9d237601",
+    "provider": "system",
+    "model": "say:Daniel",
+    "voice": "Daniel",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 6.723979166666667,
+    "text": "Next time you step on soft forest moss, remember: half the forest is hidden beneath your boots.",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "Next",
+          "start": 0,
+          "end": 0.24,
+          "prob": 0.908
+        },
+        {
+          "text": "time",
+          "start": 0.24,
+          "end": 0.7,
+          "prob": 0
+        },
+        {
+          "text": "you",
+          "start": 0.7,
+          "end": 0.86,
+          "prob": 0.991
+        },
+        {
+          "text": "step",
+          "start": 0.86,
+          "end": 1.14,
+          "prob": 0.996
+        },
+        {
+          "text": "on",
+          "start": 1.14,
+          "end": 1.4,
+          "prob": 0.994
+        },
+        {
+          "text": "soft",
+          "start": 1.4,
+          "end": 1.78,
+          "prob": 0.967
+        },
+        {
+          "text": "forest",
+          "start": 1.78,
+          "end": 2.24,
+          "prob": 0.894
+        },
+        {
+          "text": "moss,",
+          "start": 2.24,
+          "end": 2.66,
+          "prob": 0.985
+        },
+        {
+          "text": "remember,",
+          "start": 3.12,
+          "end": 3.42,
+          "prob": 0.931
+        },
+        {
+          "text": "half",
+          "start": 4,
+          "end": 4.18,
+          "prob": 0.908
+        },
+        {
+          "text": "the",
+          "start": 4.18,
+          "end": 4.4,
+          "prob": 0.169
+        },
+        {
+          "text": "forest",
+          "start": 4.4,
+          "end": 4.74,
+          "prob": 0.99
+        },
+        {
+          "text": "is",
+          "start": 4.74,
+          "end": 5.06,
+          "prob": 0.988
+        },
+        {
+          "text": "hidden",
+          "start": 5.06,
+          "end": 5.28,
+          "prob": 0.968
+        },
+        {
+          "text": "beneath",
+          "start": 5.28,
+          "end": 5.66,
+          "prob": 0.991
+        },
+        {
+          "text": "your",
+          "start": 5.66,
+          "end": 5.94,
+          "prob": 0.987
+        },
+        {
+          "text": "boots.",
+          "start": 5.94,
+          "end": 6.2,
+          "prob": 0.971
+        }
+      ]
+    }
+  }
+}

@@ -376,8 +376,8 @@ test('new refuses what it cannot make well, and makes nothing', async () => {
   homeWithDemo();
   const base = { style: 'ink-wash', profile: 'demo-channel' };
   const cases = [
-    ['no style', { ...base, style: undefined }, /a style is required; available styles: ink-wash/],
-    ['an unknown style', { ...base, style: 'neon' }, /unknown style 'neon'; available styles: ink-wash/],
+    ['no style', { ...base, style: undefined }, /a style is required; available styles:.*\bink-wash\b/],
+    ['an unknown style', { ...base, style: 'neon' }, /unknown style 'neon'; available styles:.*\bink-wash\b/],
     ['a style name that climbs out of the styles', { ...base, style: '../cli' }, /unknown style/],
     ['an unknown preset', { ...base, preset: '4:3' }, /unknown preset '4:3'; use one of 16:9, 9:16, 1:1/],
     ['a language that is no code', { ...base, lang: 'English!' }, /'English!' is not a language code/],
@@ -484,7 +484,7 @@ const BAD_FILMS = [
   ['a voice that is no object', { voice: 5 }, /voice must be an object, or null/],
   ['a budget that is no number', { budget: { images: '10' } }, /budget\.images must be a number, 0 or more/],
   ['a budget that is negative', { budget: { voice: -1 } }, /budget\.voice must be a number, 0 or more/],
-  ['a style that does not exist', { style: 'neon' }, /unknown style 'neon'; available styles: ink-wash/],
+  ['a style that does not exist', { style: 'neon' }, /unknown style 'neon'; available styles:.*\bink-wash\b/],
   ['a profile that is not installed', { profile: 'ghost' }, /profile 'ghost' not found/],
 ];
 

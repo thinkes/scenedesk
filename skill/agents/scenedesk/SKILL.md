@@ -1,6 +1,6 @@
 ---
 name: scenedesk
-description: Make a short explainer film in code, from a topic (or finding one) to a finished MP4 with narration, pictures drawn in code, found in museums or generated, camera moves, transitions, light and weather, sound effects, composed music, subtitles, covers and credits; in an ink-wash style (stories, history, poetry) or a stick-figure style (psychology, habits, ideas). Use when the user asks for a video, short film, explainer, animated story or fable (视频、短片、科普动画、水墨动画、火柴人动画), asks you to find a topic and make a video about it, or asks to continue, check, rebuild or deliver a scenedesk film.
+description: Make a short explainer film in code, from a topic (or finding one) to a finished MP4 with narration, pictures, camera moves, transitions, light and weather, sound effects, composed music, subtitles and a cover; in six styles: ink wash (stories, history, poetry), stick-figure (psychology, habits), sketchnote (books, methods), archive light table (history from its records), coloured pencil (nature, the body) and line-art cutaway (how machines work). Use when the user asks for a video, short film, explainer, animated story or fable (视频、短片、科普动画、水墨动画、火柴人动画、手绘笔记、机械原理动画), asks you to find a topic and make a video about it, or asks to continue, check, rebuild or deliver a scenedesk film.
 ---
 
 # scenedesk

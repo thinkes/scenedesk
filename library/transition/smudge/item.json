@@ -1,0 +1,47 @@
+{
+  "id": "smudge",
+  "kind": "transition",
+  "title": "Smudge",
+  "purpose": "The drawing is rubbed soft as the next one comes up through it: a gentle passage of time, or one thing becoming another (a seed into a tree, a cell into two).",
+  "avoid": "For a sharp contrast or a change of place; for text-heavy pictures (the words blur).",
+  "moods": [],
+  "means": [
+    "time",
+    "link"
+  ],
+  "engine": "smudge",
+  "tags": [
+    "smudge",
+    "blur",
+    "dissolve",
+    "becoming"
+  ],
+  "params": {
+    "dur": {
+      "type": "number",
+      "default": 1,
+      "min": 0.6,
+      "max": 1.8,
+      "help": "seconds"
+    },
+    "means": {
+      "type": "enum",
+      "default": "link",
+      "options": [
+        "time",
+        "link"
+      ],
+      "help": "what this cut means here"
+    },
+    "why": {
+      "type": "string",
+      "default": "",
+      "help": "why the cut means it, for the treatment"
+    }
+  },
+  "styles": [
+    "coloured-pencil"
+  ],
+  "licence": "MIT",
+  "author": "scenedesk contributors"
+}

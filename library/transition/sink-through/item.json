@@ -1,0 +1,47 @@
+{
+  "id": "sink-through",
+  "kind": "transition",
+  "title": "Sink through",
+  "purpose": "This picture rises out of the frame and the layer under it comes up: down into the ground, into the sea, under the skin; the place beneath, or a smaller scale.",
+  "avoid": "For a move sideways or forward in time; more than one level down a minute.",
+  "moods": [],
+  "means": [
+    "place",
+    "scale"
+  ],
+  "engine": "sink",
+  "tags": [
+    "sink",
+    "layer",
+    "down",
+    "section"
+  ],
+  "params": {
+    "dur": {
+      "type": "number",
+      "default": 1.2,
+      "min": 0.8,
+      "max": 2,
+      "help": "seconds"
+    },
+    "means": {
+      "type": "enum",
+      "default": "place",
+      "options": [
+        "place",
+        "scale"
+      ],
+      "help": "what this cut means here"
+    },
+    "why": {
+      "type": "string",
+      "default": "",
+      "help": "why the cut means it, for the treatment"
+    }
+  },
+  "styles": [
+    "coloured-pencil"
+  ],
+  "licence": "MIT",
+  "author": "scenedesk contributors"
+}

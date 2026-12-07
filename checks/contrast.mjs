@@ -30,11 +30,13 @@ const MEASURE = ({ spans }) => {
   for (const s of spans) {
     const t = s.t;
     window.__scenedesk.setTime(t * 1000);
+    // the text may have moved since the span began (camera pan, push or sink): measure where it sits at t
+    const box = window.film.texts?.(t)?.find((it) => it.id === s.id && it.text === s.text)?.box ?? s.box;
     window.film.render(t);
-    const a = grab(s.box);
+    const a = grab(box);
     window.__scenedesk.hideTexts = new Set([s.id]);
     window.film.render(t);
-    const b = grab(s.box);
+    const b = grab(box);
     window.__scenedesk.hideTexts = null;
     window.film.render(t);
     let max = 0;

@@ -1,0 +1,1314 @@
+{
+  "l01": {
+    "key": "ec9153b2643040b88f4afcd725245e7b750ad7d33908db7115102c927f4f5867",
+    "provider": "system",
+    "model": "say:Daniel",
+    "voice": "Daniel",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 5.537895833333334,
+    "text": "You can know the name of a bird in every language on earth, and still know nothing about the bird.",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "You",
+          "start": 0,
+          "end": 0.12,
+          "prob": 0.623
+        },
+        {
+          "text": "can",
+          "start": 0.12,
+          "end": 0.34,
+          "prob": 0.994
+        },
+        {
+          "text": "know",
+          "start": 0.34,
+          "end": 0.62,
+          "prob": 0.99
+        },
+        {
+          "text": "the",
+          "start": 0.62,
+          "end": 0.74,
+          "prob": 0.001
+        },
+        {
+          "text": "name",
+          "start": 0.74,
+          "end": 0.98,
+          "prob": 0.989
+        },
+        {
+          "text": "of",
+          "start": 0.98,
+          "end": 1.16,
+          "prob": 0.995
+        },
+        {
+          "text": "a",
+          "start": 1.16,
+          "end": 1.26,
+          "prob": 0.979
+        },
+        {
+          "text": "bird",
+          "start": 1.26,
+          "end": 1.48,
+          "prob": 0.993
+        },
+        {
+          "text": "in",
+          "start": 1.48,
+          "end": 1.66,
+          "prob": 0.995
+        },
+        {
+          "text": "every",
+          "start": 1.66,
+          "end": 1.9,
+          "prob": 0.993
+        },
+        {
+          "text": "language",
+          "start": 1.9,
+          "end": 2.34,
+          "prob": 0.988
+        },
+        {
+          "text": "on",
+          "start": 2.34,
+          "end": 2.64,
+          "prob": 0.971
+        },
+        {
+          "text": "earth,",
+          "start": 2.64,
+          "end": 2.88,
+          "prob": 0.421
+        },
+        {
+          "text": "and",
+          "start": 3.22,
+          "end": 3.44,
+          "prob": 0.948
+        },
+        {
+          "text": "still",
+          "start": 3.44,
+          "end": 3.76,
+          "prob": 0.978
+        },
+        {
+          "text": "know",
+          "start": 3.76,
+          "end": 4,
+          "prob": 0.994
+        },
+        {
+          "text": "nothing",
+          "start": 4,
+          "end": 4.32,
+          "prob": 0.989
+        },
+        {
+          "text": "about",
+          "start": 4.32,
+          "end": 4.62,
+          "prob": 0.992
+        },
+        {
+          "text": "the",
+          "start": 4.62,
+          "end": 4.88,
+          "prob": 0.423
+        },
+        {
+          "text": "bird.",
+          "start": 4.88,
+          "end": 5.14,
+          "prob": 0.992
+        }
+      ]
+    }
+  },
+  "l02": {
+    "key": "3b4bf0b4c488babfe465aeedd8aa2d0fbdf575b8d1c0f00ca133786e2e5662ff",
+    "provider": "system",
+    "model": "say:Daniel",
+    "voice": "Daniel",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 5.771916666666667,
+    "text": "Richard Feynman learned that from his father. Recognizing a word feels like knowing the thing.",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "Richard",
+          "start": 0,
+          "end": 0.28,
+          "prob": 0.963
+        },
+        {
+          "text": "Feynman",
+          "start": 0.28,
+          "end": 0.86,
+          "prob": 0.976
+        },
+        {
+          "text": "learned",
+          "start": 0.86,
+          "end": 1.16,
+          "prob": 0.986
+        },
+        {
+          "text": "that",
+          "start": 1.16,
+          "end": 1.42,
+          "prob": 0.001
+        },
+        {
+          "text": "from",
+          "start": 1.42,
+          "end": 1.64,
+          "prob": 0.987
+        },
+        {
+          "text": "his",
+          "start": 1.64,
+          "end": 1.84,
+          "prob": 0.997
+        },
+        {
+          "text": "father.",
+          "start": 1.84,
+          "end": 2.26,
+          "prob": 0.996
+        },
+        {
+          "text": "Recognizing",
+          "start": 2.88,
+          "end": 3.4,
+          "prob": 0.933
+        },
+        {
+          "text": "a",
+          "start": 3.4,
+          "end": 3.58,
+          "prob": 0.997
+        },
+        {
+          "text": "word",
+          "start": 3.58,
+          "end": 3.8,
+          "prob": 0.995
+        },
+        {
+          "text": "feels",
+          "start": 3.8,
+          "end": 4.16,
+          "prob": 0.98
+        },
+        {
+          "text": "like",
+          "start": 4.16,
+          "end": 4.56,
+          "prob": 0.997
+        },
+        {
+          "text": "knowing",
+          "start": 4.56,
+          "end": 4.8,
+          "prob": 0.987
+        },
+        {
+          "text": "the",
+          "start": 4.8,
+          "end": 5.06,
+          "prob": 0.094
+        },
+        {
+          "text": "thing.",
+          "start": 5.06,
+          "end": 5.28,
+          "prob": 0.435
+        }
+      ]
+    }
+  },
+  "l03": {
+    "key": "44b929d0190c15cbf7f9479035d4e2896913ebfc8d2ba996ea470798e382d509",
+    "provider": "system",
+    "model": "say:Daniel",
+    "voice": "Daniel",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 8.210020833333333,
+    "text": "Read a chapter twice, highlight every big term, and your brain nods along. Until someone asks you to explain it.",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "Read",
+          "start": 0,
+          "end": 0.22,
+          "prob": 0.738
+        },
+        {
+          "text": "a",
+          "start": 0.22,
+          "end": 0.38,
+          "prob": 0.973
+        },
+        {
+          "text": "chapter",
+          "start": 0.38,
+          "end": 0.7,
+          "prob": 0.985
+        },
+        {
+          "text": "twice,",
+          "start": 0.7,
+          "end": 1.54,
+          "prob": 0.332
+        },
+        {
+          "text": "highlight",
+          "start": 1.8,
+          "end": 2.1,
+          "prob": 0.964
+        },
+        {
+          "text": "every",
+          "start": 2.1,
+          "end": 2.56,
+          "prob": 0.996
+        },
+        {
+          "text": "big",
+          "start": 2.56,
+          "end": 2.84,
+          "prob": 0.986
+        },
+        {
+          "text": "term,",
+          "start": 2.84,
+          "end": 3.32,
+          "prob": 0.076
+        },
+        {
+          "text": "and",
+          "start": 3.7,
+          "end": 3.9,
+          "prob": 0.99
+        },
+        {
+          "text": "your",
+          "start": 3.9,
+          "end": 4.08,
+          "prob": 0.992
+        },
+        {
+          "text": "brain",
+          "start": 4.08,
+          "end": 4.36,
+          "prob": 0.985
+        },
+        {
+          "text": "nods",
+          "start": 4.36,
+          "end": 4.78,
+          "prob": 0.997
+        },
+        {
+          "text": "along.",
+          "start": 4.78,
+          "end": 5.08,
+          "prob": 0.953
+        },
+        {
+          "text": "Until",
+          "start": 5.48,
+          "end": 5.82,
+          "prob": 0.838
+        },
+        {
+          "text": "someone",
+          "start": 5.82,
+          "end": 6.32,
+          "prob": 0.992
+        },
+        {
+          "text": "asks",
+          "start": 6.32,
+          "end": 6.68,
+          "prob": 0.985
+        },
+        {
+          "text": "you",
+          "start": 6.68,
+          "end": 6.96,
+          "prob": 0.983
+        },
+        {
+          "text": "to",
+          "start": 6.96,
+          "end": 7.06,
+          "prob": 0.986
+        },
+        {
+          "text": "explain",
+          "start": 7.06,
+          "end": 7.5,
+          "prob": 0.976
+        },
+        {
+          "text": "it.",
+          "start": 7.5,
+          "end": 7.84,
+          "prob": 0.988
+        }
+      ]
+    }
+  },
+  "l04": {
+    "key": "cd2f8e78bcf36fe04d60da9515eb73f73ebb63631853ec0ac626fc604f9d1005",
+    "provider": "system",
+    "model": "say:Daniel",
+    "voice": "Daniel",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 5.049145833333333,
+    "text": "So how do you test what you actually know? Shut the book and take a blank sheet.",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "So",
+          "start": 0,
+          "end": 0.22,
+          "prob": 0.843
+        },
+        {
+          "text": "how",
+          "start": 0.22,
+          "end": 0.5,
+          "prob": 0.959
+        },
+        {
+          "text": "do",
+          "start": 0.5,
+          "end": 0.72,
+          "prob": 0.997
+        },
+        {
+          "text": "you",
+          "start": 0.72,
+          "end": 0.9,
+          "prob": 0.997
+        },
+        {
+          "text": "test",
+          "start": 0.9,
+          "end": 1.26,
+          "prob": 0
+        },
+        {
+          "text": "what",
+          "start": 1.26,
+          "end": 1.5,
+          "prob": 0.989
+        },
+        {
+          "text": "you",
+          "start": 1.5,
+          "end": 1.7,
+          "prob": 0.991
+        },
+        {
+          "text": "actually",
+          "start": 1.7,
+          "end": 2.04,
+          "prob": 0.959
+        },
+        {
+          "text": "know?",
+          "start": 2.04,
+          "end": 2.44,
+          "prob": 0.992
+        },
+        {
+          "text": "Shut",
+          "start": 2.76,
+          "end": 3,
+          "prob": 0.912
+        },
+        {
+          "text": "the",
+          "start": 3,
+          "end": 3.2,
+          "prob": 0.247
+        },
+        {
+          "text": "book",
+          "start": 3.2,
+          "end": 3.4,
+          "prob": 0.994
+        },
+        {
+          "text": "and",
+          "start": 3.4,
+          "end": 3.62,
+          "prob": 0.977
+        },
+        {
+          "text": "take",
+          "start": 3.62,
+          "end": 3.86,
+          "prob": 0.441
+        },
+        {
+          "text": "a",
+          "start": 3.86,
+          "end": 4,
+          "prob": 0.988
+        },
+        {
+          "text": "blank",
+          "start": 4,
+          "end": 4.22,
+          "prob": 0.846
+        },
+        {
+          "text": "sheet.",
+          "start": 4.22,
+          "end": 4.6,
+          "prob": 0.954
+        }
+      ]
+    }
+  },
+  "l05": {
+    "key": "3109abfc13f5a315675600e98cb0928618289fdfb561631849c9587cb37ccb86",
+    "provider": "system",
+    "model": "say:Daniel",
+    "voice": "Daniel",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 7.046604166666667,
+    "text": "Step one: write the idea at the top, and explain it in plain words, as if to a twelve year old.",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "Step",
+          "start": 0,
+          "end": 0.26,
+          "prob": 0.905
+        },
+        {
+          "text": "one,",
+          "start": 0.26,
+          "end": 0.72,
+          "prob": 0.331
+        },
+        {
+          "text": "write",
+          "start": 1.04,
+          "end": 1.26,
+          "prob": 0.961
+        },
+        {
+          "text": "the",
+          "start": 1.26,
+          "end": 1.46,
+          "prob": 0.001
+        },
+        {
+          "text": "idea",
+          "start": 1.46,
+          "end": 1.92,
+          "prob": 0.993
+        },
+        {
+          "text": "at",
+          "start": 1.92,
+          "end": 2.12,
+          "prob": 0.992
+        },
+        {
+          "text": "the",
+          "start": 2.12,
+          "end": 2.22,
+          "prob": 0.416
+        },
+        {
+          "text": "top,",
+          "start": 2.22,
+          "end": 2.54,
+          "prob": 0.472
+        },
+        {
+          "text": "and",
+          "start": 2.86,
+          "end": 3.02,
+          "prob": 0.972
+        },
+        {
+          "text": "explain",
+          "start": 3.02,
+          "end": 3.48,
+          "prob": 0.945
+        },
+        {
+          "text": "it",
+          "start": 3.48,
+          "end": 3.76,
+          "prob": 0.597
+        },
+        {
+          "text": "in",
+          "start": 3.76,
+          "end": 3.88,
+          "prob": 0.955
+        },
+        {
+          "text": "plain",
+          "start": 3.88,
+          "end": 4.14,
+          "prob": 0.986
+        },
+        {
+          "text": "words,",
+          "start": 4.14,
+          "end": 4.74,
+          "prob": 0.995
+        },
+        {
+          "text": "as",
+          "start": 5.1,
+          "end": 5.28,
+          "prob": 0.974
+        },
+        {
+          "text": "if",
+          "start": 5.28,
+          "end": 5.46,
+          "prob": 0.879
+        },
+        {
+          "text": "to",
+          "start": 5.46,
+          "end": 5.6,
+          "prob": 0.309
+        },
+        {
+          "text": "a",
+          "start": 5.6,
+          "end": 5.72,
+          "prob": 0.945
+        },
+        {
+          "text": "twelve",
+          "start": 5.72,
+          "end": 6.1,
+          "prob": 0.453
+        },
+        {
+          "text": "year",
+          "start": 6.1,
+          "end": 6.3,
+          "prob": 0.173
+        },
+        {
+          "text": "old.",
+          "start": 6.3,
+          "end": 6.66,
+          "prob": 0.928
+        }
+      ]
+    }
+  },
+  "l06": {
+    "key": "2ebe85de1efeef43a14ef2b4bdc6fe3462f2230571aaded3b3e2b7345e771501",
+    "provider": "system",
+    "model": "say:Daniel",
+    "voice": "Daniel",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 7.557458333333333,
+    "text": "Step two: notice where you stall, reach for jargon, or wave your hands. Those are the real gaps.",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "Step",
+          "start": 0,
+          "end": 0.28,
+          "prob": 0.673
+        },
+        {
+          "text": "two.",
+          "start": 0.28,
+          "end": 0.76,
+          "prob": 0
+        },
+        {
+          "text": "Notice",
+          "start": 1.04,
+          "end": 1.36,
+          "prob": 0.916
+        },
+        {
+          "text": "where",
+          "start": 1.36,
+          "end": 1.76,
+          "prob": 0.989
+        },
+        {
+          "text": "you",
+          "start": 1.76,
+          "end": 1.98,
+          "prob": 0.992
+        },
+        {
+          "text": "stall,",
+          "start": 1.98,
+          "end": 2.34,
+          "prob": 0.967
+        },
+        {
+          "text": "reach",
+          "start": 2.72,
+          "end": 3.06,
+          "prob": 0.987
+        },
+        {
+          "text": "for",
+          "start": 3.06,
+          "end": 3.3,
+          "prob": 0.873
+        },
+        {
+          "text": "jargon,",
+          "start": 3.3,
+          "end": 3.88,
+          "prob": 0.924
+        },
+        {
+          "text": "or",
+          "start": 4.16,
+          "end": 4.34,
+          "prob": 0.995
+        },
+        {
+          "text": "wave",
+          "start": 4.34,
+          "end": 4.58,
+          "prob": 0.971
+        },
+        {
+          "text": "your",
+          "start": 4.58,
+          "end": 4.8,
+          "prob": 0.996
+        },
+        {
+          "text": "hands.",
+          "start": 4.8,
+          "end": 5.3,
+          "prob": 0.989
+        },
+        {
+          "text": "Those",
+          "start": 5.78,
+          "end": 6.04,
+          "prob": 0.971
+        },
+        {
+          "text": "are",
+          "start": 6.04,
+          "end": 6.28,
+          "prob": 0.998
+        },
+        {
+          "text": "the",
+          "start": 6.28,
+          "end": 6.4,
+          "prob": 0.003
+        },
+        {
+          "text": "real",
+          "start": 6.4,
+          "end": 6.64,
+          "prob": 0.986
+        },
+        {
+          "text": "gaps.",
+          "start": 6.64,
+          "end": 7.02,
+          "prob": 0.951
+        }
+      ]
+    }
+  },
+  "l07": {
+    "key": "d23efe58302f4412c4d116dfd8dc076f63e671b2dcebc829a22ca48d3dd0270c",
+    "provider": "system",
+    "model": "say:Daniel",
+    "voice": "Daniel",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 7.290416666666666,
+    "text": "Step three: return to the source, only for those gaps, until the missing pieces click into place.",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "Step",
+          "start": 0,
+          "end": 0.28,
+          "prob": 0.782
+        },
+        {
+          "text": "three,",
+          "start": 0.28,
+          "end": 0.78,
+          "prob": 0
+        },
+        {
+          "text": "return",
+          "start": 1.16,
+          "end": 1.44,
+          "prob": 0.91
+        },
+        {
+          "text": "to",
+          "start": 1.44,
+          "end": 1.78,
+          "prob": 0.003
+        },
+        {
+          "text": "the",
+          "start": 1.78,
+          "end": 1.94,
+          "prob": 0.057
+        },
+        {
+          "text": "source,",
+          "start": 1.94,
+          "end": 2.36,
+          "prob": 0.748
+        },
+        {
+          "text": "only",
+          "start": 2.8,
+          "end": 3.06,
+          "prob": 0.992
+        },
+        {
+          "text": "for",
+          "start": 3.06,
+          "end": 3.32,
+          "prob": 0.939
+        },
+        {
+          "text": "those",
+          "start": 3.32,
+          "end": 3.54,
+          "prob": 0.475
+        },
+        {
+          "text": "gaps,",
+          "start": 3.54,
+          "end": 3.96,
+          "prob": 0.969
+        },
+        {
+          "text": "until",
+          "start": 4.42,
+          "end": 4.62,
+          "prob": 0.99
+        },
+        {
+          "text": "the",
+          "start": 4.62,
+          "end": 4.9,
+          "prob": 0.579
+        },
+        {
+          "text": "missing",
+          "start": 4.9,
+          "end": 5.18,
+          "prob": 0.986
+        },
+        {
+          "text": "pieces",
+          "start": 5.18,
+          "end": 5.64,
+          "prob": 0.958
+        },
+        {
+          "text": "click",
+          "start": 5.64,
+          "end": 6,
+          "prob": 0.472
+        },
+        {
+          "text": "into",
+          "start": 6,
+          "end": 6.32,
+          "prob": 0.368
+        },
+        {
+          "text": "place.",
+          "start": 6.32,
+          "end": 6.72,
+          "prob": 0.94
+        }
+      ]
+    }
+  },
+  "l08": {
+    "key": "63c25536d318c8d8e631ee4819a04f51ee221d7602efbf4bc25db94e38e02043",
+    "provider": "system",
+    "model": "say:Daniel",
+    "voice": "Daniel",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 7.3716875,
+    "text": "Step four: strip the draft down again, with one clear example, until it fits on a single page.",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "Step",
+          "start": 0,
+          "end": 0.3,
+          "prob": 0.435
+        },
+        {
+          "text": "four,",
+          "start": 0.3,
+          "end": 0.78,
+          "prob": 0.056
+        },
+        {
+          "text": "strip",
+          "start": 1.12,
+          "end": 1.42,
+          "prob": 0.98
+        },
+        {
+          "text": "the",
+          "start": 1.42,
+          "end": 1.66,
+          "prob": 0.999
+        },
+        {
+          "text": "draft",
+          "start": 1.66,
+          "end": 2.04,
+          "prob": 0.818
+        },
+        {
+          "text": "down",
+          "start": 2.04,
+          "end": 2.38,
+          "prob": 0.996
+        },
+        {
+          "text": "again,",
+          "start": 2.38,
+          "end": 2.78,
+          "prob": 0.998
+        },
+        {
+          "text": "with",
+          "start": 3.18,
+          "end": 3.34,
+          "prob": 0.997
+        },
+        {
+          "text": "one",
+          "start": 3.34,
+          "end": 3.6,
+          "prob": 0.96
+        },
+        {
+          "text": "clear",
+          "start": 3.6,
+          "end": 3.9,
+          "prob": 0.998
+        },
+        {
+          "text": "example,",
+          "start": 3.9,
+          "end": 4.54,
+          "prob": 0.999
+        },
+        {
+          "text": "until",
+          "start": 4.96,
+          "end": 5.26,
+          "prob": 0.993
+        },
+        {
+          "text": "it",
+          "start": 5.26,
+          "end": 5.52,
+          "prob": 0.998
+        },
+        {
+          "text": "fits",
+          "start": 5.52,
+          "end": 5.78,
+          "prob": 0.997
+        },
+        {
+          "text": "on",
+          "start": 5.78,
+          "end": 6.04,
+          "prob": 0.998
+        },
+        {
+          "text": "a",
+          "start": 6.04,
+          "end": 6.16,
+          "prob": 0.999
+        },
+        {
+          "text": "single",
+          "start": 6.16,
+          "end": 6.44,
+          "prob": 0.997
+        },
+        {
+          "text": "page.",
+          "start": 6.44,
+          "end": 6.84,
+          "prob": 0.998
+        }
+      ]
+    }
+  },
+  "l09": {
+    "key": "c602389a5fa7d92be1fe34d7a7ba92442ddadb67438fe15d4c87d6e255976ad6",
+    "provider": "system",
+    "model": "say:Daniel",
+    "voice": "Daniel",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 7.908604166666667,
+    "text": "At college, Feynman kept a notebook called Things I Do Not Know About. Every gap was a map of what to learn next.",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "At",
+          "start": 0,
+          "end": 0.14,
+          "prob": 0.395
+        },
+        {
+          "text": "college,",
+          "start": 0.14,
+          "end": 0.6,
+          "prob": 0.944
+        },
+        {
+          "text": "Feynman",
+          "start": 1.04,
+          "end": 1.54,
+          "prob": 0.986
+        },
+        {
+          "text": "kept",
+          "start": 1.54,
+          "end": 1.84,
+          "prob": 0.997
+        },
+        {
+          "text": "a",
+          "start": 1.84,
+          "end": 2.06,
+          "prob": 0.995
+        },
+        {
+          "text": "notebook",
+          "start": 2.06,
+          "end": 2.32,
+          "prob": 0.96
+        },
+        {
+          "text": "called",
+          "start": 2.32,
+          "end": 2.8,
+          "prob": 0.99
+        },
+        {
+          "text": "Things",
+          "start": 2.8,
+          "end": 3.18,
+          "prob": 0.273
+        },
+        {
+          "text": "I",
+          "start": 3.18,
+          "end": 3.48,
+          "prob": 0.967
+        },
+        {
+          "text": "Do",
+          "start": 3.48,
+          "end": 3.68,
+          "prob": 0.591
+        },
+        {
+          "text": "Not",
+          "start": 3.68,
+          "end": 3.88,
+          "prob": 0.958
+        },
+        {
+          "text": "Know",
+          "start": 3.88,
+          "end": 4.16,
+          "prob": 0.995
+        },
+        {
+          "text": "About.",
+          "start": 4.16,
+          "end": 4.48,
+          "prob": 0.981
+        },
+        {
+          "text": "Every",
+          "start": 4.94,
+          "end": 5.22,
+          "prob": 0.96
+        },
+        {
+          "text": "gap",
+          "start": 5.22,
+          "end": 5.54,
+          "prob": 0.461
+        },
+        {
+          "text": "was",
+          "start": 5.54,
+          "end": 5.8,
+          "prob": 0.998
+        },
+        {
+          "text": "a",
+          "start": 5.8,
+          "end": 5.92,
+          "prob": 0.997
+        },
+        {
+          "text": "map",
+          "start": 5.92,
+          "end": 6.1,
+          "prob": 0.994
+        },
+        {
+          "text": "of",
+          "start": 6.1,
+          "end": 6.3,
+          "prob": 0.999
+        },
+        {
+          "text": "what",
+          "start": 6.3,
+          "end": 6.5,
+          "prob": 0.98
+        },
+        {
+          "text": "to",
+          "start": 6.5,
+          "end": 6.7,
+          "prob": 0
+        },
+        {
+          "text": "learn",
+          "start": 6.7,
+          "end": 6.94,
+          "prob": 0.993
+        },
+        {
+          "text": "next.",
+          "start": 6.94,
+          "end": 7.38,
+          "prob": 0.984
+        }
+      ]
+    }
+  },
+  "l10": {
+    "key": "99bcc97e89b247e70e18ca13b12ee2ca22429fb3a23785ee4b31defd6c48ef00",
+    "provider": "system",
+    "model": "say:Daniel",
+    "voice": "Daniel",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 7.595083333333333,
+    "text": "If you cannot say it simply, you do not own it yet. Pick one idea today, and test it on a blank page.",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "If",
+          "start": 0,
+          "end": 0.16,
+          "prob": 0.824
+        },
+        {
+          "text": "you",
+          "start": 0.16,
+          "end": 0.3,
+          "prob": 0.99
+        },
+        {
+          "text": "cannot",
+          "start": 0.3,
+          "end": 0.6,
+          "prob": 0.966
+        },
+        {
+          "text": "say",
+          "start": 0.6,
+          "end": 0.98,
+          "prob": 0.994
+        },
+        {
+          "text": "it",
+          "start": 0.98,
+          "end": 1.14,
+          "prob": 0.995
+        },
+        {
+          "text": "simply,",
+          "start": 1.14,
+          "end": 1.54,
+          "prob": 0.991
+        },
+        {
+          "text": "you",
+          "start": 2,
+          "end": 2.12,
+          "prob": 0.966
+        },
+        {
+          "text": "do",
+          "start": 2.12,
+          "end": 2.32,
+          "prob": 0.995
+        },
+        {
+          "text": "not",
+          "start": 2.32,
+          "end": 2.52,
+          "prob": 0.996
+        },
+        {
+          "text": "own",
+          "start": 2.52,
+          "end": 2.76,
+          "prob": 0.996
+        },
+        {
+          "text": "it",
+          "start": 2.76,
+          "end": 2.9,
+          "prob": 0.999
+        },
+        {
+          "text": "yet.",
+          "start": 2.9,
+          "end": 3.24,
+          "prob": 0.998
+        },
+        {
+          "text": "Pick",
+          "start": 3.68,
+          "end": 3.86,
+          "prob": 0.82
+        },
+        {
+          "text": "one",
+          "start": 3.86,
+          "end": 4.2,
+          "prob": 0.956
+        },
+        {
+          "text": "idea",
+          "start": 4.2,
+          "end": 4.48,
+          "prob": 0.982
+        },
+        {
+          "text": "today,",
+          "start": 4.48,
+          "end": 5.26,
+          "prob": 0.499
+        },
+        {
+          "text": "and",
+          "start": 5.54,
+          "end": 5.64,
+          "prob": 0.989
+        },
+        {
+          "text": "test",
+          "start": 5.64,
+          "end": 5.96,
+          "prob": 0.002
+        },
+        {
+          "text": "it",
+          "start": 5.96,
+          "end": 6.14,
+          "prob": 0.986
+        },
+        {
+          "text": "on",
+          "start": 6.14,
+          "end": 6.3,
+          "prob": 0.987
+        },
+        {
+          "text": "a",
+          "start": 6.3,
+          "end": 6.4,
+          "prob": 0.996
+        },
+        {
+          "text": "blank",
+          "start": 6.4,
+          "end": 6.64,
+          "prob": 0.991
+        },
+        {
+          "text": "page.",
+          "start": 6.64,
+          "end": 7.1,
+          "prob": 0.996
+        }
+      ]
+    }
+  }
+}

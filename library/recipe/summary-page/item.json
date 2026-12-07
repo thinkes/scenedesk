@@ -1,0 +1,23 @@
+{
+  "id": "summary-page",
+  "kind": "recipe",
+  "title": "Close: the summary page",
+  "purpose": "The ending of a sketchnote film: the last box is filled with the one line to remember, then the camera pulls back over the whole page and holds while the music resolves.",
+  "avoid": "When the page was not planned as one page (the parts would not add up), or when the film ends on an open question.",
+  "moods": [],
+  "uses": [
+    "summary-pull"
+  ],
+  "tags": [
+    "end",
+    "summary",
+    "page",
+    "close"
+  ],
+  "params": {},
+  "styles": [
+    "sketchnote"
+  ],
+  "licence": "MIT",
+  "author": "scenedesk contributors"
+}

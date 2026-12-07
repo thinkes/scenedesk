@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "duration": 18.0,
+  "gaps": {
+    "lead": 0.5,
+    "line": 0.25,
+    "chapter": 0.8,
+    "tail": 1.0
+  },
+  "chapters": [],
+  "marks": [],
+  "lines": []
+}

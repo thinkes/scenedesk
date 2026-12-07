@@ -29,6 +29,42 @@ test('the stick-figure set: 7 transitions, 12 camera moves, 9 lights, 4 atmosphe
   assert.deepEqual(['transition', 'camera', 'light', 'atmosphere', 'recipe'].map((k) => of(k, 'stick-figure').length), [7, 12, 9, 4, 10]);
 });
 
+test('the sketchnote set: 7 transitions, 13 camera moves, 7 lights, no weather, 10 recipes, each shared item valid in it', () => {
+  assert.deepEqual(['transition', 'camera', 'light', 'atmosphere', 'recipe'].map((k) => of(k, 'sketchnote').length), [7, 13, 7, 0, 10]);
+});
+
+test('every sketchnote preset’s default renders pass the pre-render checks', async () => {
+  const result = await prerenderChecks(fixturePath('presets-sketch'), { raster: 'software' });
+  assert.equal(result.status, 'pass', JSON.stringify(result.items?.filter((i) => i.status === 'fail'), null, 1));
+});
+
+test('the archive set: 7 transitions, 12 camera moves, 7 lights, 1 atmosphere, 10 recipes, each shared item valid in it', () => {
+  assert.deepEqual(['transition', 'camera', 'light', 'atmosphere', 'recipe'].map((k) => of(k, 'archive').length), [7, 12, 7, 1, 10]);
+});
+
+test('every archive preset’s default renders pass the pre-render checks', async () => {
+  const result = await prerenderChecks(fixturePath('presets-archive'), { raster: 'software' });
+  assert.equal(result.status, 'pass', JSON.stringify(result.items?.filter((i) => i.status === 'fail'), null, 1));
+});
+
+test('the coloured-pencil set: 7 transitions, 12 camera moves, 7 lights, 5 atmospheres, 11 recipes, each shared item valid in it', () => {
+  assert.deepEqual(['transition', 'camera', 'light', 'atmosphere', 'recipe'].map((k) => of(k, 'coloured-pencil').length), [7, 12, 7, 5, 11]);
+});
+
+test('every coloured-pencil preset’s default renders pass the pre-render checks', async () => {
+  const result = await prerenderChecks(fixturePath('presets-pencil'), { raster: 'software' });
+  assert.equal(result.status, 'pass', JSON.stringify(result.items?.filter((i) => i.status === 'fail'), null, 1));
+});
+
+test('the cutaway set: 6 transitions, 12 camera moves, 7 lights, 1 atmosphere, 10 recipes, each shared item valid in it', () => {
+  assert.deepEqual(['transition', 'camera', 'light', 'atmosphere', 'recipe'].map((k) => of(k, 'cutaway').length), [6, 12, 7, 1, 10]);
+});
+
+test('every cutaway preset’s default renders pass the pre-render checks', async () => {
+  const result = await prerenderChecks(fixturePath('presets-cutaway'), { raster: 'software' });
+  assert.equal(result.status, 'pass', JSON.stringify(result.items?.filter((i) => i.status === 'fail'), null, 1));
+});
+
 test('every stick-figure preset’s default renders pass the pre-render checks', async () => {
   const result = await prerenderChecks(fixturePath('presets-stick'), { raster: 'software' });
   assert.equal(result.status, 'pass', JSON.stringify(result.items?.filter((i) => i.status === 'fail'), null, 1));
@@ -41,7 +77,7 @@ test('every preset’s default renders pass the pre-render checks', async () => 
 
 test('camera presets keep pans within the pan-speed rule at their defaults', async () => {
   const breaches = [];
-  for (const e of of('camera')) {
+  for (const e of entries.filter((x) => x.item.kind === 'camera')) {
     for (const dur of [3, 6, 10]) {
       const keys = await applyEntry(e, {}, ctx(dur));
       validateKeys(keys, 'camera', e.item.id, timeline);

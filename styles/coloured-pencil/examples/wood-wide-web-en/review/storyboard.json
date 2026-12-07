@@ -1,0 +1,506 @@
+{
+ "rows": [
+  {
+   "n": 1,
+   "id": "s01",
+   "start": 0,
+   "end": 13,
+   "duration": 13,
+   "chapter": {
+    "id": "c1",
+    "title": "The shade"
+   },
+   "scene": "canopy",
+   "size": "wide",
+   "angle": "eye",
+   "narration": [
+    {
+     "id": "l01",
+     "text": "Walk into a dense forest and look down at a tiny fir sapling. Almost no sunlight reaches its needles.",
+     "continues": false
+    },
+    {
+     "id": "l02",
+     "text": "Without light to make sugar, that seedling should starve. Yet it keeps growing.",
+     "continues": false
+    }
+   ],
+   "screen": [
+    "shaded sapling"
+   ],
+   "camera": {
+    "move": "pans right 66 px, tilts down 31 px, pushes in 5%",
+    "why": [
+     {
+      "t": 0,
+      "why": "the whole place first, so the viewer knows where we are"
+     },
+     {
+      "t": 13,
+      "why": "then in, toward what the story is about"
+     }
+    ]
+   },
+   "light": {
+    "changes": "steady",
+    "why": [
+     {
+      "t": 0,
+      "why": "plain daylight: nothing to remark on"
+     }
+    ]
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [
+    {
+     "kind": "petals",
+     "why": "petals: beauty that does not last"
+    }
+   ],
+   "transition": null,
+   "sound": {
+    "brush": 6,
+    "pen": 34,
+    "colour": 10,
+    "write": 1
+   },
+   "music": [
+    "score"
+   ]
+  },
+  {
+   "n": 2,
+   "id": "s02",
+   "start": 13,
+   "end": 25.41,
+   "duration": 12.41,
+   "chapter": {
+    "id": "c2",
+    "title": "The underground web"
+   },
+   "scene": "strata",
+   "size": "wide",
+   "angle": "eye",
+   "narration": [
+    {
+     "id": "l03",
+     "text": "To see why, cut the forest floor open and sink beneath the roots.",
+     "continues": false
+    },
+    {
+     "id": "l04",
+     "text": "Under the leaf litter and dark topsoil, microscopic fungal threads wrap around the root tips of almost every tree.",
+     "continues": false
+    }
+   ],
+   "screen": [
+    "leaf litter",
+    "topsoil",
+    "subsoil",
+    "bedrock",
+    "fungal threads"
+   ],
+   "camera": {
+    "move": "tilts down 90 px",
+    "why": [
+     {
+      "t": 13,
+      "why": "high, with the sky"
+     },
+     {
+      "t": 25.41,
+      "why": "sink to the ground and what happens there"
+     }
+    ]
+   },
+   "light": {
+    "changes": "steady",
+    "why": [
+     {
+      "t": 13,
+      "why": "plain daylight: nothing to remark on"
+     }
+    ]
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": {
+    "kind": "sink",
+    "dur": 1.2,
+    "means": "place",
+    "why": "sinking beneath the forest floor into the hidden layers of soil and roots"
+   },
+   "sound": {
+    "transition:sink": 1,
+    "brush": 4,
+    "pen": 50,
+    "colour": 8,
+    "write": 5,
+    "tap": 1
+   },
+   "music": [
+    "score"
+   ]
+  },
+  {
+   "n": 3,
+   "id": "s03",
+   "start": 25.41,
+   "end": 31.45,
+   "duration": 6.04,
+   "chapter": {
+    "id": "c2",
+    "title": "The underground web"
+   },
+   "scene": "proportion",
+   "size": "medium",
+   "angle": "eye",
+   "narration": [
+    {
+     "id": "l05",
+     "text": "Among all land plants, eight to nine in ten share this ancient partnership with root fungi.",
+     "continues": false
+    }
+   ],
+   "screen": [
+    "9 in 10 land plants"
+   ],
+   "camera": {
+    "move": "pushes in 2%",
+    "why": [
+     {
+      "t": 25.41,
+      "why": "hold on the picture while it is spoken about"
+     },
+     {
+      "t": 31.45,
+      "why": "a breath of movement so the picture is alive"
+     }
+    ]
+   },
+   "light": {
+    "changes": "steady",
+    "why": [
+     {
+      "t": 25.41,
+      "why": "plain daylight: nothing to remark on"
+     }
+    ]
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": null,
+   "sound": {
+    "tap": 10,
+    "brush": 1,
+    "pen": 8,
+    "colour": 10,
+    "write": 1
+   },
+   "music": [
+    "score"
+   ]
+  },
+  {
+   "n": 4,
+   "id": "s04",
+   "start": 31.45,
+   "end": 40.1,
+   "duration": 8.65,
+   "chapter": {
+    "id": "c2",
+    "title": "The underground web"
+   },
+   "scene": "trade",
+   "size": "medium",
+   "angle": "eye",
+   "narration": [
+    {
+     "id": "l06",
+     "text": "It is a trade. The tree sends carbon sugars down from its sunlit leaves. The fungi bring water and phosphorus up from the soil.",
+     "continues": false
+    }
+   ],
+   "screen": [
+    "Carbon sugars",
+    "Water & minerals"
+   ],
+   "camera": {
+    "move": "pans left 50 px, pushes in 4%",
+    "why": [
+     {
+      "t": 31.45,
+      "why": "just off the subject"
+     },
+     {
+      "t": 33.95,
+      "why": "the eye finds the subject and rests on it"
+     }
+    ]
+   },
+   "light": {
+    "changes": "steady",
+    "why": [
+     {
+      "t": 31.45,
+      "why": "plain daylight: nothing to remark on"
+     }
+    ]
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": {
+    "kind": "colour-wash",
+    "dur": 1.1,
+    "means": "chapter",
+    "why": "into the underground trade: sugars going down and water coming up"
+   },
+   "sound": {
+    "transition:colour-wash": 1,
+    "pen": 26,
+    "colour": 2,
+    "brush": 3,
+    "write": 2,
+    "tap": 1
+   },
+   "music": [
+    "score"
+   ]
+  },
+  {
+   "n": 5,
+   "id": "s05",
+   "start": 40.1,
+   "end": 51.04,
+   "duration": 10.94,
+   "chapter": {
+    "id": "c2",
+    "title": "The underground web"
+   },
+   "scene": "birch-fir",
+   "size": "wide",
+   "angle": "eye",
+   "narration": [
+    {
+     "id": "l07",
+     "text": "In 1997, ecologist Suzanne Simard tracked carbon in a Canadian forest. Sugars moved through shared fungi from sunlit birch to shaded fir.",
+     "continues": false
+    }
+   ],
+   "screen": [
+    "Paper birch",
+    "Douglas fir"
+   ],
+   "camera": {
+    "move": "pushes in 2%",
+    "why": [
+     {
+      "t": 40.1,
+      "why": "hold on the picture while it is spoken about"
+     },
+     {
+      "t": 51.04,
+      "why": "a breath of movement so the picture is alive"
+     }
+    ]
+   },
+   "light": {
+    "changes": "steady",
+    "why": [
+     {
+      "t": 40.1,
+      "why": "overcast: flat and cool, nothing shines"
+     }
+    ]
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": null,
+   "sound": {
+    "brush": 6,
+    "write": 3,
+    "pen": 22,
+    "colour": 6
+   },
+   "music": [
+    "score"
+   ]
+  },
+  {
+   "n": 6,
+   "id": "s06",
+   "start": 51.04,
+   "end": 59.96,
+   "duration": 8.92,
+   "chapter": {
+    "id": "c3",
+    "title": "One living system"
+   },
+   "scene": "cell",
+   "size": "close",
+   "angle": "eye",
+   "narration": [
+    {
+     "id": "l08",
+     "text": "Inside each green leaf cell, sunlight turns carbon dioxide and water into sugar. That fuel feeds both canopy and soil.",
+     "continues": false
+    }
+   ],
+   "screen": [
+    "plant cell",
+    "chloroplast"
+   ],
+   "camera": {
+    "move": "pushes in 6%",
+    "why": [
+     {
+      "t": 51.04,
+      "why": "the subject small in its world"
+     },
+     {
+      "t": 59.96,
+      "why": "in on the small thing that will matter"
+     }
+    ]
+   },
+   "light": {
+    "changes": "changes",
+    "why": [
+     {
+      "t": 51.04,
+      "why": "the whole picture"
+     },
+     {
+      "t": 52.24,
+      "why": "the light gathers on what matters"
+     }
+    ]
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": null,
+   "sound": {
+    "brush": 1,
+    "pen": 6,
+    "colour": 7,
+    "write": 3
+   },
+   "music": [
+    "score"
+   ]
+  },
+  {
+   "n": 7,
+   "id": "s07",
+   "start": 59.96,
+   "end": 78.89,
+   "duration": 18.93,
+   "chapter": {
+    "id": "c3",
+    "title": "One living system"
+   },
+   "scene": "living-web",
+   "size": "wide",
+   "angle": "eye",
+   "narration": [
+    {
+     "id": "l09",
+     "text": "A forest is not a row of separate poles. Above ground, trees reach for light; below ground, roots and fungi weave one living system.",
+     "continues": false
+    },
+    {
+     "id": "l10",
+     "text": "Next time you step on soft forest moss, remember: half the forest is hidden beneath your boots.",
+     "continues": false
+    }
+   ],
+   "screen": [
+    "LIVING WEB"
+   ],
+   "camera": {
+    "move": "tilts up 3 px, pulls out 6%",
+    "why": [
+     {
+      "t": 59.96,
+      "why": "close on the detail, before we know what it is part of"
+     },
+     {
+      "t": 78.89,
+      "why": "pull back: now we see what it belongs to"
+     }
+    ]
+   },
+   "light": {
+    "changes": "changes",
+    "why": [
+     {
+      "t": 59.96,
+      "why": "dawn: cool and low, the day not begun"
+     },
+     {
+      "t": 78.89,
+      "why": "the sun comes up and warms the paper"
+     }
+    ]
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [
+    {
+     "kind": "rain",
+     "why": "rain: the weather says what the people feel"
+    }
+   ],
+   "transition": null,
+   "sound": {
+    "brush": 7,
+    "pen": 61,
+    "colour": 11,
+    "tap": 1,
+    "seal": 1
+   },
+   "music": [
+    "score"
+   ]
+  }
+ ],
+ "summary": {
+  "shots": 7,
+  "duration": 78.89,
+  "meanShot": 11.27,
+  "shortest": 6.04,
+  "longest": 18.93,
+  "sizes": {
+   "wide": 4,
+   "medium": 2,
+   "close": 1
+  },
+  "angles": {
+   "eye": 7
+  },
+  "transitions": 2,
+  "transitionsPerMinute": 1.52,
+  "unnarrated": [],
+  "unreasoned": []
+ }
+}

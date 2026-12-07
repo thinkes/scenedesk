@@ -29,7 +29,11 @@
   },
   "styles": [
     "ink-wash",
-    "stick-figure"
+    "stick-figure",
+    "sketchnote",
+    "archive",
+    "coloured-pencil",
+    "cutaway"
   ],
   "licence": "MIT",
   "author": "scenedesk contributors"

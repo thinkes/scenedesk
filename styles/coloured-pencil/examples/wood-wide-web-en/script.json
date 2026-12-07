@@ -1,0 +1,21 @@
+{
+  "title": "What Happens Under a Forest Floor",
+  "language": "en",
+  "chapters": [
+    { "id": "c1", "title": "The shade" },
+    { "id": "c2", "title": "The underground web" },
+    { "id": "c3", "title": "One living system" }
+  ],
+  "lines": [
+    { "id": "l01", "chapter": "c1", "text": "Walk into a dense forest and look down at a tiny fir sapling. Almost no sunlight reaches its needles.", "marks": [{ "kind": "hook", "phrase": "Almost no sunlight reaches its needles" }], "screen": ["shaded sapling"], "pauseAfter": 0.5 },
+    { "id": "l02", "chapter": "c1", "text": "Without light to make sugar, that seedling should starve. Yet it keeps growing.", "marks": [{ "kind": "key", "phrase": "it keeps growing" }] },
+    { "id": "l03", "chapter": "c1", "text": "To see why, cut the forest floor open and sink beneath the roots.", "screen": ["leaf litter", "topsoil", "subsoil", "bedrock"], "pauseAfter": 0.6 },
+    { "id": "l04", "chapter": "c2", "text": "Under the leaf litter and dark topsoil, microscopic fungal threads wrap around the root tips of almost every tree.", "marks": [{ "kind": "key", "phrase": "microscopic fungal threads" }], "screen": ["fungal threads"] },
+    { "id": "l05", "chapter": "c2", "text": "Among all land plants, eight to nine in ten share this ancient partnership with root fungi.", "marks": [{ "kind": "key", "phrase": "ancient partnership" }], "screen": ["9 in 10 land plants"] },
+    { "id": "l06", "chapter": "c2", "text": "It is a trade. The tree sends carbon sugars down from its sunlit leaves. The fungi bring water and phosphorus up from the soil.", "marks": [{ "kind": "key", "phrase": "carbon sugars down" }], "screen": ["Carbon sugars", "Water & minerals"], "pauseAfter": 0.5 },
+    { "id": "l07", "chapter": "c2", "text": "In 1997, ecologist Suzanne Simard tracked carbon in a Canadian forest. Sugars moved through shared fungi from sunlit birch to shaded fir.", "marks": [{ "kind": "key", "phrase": "from sunlit birch to shaded fir" }], "screen": ["Paper birch", "Douglas fir"], "pauseAfter": 0.6 },
+    { "id": "l08", "chapter": "c3", "text": "Inside each green leaf cell, sunlight turns carbon dioxide and water into sugar. That fuel feeds both canopy and soil.", "marks": [{ "kind": "key", "phrase": "feeds both canopy and soil" }], "screen": ["plant cell", "chloroplast"] },
+    { "id": "l09", "chapter": "c3", "text": "A forest is not a row of separate poles. Above ground, trees reach for light; below ground, roots and fungi weave one living system.", "marks": [{ "kind": "key", "phrase": "one living system" }], "pauseAfter": 0.6 },
+    { "id": "l10", "chapter": "c3", "text": "Next time you step on soft forest moss, remember: half the forest is hidden beneath your boots.", "marks": [{ "kind": "key", "phrase": "hidden beneath your boots" }], "screen": ["LIVING WEB"] }
+  ]
+}

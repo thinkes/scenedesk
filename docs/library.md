@@ -52,14 +52,16 @@ folder. Sounds are listed by the name a cue uses (`pack:rain-bed`, `user:bowl-st
 
 ## Previews and the gallery
 
-To see an item before choosing it, make its preview: a five-second clip of it at work, with its defaults, on the
-gallery's code-drawn test art (`library/gallery/`). A transition runs between a boat on a river and a hut under a
-pine; a camera move, a light or the air acts on a long view with near and far layers; a recipe plays its shots in
-order, with its marks, titles and counts. A sound's preview is its audio and a waveform.
+To see an item before choosing it, make its preview: a five-second clip of it at work, with its defaults, on its
+style's code-drawn test art (`styles/<style>/gallery.js`, with the harness in `library/gallery/`). In ink wash a
+transition runs between a boat on a river and a hut under a pine; each style has its own pair of pictures; a camera
+move, a light or the air acts on a long view with near and far layers; a recipe plays its shots in order, with its
+marks, titles and counts. A sound's preview is its audio and a waveform.
 
 ```sh
 scenedesk library preview ink-bloom-slow        # one item: prints the clip and its poster
-scenedesk library gallery                        # every item in reach, then the page
+scenedesk library preview reveal --style cutaway # a shared item, in another of its styles
+scenedesk library gallery --style sketchnote     # every item of one style (ink wash by default), then the page
 scenedesk library gallery --kind camera,light    # some kinds only
 ```
 
@@ -70,9 +72,11 @@ fingerprint of everything that makes them (the item's files and the code they im
 techniques, the gallery's film and scene, or a sound's audio): the first gallery takes a few minutes, later ones
 make only what changed. Each preview passes the pre-render checks and the framing, camera, transition and flash
 checks; a check a preview fails is shown on its tile. A person choosing devices with an agent can open the page;
-an agent chooses from the index and `library show`, and looks at a poster when it needs to. Previews are drawn in ink
-wash only so far; an item that lists only `stick-figure` has no preview yet (`library preview` says so), and an item
-shared by both styles is previewed in ink wash. Look at such an item with `scenedesk still` in your own film.
+an agent chooses from the index and `library show`, and looks at a poster when it needs to. A preview is drawn in
+the style asked for (`--style`), else in the first of the item's own styles; every style with a `gallery.js` can be
+previewed. A new style adds its own `gallery.js`, drawing a long view (`scene=scroll`), the picture a transition
+leaves (`a`) and the one it arrives at (`b`), with what `library/gallery/parts.js` asks for (marks, a title, a
+count, a comparison).
 
 ## Using presets
 

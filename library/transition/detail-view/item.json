@@ -1,0 +1,53 @@
+{
+  "id": "detail-view",
+  "kind": "transition",
+  "title": "Detail view",
+  "purpose": "A dash-dot detail circle on the drawing grows into the next, enlarged drawing of what it circled: from the whole machine to the part that does the work.",
+  "avoid": "When the next drawing is not a closer look at the circled part; without a detail circle (kit.detail) drawn where the transition opens.",
+  "moods": [],
+  "means": [
+    "scale"
+  ],
+  "engine": "detail-view",
+  "tags": [
+    "detail",
+    "enlarge",
+    "circle",
+    "technical"
+  ],
+  "params": {
+    "dur": {
+      "type": "number",
+      "default": 1.1,
+      "min": 0.7,
+      "max": 1.6,
+      "help": "seconds"
+    },
+    "means": {
+      "type": "enum",
+      "default": "scale",
+      "options": [
+        "scale"
+      ],
+      "help": "what this cut means here"
+    },
+    "why": {
+      "type": "string",
+      "default": "",
+      "help": "why the cut means it, for the treatment"
+    },
+    "at": {
+      "type": "json",
+      "default": [
+        0.5,
+        0.5
+      ],
+      "help": "where the detail circle is, as shares of the frame [u, v]"
+    }
+  },
+  "styles": [
+    "cutaway"
+  ],
+  "licence": "MIT",
+  "author": "scenedesk contributors"
+}

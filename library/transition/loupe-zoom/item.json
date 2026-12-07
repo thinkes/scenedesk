@@ -1,0 +1,45 @@
+{
+  "id": "loupe-zoom",
+  "kind": "transition",
+  "title": "Through the loupe",
+  "purpose": "A loupe ring opens from the middle of the table onto the next, closer picture: from the record to the detail that matters in it.",
+  "avoid": "When the next shot is not a closer look at the last; twice in a row.",
+  "moods": [],
+  "means": [
+    "scale"
+  ],
+  "engine": "loupe-zoom",
+  "tags": [
+    "loupe",
+    "detail",
+    "zoom",
+    "archive"
+  ],
+  "params": {
+    "dur": {
+      "type": "number",
+      "default": 1,
+      "min": 0.7,
+      "max": 1.6,
+      "help": "seconds"
+    },
+    "means": {
+      "type": "enum",
+      "default": "scale",
+      "options": [
+        "scale"
+      ],
+      "help": "what this cut means here"
+    },
+    "why": {
+      "type": "string",
+      "default": "",
+      "help": "why the cut means it, for the treatment"
+    }
+  },
+  "styles": [
+    "archive"
+  ],
+  "licence": "MIT",
+  "author": "scenedesk contributors"
+}

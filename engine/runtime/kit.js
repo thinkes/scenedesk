@@ -10,7 +10,7 @@
 //   kit.camera                  { state, project(z) }, read-only
 //   kit.light                   the light state, read-only
 //   kit.stroke(points, { width, tone, progress, dry, key, z, color, sound })
-//   kit.text(id, str, { x, y, size, role, align, family, z, color, alpha, reveal, p, weight, maxWidth, vertical, flow })
+//   kit.text(id, str, { x, y, size, role, align, family, z, color, alpha, reveal, p, weight, maxWidth, vertical, flow, rotate })
 //     vertical: true writes a CJK column, one character under the next; its `write` reveal then runs down the
 //     column (flow 'down'; 'across' otherwise). Several columns are several calls, laid out right to left.
 //   kit.asset(name, { x, y, h, w, alpha, reveal, p, key, pose, z, flip, anchor, rotate })
@@ -23,7 +23,7 @@
 // event the sound layer can follow (§6.14): a stroke's `sound` (default 'brush'), a revealed text 'write', a
 // revealed asset 'ink' or 'brush', a seal 'seal' when it touches the paper. A call drawn whole reports none.
 import { layerTransform, project } from './camera.js';
-import { drawText, measureText, wrapText } from './text.js';
+import { drawText, drawTextWritten, measureText, wrapText } from './text.js';
 
 const clamp01 = (x) => (x <= 0 ? 0 : x >= 1 ? 1 : x);
 /** The line step of vertical writing: CJK characters are square, so a column sits closer than lines of text. */
@@ -134,7 +134,16 @@ export function createKit(painter, env) {
       if (opts.maxWidth && !vertical) text = wrapText(ctx, text, { size: opts.size ?? 48, family, weight: opts.weight, maxWidth: opts.maxWidth }).join('\n');
       const written = opts.reveal && opts.reveal !== 'none' ? clamp01(p ?? 1) : 1;
       const spec = { id, text, progress: written, x: opts.x ?? size.w / 2, y: opts.y ?? size.h / 2, size: opts.size ?? 48, family, align: opts.align ?? 'center', baseline: opts.baseline ?? 'middle', color: opts.color ?? painter.tokens?.ink ?? '#1b1a17', role, weight: opts.weight, italic: opts.italic, alpha: (opts.alpha ?? 1) * painter.haze(z).alpha, lineHeight: opts.lineHeight ?? (vertical ? VERTICAL_LINE : undefined), stroke: opts.stroke };
-      if (painter.text) return painter.text(ctx, spec, { reveal: opts.reveal ?? 'none', p: clamp01(p ?? 1), flow: opts.flow ?? (vertical ? 'down' : 'across') });
+      const flow = opts.flow ?? (vertical ? 'down' : 'across');
+      // words on something set at an angle (a label on a tilted sheet) turn about their own (x, y)
+      if (opts.rotate) {
+        ctx.translate(spec.x, spec.y);
+        ctx.rotate(opts.rotate);
+        ctx.translate(-spec.x, -spec.y);
+      }
+      if (painter.text) return painter.text(ctx, spec, { reveal: opts.reveal ?? 'none', p: clamp01(p ?? 1), flow });
+      // a style with no writing of its own: the words are written in along the line, as the pen goes
+      if (opts.reveal && opts.reveal !== 'none') return drawTextWritten(ctx, spec, { p: written, flow });
       return drawText(ctx, spec);
     },
 

@@ -40,7 +40,10 @@
   },
   "styles": [
     "ink-wash",
-    "stick-figure"
+    "stick-figure",
+    "sketchnote",
+    "archive",
+    "coloured-pencil"
   ],
   "licence": "MIT",
   "author": "scenedesk contributors"

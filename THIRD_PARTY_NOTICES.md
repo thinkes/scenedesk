@@ -41,6 +41,10 @@ Downloaded into `fonts/` by `scenedesk setup`:
 - **EB Garamond** (Georg Duffner, Octavio Pardo) — SIL Open Font License 1.1 (`OFL-1.1`)
 - **LXGW WenKai** (LXGW) — SIL Open Font License 1.1 (`OFL-1.1`)
 - **Ma Shan Zheng** (Ma ShanZheng) — SIL Open Font License 1.1 (`OFL-1.1`)
+- **Caveat** (Pablo Impallari, The Caveat Project Authors) — SIL Open Font License 1.1 (`OFL-1.1`)
+- **Courier Prime** (Alan Dague-Greene, The Courier Prime Project Authors) — SIL Open Font License 1.1 (`OFL-1.1`)
+- **Barlow Semi Condensed** (Jeremy Tribby, The Barlow Project Authors) — SIL Open Font License 1.1 (`OFL-1.1`)
+- **Patrick Hand** (Patrick Wagesreiter) — SIL Open Font License 1.1 (`OFL-1.1`)
 
 Per-film font subsets generated under `<film>/fonts/` are local render artifacts and are excluded from version
 control and delivery packages (`out/`). If you ever redistribute a standalone font file or subset, include the

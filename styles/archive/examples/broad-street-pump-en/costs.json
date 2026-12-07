@@ -1,0 +1,198 @@
+[
+  {
+    "kind": "voice",
+    "provider": "system",
+    "model": "say:Daniel",
+    "units": {
+      "characters": 87
+    },
+    "estimate": 0,
+    "actual": 0,
+    "key": "4e5d1eefb89c720a984e027893bf461b27554c8b2e2fb47b2b148aa3bbda328b",
+    "line": "l02",
+    "approvedBy": "budget",
+    "at": "2026-12-07T05:22:27.224Z"
+  },
+  {
+    "kind": "voice",
+    "provider": "system",
+    "model": "say:Daniel",
+    "units": {
+      "characters": 115
+    },
+    "estimate": 0,
+    "actual": 0,
+    "key": "2e90f51ad236f44f3eb4e67097a17581f40b524ccedfa46fab39b7ea89e8f802",
+    "line": "l01",
+    "approvedBy": "budget",
+    "at": "2026-12-07T05:22:27.231Z"
+  },
+  {
+    "kind": "voice",
+    "provider": "system",
+    "model": "say:Daniel",
+    "units": {
+      "characters": 94
+    },
+    "estimate": 0,
+    "actual": 0,
+    "key": "513f8ce67e3e9a40f758af46d4ea231b8fd2a2a8a4ae75fd259acac26814c4dd",
+    "line": "l03",
+    "approvedBy": "budget",
+    "at": "2026-12-07T05:22:28.275Z"
+  },
+  {
+    "kind": "voice",
+    "provider": "system",
+    "model": "say:Daniel",
+    "units": {
+      "characters": 94
+    },
+    "estimate": 0,
+    "actual": 0,
+    "key": "8aa39cefdc167d7cf0d8c04280ae2a5c709f197b12323dae656056f69b559782",
+    "line": "l04",
+    "approvedBy": "budget",
+    "at": "2026-12-07T05:22:28.285Z"
+  },
+  {
+    "kind": "voice",
+    "provider": "system",
+    "model": "say:Daniel",
+    "units": {
+      "characters": 103
+    },
+    "estimate": 0,
+    "actual": 0,
+    "key": "96823741a29c161b467ac26d75429b57c9bae9752826a212c5ba86c7bd644285",
+    "line": "l05",
+    "approvedBy": "budget",
+    "at": "2026-12-07T05:22:29.347Z"
+  },
+  {
+    "kind": "voice",
+    "provider": "system",
+    "model": "say:Daniel",
+    "units": {
+      "characters": 121
+    },
+    "estimate": 0,
+    "actual": 0,
+    "key": "ccba27478aa49fc5d0ffba8923527214695dfb75ee63fe88b2e025fcd6659396",
+    "line": "l06",
+    "approvedBy": "budget",
+    "at": "2026-12-07T05:22:29.352Z"
+  },
+  {
+    "kind": "voice",
+    "provider": "system",
+    "model": "say:Daniel",
+    "units": {
+      "characters": 95
+    },
+    "estimate": 0,
+    "actual": 0,
+    "key": "d51eb238af292c85b48b3d91e5a86cb95e186fc980661346d2f137eb8d9342d3",
+    "line": "l08",
+    "approvedBy": "budget",
+    "at": "2026-12-07T05:22:30.396Z"
+  },
+  {
+    "kind": "voice",
+    "provider": "system",
+    "model": "say:Daniel",
+    "units": {
+      "characters": 133
+    },
+    "estimate": 0,
+    "actual": 0,
+    "key": "b9a64569330d7ed8bd5ebd81183cc72edb49e7ac9fc22b702d4893eb210760a5",
+    "line": "l07",
+    "approvedBy": "budget",
+    "at": "2026-12-07T05:22:30.427Z"
+  },
+  {
+    "kind": "voice",
+    "provider": "system",
+    "model": "say:Daniel",
+    "units": {
+      "characters": 107
+    },
+    "estimate": 0,
+    "actual": 0,
+    "key": "7283ada21a25e935de3010e1e3b13c6d2bf05f03c8185b8efaff663b2719e51b",
+    "line": "l10",
+    "approvedBy": "budget",
+    "at": "2026-12-07T05:22:31.443Z"
+  },
+  {
+    "kind": "voice",
+    "provider": "system",
+    "model": "say:Daniel",
+    "units": {
+      "characters": 111
+    },
+    "estimate": 0,
+    "actual": 0,
+    "key": "44b913889602c126db22871623446e47fd0ec4446751f8fb9e328f1355515e53",
+    "line": "l09",
+    "approvedBy": "budget",
+    "at": "2026-12-07T05:22:31.455Z"
+  },
+  {
+    "kind": "voice",
+    "provider": "system",
+    "model": "say:Daniel",
+    "units": {
+      "characters": 95
+    },
+    "estimate": 0,
+    "actual": 0,
+    "key": "a510626d27ec0081ee8a1dee79cc08ac4b8523b4413b686f9061dfd9eadfbe25",
+    "line": "l03",
+    "approvedBy": "budget",
+    "at": "2026-12-07T05:34:30.736Z"
+  },
+  {
+    "kind": "voice",
+    "provider": "system",
+    "model": "say:Daniel",
+    "units": {
+      "characters": 100
+    },
+    "estimate": 0,
+    "actual": 0,
+    "key": "703669924943bddbb67582d981a180dc2733df53a9f078b101b9392c207939aa",
+    "line": "l01",
+    "approvedBy": "budget",
+    "at": "2026-12-07T05:34:30.743Z"
+  },
+  {
+    "kind": "voice",
+    "provider": "system",
+    "model": "say:Daniel",
+    "units": {
+      "characters": 89
+    },
+    "estimate": 0,
+    "actual": 0,
+    "key": "98786b62aead93c8a42b2468371b59ade15210e7bb7ebc020f2f3fb4722be6f4",
+    "line": "l08",
+    "approvedBy": "budget",
+    "at": "2026-12-07T05:34:31.743Z"
+  },
+  {
+    "kind": "voice",
+    "provider": "system",
+    "model": "say:Daniel",
+    "units": {
+      "characters": 91
+    },
+    "estimate": 0,
+    "actual": 0,
+    "key": "9067fab66b91a507ee50129014572a926ae65bfc541992a7dd73088a2d0716f0",
+    "line": "l09",
+    "approvedBy": "budget",
+    "at": "2026-12-07T05:34:31.764Z"
+  }
+]

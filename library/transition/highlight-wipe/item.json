@@ -1,0 +1,47 @@
+{
+  "id": "highlight-wipe",
+  "kind": "transition",
+  "title": "Highlighter wipe",
+  "purpose": "A broad stroke of yellow highlighter crosses the page and the next picture is behind it: a hard contrast (but, instead, on the other hand), or a new chapter.",
+  "avoid": "For a quiet change; with a highlight already on the page; more than once or twice in a film: it shouts.",
+  "moods": [],
+  "means": [
+    "contrast",
+    "chapter"
+  ],
+  "engine": "highlight-wipe",
+  "tags": [
+    "highlighter",
+    "wipe",
+    "contrast",
+    "marker"
+  ],
+  "params": {
+    "dur": {
+      "type": "number",
+      "default": 0.9,
+      "min": 0.6,
+      "max": 1.4,
+      "help": "seconds"
+    },
+    "means": {
+      "type": "enum",
+      "default": "contrast",
+      "options": [
+        "contrast",
+        "chapter"
+      ],
+      "help": "what this cut means here"
+    },
+    "why": {
+      "type": "string",
+      "default": "",
+      "help": "why the cut means it, for the treatment"
+    }
+  },
+  "styles": [
+    "sketchnote"
+  ],
+  "licence": "MIT",
+  "author": "scenedesk contributors"
+}

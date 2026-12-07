@@ -1,0 +1,13 @@
+{
+  "name": "hook",
+  "status": "info",
+  "summary": "hook ends at 5.6 s",
+  "items": [
+    {
+      "line": "l01",
+      "phrase": "still know nothing about the bird",
+      "ends": 5.6,
+      "maxSeconds": null
+    }
+  ]
+}

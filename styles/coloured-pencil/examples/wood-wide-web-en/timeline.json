@@ -1,0 +1,1142 @@
+{
+  "version": 1,
+  "duration": 78.89,
+  "gaps": {
+    "lead": 0.5,
+    "line": 0.25,
+    "chapter": 0.8,
+    "tail": 2.2
+  },
+  "lines": [
+    {
+      "id": "l01",
+      "chapter": "c1",
+      "text": "Walk into a dense forest and look down at a tiny fir sapling. Almost no sunlight reaches its needles.",
+      "start": 0.5,
+      "end": 7.34,
+      "audio": "voice/l01.wav",
+      "in": 0,
+      "words": [
+        {
+          "text": "Walk",
+          "start": 0.5,
+          "end": 0.72
+        },
+        {
+          "text": "into",
+          "start": 0.72,
+          "end": 1.04
+        },
+        {
+          "text": "a",
+          "start": 1.04,
+          "end": 1.22
+        },
+        {
+          "text": "dense",
+          "start": 1.22,
+          "end": 1.46
+        },
+        {
+          "text": "forest",
+          "start": 1.46,
+          "end": 1.9
+        },
+        {
+          "text": "and",
+          "start": 1.9,
+          "end": 2.18
+        },
+        {
+          "text": "look",
+          "start": 2.18,
+          "end": 2.42
+        },
+        {
+          "text": "down",
+          "start": 2.42,
+          "end": 2.72
+        },
+        {
+          "text": "at",
+          "start": 2.72,
+          "end": 2.92
+        },
+        {
+          "text": "a",
+          "start": 2.92,
+          "end": 3.04
+        },
+        {
+          "text": "tiny",
+          "start": 3.04,
+          "end": 3.32
+        },
+        {
+          "text": "fir",
+          "start": 3.32,
+          "end": 3.64
+        },
+        {
+          "text": "sapling",
+          "start": 3.64,
+          "end": 4.22
+        },
+        {
+          "text": "Almost",
+          "start": 4.62,
+          "end": 4.92
+        },
+        {
+          "text": "no",
+          "start": 4.92,
+          "end": 5.36
+        },
+        {
+          "text": "sunlight",
+          "start": 5.36,
+          "end": 5.78
+        },
+        {
+          "text": "reaches",
+          "start": 5.78,
+          "end": 6.28
+        },
+        {
+          "text": "its",
+          "start": 6.28,
+          "end": 6.56
+        },
+        {
+          "text": "needles",
+          "start": 6.56,
+          "end": 6.88
+        }
+      ]
+    },
+    {
+      "id": "l02",
+      "chapter": "c1",
+      "text": "Without light to make sugar, that seedling should starve. Yet it keeps growing.",
+      "start": 7.84,
+      "end": 12.75,
+      "audio": "voice/l02.wav",
+      "in": 0,
+      "words": [
+        {
+          "text": "Without",
+          "start": 7.84,
+          "end": 8.1
+        },
+        {
+          "text": "light",
+          "start": 8.1,
+          "end": 8.44
+        },
+        {
+          "text": "to",
+          "start": 8.44,
+          "end": 8.64
+        },
+        {
+          "text": "make",
+          "start": 8.64,
+          "end": 8.84
+        },
+        {
+          "text": "sugar",
+          "start": 8.84,
+          "end": 9.2
+        },
+        {
+          "text": "that",
+          "start": 9.62,
+          "end": 9.74
+        },
+        {
+          "text": "seedling",
+          "start": 9.74,
+          "end": 10.24
+        },
+        {
+          "text": "should",
+          "start": 10.24,
+          "end": 10.52
+        },
+        {
+          "text": "starve",
+          "start": 10.52,
+          "end": 11.02
+        },
+        {
+          "text": "Yet",
+          "start": 11.32,
+          "end": 11.56
+        },
+        {
+          "text": "it",
+          "start": 11.56,
+          "end": 11.74
+        },
+        {
+          "text": "keeps",
+          "start": 11.74,
+          "end": 12.04
+        },
+        {
+          "text": "growing",
+          "start": 12.04,
+          "end": 12.42
+        }
+      ]
+    },
+    {
+      "id": "l03",
+      "chapter": "c1",
+      "text": "To see why, cut the forest floor open and sink beneath the roots.",
+      "start": 13,
+      "end": 17.29,
+      "audio": "voice/l03.wav",
+      "in": 0,
+      "words": [
+        {
+          "text": "To",
+          "start": 13,
+          "end": 13.12
+        },
+        {
+          "text": "see",
+          "start": 13.12,
+          "end": 13.32
+        },
+        {
+          "text": "why",
+          "start": 13.32,
+          "end": 13.76
+        },
+        {
+          "text": "cut",
+          "start": 14.16,
+          "end": 14.34
+        },
+        {
+          "text": "the",
+          "start": 14.34,
+          "end": 14.54
+        },
+        {
+          "text": "forest",
+          "start": 14.54,
+          "end": 14.96
+        },
+        {
+          "text": "floor",
+          "start": 14.96,
+          "end": 15.3
+        },
+        {
+          "text": "open",
+          "start": 15.3,
+          "end": 15.66
+        },
+        {
+          "text": "and",
+          "start": 15.66,
+          "end": 15.86
+        },
+        {
+          "text": "sink",
+          "start": 15.86,
+          "end": 16.12
+        },
+        {
+          "text": "beneath",
+          "start": 16.12,
+          "end": 16.4
+        },
+        {
+          "text": "the",
+          "start": 16.4,
+          "end": 16.7
+        },
+        {
+          "text": "roots",
+          "start": 16.7,
+          "end": 16.96
+        }
+      ]
+    },
+    {
+      "id": "l04",
+      "chapter": "c2",
+      "text": "Under the leaf litter and dark topsoil, microscopic fungal threads wrap around the root tips of almost every tree.",
+      "start": 17.89,
+      "end": 25.16,
+      "audio": "voice/l04.wav",
+      "in": 0,
+      "words": [
+        {
+          "text": "Under",
+          "start": 17.89,
+          "end": 18.11
+        },
+        {
+          "text": "the",
+          "start": 18.11,
+          "end": 18.27
+        },
+        {
+          "text": "leaf",
+          "start": 18.27,
+          "end": 18.49
+        },
+        {
+          "text": "litter",
+          "start": 18.49,
+          "end": 18.83
+        },
+        {
+          "text": "and",
+          "start": 18.83,
+          "end": 19.09
+        },
+        {
+          "text": "dark",
+          "start": 19.09,
+          "end": 19.33
+        },
+        {
+          "text": "topsoil",
+          "start": 19.33,
+          "end": 20.19
+        },
+        {
+          "text": "microscopic",
+          "start": 20.39,
+          "end": 20.99
+        },
+        {
+          "text": "fungal",
+          "start": 20.99,
+          "end": 21.79
+        },
+        {
+          "text": "threads",
+          "start": 21.79,
+          "end": 22.21
+        },
+        {
+          "text": "wrap",
+          "start": 22.21,
+          "end": 22.39
+        },
+        {
+          "text": "around",
+          "start": 22.39,
+          "end": 22.75
+        },
+        {
+          "text": "the",
+          "start": 22.75,
+          "end": 22.95
+        },
+        {
+          "text": "root",
+          "start": 22.95,
+          "end": 23.17
+        },
+        {
+          "text": "tips",
+          "start": 23.17,
+          "end": 23.55
+        },
+        {
+          "text": "of",
+          "start": 23.55,
+          "end": 23.73
+        },
+        {
+          "text": "almost",
+          "start": 23.73,
+          "end": 24.01
+        },
+        {
+          "text": "every",
+          "start": 24.01,
+          "end": 24.43
+        },
+        {
+          "text": "tree",
+          "start": 24.43,
+          "end": 24.89
+        }
+      ]
+    },
+    {
+      "id": "l05",
+      "chapter": "c2",
+      "text": "Among all land plants, eight to nine in ten share this ancient partnership with root fungi.",
+      "start": 25.41,
+      "end": 31.2,
+      "audio": "voice/l05.wav",
+      "in": 0,
+      "words": [
+        {
+          "text": "Among",
+          "start": 25.41,
+          "end": 25.57
+        },
+        {
+          "text": "all",
+          "start": 25.57,
+          "end": 25.83
+        },
+        {
+          "text": "land",
+          "start": 25.83,
+          "end": 26.13
+        },
+        {
+          "text": "plants",
+          "start": 26.13,
+          "end": 26.77
+        },
+        {
+          "text": "eight",
+          "start": 27.15,
+          "end": 27.33
+        },
+        {
+          "text": "to",
+          "start": 27.33,
+          "end": 27.51
+        },
+        {
+          "text": "nine",
+          "start": 27.51,
+          "end": 27.75
+        },
+        {
+          "text": "in",
+          "start": 27.75,
+          "end": 27.93
+        },
+        {
+          "text": "ten",
+          "start": 27.93,
+          "end": 28.17
+        },
+        {
+          "text": "share",
+          "start": 28.17,
+          "end": 28.51
+        },
+        {
+          "text": "this",
+          "start": 28.51,
+          "end": 28.77
+        },
+        {
+          "text": "ancient",
+          "start": 28.77,
+          "end": 29.11
+        },
+        {
+          "text": "partnership",
+          "start": 29.11,
+          "end": 29.77
+        },
+        {
+          "text": "with",
+          "start": 29.77,
+          "end": 30.13
+        },
+        {
+          "text": "root",
+          "start": 30.13,
+          "end": 30.41
+        },
+        {
+          "text": "fungi",
+          "start": 30.41,
+          "end": 30.77
+        }
+      ]
+    },
+    {
+      "id": "l06",
+      "chapter": "c2",
+      "text": "It is a trade. The tree sends carbon sugars down from its sunlit leaves. The fungi bring water and phosphorus up from the soil.",
+      "start": 31.45,
+      "end": 39.6,
+      "audio": "voice/l06.wav",
+      "in": 0,
+      "words": [
+        {
+          "text": "It",
+          "start": 31.45,
+          "end": 31.59
+        },
+        {
+          "text": "is",
+          "start": 31.59,
+          "end": 31.73
+        },
+        {
+          "text": "a",
+          "start": 31.73,
+          "end": 31.85
+        },
+        {
+          "text": "trade",
+          "start": 31.85,
+          "end": 32.37
+        },
+        {
+          "text": "The",
+          "start": 32.59,
+          "end": 32.73
+        },
+        {
+          "text": "tree",
+          "start": 32.73,
+          "end": 33.01
+        },
+        {
+          "text": "sends",
+          "start": 33.01,
+          "end": 33.33
+        },
+        {
+          "text": "carbon",
+          "start": 33.33,
+          "end": 33.73
+        },
+        {
+          "text": "sugars",
+          "start": 33.73,
+          "end": 34.13
+        },
+        {
+          "text": "down",
+          "start": 34.13,
+          "end": 34.59
+        },
+        {
+          "text": "from",
+          "start": 34.59,
+          "end": 34.83
+        },
+        {
+          "text": "its",
+          "start": 34.83,
+          "end": 35.03
+        },
+        {
+          "text": "sunlit",
+          "start": 35.03,
+          "end": 35.45
+        },
+        {
+          "text": "leaves",
+          "start": 35.45,
+          "end": 35.89
+        },
+        {
+          "text": "The",
+          "start": 36.33,
+          "end": 36.43
+        },
+        {
+          "text": "fungi",
+          "start": 36.43,
+          "end": 36.79
+        },
+        {
+          "text": "bring",
+          "start": 36.79,
+          "end": 37.15
+        },
+        {
+          "text": "water",
+          "start": 37.15,
+          "end": 37.55
+        },
+        {
+          "text": "and",
+          "start": 37.55,
+          "end": 37.81
+        },
+        {
+          "text": "phosphorus",
+          "start": 37.81,
+          "end": 38.21
+        },
+        {
+          "text": "up",
+          "start": 38.21,
+          "end": 38.69
+        },
+        {
+          "text": "from",
+          "start": 38.69,
+          "end": 38.89
+        },
+        {
+          "text": "the",
+          "start": 38.89,
+          "end": 39.05
+        },
+        {
+          "text": "soil",
+          "start": 39.05,
+          "end": 39.27
+        }
+      ]
+    },
+    {
+      "id": "l07",
+      "chapter": "c2",
+      "text": "In 1997, ecologist Suzanne Simard tracked carbon in a Canadian forest. Sugars moved through shared fungi from sunlit birch to shaded fir.",
+      "start": 40.1,
+      "end": 50.44,
+      "audio": "voice/l07.wav",
+      "in": 0,
+      "words": [
+        {
+          "text": "In",
+          "start": 40.1,
+          "end": 40.24
+        },
+        {
+          "text": "1997",
+          "start": 40.24,
+          "end": 41.58
+        },
+        {
+          "text": "ecologist",
+          "start": 42.08,
+          "end": 42.7
+        },
+        {
+          "text": "Suzanne",
+          "start": 42.7,
+          "end": 43.1
+        },
+        {
+          "text": "Simard",
+          "start": 43.1,
+          "end": 43.7
+        },
+        {
+          "text": "tracked",
+          "start": 43.7,
+          "end": 44.14
+        },
+        {
+          "text": "carbon",
+          "start": 44.14,
+          "end": 44.42
+        },
+        {
+          "text": "in",
+          "start": 44.42,
+          "end": 44.64
+        },
+        {
+          "text": "a",
+          "start": 44.64,
+          "end": 44.74
+        },
+        {
+          "text": "Canadian",
+          "start": 44.74,
+          "end": 45.22
+        },
+        {
+          "text": "forest",
+          "start": 45.22,
+          "end": 45.76
+        },
+        {
+          "text": "Sugars",
+          "start": 46.22,
+          "end": 46.74
+        },
+        {
+          "text": "moved",
+          "start": 46.74,
+          "end": 46.94
+        },
+        {
+          "text": "through",
+          "start": 46.94,
+          "end": 47.3
+        },
+        {
+          "text": "shared",
+          "start": 47.3,
+          "end": 47.6
+        },
+        {
+          "text": "fungi",
+          "start": 47.6,
+          "end": 48.08
+        },
+        {
+          "text": "from",
+          "start": 48.08,
+          "end": 48.38
+        },
+        {
+          "text": "sunlit",
+          "start": 48.38,
+          "end": 48.88
+        },
+        {
+          "text": "birch",
+          "start": 48.88,
+          "end": 49.3
+        },
+        {
+          "text": "to",
+          "start": 49.3,
+          "end": 49.4
+        },
+        {
+          "text": "shaded",
+          "start": 49.4,
+          "end": 49.78
+        },
+        {
+          "text": "fir",
+          "start": 49.78,
+          "end": 50.16
+        }
+      ]
+    },
+    {
+      "id": "l08",
+      "chapter": "c3",
+      "text": "Inside each green leaf cell, sunlight turns carbon dioxide and water into sugar. That fuel feeds both canopy and soil.",
+      "start": 51.04,
+      "end": 59.71,
+      "audio": "voice/l08.wav",
+      "in": 0,
+      "words": [
+        {
+          "text": "Inside",
+          "start": 51.04,
+          "end": 51.36
+        },
+        {
+          "text": "each",
+          "start": 51.36,
+          "end": 51.76
+        },
+        {
+          "text": "green",
+          "start": 51.76,
+          "end": 52.12
+        },
+        {
+          "text": "leaf",
+          "start": 52.12,
+          "end": 52.44
+        },
+        {
+          "text": "cell",
+          "start": 52.44,
+          "end": 52.9
+        },
+        {
+          "text": "sunlight",
+          "start": 53.2,
+          "end": 53.52
+        },
+        {
+          "text": "turns",
+          "start": 53.52,
+          "end": 54.22
+        },
+        {
+          "text": "carbon",
+          "start": 54.22,
+          "end": 54.54
+        },
+        {
+          "text": "dioxide",
+          "start": 54.54,
+          "end": 55.16
+        },
+        {
+          "text": "and",
+          "start": 55.16,
+          "end": 55.54
+        },
+        {
+          "text": "water",
+          "start": 55.54,
+          "end": 55.86
+        },
+        {
+          "text": "into",
+          "start": 55.86,
+          "end": 56.2
+        },
+        {
+          "text": "sugar",
+          "start": 56.2,
+          "end": 56.64
+        },
+        {
+          "text": "That",
+          "start": 56.96,
+          "end": 57.22
+        },
+        {
+          "text": "fuel",
+          "start": 57.22,
+          "end": 57.6
+        },
+        {
+          "text": "feeds",
+          "start": 57.6,
+          "end": 58.02
+        },
+        {
+          "text": "both",
+          "start": 58.02,
+          "end": 58.36
+        },
+        {
+          "text": "canopy",
+          "start": 58.36,
+          "end": 58.78
+        },
+        {
+          "text": "and",
+          "start": 58.78,
+          "end": 59.12
+        },
+        {
+          "text": "soil",
+          "start": 59.12,
+          "end": 59.4
+        }
+      ]
+    },
+    {
+      "id": "l09",
+      "chapter": "c3",
+      "text": "A forest is not a row of separate poles. Above ground, trees reach for light; below ground, roots and fungi weave one living system.",
+      "start": 59.96,
+      "end": 69.58,
+      "audio": "voice/l09.wav",
+      "in": 0,
+      "words": [
+        {
+          "text": "A",
+          "start": 59.96,
+          "end": 60.04
+        },
+        {
+          "text": "forest",
+          "start": 60.04,
+          "end": 60.42
+        },
+        {
+          "text": "is",
+          "start": 60.42,
+          "end": 60.7
+        },
+        {
+          "text": "not",
+          "start": 60.7,
+          "end": 60.88
+        },
+        {
+          "text": "a",
+          "start": 60.88,
+          "end": 61.06
+        },
+        {
+          "text": "row",
+          "start": 61.06,
+          "end": 61.24
+        },
+        {
+          "text": "of",
+          "start": 61.24,
+          "end": 61.4
+        },
+        {
+          "text": "separate",
+          "start": 61.4,
+          "end": 61.8
+        },
+        {
+          "text": "poles",
+          "start": 61.8,
+          "end": 62.42
+        },
+        {
+          "text": "Above",
+          "start": 62.88,
+          "end": 63.08
+        },
+        {
+          "text": "ground",
+          "start": 63.08,
+          "end": 63.5
+        },
+        {
+          "text": "trees",
+          "start": 63.5,
+          "end": 64.4
+        },
+        {
+          "text": "reach",
+          "start": 64.4,
+          "end": 64.72
+        },
+        {
+          "text": "for",
+          "start": 64.72,
+          "end": 64.96
+        },
+        {
+          "text": "light",
+          "start": 64.96,
+          "end": 65.3
+        },
+        {
+          "text": "below",
+          "start": 65.66,
+          "end": 65.88
+        },
+        {
+          "text": "ground",
+          "start": 65.88,
+          "end": 66.52
+        },
+        {
+          "text": "roots",
+          "start": 66.88,
+          "end": 67.18
+        },
+        {
+          "text": "and",
+          "start": 67.18,
+          "end": 67.42
+        },
+        {
+          "text": "fungi",
+          "start": 67.42,
+          "end": 67.8
+        },
+        {
+          "text": "weave",
+          "start": 67.8,
+          "end": 68.14
+        },
+        {
+          "text": "one",
+          "start": 68.14,
+          "end": 68.44
+        },
+        {
+          "text": "living",
+          "start": 68.44,
+          "end": 68.74
+        },
+        {
+          "text": "system",
+          "start": 68.74,
+          "end": 69.28
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "chapter": "c3",
+      "text": "Next time you step on soft forest moss, remember: half the forest is hidden beneath your boots.",
+      "start": 70.18,
+      "end": 76.69,
+      "audio": "voice/l10.wav",
+      "in": 0,
+      "words": [
+        {
+          "text": "Next",
+          "start": 70.18,
+          "end": 70.42
+        },
+        {
+          "text": "time",
+          "start": 70.42,
+          "end": 70.88
+        },
+        {
+          "text": "you",
+          "start": 70.88,
+          "end": 71.04
+        },
+        {
+          "text": "step",
+          "start": 71.04,
+          "end": 71.32
+        },
+        {
+          "text": "on",
+          "start": 71.32,
+          "end": 71.58
+        },
+        {
+          "text": "soft",
+          "start": 71.58,
+          "end": 71.96
+        },
+        {
+          "text": "forest",
+          "start": 71.96,
+          "end": 72.42
+        },
+        {
+          "text": "moss",
+          "start": 72.42,
+          "end": 72.84
+        },
+        {
+          "text": "remember",
+          "start": 73.3,
+          "end": 73.6
+        },
+        {
+          "text": "half",
+          "start": 74.18,
+          "end": 74.36
+        },
+        {
+          "text": "the",
+          "start": 74.36,
+          "end": 74.58
+        },
+        {
+          "text": "forest",
+          "start": 74.58,
+          "end": 74.92
+        },
+        {
+          "text": "is",
+          "start": 74.92,
+          "end": 75.24
+        },
+        {
+          "text": "hidden",
+          "start": 75.24,
+          "end": 75.46
+        },
+        {
+          "text": "beneath",
+          "start": 75.46,
+          "end": 75.84
+        },
+        {
+          "text": "your",
+          "start": 75.84,
+          "end": 76.12
+        },
+        {
+          "text": "boots",
+          "start": 76.12,
+          "end": 76.38
+        }
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": "c1",
+      "title": "The shade",
+      "start": 0.5,
+      "end": 17.29
+    },
+    {
+      "id": "c2",
+      "title": "The underground web",
+      "start": 17.89,
+      "end": 50.44
+    },
+    {
+      "id": "c3",
+      "title": "One living system",
+      "start": 51.04,
+      "end": 76.69
+    }
+  ],
+  "marks": [
+    {
+      "line": "l01",
+      "kind": "hook",
+      "phrase": "Almost no sunlight reaches its needles",
+      "start": 4.62,
+      "end": 6.88
+    },
+    {
+      "line": "l02",
+      "kind": "key",
+      "phrase": "it keeps growing",
+      "start": 11.56,
+      "end": 12.42
+    },
+    {
+      "line": "l04",
+      "kind": "key",
+      "phrase": "microscopic fungal threads",
+      "start": 20.39,
+      "end": 22.21
+    },
+    {
+      "line": "l05",
+      "kind": "key",
+      "phrase": "ancient partnership",
+      "start": 28.77,
+      "end": 29.77
+    },
+    {
+      "line": "l06",
+      "kind": "key",
+      "phrase": "carbon sugars down",
+      "start": 33.33,
+      "end": 34.59
+    },
+    {
+      "line": "l07",
+      "kind": "key",
+      "phrase": "from sunlit birch to shaded fir",
+      "start": 48.08,
+      "end": 50.16
+    },
+    {
+      "line": "l08",
+      "kind": "key",
+      "phrase": "feeds both canopy and soil",
+      "start": 57.6,
+      "end": 59.4
+    },
+    {
+      "line": "l09",
+      "kind": "key",
+      "phrase": "one living system",
+      "start": 68.14,
+      "end": 69.28
+    },
+    {
+      "line": "l10",
+      "kind": "key",
+      "phrase": "hidden beneath your boots",
+      "start": 75.24,
+      "end": 76.38
+    }
+  ]
+}

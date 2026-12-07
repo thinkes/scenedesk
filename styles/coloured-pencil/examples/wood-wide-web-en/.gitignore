@@ -1,0 +1,15 @@
+# Made again by `scenedesk render`, `scenedesk mix`, `scenedesk music compose` and `scenedesk deliver`, so they stay out
+# of version control. Redistributable voices are kept as FLAC (macOS say voices are skipped); WAVs stay in the cache.
+/out/
+/fonts/
+/mix/
+/subtitles/
+/review/stills/
+/review/storyboard/
+/review/covers/
+/sound/foley.json
+/sound/beds.plan.json
+/music/score.wav
+/voice/*.wav
+.DS_Store
+/voice/.align/

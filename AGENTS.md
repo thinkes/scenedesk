@@ -40,7 +40,7 @@ four gates for a person's decision.
 |---|---|---|---|
 | 0 | Machine | `scenedesk doctor`; `scenedesk setup --yes` only for what doctor reports missing | |
 | 1 | Topic and brief | find a topic if none is given (topic cards); one round of questions, then defaults | |
-| 2 | Film folder | `scenedesk new films/<slug> --style <style> --lang <code> [--profile <name>]` (pick the style whose `topics` in `styles/*/style.json` fit: `ink-wash` for stories and people of the past, `stick-figure` for modern ideas told through people) | |
+| 2 | Film folder | `scenedesk new films/<slug> --style <style> --lang <code> [--profile <name>]` (pick the style whose `topics` in `styles/*/style.json` fit: `ink-wash` for stories and people of the past, `stick-figure` for modern ideas told through people, `sketchnote` for books, methods and frameworks, `archive` for history told from its records, `coloured-pencil` for nature and the body, `cutaway` for how machines work) | |
 | 3 | Treatment and script | write `TREATMENT.md`, then `script.json`; `scenedesk script <film> check`, then `print` | 1: read |
 | 4 | Voice and timeline | `scenedesk voice plan <film>`; `voice synth`; `scenedesk timeline <film>` (reports the hook) | |
 | 5 | Pictures | code-drawn scenery first; `scenedesk art find` / `take`; `scenedesk art providers` (`--provider agent` + `art fulfill` for built-in agent tools, or `art plan` / `generate` via `google`, `openai`, `antigravity` CLI, `codex` CLI or `comfyui`) | 2: look |

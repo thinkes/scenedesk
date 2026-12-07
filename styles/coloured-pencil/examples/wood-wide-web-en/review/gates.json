@@ -1,0 +1,26 @@
+[
+  {
+    "gate": "script",
+    "status": "skipped",
+    "at": "2026-12-07T05:41:44.771Z",
+    "note": "express mode"
+  },
+  {
+    "gate": "art",
+    "status": "skipped",
+    "at": "2026-12-07T05:41:44.772Z",
+    "note": "express mode"
+  },
+  {
+    "gate": "animatic",
+    "status": "skipped",
+    "at": "2026-12-07T05:41:44.772Z",
+    "note": "express mode"
+  },
+  {
+    "gate": "final",
+    "status": "skipped",
+    "at": "2026-12-07T05:41:44.772Z",
+    "note": "express mode"
+  }
+]

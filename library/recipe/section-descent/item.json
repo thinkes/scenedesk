@@ -1,0 +1,26 @@
+{
+  "id": "section-descent",
+  "kind": "recipe",
+  "title": "Down through the section",
+  "purpose": "Open on the surface the viewer knows (a field, the sea, a hand), then cut it open and sink through its layers to the one that matters: the hidden world under the familiar one.",
+  "avoid": "When the film never returns to the surface (leave the viewer somewhere they know), or for more than three layers in one descent.",
+  "moods": [],
+  "uses": [
+    "establish-push",
+    "sink",
+    "sink-through",
+    "day"
+  ],
+  "tags": [
+    "section",
+    "descent",
+    "layers",
+    "nature"
+  ],
+  "params": {},
+  "styles": [
+    "coloured-pencil"
+  ],
+  "licence": "MIT",
+  "author": "scenedesk contributors"
+}
