@@ -7,10 +7,11 @@
 #                            entries installed in ~/.agents/skills and ~/.claude/skills up to date with it
 #
 # SCENEDESK_HOME   the user's scenedesk folder (default ~/.scenedesk); the library lives in $SCENEDESK_HOME/lib
-# SCENEDESK_REPO   where to clone the library from, the first time
+# SCENEDESK_REPO   where to clone the library from, the first time (default: scenedesk on GitHub; empty: never)
 set -u
 home="${SCENEDESK_HOME:-$HOME/.scenedesk}"
 lib="$home/lib"
+repo="${SCENEDESK_REPO-https://github.com/thinkes/scenedesk.git}"
 say() { printf '%s\n' "$*"; }
 fail() { say "scenedesk bootstrap: $*" >&2; exit 1; }
 
@@ -20,10 +21,10 @@ major=$(node -p 'process.versions.node.split(".")[0]' 2>/dev/null || echo 0)
 
 if [ ! -f "$lib/cli/scenedesk.mjs" ]; then
   [ -e "$lib" ] && fail "$lib exists but holds no scenedesk library; move it away, then run this again."
-  [ -n "${SCENEDESK_REPO:-}" ] || fail "the scenedesk library is not in $lib yet, and SCENEDESK_REPO does not say where to get it. Set SCENEDESK_REPO to the repository's address, or link a working copy there with \`npm run dev-link\`."
+  [ -n "$repo" ] || fail "the scenedesk library is not in $lib yet, and SCENEDESK_REPO is empty, so it is not fetched. Unset SCENEDESK_REPO to clone it from GitHub, set it to another address, or link a working copy there with \`npm run dev-link\`."
   command -v git >/dev/null 2>&1 || fail "git is needed to fetch the library, and it is not on the PATH."
   mkdir -p "$home" || fail "cannot create $home"
-  git clone --quiet "$SCENEDESK_REPO" "$lib" || fail "could not clone $SCENEDESK_REPO into $lib"
+  git clone --quiet "$repo" "$lib" || fail "could not clone $repo into $lib"
   say "cloned the scenedesk library into $lib"
 elif [ "${1:-}" = update ]; then
   if [ -L "$lib" ]; then

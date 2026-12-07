@@ -5,6 +5,14 @@
   "type": "module",
   "private": true,
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/thinkes/scenedesk.git"
+  },
+  "homepage": "https://github.com/thinkes/scenedesk#readme",
+  "bugs": {
+    "url": "https://github.com/thinkes/scenedesk/issues"
+  },
   "engines": {
     "node": ">=22"
   },

@@ -29,15 +29,16 @@ image tool of its own, so its step 4 points at `scenedesk art providers` rather 
 
 ## What an entry does
 
-1. `bootstrap.sh` finds the library in `$SCENEDESK_HOME/lib` (by default `~/.scenedesk/lib`), cloning it from
-   `$SCENEDESK_REPO` the first time, runs `scenedesk doctor`, and prints `SCENEDESK=<path>` on its last line.
+1. `bootstrap.sh` finds the library in `$SCENEDESK_HOME/lib` (by default `~/.scenedesk/lib`), cloning it the first
+   time from https://github.com/thinkes/scenedesk (or `$SCENEDESK_REPO`; set it empty to never fetch), runs
+   `scenedesk doctor`, and prints `SCENEDESK=<path>` on its last line.
 2. If the doctor reports scenedesk's own pieces missing, the agent runs `scenedesk setup --yes`.
 3. The agent reads `$SCENEDESK/AGENTS.md` and follows it.
 4. Pictures: the host's own image tool, a remote API, ComfyUI or a local CLI.
 
 ## Installing
 
-From a clone of the library:
+From a clone of the library (`git clone https://github.com/thinkes/scenedesk.git`):
 
 ```sh
 node cli/scenedesk.mjs skill install                 # agents, and claude when ~/.claude exists
@@ -47,8 +48,9 @@ node cli/scenedesk.mjs skill status                  # where each entry is, and 
 node cli/scenedesk.mjs skill uninstall --for all
 ```
 
-In Claude Code, the plugin works too: `claude --plugin-dir <scenedesk>/skill/claude-code`, or
-`/plugin marketplace add <repository>` and then `/plugin install scenedesk@scenedesk`.
+In Claude Code, the plugin works too: `/plugin marketplace add thinkes/scenedesk` and then
+`/plugin install scenedesk@scenedesk`, or `claude --plugin-dir <scenedesk>/skill/claude-code`. A plugin, or an entry
+copied by hand, clones the library into `~/.scenedesk/lib` on first use.
 
 An entry is installed as a **copy, never a link**, so moving or deleting the clone cannot break a host. A copy is
 replaced in one step (the new one is made beside it and renamed over it), and a folder that is not a scenedesk

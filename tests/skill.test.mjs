@@ -25,10 +25,10 @@ function bareClone() {
   return bare;
 }
 
-/** Run bootstrap.sh with these variables (HOME is always a fresh folder); its output, last line and whether it cloned. */
+/** Run bootstrap.sh with these variables (HOME is always a fresh folder, and nothing is fetched from the network
+ * unless SCENEDESK_REPO is given); its output, last line and whether it cloned. */
 function bootstrap(vars, args = []) {
-  const env = { ...process.env, HOME: tmpDir('user home'), ...vars };
-  if (!('SCENEDESK_REPO' in vars)) delete env.SCENEDESK_REPO;
+  const env = { ...process.env, HOME: tmpDir('user home'), SCENEDESK_REPO: '', ...vars };
   const r = spawnSync('/bin/sh', [join(ROOT, 'skill', 'bootstrap.sh'), ...args], { encoding: 'utf8', env });
   const lines = r.stdout.trim().split('\n');
   return { status: r.status, stdout: r.stdout, stderr: r.stderr, lastLine: lines.at(-1), cloned: /^cloned the scenedesk library/m.test(r.stdout) };
@@ -218,11 +218,12 @@ test('bootstrap clones from a local bare repo, then is idempotent, and update re
   assert.equal(existsSync(entryPath(CLAUDE, home)), false, 'update adds no entry that was not there');
 });
 
-test('bootstrap with no library and nowhere to fetch it says how to fix it, and installs nothing', { skip: isWindows }, () => {
+test('bootstrap with no library and fetching turned off says how to fix it, and installs nothing', { skip: isWindows }, () => {
   const h = tmpDir('home');
   const r = bootstrap({ SCENEDESK_HOME: h });
   assert.equal(r.status, 1);
-  assert.match(r.stderr, /SCENEDESK_REPO.*npm run dev-link/);
+  assert.match(r.stderr, /SCENEDESK_REPO is empty.*GitHub.*npm run dev-link/);
+  assert.match(readFileSync(join(ROOT, 'skill', 'bootstrap.sh'), 'utf8'), /SCENEDESK_REPO-https:\/\/github\.com\/[^/]+\/scenedesk\.git/, 'unset, it clones from GitHub');
   assert.equal(existsSync(join(h, 'lib')), false);
   mkdirSync(join(h, 'lib'));
   writeFileSync(join(h, 'lib', 'notes.txt'), 'mine');

@@ -30,10 +30,12 @@ node cli/scenedesk.mjs setup --yes
 Install the skill in your agents:
 
 ```sh
+git clone https://github.com/thinkes/scenedesk.git && cd scenedesk
 node cli/scenedesk.mjs skill install    # ~/.agents/skills (Antigravity, Codex, Cursor, …) and ~/.claude/skills
 ```
 
-Claude Code can also take it as a plugin, from `skill/claude-code` or with this repository as a marketplace. See
+Claude Code can also take it as a plugin: `/plugin marketplace add thinkes/scenedesk`, then
+`/plugin install scenedesk@scenedesk`. See
 [skill/README.md](skill/README.md) for the two entries, project installs, and how they stay up to date. Then say
 one sentence:
 
@@ -67,6 +69,7 @@ For the agent, the rulebook starts at [AGENTS.md](AGENTS.md). For people, the do
 | style | name | topics | techniques |
 |---|---|---|---|
 | `ink-wash` | Ink wash | Eastern stories, fables, people of the past, poetry, philosophy, history before photographs | side-by-side, counting, relation-map |
+| `sketchnote` | Sketchnote | books and their ideas, methods and how-tos, talks and lectures, frameworks and mental models, learning and work habits, a summary on one page | side-by-side, counting, relation-map |
 | `stick-figure` | Stick-figure explainer | modern psychology, relationships, choices and habits, everyday decisions, how groups behave, ideas that fit on a napkin | side-by-side, counting, relation-map |
 <!-- styles:end -->
 
@@ -76,11 +79,11 @@ For the agent, the rulebook starts at [AGENTS.md](AGENTS.md). For people, the do
 | kind | items | by style |
 |---|---|---|
 | atmosphere | 6 | ink-wash 6, stick-figure 4 |
-| camera | 12 | ink-wash 12, stick-figure 12 |
-| light | 11 | ink-wash 11, stick-figure 9 |
-| recipe | 12 | ink-wash 12, stick-figure 10 |
+| camera | 13 | ink-wash 12, sketchnote 13, stick-figure 12 |
+| light | 11 | ink-wash 11, sketchnote 7, stick-figure 9 |
+| recipe | 13 | ink-wash 12, sketchnote 10, stick-figure 10 |
 | sound | 33 | any 33, ink-wash 1 |
-| transition | 14 | ink-wash 11, stick-figure 7 |
+| transition | 17 | ink-wash 11, sketchnote 7, stick-figure 7 |
 <!-- library:end -->
 
 `npm run gen:index` regenerates `library/index.json` and these tables. `scenedesk library gallery` makes a short
