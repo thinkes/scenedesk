@@ -1,0 +1,38 @@
+{
+  "id": "night-lamp",
+  "kind": "light",
+  "title": "Night, lamplit",
+  "purpose": "Night with a lamp: dark paper and one warm pool on the subject, the rest falling away.",
+  "avoid": "For an outdoor scene with no lamp in it.",
+  "moods": [
+    "calm",
+    "tension"
+  ],
+  "tags": [
+    "night",
+    "lamp",
+    "pool"
+  ],
+  "params": {
+    "gain": {
+      "type": "number",
+      "default": 1,
+      "min": 0.3,
+      "max": 1.5,
+      "help": "how bright the lamp is"
+    },
+    "radius": {
+      "type": "number",
+      "default": 0.35,
+      "min": 0.15,
+      "max": 0.6,
+      "help": "the pool, as a share of the frame height"
+    }
+  },
+  "styles": [
+    "ink-wash",
+    "stick-figure"
+  ],
+  "licence": "MIT",
+  "author": "scenedesk contributors"
+}

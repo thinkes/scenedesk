@@ -1,0 +1,8 @@
+{
+  "entries": [
+    { "write": "AI", "say": "A I" },
+    { "write": "km/h", "say": "kilometres per hour" },
+    { "write": "e.g.", "say": "for example" },
+    { "write": "Edinburgh", "say": "ED-in-bruh" }
+  ]
+}

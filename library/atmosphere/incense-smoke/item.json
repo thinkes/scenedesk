@@ -1,0 +1,40 @@
+{
+  "id": "incense-smoke",
+  "kind": "atmosphere",
+  "title": "Incense smoke",
+  "purpose": "Smoke rising from a point (incense, a fire, a pipe): a temple, a room, thought, time standing still.",
+  "avoid": "Without a source in the picture: smoke must come from something.",
+  "moods": [],
+  "bed": "synth:room",
+  "tags": [
+    "smoke",
+    "incense",
+    "temple"
+  ],
+  "params": {
+    "density": {
+      "type": "number",
+      "default": 0.6,
+      "min": 0.2,
+      "max": 1
+    },
+    "x": {
+      "type": "number",
+      "default": -1,
+      "min": -1,
+      "max": 4000,
+      "help": "the source in scene units (-1: the subject)"
+    },
+    "y": {
+      "type": "number",
+      "default": -1,
+      "min": -1,
+      "max": 4000
+    }
+  },
+  "styles": [
+    "ink-wash"
+  ],
+  "licence": "MIT",
+  "author": "scenedesk contributors"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "scale-out",
+  "kind": "camera",
+  "title": "Scale out",
+  "purpose": "From the subject at the centre out to the whole: how small it is, how far it has come, how much is around it.",
+  "avoid": "When the whole adds nothing to the point.",
+  "moods": [],
+  "tags": [
+    "scale",
+    "pull"
+  ],
+  "params": {
+    "push": {
+      "type": "number",
+      "default": 0.13,
+      "min": 0.06,
+      "max": 0.13
+    }
+  },
+  "styles": [
+    "ink-wash",
+    "stick-figure"
+  ],
+  "licence": "MIT",
+  "author": "scenedesk contributors"
+}

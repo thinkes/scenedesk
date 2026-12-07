@@ -1,0 +1,27 @@
+{
+  "id": "scale-in",
+  "kind": "camera",
+  "title": "Scale in",
+  "purpose": "Push all the way in, bringing the subject to the centre: something small is about to matter.",
+  "avoid": "For a subject already large in frame; the push stops at the style limit.",
+  "moods": [],
+  "tags": [
+    "scale",
+    "push",
+    "detail"
+  ],
+  "params": {
+    "push": {
+      "type": "number",
+      "default": 0.13,
+      "min": 0.06,
+      "max": 0.13
+    }
+  },
+  "styles": [
+    "ink-wash",
+    "stick-figure"
+  ],
+  "licence": "MIT",
+  "author": "scenedesk contributors"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "ink-bloom-slow",
+  "kind": "transition",
+  "title": "Ink bloom, slow",
+  "purpose": "A blot of ink spreads and the next scene is found inside it: a long passage of time, a new place, or a new chapter, with weight.",
+  "avoid": "Between shots of one scene, in a fast run of shots, or more than about twice a minute.",
+  "moods": [],
+  "means": [
+    "time",
+    "place",
+    "chapter"
+  ],
+  "engine": "ink-bloom",
+  "tags": [
+    "bloom",
+    "ink",
+    "slow"
+  ],
+  "params": {
+    "dur": {
+      "type": "number",
+      "default": 1.8,
+      "min": 1.2,
+      "max": 2.4,
+      "help": "seconds"
+    },
+    "means": {
+      "type": "enum",
+      "default": "time",
+      "options": [
+        "time",
+        "place",
+        "chapter"
+      ],
+      "help": "what this cut means here"
+    },
+    "why": {
+      "type": "string",
+      "default": "",
+      "help": "why the cut means it, for the treatment"
+    }
+  },
+  "styles": [
+    "ink-wash"
+  ],
+  "licence": "MIT",
+  "author": "scenedesk contributors"
+}

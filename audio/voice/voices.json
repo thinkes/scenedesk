@@ -1,0 +1,32 @@
+{
+  "note": "A short list of voices that suit explainer films, by provider and language. Any voice the provider offers works; these are starting points. Volcano Engine 2.0 voices use the resource seed-tts-2.0.",
+  "volcengine": {
+    "zh": [
+      { "voice": "zh_male_yuanboxiaoshu_uranus_bigtts", "name": "渊博小叔", "fits": "knowledge and history: an erudite, warm male narrator" },
+      { "voice": "zh_male_cixingjieshuonan_uranus_bigtts", "name": "磁性解说男声", "fits": "documentary narration, deep and steady" },
+      { "voice": "zh_male_jieshuoxiaoming_uranus_bigtts", "name": "解说小明", "fits": "lively explainers and science" },
+      { "voice": "zh_male_xuanyijieshuo_uranus_bigtts", "name": "悬疑解说", "fits": "mysteries and history with suspense" },
+      { "voice": "zh_female_zhixingnv_uranus_bigtts", "name": "知性女声", "fits": "calm, thoughtful female narrator" },
+      { "voice": "zh_female_cancan_uranus_bigtts", "name": "知性灿灿", "fits": "bright, clear female explainer" },
+      { "voice": "zh_male_m191_uranus_bigtts", "name": "云舟", "fits": "neutral, modern male voice" },
+      { "voice": "zh_female_vv_uranus_bigtts", "name": "Vivi", "fits": "friendly, conversational female voice" }
+    ],
+    "en": [
+      { "voice": "en_male_tim_uranus_bigtts", "name": "Tim", "fits": "clear male narrator" },
+      { "voice": "en_female_dacey_uranus_bigtts", "name": "Dacey", "fits": "warm female narrator" }
+    ]
+  },
+  "openai": {
+    "*": [
+      { "voice": "sage", "name": "Sage", "fits": "calm, thoughtful; good for stories" },
+      { "voice": "onyx", "name": "Onyx", "fits": "deep male narrator" },
+      { "voice": "nova", "name": "Nova", "fits": "bright female explainer" },
+      { "voice": "fable", "name": "Fable", "fits": "storyteller, slightly British" },
+      { "voice": "alloy", "name": "Alloy", "fits": "neutral" }
+    ]
+  },
+  "system": {
+    "zh": [{ "voice": "Tingting", "name": "Tingting", "fits": "free and offline; personal non-commercial local drafts only (Apple macOS SLA forbids redistribution)" }],
+    "en": [{ "voice": "Samantha", "name": "Samantha", "fits": "free and offline; personal non-commercial local drafts only (Apple macOS SLA forbids redistribution)" }]
+  }
+}

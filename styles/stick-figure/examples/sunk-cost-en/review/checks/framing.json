@@ -1,0 +1,17 @@
+{
+  "name": "framing",
+  "status": "pass",
+  "summary": "2 cut(s) within a scene, none a jump",
+  "items": [
+    {
+      "cut": "s01 → s02",
+      "status": "n/a",
+      "message": "s01 → s02: no asset to compare; the size changes from wide to medium"
+    },
+    {
+      "cut": "s09 → s10",
+      "status": "n/a",
+      "message": "s09 → s10: no asset to compare; the size changes from wide to wide"
+    }
+  ]
+}

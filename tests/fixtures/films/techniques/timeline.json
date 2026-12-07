@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "duration": 9.0,
+  "gaps": {
+    "lead": 0.5,
+    "line": 0.25,
+    "chapter": 0.8,
+    "tail": 1.0
+  },
+  "chapters": [
+    {
+      "id": "c1",
+      "title": "One",
+      "start": 0.5,
+      "end": 8.0
+    }
+  ],
+  "marks": [],
+  "lines": [
+    {
+      "id": "l01",
+      "chapter": "c1",
+      "text": "They said bad luck; he said maybe.",
+      "start": 0.5,
+      "end": 2.8,
+      "words": []
+    },
+    {
+      "id": "l02",
+      "chapter": "c1",
+      "text": "Nine in ten died.",
+      "start": 3.0,
+      "end": 5.2,
+      "words": []
+    },
+    {
+      "id": "l03",
+      "chapter": "c1",
+      "text": "One thing led to another.",
+      "start": 5.5,
+      "end": 8.0,
+      "words": []
+    }
+  ]
+}

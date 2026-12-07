@@ -1,0 +1,25 @@
+{
+  "id": "reveal",
+  "kind": "recipe",
+  "title": "Reveal",
+  "purpose": "A detail pulls back to the whole scene while the light comes up: the meaning of the detail arrives with its context.",
+  "avoid": "When the detail cannot be read alone, or the whole is already known.",
+  "moods": [],
+  "uses": [
+    "reveal-pull",
+    "focus-pool",
+    "day"
+  ],
+  "tags": [
+    "reveal",
+    "pull",
+    "surprise"
+  ],
+  "params": {},
+  "styles": [
+    "ink-wash",
+    "stick-figure"
+  ],
+  "licence": "MIT",
+  "author": "scenedesk contributors"
+}

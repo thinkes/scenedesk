@@ -1,0 +1,26 @@
+{
+  "note": "The ink-wash image recipe: how a subject becomes a prompt. Prompts are `${prefix} ${subject}. ${kinds[kind].suffix}`; a scene adds the words for its shot size and angle. Cut-outs (characters, props, icons) are drawn on flat paper and keyed to transparency.",
+  "prefix": "A traditional Chinese ink wash painting (shuimo) on warm, slightly textured xuan paper:",
+  "kinds": {
+    "anchor": { "suffix": "Expressive wet and dry brushwork, graded ink washes from deep black to pale grey, a few restrained touches of ochre and indigo, generous empty space, the quiet mood of a Song dynasty album leaf.", "size": "1536x1024", "cutout": false },
+    "character": { "suffix": "A single figure, full body, standing on nothing, isolated on plain flat warm paper with a wide empty margin all round; fluid brush outlines, light ink washes, a touch of ochre; no ground, no shadow, no background scenery.", "size": "1024x1536", "cutout": true },
+    "prop": { "suffix": "A single object, isolated on plain flat warm paper with a wide empty margin all round; confident brush outline, soft wash; no ground, no shadow, no background.", "size": "1024x1024", "cutout": true },
+    "icon": { "suffix": "A small simple emblem drawn in a few bold brush strokes, centred on plain flat warm paper with a wide empty margin; no ground, no background.", "size": "1024x1024", "cutout": true },
+    "scene": { "suffix": "A full painted scene that fills the frame edge to edge, layered mist and depth, distant forms fading to pale washes, plenty of breathing space.", "size": "1536x1024", "cutout": false }
+  },
+  "framing": {
+    "sizes": {
+      "wide": "a wide view, the figures small within a large landscape",
+      "medium": "a medium view, the figure seen from the knees up",
+      "close": "a close view, the face or hands filling much of the frame",
+      "detail": "an intimate detail of a single object, very close"
+    },
+    "angles": {
+      "eye": "seen at eye level",
+      "high": "seen from above, looking down",
+      "low": "seen from below, looking up",
+      "top": "seen from directly overhead"
+    }
+  },
+  "avoid": ["photorealism", "3D rendering", "digital gradients", "saturated colours", "thick black outlines", "cartoon or anime style", "modern objects"]
+}

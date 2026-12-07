@@ -1,0 +1,46 @@
+{
+  "id": "paper-fade",
+  "kind": "transition",
+  "title": "Paper fade",
+  "purpose": "The picture fades to bare paper, then the next comes up: a chapter break, a pause to breathe.",
+  "avoid": "Inside a chapter, where it stops the story dead.",
+  "moods": [],
+  "means": [
+    "chapter",
+    "time"
+  ],
+  "engine": "paper-fade",
+  "tags": [
+    "fade",
+    "paper",
+    "chapter"
+  ],
+  "params": {
+    "dur": {
+      "type": "number",
+      "default": 1.4,
+      "min": 1,
+      "max": 2.2,
+      "help": "seconds"
+    },
+    "means": {
+      "type": "enum",
+      "default": "chapter",
+      "options": [
+        "chapter",
+        "time"
+      ],
+      "help": "what this cut means here"
+    },
+    "why": {
+      "type": "string",
+      "default": "",
+      "help": "why the cut means it, for the treatment"
+    }
+  },
+  "styles": [
+    "ink-wash"
+  ],
+  "licence": "MIT",
+  "author": "scenedesk contributors"
+}

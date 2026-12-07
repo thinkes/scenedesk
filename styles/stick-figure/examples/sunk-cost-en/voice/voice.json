@@ -1,0 +1,1316 @@
+{
+  "l01": {
+    "key": "fd3c10dba3ee23cc488989e9777bfc8b374c8a3cc52cd80a3271d7bb83aee49b",
+    "provider": "system",
+    "model": "say:Daniel",
+    "voice": "Daniel",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 5.852833333333334,
+    "text": "You paid fifteen dollars for a movie ticket. Twenty minutes in, you know the movie is bad.",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "You",
+          "start": 0,
+          "end": 0.12,
+          "prob": 0.747
+        },
+        {
+          "text": "paid",
+          "start": 0.12,
+          "end": 0.36,
+          "prob": 0.983
+        },
+        {
+          "text": "fifteen",
+          "start": 0.36,
+          "end": 0.78,
+          "prob": 0.044
+        },
+        {
+          "text": "dollars",
+          "start": 0.78,
+          "end": 1.24,
+          "prob": 0.996
+        },
+        {
+          "text": "for",
+          "start": 1.24,
+          "end": 1.56,
+          "prob": 0.997
+        },
+        {
+          "text": "a",
+          "start": 1.56,
+          "end": 1.72,
+          "prob": 0.999
+        },
+        {
+          "text": "movie",
+          "start": 1.72,
+          "end": 1.98,
+          "prob": 0.994
+        },
+        {
+          "text": "ticket.",
+          "start": 1.98,
+          "end": 2.5,
+          "prob": 0.331
+        },
+        {
+          "text": "Twenty",
+          "start": 2.86,
+          "end": 3.12,
+          "prob": 0.639
+        },
+        {
+          "text": "minutes",
+          "start": 3.12,
+          "end": 3.52,
+          "prob": 0.989
+        },
+        {
+          "text": "in,",
+          "start": 3.52,
+          "end": 3.88,
+          "prob": 0.993
+        },
+        {
+          "text": "you",
+          "start": 4.24,
+          "end": 4.36,
+          "prob": 0.957
+        },
+        {
+          "text": "know",
+          "start": 4.36,
+          "end": 4.52,
+          "prob": 0.997
+        },
+        {
+          "text": "the",
+          "start": 4.52,
+          "end": 4.68,
+          "prob": 0.017
+        },
+        {
+          "text": "movie",
+          "start": 4.68,
+          "end": 4.96,
+          "prob": 0.996
+        },
+        {
+          "text": "is",
+          "start": 4.96,
+          "end": 5.2,
+          "prob": 0.973
+        },
+        {
+          "text": "bad.",
+          "start": 5.2,
+          "end": 5.46,
+          "prob": 0.981
+        }
+      ]
+    }
+  },
+  "l02": {
+    "key": "e1f27b314cedda390173844af6ebdd20ef327581786554388372e93c77fa3823",
+    "provider": "system",
+    "model": "say:Daniel",
+    "voice": "Daniel",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 3.1218958333333333,
+    "text": "So what do you do? Most people stay.",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "So",
+          "start": 0,
+          "end": 0.24,
+          "prob": 0.826
+        },
+        {
+          "text": "what",
+          "start": 0.24,
+          "end": 0.5,
+          "prob": 0.942
+        },
+        {
+          "text": "do",
+          "start": 0.5,
+          "end": 0.78,
+          "prob": 0.995
+        },
+        {
+          "text": "you",
+          "start": 0.78,
+          "end": 0.94,
+          "prob": 0.993
+        },
+        {
+          "text": "do?",
+          "start": 0.94,
+          "end": 1.2,
+          "prob": 0.998
+        },
+        {
+          "text": "Most",
+          "start": 1.54,
+          "end": 1.82,
+          "prob": 0.905
+        },
+        {
+          "text": "people",
+          "start": 1.82,
+          "end": 2.22,
+          "prob": 0.996
+        },
+        {
+          "text": "stay.",
+          "start": 2.22,
+          "end": 2.62,
+          "prob": 0.961
+        }
+      ]
+    }
+  },
+  "l03": {
+    "key": "477cec827ffc6ce7caee58794c32b310f6e80697a4a83bc801636b61a0ae1084",
+    "provider": "system",
+    "model": "say:Daniel",
+    "voice": "Daniel",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 5.667604166666667,
+    "text": "Not because they enjoy it. Because leaving feels like throwing the fifteen dollars away.",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "Not",
+          "start": 0,
+          "end": 0.2,
+          "prob": 0.361
+        },
+        {
+          "text": "because",
+          "start": 0.2,
+          "end": 0.54,
+          "prob": 0.982
+        },
+        {
+          "text": "they",
+          "start": 0.54,
+          "end": 0.82,
+          "prob": 0.008
+        },
+        {
+          "text": "enjoy",
+          "start": 0.82,
+          "end": 1.18,
+          "prob": 0.992
+        },
+        {
+          "text": "it.",
+          "start": 1.18,
+          "end": 1.5,
+          "prob": 0.989
+        },
+        {
+          "text": "Because",
+          "start": 1.76,
+          "end": 2.12,
+          "prob": 0.955
+        },
+        {
+          "text": "leaving",
+          "start": 2.12,
+          "end": 2.5,
+          "prob": 0.962
+        },
+        {
+          "text": "feels",
+          "start": 2.5,
+          "end": 2.98,
+          "prob": 0.983
+        },
+        {
+          "text": "like",
+          "start": 2.98,
+          "end": 3.3,
+          "prob": 0.997
+        },
+        {
+          "text": "throwing",
+          "start": 3.3,
+          "end": 3.78,
+          "prob": 0.542
+        },
+        {
+          "text": "the",
+          "start": 3.78,
+          "end": 3.92,
+          "prob": 0.4
+        },
+        {
+          "text": "fifteen",
+          "start": 3.92,
+          "end": 4.3,
+          "prob": 0.118
+        },
+        {
+          "text": "dollars",
+          "start": 4.3,
+          "end": 4.74,
+          "prob": 0.989
+        },
+        {
+          "text": "away.",
+          "start": 4.74,
+          "end": 5.06,
+          "prob": 0.996
+        }
+      ]
+    }
+  },
+  "l04": {
+    "key": "e20490abf3b32de0259bd6fdbf053c5182b22d9ad8804a7560ac3c46db6f0f61",
+    "provider": "system",
+    "model": "say:Daniel",
+    "voice": "Daniel",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 4.993645833333333,
+    "text": "But the money is gone either way. Staying only adds two more hours to the bill.",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "But",
+          "start": 0,
+          "end": 0.14,
+          "prob": 0.565
+        },
+        {
+          "text": "the",
+          "start": 0.14,
+          "end": 0.3,
+          "prob": 0.003
+        },
+        {
+          "text": "money",
+          "start": 0.3,
+          "end": 0.54,
+          "prob": 0.992
+        },
+        {
+          "text": "is",
+          "start": 0.54,
+          "end": 0.8,
+          "prob": 0.937
+        },
+        {
+          "text": "gone",
+          "start": 0.8,
+          "end": 1.02,
+          "prob": 0.996
+        },
+        {
+          "text": "either",
+          "start": 1.02,
+          "end": 1.3,
+          "prob": 0.956
+        },
+        {
+          "text": "way.",
+          "start": 1.3,
+          "end": 1.74,
+          "prob": 0.997
+        },
+        {
+          "text": "Staying",
+          "start": 2.12,
+          "end": 2.56,
+          "prob": 0.926
+        },
+        {
+          "text": "only",
+          "start": 2.56,
+          "end": 2.78,
+          "prob": 0.973
+        },
+        {
+          "text": "adds",
+          "start": 2.78,
+          "end": 3.08,
+          "prob": 0.997
+        },
+        {
+          "text": "two",
+          "start": 3.08,
+          "end": 3.36,
+          "prob": 0.192
+        },
+        {
+          "text": "more",
+          "start": 3.36,
+          "end": 3.6,
+          "prob": 0.992
+        },
+        {
+          "text": "hours",
+          "start": 3.6,
+          "end": 3.98,
+          "prob": 0.971
+        },
+        {
+          "text": "to",
+          "start": 3.98,
+          "end": 4.2,
+          "prob": 0.396
+        },
+        {
+          "text": "the",
+          "start": 4.2,
+          "end": 4.34,
+          "prob": 0.47
+        },
+        {
+          "text": "bill.",
+          "start": 4.34,
+          "end": 4.52,
+          "prob": 0.96
+        }
+      ]
+    }
+  },
+  "l05": {
+    "key": "9e9c510f8065a6f640e50bf2b6ae87810d35a756bb9d66b937e3f0bcf81e2002",
+    "provider": "system",
+    "model": "say:Daniel",
+    "voice": "Daniel",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 6.7359583333333335,
+    "text": "Economists call this the sunk cost fallacy: we let what we already spent decide what we do next.",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "Economists",
+          "start": 0,
+          "end": 0.66,
+          "prob": 0.856
+        },
+        {
+          "text": "call",
+          "start": 0.66,
+          "end": 1,
+          "prob": 0.991
+        },
+        {
+          "text": "this",
+          "start": 1,
+          "end": 1.26,
+          "prob": 0.001
+        },
+        {
+          "text": "the",
+          "start": 1.26,
+          "end": 1.4,
+          "prob": 0.005
+        },
+        {
+          "text": "sunk",
+          "start": 1.4,
+          "end": 1.66,
+          "prob": 0.688
+        },
+        {
+          "text": "cost",
+          "start": 1.66,
+          "end": 2.02,
+          "prob": 0.903
+        },
+        {
+          "text": "fallacy,",
+          "start": 2.02,
+          "end": 2.68,
+          "prob": 0.993
+        },
+        {
+          "text": "we",
+          "start": 3,
+          "end": 3.14,
+          "prob": 0.883
+        },
+        {
+          "text": "let",
+          "start": 3.14,
+          "end": 3.38,
+          "prob": 0.948
+        },
+        {
+          "text": "what",
+          "start": 3.38,
+          "end": 3.62,
+          "prob": 0.919
+        },
+        {
+          "text": "we",
+          "start": 3.62,
+          "end": 3.86,
+          "prob": 0.995
+        },
+        {
+          "text": "already",
+          "start": 3.86,
+          "end": 4.2,
+          "prob": 0.963
+        },
+        {
+          "text": "spent",
+          "start": 4.2,
+          "end": 4.58,
+          "prob": 0.948
+        },
+        {
+          "text": "decide",
+          "start": 4.58,
+          "end": 5.02,
+          "prob": 0.982
+        },
+        {
+          "text": "what",
+          "start": 5.02,
+          "end": 5.4,
+          "prob": 0.995
+        },
+        {
+          "text": "we",
+          "start": 5.4,
+          "end": 5.64,
+          "prob": 0.996
+        },
+        {
+          "text": "do",
+          "start": 5.64,
+          "end": 5.82,
+          "prob": 0.994
+        },
+        {
+          "text": "next.",
+          "start": 5.82,
+          "end": 6.08,
+          "prob": 0.994
+        }
+      ]
+    }
+  },
+  "l06": {
+    "key": "c0c94393f27fd6604cd0dd1cbe2f526201deb95cac65d83a8a88daf08895837c",
+    "provider": "system",
+    "model": "say:Daniel",
+    "voice": "Daniel",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 8.674,
+    "text": "Governments do it too. Britain and France kept paying for the Concorde, long after it was clear the plane would never pay for itself.",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "Governments",
+          "start": 0,
+          "end": 0.56,
+          "prob": 0.803
+        },
+        {
+          "text": "do",
+          "start": 0.56,
+          "end": 0.78,
+          "prob": 0.993
+        },
+        {
+          "text": "it",
+          "start": 0.78,
+          "end": 0.92,
+          "prob": 0.998
+        },
+        {
+          "text": "too.",
+          "start": 0.92,
+          "end": 1.3,
+          "prob": 0.003
+        },
+        {
+          "text": "Britain",
+          "start": 1.68,
+          "end": 2,
+          "prob": 0.958
+        },
+        {
+          "text": "and",
+          "start": 2,
+          "end": 2.26,
+          "prob": 0.99
+        },
+        {
+          "text": "France",
+          "start": 2.26,
+          "end": 2.74,
+          "prob": 1
+        },
+        {
+          "text": "kept",
+          "start": 2.74,
+          "end": 3.08,
+          "prob": 0.998
+        },
+        {
+          "text": "paying",
+          "start": 3.08,
+          "end": 3.46,
+          "prob": 0.998
+        },
+        {
+          "text": "for",
+          "start": 3.46,
+          "end": 3.72,
+          "prob": 0.998
+        },
+        {
+          "text": "the",
+          "start": 3.72,
+          "end": 3.86,
+          "prob": 0.015
+        },
+        {
+          "text": "Concorde,",
+          "start": 3.86,
+          "end": 4.54,
+          "prob": 0.695
+        },
+        {
+          "text": "long",
+          "start": 4.76,
+          "end": 4.98,
+          "prob": 0.988
+        },
+        {
+          "text": "after",
+          "start": 4.98,
+          "end": 5.3,
+          "prob": 0.991
+        },
+        {
+          "text": "it",
+          "start": 5.3,
+          "end": 5.58,
+          "prob": 0.936
+        },
+        {
+          "text": "was",
+          "start": 5.58,
+          "end": 5.76,
+          "prob": 0.99
+        },
+        {
+          "text": "clear",
+          "start": 5.76,
+          "end": 6.04,
+          "prob": 0.976
+        },
+        {
+          "text": "the",
+          "start": 6.04,
+          "end": 6.24,
+          "prob": 0.066
+        },
+        {
+          "text": "plane",
+          "start": 6.24,
+          "end": 6.56,
+          "prob": 0.95
+        },
+        {
+          "text": "would",
+          "start": 6.56,
+          "end": 6.74,
+          "prob": 0.917
+        },
+        {
+          "text": "never",
+          "start": 6.74,
+          "end": 7.02,
+          "prob": 0.971
+        },
+        {
+          "text": "pay",
+          "start": 7.02,
+          "end": 7.34,
+          "prob": 0.938
+        },
+        {
+          "text": "for",
+          "start": 7.34,
+          "end": 7.62,
+          "prob": 0.96
+        },
+        {
+          "text": "itself.",
+          "start": 7.62,
+          "end": 7.84,
+          "prob": 0.945
+        }
+      ]
+    }
+  },
+  "l07": {
+    "key": "3b76f0192a75de6c50fa60f904abe4d73bcbc9f3de9ca78c32191d13773776da",
+    "provider": "system",
+    "model": "say:Daniel",
+    "voice": "Daniel",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 4.770604166666667,
+    "text": "The more we have spent, the harder it is to stop. So we spend more.",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "The",
+          "start": 0,
+          "end": 0.14,
+          "prob": 0.683
+        },
+        {
+          "text": "more",
+          "start": 0.14,
+          "end": 0.32,
+          "prob": 0.995
+        },
+        {
+          "text": "we",
+          "start": 0.32,
+          "end": 0.52,
+          "prob": 0.996
+        },
+        {
+          "text": "have",
+          "start": 0.52,
+          "end": 0.7,
+          "prob": 0.995
+        },
+        {
+          "text": "spent,",
+          "start": 0.7,
+          "end": 1.1,
+          "prob": 0.967
+        },
+        {
+          "text": "the",
+          "start": 1.5,
+          "end": 1.62,
+          "prob": 0.993
+        },
+        {
+          "text": "harder",
+          "start": 1.62,
+          "end": 1.9,
+          "prob": 0.998
+        },
+        {
+          "text": "it",
+          "start": 1.9,
+          "end": 2.12,
+          "prob": 0.998
+        },
+        {
+          "text": "is",
+          "start": 2.12,
+          "end": 2.28,
+          "prob": 0.999
+        },
+        {
+          "text": "to",
+          "start": 2.28,
+          "end": 2.44,
+          "prob": 0
+        },
+        {
+          "text": "stop.",
+          "start": 2.44,
+          "end": 2.8,
+          "prob": 0.768
+        },
+        {
+          "text": "So",
+          "start": 3.14,
+          "end": 3.4,
+          "prob": 0.906
+        },
+        {
+          "text": "we",
+          "start": 3.4,
+          "end": 3.6,
+          "prob": 0.983
+        },
+        {
+          "text": "spend",
+          "start": 3.6,
+          "end": 3.9,
+          "prob": 0.963
+        },
+        {
+          "text": "more.",
+          "start": 3.9,
+          "end": 4.3,
+          "prob": 0.992
+        }
+      ]
+    }
+  },
+  "l08": {
+    "key": "2ae330b89d5da77a1f901335e2b2a64e9e2274b38a550c8398041b73314b49c3",
+    "provider": "system",
+    "model": "say:Daniel",
+    "voice": "Daniel",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 3.346791666666667,
+    "text": "Here is the way out. Ask a different question.",
+    "aligned": {
+      "model": "small",
+      "in": 0.01,
+      "words": [
+        {
+          "text": "Here",
+          "start": 0,
+          "end": 0.22,
+          "prob": 0.78
+        },
+        {
+          "text": "is",
+          "start": 0.22,
+          "end": 0.44,
+          "prob": 0.97
+        },
+        {
+          "text": "the",
+          "start": 0.44,
+          "end": 0.56,
+          "prob": 0.002
+        },
+        {
+          "text": "way",
+          "start": 0.56,
+          "end": 0.8,
+          "prob": 0.963
+        },
+        {
+          "text": "out.",
+          "start": 0.8,
+          "end": 1.18,
+          "prob": 0.975
+        },
+        {
+          "text": "Ask",
+          "start": 1.48,
+          "end": 1.74,
+          "prob": 0.923
+        },
+        {
+          "text": "a",
+          "start": 1.74,
+          "end": 1.92,
+          "prob": 0.981
+        },
+        {
+          "text": "different",
+          "start": 1.92,
+          "end": 2.22,
+          "prob": 0.988
+        },
+        {
+          "text": "question.",
+          "start": 2.22,
+          "end": 2.66,
+          "prob": 0.991
+        }
+      ]
+    }
+  },
+  "l09": {
+    "key": "98f17c299f49a0bc8e796d6b1afb12a594df514855854645c2be946f37713abc",
+    "provider": "system",
+    "model": "say:Daniel",
+    "voice": "Daniel",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 6.4615833333333335,
+    "text": "Not: what have I already put in? But: if I were starting today, would I choose this?",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "Not,",
+          "start": 0,
+          "end": 0.3,
+          "prob": 0.297
+        },
+        {
+          "text": "what",
+          "start": 0.64,
+          "end": 0.84,
+          "prob": 0.879
+        },
+        {
+          "text": "have",
+          "start": 0.84,
+          "end": 1.06,
+          "prob": 0.993
+        },
+        {
+          "text": "I",
+          "start": 1.06,
+          "end": 1.26,
+          "prob": 0.95
+        },
+        {
+          "text": "already",
+          "start": 1.26,
+          "end": 1.64,
+          "prob": 0.997
+        },
+        {
+          "text": "put",
+          "start": 1.64,
+          "end": 1.98,
+          "prob": 0.997
+        },
+        {
+          "text": "in,",
+          "start": 1.98,
+          "end": 2.32,
+          "prob": 0.992
+        },
+        {
+          "text": "but,",
+          "start": 2.62,
+          "end": 2.88,
+          "prob": 0.97
+        },
+        {
+          "text": "if",
+          "start": 3.2,
+          "end": 3.38,
+          "prob": 0.958
+        },
+        {
+          "text": "I",
+          "start": 3.38,
+          "end": 3.58,
+          "prob": 0.98
+        },
+        {
+          "text": "were",
+          "start": 3.58,
+          "end": 3.74,
+          "prob": 0.694
+        },
+        {
+          "text": "starting",
+          "start": 3.74,
+          "end": 4.1,
+          "prob": 0.995
+        },
+        {
+          "text": "today,",
+          "start": 4.1,
+          "end": 4.86,
+          "prob": 0.496
+        },
+        {
+          "text": "would",
+          "start": 5.08,
+          "end": 5.22,
+          "prob": 0.967
+        },
+        {
+          "text": "I",
+          "start": 5.22,
+          "end": 5.42,
+          "prob": 0.981
+        },
+        {
+          "text": "choose",
+          "start": 5.42,
+          "end": 5.66,
+          "prob": 0.968
+        },
+        {
+          "text": "this?",
+          "start": 5.66,
+          "end": 6.02,
+          "prob": 0.02
+        }
+      ]
+    }
+  },
+  "l10": {
+    "key": "98a3f20fcccae4fc1a4b597878eb514a1732df1b22fe1c19d8c7d8ed30d7d949",
+    "provider": "system",
+    "model": "say:Daniel",
+    "voice": "Daniel",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 6.329604166666667,
+    "text": "If the answer is no, the fifteen dollars are not a reason to stay. They are the price of a lesson.",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "If",
+          "start": 0,
+          "end": 0.14,
+          "prob": 0.801
+        },
+        {
+          "text": "the",
+          "start": 0.14,
+          "end": 0.3,
+          "prob": 0.002
+        },
+        {
+          "text": "answer",
+          "start": 0.3,
+          "end": 0.64,
+          "prob": 0.999
+        },
+        {
+          "text": "is",
+          "start": 0.64,
+          "end": 0.92,
+          "prob": 0.979
+        },
+        {
+          "text": "no,",
+          "start": 0.92,
+          "end": 1.28,
+          "prob": 0.763
+        },
+        {
+          "text": "the",
+          "start": 1.6,
+          "end": 1.7,
+          "prob": 0.076
+        },
+        {
+          "text": "fifteen",
+          "start": 1.7,
+          "end": 2.12,
+          "prob": 0.284
+        },
+        {
+          "text": "dollars",
+          "start": 2.12,
+          "end": 2.54,
+          "prob": 0.99
+        },
+        {
+          "text": "are",
+          "start": 2.54,
+          "end": 2.82,
+          "prob": 0.988
+        },
+        {
+          "text": "not",
+          "start": 2.82,
+          "end": 3,
+          "prob": 0.989
+        },
+        {
+          "text": "a",
+          "start": 3,
+          "end": 3.16,
+          "prob": 0.994
+        },
+        {
+          "text": "reason",
+          "start": 3.16,
+          "end": 3.42,
+          "prob": 0.995
+        },
+        {
+          "text": "to",
+          "start": 3.42,
+          "end": 3.68,
+          "prob": 0.19
+        },
+        {
+          "text": "stay.",
+          "start": 3.68,
+          "end": 3.96,
+          "prob": 0.99
+        },
+        {
+          "text": "They",
+          "start": 4.38,
+          "end": 4.62,
+          "prob": 0.837
+        },
+        {
+          "text": "are",
+          "start": 4.62,
+          "end": 4.8,
+          "prob": 0.893
+        },
+        {
+          "text": "the",
+          "start": 4.8,
+          "end": 4.92,
+          "prob": 0.469
+        },
+        {
+          "text": "price",
+          "start": 4.92,
+          "end": 5.22,
+          "prob": 0.998
+        },
+        {
+          "text": "of",
+          "start": 5.22,
+          "end": 5.44,
+          "prob": 0.975
+        },
+        {
+          "text": "a",
+          "start": 5.44,
+          "end": 5.52,
+          "prob": 0.908
+        },
+        {
+          "text": "lesson.",
+          "start": 5.52,
+          "end": 5.82,
+          "prob": 0.916
+        }
+      ]
+    }
+  },
+  "l11": {
+    "key": "afb7fc6fc2a3fd6ed618fe6fce7aea197f241e7d7a0cfe5b7890bd7292c3b256",
+    "provider": "system",
+    "model": "say:Daniel",
+    "voice": "Daniel",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 5.618041666666667,
+    "text": "So she stands up, walks out into the evening, and the next two hours are hers.",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "So",
+          "start": 0,
+          "end": 0.24,
+          "prob": 0.531
+        },
+        {
+          "text": "she",
+          "start": 0.24,
+          "end": 0.48,
+          "prob": 0.982
+        },
+        {
+          "text": "stands",
+          "start": 0.48,
+          "end": 0.82,
+          "prob": 0.993
+        },
+        {
+          "text": "up,",
+          "start": 0.82,
+          "end": 1.2,
+          "prob": 0.998
+        },
+        {
+          "text": "walks",
+          "start": 1.52,
+          "end": 1.78,
+          "prob": 0.993
+        },
+        {
+          "text": "out",
+          "start": 1.78,
+          "end": 2.04,
+          "prob": 0.999
+        },
+        {
+          "text": "into",
+          "start": 2.04,
+          "end": 2.3,
+          "prob": 0.976
+        },
+        {
+          "text": "the",
+          "start": 2.3,
+          "end": 2.52,
+          "prob": 0
+        },
+        {
+          "text": "evening,",
+          "start": 2.52,
+          "end": 2.84,
+          "prob": 0.992
+        },
+        {
+          "text": "and",
+          "start": 3.36,
+          "end": 3.48,
+          "prob": 0.971
+        },
+        {
+          "text": "the",
+          "start": 3.48,
+          "end": 3.62,
+          "prob": 0.033
+        },
+        {
+          "text": "next",
+          "start": 3.62,
+          "end": 3.86,
+          "prob": 0.995
+        },
+        {
+          "text": "two",
+          "start": 3.86,
+          "end": 4.22,
+          "prob": 0.272
+        },
+        {
+          "text": "hours",
+          "start": 4.22,
+          "end": 4.5,
+          "prob": 0.953
+        },
+        {
+          "text": "are",
+          "start": 4.5,
+          "end": 4.76,
+          "prob": 0.991
+        },
+        {
+          "text": "hers.",
+          "start": 4.76,
+          "end": 5.04,
+          "prob": 0.99
+        }
+      ]
+    }
+  },
+  "l12": {
+    "key": "b3448af3124568b9bb09648df0c03a8a9248568407fb451ebf5d23409e4ef46d",
+    "provider": "system",
+    "model": "say:Daniel",
+    "voice": "Daniel",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 3.971875,
+    "text": "What you spent is gone. What you do next is still yours.",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "What",
+          "start": 0,
+          "end": 0.16,
+          "prob": 0.722
+        },
+        {
+          "text": "you",
+          "start": 0.16,
+          "end": 0.34,
+          "prob": 0.991
+        },
+        {
+          "text": "spent",
+          "start": 0.34,
+          "end": 0.6,
+          "prob": 0.628
+        },
+        {
+          "text": "is",
+          "start": 0.6,
+          "end": 0.88,
+          "prob": 0.997
+        },
+        {
+          "text": "gone.",
+          "start": 0.88,
+          "end": 1.2,
+          "prob": 0.998
+        },
+        {
+          "text": "What",
+          "start": 1.5,
+          "end": 1.8,
+          "prob": 0.991
+        },
+        {
+          "text": "you",
+          "start": 1.8,
+          "end": 1.96,
+          "prob": 0.998
+        },
+        {
+          "text": "do",
+          "start": 1.96,
+          "end": 2.14,
+          "prob": 0.996
+        },
+        {
+          "text": "next",
+          "start": 2.14,
+          "end": 2.46,
+          "prob": 0.996
+        },
+        {
+          "text": "is",
+          "start": 2.46,
+          "end": 2.76,
+          "prob": 0.993
+        },
+        {
+          "text": "still",
+          "start": 2.76,
+          "end": 3.04,
+          "prob": 0.995
+        },
+        {
+          "text": "yours.",
+          "start": 3.04,
+          "end": 3.38,
+          "prob": 0.996
+        }
+      ]
+    }
+  }
+}

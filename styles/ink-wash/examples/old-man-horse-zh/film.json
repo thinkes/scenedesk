@@ -1,0 +1,48 @@
+{
+  "name": "old-man-horse-zh",
+  "title": "塞翁失马",
+  "language": "zh",
+  "style": "ink-wash",
+  "profile": null,
+  "preset": "16:9",
+  "fps": 24,
+  "seed": 2608045069,
+  "raster": "gpu",
+  "voice": {
+    "provider": "system",
+    "voice": "Tingting"
+  },
+  "images": {
+    "provider": null,
+    "model": null
+  },
+  "budget": {
+    "images": 10,
+    "voice": 3,
+    "currency": "USD"
+  },
+  "checks": {},
+  "gaps": {
+    "tail": 2.4
+  },
+  "sound": {
+    "cues": {
+      "war-drums": {
+        "sound": "pack:war-drums-slow",
+        "gainDb": -16,
+        "minSpacing": 6,
+        "layer": "sting"
+      },
+      "gallop": {
+        "sound": "pack:hooves-gallop",
+        "gainDb": -24,
+        "minSpacing": 1.8
+      },
+      "fall": {
+        "sound": "synth:drum",
+        "gainDb": -22,
+        "minSpacing": 2
+      }
+    }
+  }
+}

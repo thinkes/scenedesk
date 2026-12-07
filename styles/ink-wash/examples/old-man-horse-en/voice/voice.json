@@ -1,0 +1,1564 @@
+{
+  "l01": {
+    "key": "51cd765b087bbab96f35cd5d3f43c32d06682f71d64e88be323ae10c8b1835e2",
+    "provider": "system",
+    "model": "say:Daniel",
+    "voice": "Daniel",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 6.0040625,
+    "text": "Long ago, on China's northern frontier, an old man's horse ran away across the border.",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "Long",
+          "start": 0,
+          "end": 0.2,
+          "prob": 0.91
+        },
+        {
+          "text": "ago,",
+          "start": 0.2,
+          "end": 0.56,
+          "prob": 0.999
+        },
+        {
+          "text": "on",
+          "start": 1,
+          "end": 1.12,
+          "prob": 0.991
+        },
+        {
+          "text": "China's",
+          "start": 1.12,
+          "end": 1.66,
+          "prob": 0.98
+        },
+        {
+          "text": "northern",
+          "start": 1.66,
+          "end": 1.9,
+          "prob": 0.907
+        },
+        {
+          "text": "frontier,",
+          "start": 1.9,
+          "end": 2.62,
+          "prob": 0.996
+        },
+        {
+          "text": "an",
+          "start": 3,
+          "end": 3.12,
+          "prob": 0.992
+        },
+        {
+          "text": "old",
+          "start": 3.12,
+          "end": 3.3,
+          "prob": 0.995
+        },
+        {
+          "text": "man's",
+          "start": 3.3,
+          "end": 3.76,
+          "prob": 0.991
+        },
+        {
+          "text": "horse",
+          "start": 3.76,
+          "end": 3.96,
+          "prob": 0.998
+        },
+        {
+          "text": "ran",
+          "start": 3.96,
+          "end": 4.32,
+          "prob": 0.997
+        },
+        {
+          "text": "away",
+          "start": 4.32,
+          "end": 4.64,
+          "prob": 0.983
+        },
+        {
+          "text": "across",
+          "start": 4.64,
+          "end": 5.02,
+          "prob": 0.998
+        },
+        {
+          "text": "the",
+          "start": 5.02,
+          "end": 5.3,
+          "prob": 1
+        },
+        {
+          "text": "border.",
+          "start": 5.3,
+          "end": 5.56,
+          "prob": 0.999
+        }
+      ]
+    }
+  },
+  "l02": {
+    "key": "22e92e397b1400ad9db6d082347a38216d499ab4edaff9051a670963dc300f5c",
+    "provider": "system",
+    "model": "say:Daniel",
+    "voice": "Daniel",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 2.3306458333333335,
+    "text": "His neighbours came to comfort him.",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "His",
+          "start": 0,
+          "end": 0.12,
+          "prob": 0.706
+        },
+        {
+          "text": "neighbours",
+          "start": 0.12,
+          "end": 0.56,
+          "prob": 0.261
+        },
+        {
+          "text": "came",
+          "start": 0.56,
+          "end": 0.88,
+          "prob": 0.997
+        },
+        {
+          "text": "to",
+          "start": 0.88,
+          "end": 1.12,
+          "prob": 0
+        },
+        {
+          "text": "comfort",
+          "start": 1.12,
+          "end": 1.46,
+          "prob": 0.997
+        },
+        {
+          "text": "him.",
+          "start": 1.46,
+          "end": 1.88,
+          "prob": 0.996
+        }
+      ]
+    }
+  },
+  "l03": {
+    "key": "26b56b19413f1611ac7fbb90b7a3e731ec569a8f00490aea37dcd941a54d2a5e",
+    "provider": "system",
+    "model": "say:Daniel",
+    "voice": "Daniel",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 3.8674375,
+    "text": "But the old man said: how do you know this isn't good luck?",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "But",
+          "start": 0,
+          "end": 0.16,
+          "prob": 0.75
+        },
+        {
+          "text": "the",
+          "start": 0.16,
+          "end": 0.34,
+          "prob": 0.982
+        },
+        {
+          "text": "old",
+          "start": 0.34,
+          "end": 0.56,
+          "prob": 0.979
+        },
+        {
+          "text": "man",
+          "start": 0.56,
+          "end": 0.82,
+          "prob": 0.997
+        },
+        {
+          "text": "said,",
+          "start": 0.82,
+          "end": 1.24,
+          "prob": 0.999
+        },
+        {
+          "text": "how",
+          "start": 1.54,
+          "end": 1.8,
+          "prob": 0.124
+        },
+        {
+          "text": "do",
+          "start": 1.8,
+          "end": 2,
+          "prob": 0.996
+        },
+        {
+          "text": "you",
+          "start": 2,
+          "end": 2.22,
+          "prob": 0.996
+        },
+        {
+          "text": "know",
+          "start": 2.22,
+          "end": 2.4,
+          "prob": 0.999
+        },
+        {
+          "text": "this",
+          "start": 2.4,
+          "end": 2.64,
+          "prob": 0.001
+        },
+        {
+          "text": "isn't",
+          "start": 2.64,
+          "end": 2.98,
+          "prob": 0.977
+        },
+        {
+          "text": "good",
+          "start": 2.98,
+          "end": 3.14,
+          "prob": 0.994
+        },
+        {
+          "text": "luck?",
+          "start": 3.14,
+          "end": 3.42,
+          "prob": 0.999
+        }
+      ]
+    }
+  },
+  "l04": {
+    "key": "6ffd80b17693ab268360fae3ceee3fcfad4f7d92cc7611dc2012d1c90a9a5833",
+    "provider": "system",
+    "model": "say:Daniel",
+    "voice": "Daniel",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 5.539583333333334,
+    "text": "Months later, the horse came home, and it brought a fine horse of the steppe with it.",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "Months",
+          "start": 0,
+          "end": 0.48,
+          "prob": 0.979
+        },
+        {
+          "text": "later,",
+          "start": 0.48,
+          "end": 0.66,
+          "prob": 0.998
+        },
+        {
+          "text": "the",
+          "start": 0.66,
+          "end": 1.24,
+          "prob": 0
+        },
+        {
+          "text": "horse",
+          "start": 1.24,
+          "end": 1.52,
+          "prob": 0.993
+        },
+        {
+          "text": "came",
+          "start": 1.52,
+          "end": 1.84,
+          "prob": 0.998
+        },
+        {
+          "text": "home,",
+          "start": 1.84,
+          "end": 2.3,
+          "prob": 0.999
+        },
+        {
+          "text": "and",
+          "start": 2.68,
+          "end": 2.88,
+          "prob": 0.985
+        },
+        {
+          "text": "it",
+          "start": 2.88,
+          "end": 3.02,
+          "prob": 0.991
+        },
+        {
+          "text": "brought",
+          "start": 3.02,
+          "end": 3.3,
+          "prob": 0.988
+        },
+        {
+          "text": "a",
+          "start": 3.3,
+          "end": 3.52,
+          "prob": 0.997
+        },
+        {
+          "text": "fine",
+          "start": 3.52,
+          "end": 3.84,
+          "prob": 0.996
+        },
+        {
+          "text": "horse",
+          "start": 3.84,
+          "end": 4.1,
+          "prob": 0.984
+        },
+        {
+          "text": "of",
+          "start": 4.1,
+          "end": 4.32,
+          "prob": 0.997
+        },
+        {
+          "text": "the",
+          "start": 4.32,
+          "end": 4.46,
+          "prob": 0.165
+        },
+        {
+          "text": "steppe",
+          "start": 4.46,
+          "end": 4.84,
+          "prob": 0.788
+        },
+        {
+          "text": "with",
+          "start": 4.84,
+          "end": 5,
+          "prob": 0.996
+        },
+        {
+          "text": "it.",
+          "start": 5,
+          "end": 5.18,
+          "prob": 0.994
+        }
+      ]
+    }
+  },
+  "l05": {
+    "key": "98f148a27e43a0502874cd9e4333fba1593add14924ad24316a7b7f5984254a6",
+    "provider": "system",
+    "model": "say:Daniel",
+    "voice": "Daniel",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 2.8695208333333335,
+    "text": "Now the neighbours came to congratulate him.",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "Now",
+          "start": 0,
+          "end": 0.2,
+          "prob": 0.92
+        },
+        {
+          "text": "the",
+          "start": 0.2,
+          "end": 0.38,
+          "prob": 0.98
+        },
+        {
+          "text": "neighbours",
+          "start": 0.38,
+          "end": 0.7,
+          "prob": 0.296
+        },
+        {
+          "text": "came",
+          "start": 0.7,
+          "end": 1.04,
+          "prob": 0.989
+        },
+        {
+          "text": "to",
+          "start": 1.04,
+          "end": 1.28,
+          "prob": 0.999
+        },
+        {
+          "text": "congratulate",
+          "start": 1.28,
+          "end": 1.84,
+          "prob": 0.973
+        },
+        {
+          "text": "him.",
+          "start": 1.84,
+          "end": 2.4,
+          "prob": 0.997
+        }
+      ]
+    }
+  },
+  "l06": {
+    "key": "539e1c1b2921b2abf46764429e03379dcdf447fd5043b180a4ec38642d33627c",
+    "provider": "system",
+    "model": "say:Daniel",
+    "voice": "Daniel",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 3.8915625,
+    "text": "And the old man said: how do you know this isn't bad luck?",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "And",
+          "start": 0,
+          "end": 0.14,
+          "prob": 0.613
+        },
+        {
+          "text": "the",
+          "start": 0.14,
+          "end": 0.3,
+          "prob": 0.001
+        },
+        {
+          "text": "old",
+          "start": 0.3,
+          "end": 0.5,
+          "prob": 0.982
+        },
+        {
+          "text": "man",
+          "start": 0.5,
+          "end": 0.76,
+          "prob": 0.997
+        },
+        {
+          "text": "said,",
+          "start": 0.76,
+          "end": 1.2,
+          "prob": 0.996
+        },
+        {
+          "text": "how",
+          "start": 1.5,
+          "end": 1.74,
+          "prob": 0.128
+        },
+        {
+          "text": "do",
+          "start": 1.74,
+          "end": 1.96,
+          "prob": 0.991
+        },
+        {
+          "text": "you",
+          "start": 1.96,
+          "end": 2.16,
+          "prob": 0.994
+        },
+        {
+          "text": "know",
+          "start": 2.16,
+          "end": 2.36,
+          "prob": 0.998
+        },
+        {
+          "text": "this",
+          "start": 2.36,
+          "end": 2.58,
+          "prob": 0.042
+        },
+        {
+          "text": "isn't",
+          "start": 2.58,
+          "end": 2.92,
+          "prob": 0.977
+        },
+        {
+          "text": "bad",
+          "start": 2.92,
+          "end": 3.14,
+          "prob": 0.991
+        },
+        {
+          "text": "luck?",
+          "start": 3.14,
+          "end": 3.42,
+          "prob": 0.999
+        }
+      ]
+    }
+  },
+  "l07": {
+    "key": "e28ed7225b15f2799e5158327cc11e9bc9dd0df83b6be01e8ae6c66c3fea3924",
+    "provider": "system",
+    "model": "say:Daniel",
+    "voice": "Daniel",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 3.6541875,
+    "text": "His son loved the new horse, and rode it every day.",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "His",
+          "start": 0,
+          "end": 0.14,
+          "prob": 0.914
+        },
+        {
+          "text": "son",
+          "start": 0.14,
+          "end": 0.44,
+          "prob": 0.995
+        },
+        {
+          "text": "loved",
+          "start": 0.44,
+          "end": 0.72,
+          "prob": 0.986
+        },
+        {
+          "text": "the",
+          "start": 0.72,
+          "end": 0.92,
+          "prob": 0.001
+        },
+        {
+          "text": "new",
+          "start": 0.92,
+          "end": 1.1,
+          "prob": 0.929
+        },
+        {
+          "text": "horse,",
+          "start": 1.1,
+          "end": 1.54,
+          "prob": 0.992
+        },
+        {
+          "text": "and",
+          "start": 2.04,
+          "end": 2.16,
+          "prob": 0.982
+        },
+        {
+          "text": "rode",
+          "start": 2.16,
+          "end": 2.42,
+          "prob": 0.983
+        },
+        {
+          "text": "it",
+          "start": 2.42,
+          "end": 2.62,
+          "prob": 0.994
+        },
+        {
+          "text": "every",
+          "start": 2.62,
+          "end": 2.86,
+          "prob": 0.949
+        },
+        {
+          "text": "day.",
+          "start": 2.86,
+          "end": 3.24,
+          "prob": 0.997
+        }
+      ]
+    }
+  },
+  "l08": {
+    "key": "329cfd16c9bb161ed3e772c1d6ce18e39b44e6484f9d7c12acafd57a6a819651",
+    "provider": "system",
+    "model": "say:Daniel",
+    "voice": "Daniel",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 3.3773541666666667,
+    "text": "Then one day it threw him, and he broke his leg.",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "Then",
+          "start": 0,
+          "end": 0.18,
+          "prob": 0.71
+        },
+        {
+          "text": "one",
+          "start": 0.18,
+          "end": 0.42,
+          "prob": 0.988
+        },
+        {
+          "text": "day",
+          "start": 0.42,
+          "end": 0.72,
+          "prob": 0.999
+        },
+        {
+          "text": "it",
+          "start": 0.72,
+          "end": 0.84,
+          "prob": 0.988
+        },
+        {
+          "text": "threw",
+          "start": 0.84,
+          "end": 1.12,
+          "prob": 0.33
+        },
+        {
+          "text": "him,",
+          "start": 1.12,
+          "end": 1.46,
+          "prob": 0.983
+        },
+        {
+          "text": "and",
+          "start": 1.88,
+          "end": 2.02,
+          "prob": 0.96
+        },
+        {
+          "text": "he",
+          "start": 2.02,
+          "end": 2.16,
+          "prob": 0.989
+        },
+        {
+          "text": "broke",
+          "start": 2.16,
+          "end": 2.4,
+          "prob": 0.987
+        },
+        {
+          "text": "his",
+          "start": 2.4,
+          "end": 2.72,
+          "prob": 0.99
+        },
+        {
+          "text": "leg.",
+          "start": 2.72,
+          "end": 3,
+          "prob": 0.981
+        }
+      ]
+    }
+  },
+  "l09": {
+    "key": "e85a98399388b6e296ae06e8ccc9330342393fe4c8b7b635a1e0db4bd6542456",
+    "provider": "system",
+    "model": "say:Daniel",
+    "voice": "Daniel",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 3.1336041666666667,
+    "text": "The neighbours came again, with long faces.",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "The",
+          "start": 0,
+          "end": 0.12,
+          "prob": 0.904
+        },
+        {
+          "text": "neighbours",
+          "start": 0.12,
+          "end": 0.46,
+          "prob": 0.161
+        },
+        {
+          "text": "came",
+          "start": 0.46,
+          "end": 0.8,
+          "prob": 0.998
+        },
+        {
+          "text": "again,",
+          "start": 0.8,
+          "end": 1.22,
+          "prob": 0.998
+        },
+        {
+          "text": "with",
+          "start": 1.62,
+          "end": 1.76,
+          "prob": 0.995
+        },
+        {
+          "text": "long",
+          "start": 1.76,
+          "end": 2.02,
+          "prob": 0.998
+        },
+        {
+          "text": "faces.",
+          "start": 2.02,
+          "end": 2.36,
+          "prob": 0.994
+        }
+      ]
+    }
+  },
+  "l10": {
+    "key": "c1d0855a81b253042751206777feb9c86ebf2e104ae37f2c3dd8aaca0fd38534",
+    "provider": "system",
+    "model": "say:Daniel",
+    "voice": "Daniel",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 4.193458333333333,
+    "text": "And again the old man said: how do you know this isn't good luck?",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "And",
+          "start": 0,
+          "end": 0.16,
+          "prob": 0.721
+        },
+        {
+          "text": "again",
+          "start": 0.16,
+          "end": 0.44,
+          "prob": 0.972
+        },
+        {
+          "text": "the",
+          "start": 0.44,
+          "end": 0.66,
+          "prob": 0.902
+        },
+        {
+          "text": "old",
+          "start": 0.66,
+          "end": 0.86,
+          "prob": 0.977
+        },
+        {
+          "text": "man",
+          "start": 0.86,
+          "end": 1.14,
+          "prob": 0.997
+        },
+        {
+          "text": "said,",
+          "start": 1.14,
+          "end": 1.58,
+          "prob": 0.997
+        },
+        {
+          "text": "how",
+          "start": 1.9,
+          "end": 2.12,
+          "prob": 0.097
+        },
+        {
+          "text": "do",
+          "start": 2.12,
+          "end": 2.32,
+          "prob": 0.994
+        },
+        {
+          "text": "you",
+          "start": 2.32,
+          "end": 2.54,
+          "prob": 0.995
+        },
+        {
+          "text": "know",
+          "start": 2.54,
+          "end": 2.7,
+          "prob": 0.999
+        },
+        {
+          "text": "this",
+          "start": 2.7,
+          "end": 2.96,
+          "prob": 0.002
+        },
+        {
+          "text": "isn't",
+          "start": 2.96,
+          "end": 3.3,
+          "prob": 0.979
+        },
+        {
+          "text": "good",
+          "start": 3.3,
+          "end": 3.46,
+          "prob": 0.991
+        },
+        {
+          "text": "luck?",
+          "start": 3.46,
+          "end": 3.74,
+          "prob": 0.998
+        }
+      ]
+    }
+  },
+  "l11": {
+    "key": "28869922efbdf1707cc703d6e58461fb6d9cf5f912449fe42af9454939f3dd5b",
+    "provider": "system",
+    "model": "say:Daniel",
+    "voice": "Daniel",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 3.8567291666666668,
+    "text": "A year later, horsemen from the steppe poured across the border.",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "A",
+          "start": 0,
+          "end": 0.1,
+          "prob": 0.932
+        },
+        {
+          "text": "year",
+          "start": 0.1,
+          "end": 0.3,
+          "prob": 0.989
+        },
+        {
+          "text": "later,",
+          "start": 0.3,
+          "end": 0.72,
+          "prob": 0.999
+        },
+        {
+          "text": "horsemen",
+          "start": 1.06,
+          "end": 1.54,
+          "prob": 0.757
+        },
+        {
+          "text": "from",
+          "start": 1.54,
+          "end": 1.74,
+          "prob": 0.994
+        },
+        {
+          "text": "the",
+          "start": 1.74,
+          "end": 1.9,
+          "prob": 0
+        },
+        {
+          "text": "steppe",
+          "start": 1.9,
+          "end": 2.36,
+          "prob": 0.621
+        },
+        {
+          "text": "poured",
+          "start": 2.36,
+          "end": 2.56,
+          "prob": 0.021
+        },
+        {
+          "text": "across",
+          "start": 2.56,
+          "end": 2.8,
+          "prob": 0.997
+        },
+        {
+          "text": "the",
+          "start": 2.8,
+          "end": 3.14,
+          "prob": 0.35
+        },
+        {
+          "text": "border.",
+          "start": 3.14,
+          "end": 3.36,
+          "prob": 0.99
+        }
+      ]
+    }
+  },
+  "l12": {
+    "key": "a9206c6181b0f074ae597eda12fea4a5edf36d3a97c094c7368313d35e8b0895",
+    "provider": "system",
+    "model": "say:Daniel",
+    "voice": "Daniel",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 3.4736458333333333,
+    "text": "Every young man who could stand took up his bow to fight.",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "Every",
+          "start": 0,
+          "end": 0.26,
+          "prob": 0.723
+        },
+        {
+          "text": "young",
+          "start": 0.26,
+          "end": 0.56,
+          "prob": 0.992
+        },
+        {
+          "text": "man",
+          "start": 0.56,
+          "end": 0.84,
+          "prob": 0.997
+        },
+        {
+          "text": "who",
+          "start": 0.84,
+          "end": 1.1,
+          "prob": 0.992
+        },
+        {
+          "text": "could",
+          "start": 1.1,
+          "end": 1.3,
+          "prob": 0.997
+        },
+        {
+          "text": "stand",
+          "start": 1.3,
+          "end": 1.6,
+          "prob": 0.999
+        },
+        {
+          "text": "took",
+          "start": 1.6,
+          "end": 2.04,
+          "prob": 0.324
+        },
+        {
+          "text": "up",
+          "start": 2.04,
+          "end": 2.16,
+          "prob": 0.99
+        },
+        {
+          "text": "his",
+          "start": 2.16,
+          "end": 2.36,
+          "prob": 0.91
+        },
+        {
+          "text": "bow",
+          "start": 2.36,
+          "end": 2.58,
+          "prob": 0.124
+        },
+        {
+          "text": "to",
+          "start": 2.58,
+          "end": 2.72,
+          "prob": 0.08
+        },
+        {
+          "text": "fight.",
+          "start": 2.72,
+          "end": 3,
+          "prob": 0.947
+        }
+      ]
+    }
+  },
+  "l13": {
+    "key": "6fa5397bde0aa00b71d819e844a86b8867a3100e1430818a3b7dc20d51287173",
+    "provider": "system",
+    "model": "say:Daniel",
+    "voice": "Daniel",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 3.566479166666667,
+    "text": "Of the people near the frontier, nine out of ten died.",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "of",
+          "start": 0,
+          "end": 0.14,
+          "prob": 0.8
+        },
+        {
+          "text": "the",
+          "start": 0.14,
+          "end": 0.24,
+          "prob": 0.987
+        },
+        {
+          "text": "people",
+          "start": 0.24,
+          "end": 0.56,
+          "prob": 0.993
+        },
+        {
+          "text": "near",
+          "start": 0.56,
+          "end": 0.84,
+          "prob": 0.993
+        },
+        {
+          "text": "the",
+          "start": 0.84,
+          "end": 1,
+          "prob": 0
+        },
+        {
+          "text": "frontier,",
+          "start": 1,
+          "end": 1.56,
+          "prob": 0.984
+        },
+        {
+          "text": "nine",
+          "start": 1.92,
+          "end": 2.18,
+          "prob": 0.301
+        },
+        {
+          "text": "out",
+          "start": 2.18,
+          "end": 2.4,
+          "prob": 0.977
+        },
+        {
+          "text": "of",
+          "start": 2.4,
+          "end": 2.56,
+          "prob": 0.996
+        },
+        {
+          "text": "ten",
+          "start": 2.56,
+          "end": 2.84,
+          "prob": 0.003
+        },
+        {
+          "text": "died.",
+          "start": 2.84,
+          "end": 3.08,
+          "prob": 0.993
+        }
+      ]
+    }
+  },
+  "l14": {
+    "key": "6aa7d81986d8dae6eacbc4cc09772cf1adc0769b2613d2f65741a1486737b04c",
+    "provider": "system",
+    "model": "say:Daniel",
+    "voice": "Daniel",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 4.886520833333333,
+    "text": "The son could not fight with his broken leg. Father and son both survived.",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "The",
+          "start": 0,
+          "end": 0.12,
+          "prob": 0.821
+        },
+        {
+          "text": "son",
+          "start": 0.12,
+          "end": 0.4,
+          "prob": 0.964
+        },
+        {
+          "text": "could",
+          "start": 0.4,
+          "end": 0.6,
+          "prob": 0.995
+        },
+        {
+          "text": "not",
+          "start": 0.6,
+          "end": 0.82,
+          "prob": 0.998
+        },
+        {
+          "text": "fight",
+          "start": 0.82,
+          "end": 1.14,
+          "prob": 0.999
+        },
+        {
+          "text": "with",
+          "start": 1.14,
+          "end": 1.34,
+          "prob": 0.999
+        },
+        {
+          "text": "his",
+          "start": 1.34,
+          "end": 1.54,
+          "prob": 0.999
+        },
+        {
+          "text": "broken",
+          "start": 1.54,
+          "end": 1.92,
+          "prob": 0.995
+        },
+        {
+          "text": "leg.",
+          "start": 1.92,
+          "end": 2.36,
+          "prob": 0.989
+        },
+        {
+          "text": "Father",
+          "start": 2.68,
+          "end": 3.06,
+          "prob": 0.978
+        },
+        {
+          "text": "and",
+          "start": 3.06,
+          "end": 3.36,
+          "prob": 0.997
+        },
+        {
+          "text": "son",
+          "start": 3.36,
+          "end": 3.62,
+          "prob": 0.954
+        },
+        {
+          "text": "both",
+          "start": 3.62,
+          "end": 3.88,
+          "prob": 0.979
+        },
+        {
+          "text": "survived.",
+          "start": 3.88,
+          "end": 4.3,
+          "prob": 0.989
+        }
+      ]
+    }
+  },
+  "l15": {
+    "key": "3743b022dc35cf635a98ccec0529421fd56879808dbb4f27779ba2d6c5ee8d9b",
+    "provider": "system",
+    "model": "say:Daniel",
+    "voice": "Daniel",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 5.099,
+    "text": "A loss brought a gift. The gift brought a fall. The fall saved a life.",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "A",
+          "start": 0,
+          "end": 0.1,
+          "prob": 0.604
+        },
+        {
+          "text": "loss",
+          "start": 0.1,
+          "end": 0.36,
+          "prob": 0.254
+        },
+        {
+          "text": "brought",
+          "start": 0.36,
+          "end": 0.66,
+          "prob": 0.99
+        },
+        {
+          "text": "a",
+          "start": 0.66,
+          "end": 0.86,
+          "prob": 0.994
+        },
+        {
+          "text": "gift.",
+          "start": 0.86,
+          "end": 1.2,
+          "prob": 0.991
+        },
+        {
+          "text": "The",
+          "start": 1.56,
+          "end": 1.72,
+          "prob": 0.984
+        },
+        {
+          "text": "gift",
+          "start": 1.72,
+          "end": 1.98,
+          "prob": 0.991
+        },
+        {
+          "text": "brought",
+          "start": 1.98,
+          "end": 2.34,
+          "prob": 0.999
+        },
+        {
+          "text": "a",
+          "start": 2.34,
+          "end": 2.54,
+          "prob": 0.998
+        },
+        {
+          "text": "fall.",
+          "start": 2.54,
+          "end": 2.9,
+          "prob": 0.863
+        },
+        {
+          "text": "The",
+          "start": 3.26,
+          "end": 3.4,
+          "prob": 0.987
+        },
+        {
+          "text": "fall",
+          "start": 3.4,
+          "end": 3.66,
+          "prob": 0.898
+        },
+        {
+          "text": "saved",
+          "start": 3.66,
+          "end": 4.04,
+          "prob": 0.998
+        },
+        {
+          "text": "a",
+          "start": 4.04,
+          "end": 4.24,
+          "prob": 0.965
+        },
+        {
+          "text": "life.",
+          "start": 4.24,
+          "end": 4.56,
+          "prob": 0.998
+        }
+      ]
+    }
+  },
+  "l16": {
+    "key": "9163d229bbf7ac7520ffbba42d4eefc8f71cdf176bfac6ec9b870348bd5265ba",
+    "provider": "system",
+    "model": "say:Daniel",
+    "voice": "Daniel",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 5.585666666666667,
+    "text": "Good luck and bad luck turn into each other, and no one can see where the turning ends.",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "Good",
+          "start": 0,
+          "end": 0.2,
+          "prob": 0.832
+        },
+        {
+          "text": "luck",
+          "start": 0.2,
+          "end": 0.42,
+          "prob": 0.97
+        },
+        {
+          "text": "and",
+          "start": 0.42,
+          "end": 0.62,
+          "prob": 0.985
+        },
+        {
+          "text": "bad",
+          "start": 0.62,
+          "end": 0.9,
+          "prob": 0.992
+        },
+        {
+          "text": "luck",
+          "start": 0.9,
+          "end": 1.14,
+          "prob": 1
+        },
+        {
+          "text": "turn",
+          "start": 1.14,
+          "end": 1.52,
+          "prob": 0
+        },
+        {
+          "text": "into",
+          "start": 1.52,
+          "end": 1.72,
+          "prob": 0.9
+        },
+        {
+          "text": "each",
+          "start": 1.72,
+          "end": 2.08,
+          "prob": 0.992
+        },
+        {
+          "text": "other,",
+          "start": 2.08,
+          "end": 2.42,
+          "prob": 0.986
+        },
+        {
+          "text": "and",
+          "start": 2.72,
+          "end": 2.82,
+          "prob": 0.929
+        },
+        {
+          "text": "no",
+          "start": 2.82,
+          "end": 3.06,
+          "prob": 0.992
+        },
+        {
+          "text": "one",
+          "start": 3.06,
+          "end": 3.28,
+          "prob": 0.97
+        },
+        {
+          "text": "can",
+          "start": 3.28,
+          "end": 3.5,
+          "prob": 0.995
+        },
+        {
+          "text": "see",
+          "start": 3.5,
+          "end": 3.84,
+          "prob": 0.993
+        },
+        {
+          "text": "where",
+          "start": 3.84,
+          "end": 4.1,
+          "prob": 0.992
+        },
+        {
+          "text": "the",
+          "start": 4.1,
+          "end": 4.28,
+          "prob": 0.091
+        },
+        {
+          "text": "turning",
+          "start": 4.28,
+          "end": 4.6,
+          "prob": 0.358
+        },
+        {
+          "text": "ends.",
+          "start": 4.6,
+          "end": 5.04,
+          "prob": 0.95
+        }
+      ]
+    }
+  },
+  "l17": {
+    "key": "006f80db492f26f81ace798c8369709a1fd2e93b6fabbd8797e8f067ca3cae95",
+    "provider": "system",
+    "model": "say:Daniel",
+    "voice": "Daniel",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 8.035729166666666,
+    "text": "More than two thousand years later, when luck turns, people in China still say: the old man lost his horse.",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "More",
+          "start": 0,
+          "end": 0.2,
+          "prob": 0.851
+        },
+        {
+          "text": "than",
+          "start": 0.2,
+          "end": 0.42,
+          "prob": 0.09
+        },
+        {
+          "text": "two",
+          "start": 0.42,
+          "end": 0.68,
+          "prob": 0.007
+        },
+        {
+          "text": "thousand",
+          "start": 0.68,
+          "end": 1.16,
+          "prob": 0.574
+        },
+        {
+          "text": "years",
+          "start": 1.16,
+          "end": 1.4,
+          "prob": 0.912
+        },
+        {
+          "text": "later,",
+          "start": 1.4,
+          "end": 1.84,
+          "prob": 0.737
+        },
+        {
+          "text": "when",
+          "start": 2.3,
+          "end": 2.48,
+          "prob": 0.969
+        },
+        {
+          "text": "luck",
+          "start": 2.48,
+          "end": 2.76,
+          "prob": 0.901
+        },
+        {
+          "text": "turns,",
+          "start": 2.76,
+          "end": 3.54,
+          "prob": 0.55
+        },
+        {
+          "text": "people",
+          "start": 3.9,
+          "end": 4.18,
+          "prob": 0.955
+        },
+        {
+          "text": "in",
+          "start": 4.18,
+          "end": 4.42,
+          "prob": 0.916
+        },
+        {
+          "text": "China",
+          "start": 4.42,
+          "end": 4.72,
+          "prob": 0.923
+        },
+        {
+          "text": "still",
+          "start": 4.72,
+          "end": 5.06,
+          "prob": 0.78
+        },
+        {
+          "text": "say,",
+          "start": 5.06,
+          "end": 5.56,
+          "prob": 0.762
+        },
+        {
+          "text": "the",
+          "start": 5.9,
+          "end": 6.06,
+          "prob": 0.595
+        },
+        {
+          "text": "old",
+          "start": 6.06,
+          "end": 6.3,
+          "prob": 0.881
+        },
+        {
+          "text": "man",
+          "start": 6.3,
+          "end": 6.56,
+          "prob": 0.982
+        },
+        {
+          "text": "lost",
+          "start": 6.56,
+          "end": 6.9,
+          "prob": 0.917
+        },
+        {
+          "text": "his",
+          "start": 6.9,
+          "end": 7.16,
+          "prob": 0.937
+        },
+        {
+          "text": "horse.",
+          "start": 7.16,
+          "end": 7.46,
+          "prob": 0.931
+        }
+      ]
+    }
+  }
+}

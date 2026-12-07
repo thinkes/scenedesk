@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "scenedesk library item",
+  "description": "item.json of a library item: <root>/<kind>/<id>/item.json, with index.js exporting apply(params, ctx) for code. lib/library.mjs validateItem() is the authority; this schema documents the shape.",
+  "type": "object",
+  "required": ["id", "kind", "title", "purpose", "avoid", "styles", "moods", "params", "licence", "author"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*(~[a-z0-9-]+)?$" },
+    "kind": { "enum": ["transition", "camera", "light", "atmosphere", "recipe"] },
+    "title": { "type": "string", "minLength": 1 },
+    "purpose": { "type": "string", "minLength": 1, "description": "what it is for: what the viewer understands or feels" },
+    "avoid": { "type": "string", "minLength": 1, "description": "when not to use it" },
+    "styles": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+    "moods": { "type": "array", "items": { "type": "string" } },
+    "means": { "type": "array", "items": { "enum": ["time", "place", "chapter", "scale", "link", "contrast"] }, "description": "transitions: what the cut means" },
+    "engine": { "type": "string", "description": "transitions: the style's transition kind, when it differs from the id" },
+    "bed": { "type": "string", "pattern": "^(synth|pack|user):", "description": "atmospheres: the bed that goes with it" },
+    "uses": { "type": "array", "items": { "type": "string" }, "description": "recipes: the items it combines" },
+    "tags": { "type": "array", "items": { "type": "string" } },
+    "params": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["type", "default"],
+        "properties": {
+          "type": { "enum": ["number", "string", "boolean", "enum", "json"] },
+          "default": {},
+          "min": { "type": "number" },
+          "max": { "type": "number" },
+          "options": { "type": "array" },
+          "help": { "type": "string" }
+        }
+      }
+    },
+    "licence": { "const": "MIT" },
+    "author": { "type": "string" }
+  }
+}

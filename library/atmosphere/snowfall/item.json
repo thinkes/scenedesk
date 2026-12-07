@@ -1,0 +1,35 @@
+{
+  "id": "snowfall",
+  "kind": "atmosphere",
+  "title": "Snowfall",
+  "purpose": "Snow falling through the depth of the scene: winter, cold, hardship, silence.",
+  "avoid": "Indoors, or over a close face; snow in every shot of a film stops meaning anything.",
+  "moods": [],
+  "bed": "synth:wind",
+  "tags": [
+    "snow",
+    "winter",
+    "cold"
+  ],
+  "params": {
+    "density": {
+      "type": "number",
+      "default": 0.6,
+      "min": 0.1,
+      "max": 1
+    },
+    "wind": {
+      "type": "number",
+      "default": 30,
+      "min": -120,
+      "max": 120,
+      "help": "scene units a second"
+    }
+  },
+  "styles": [
+    "ink-wash",
+    "stick-figure"
+  ],
+  "licence": "MIT",
+  "author": "scenedesk contributors"
+}

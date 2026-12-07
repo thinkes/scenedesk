@@ -1,0 +1,33 @@
+{
+  "id": "settle-on",
+  "kind": "camera",
+  "title": "Settle on",
+  "purpose": "A short move that lands on the subject and settles, like an eye finding it: after a cut, or to hand the attention over.",
+  "avoid": "When the subject is already centred, or twice in a row.",
+  "moods": [],
+  "tags": [
+    "settle",
+    "land"
+  ],
+  "params": {
+    "dx": {
+      "type": "number",
+      "default": -90,
+      "min": -240,
+      "max": 240,
+      "help": "where it starts, from the subject, in scene units"
+    },
+    "push": {
+      "type": "number",
+      "default": 0.04,
+      "min": 0,
+      "max": 0.13
+    }
+  },
+  "styles": [
+    "ink-wash",
+    "stick-figure"
+  ],
+  "licence": "MIT",
+  "author": "scenedesk contributors"
+}

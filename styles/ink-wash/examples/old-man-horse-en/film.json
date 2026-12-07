@@ -1,0 +1,51 @@
+{
+  "name": "old-man-horse-en",
+  "title": "The Old Man Lost His Horse",
+  "language": "en",
+  "style": "ink-wash",
+  "profile": null,
+  "preset": "16:9",
+  "fps": 24,
+  "seed": 3277593572,
+  "raster": "gpu",
+  "voice": {
+    "provider": "system",
+    "voice": "Daniel",
+    "settings": {
+      "rate": 140
+    }
+  },
+  "images": {
+    "provider": null,
+    "model": null
+  },
+  "budget": {
+    "images": 10,
+    "voice": 3,
+    "currency": "USD"
+  },
+  "checks": {},
+  "sound": {
+    "cues": {
+      "war-drums": {
+        "sound": "pack:war-drums-slow",
+        "gainDb": -16,
+        "minSpacing": 6,
+        "layer": "sting"
+      },
+      "gallop": {
+        "sound": "pack:hooves-gallop",
+        "gainDb": -24,
+        "minSpacing": 1.8
+      },
+      "fall": {
+        "sound": "synth:drum",
+        "gainDb": -22,
+        "minSpacing": 2
+      }
+    }
+  },
+  "gaps": {
+    "tail": 2.2
+  }
+}

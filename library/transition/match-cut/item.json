@@ -1,0 +1,45 @@
+{
+  "id": "match-cut",
+  "kind": "transition",
+  "title": "Match cut",
+  "purpose": "A shape that is in both shots is held in the same place across the cut (a moon becomes a seal, a wheel a sun): the two things are linked.",
+  "avoid": "When the shapes do not truly align in size and place: a near miss reads as a mistake.",
+  "moods": [],
+  "means": [
+    "link"
+  ],
+  "engine": "match-cut",
+  "tags": [
+    "match",
+    "link",
+    "shape"
+  ],
+  "params": {
+    "dur": {
+      "type": "number",
+      "default": 0.5,
+      "min": 0.3,
+      "max": 0.8,
+      "help": "seconds"
+    },
+    "means": {
+      "type": "enum",
+      "default": "link",
+      "options": [
+        "link"
+      ],
+      "help": "what this cut means here"
+    },
+    "why": {
+      "type": "string",
+      "default": "",
+      "help": "why the cut means it, for the treatment"
+    }
+  },
+  "styles": [
+    "ink-wash",
+    "stick-figure"
+  ],
+  "licence": "MIT",
+  "author": "scenedesk contributors"
+}

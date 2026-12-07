@@ -1,0 +1,6 @@
+{
+  "EB Garamond": { "file": "EBGaramond-VariableFont_wght.ttf", "licence": "OFL-1.1", "scripts": ["latin"], "author": "Georg Duffner, Octavio Pardo" },
+  "EB Garamond Italic": { "file": "EBGaramond-Italic-VariableFont_wght.ttf", "licence": "OFL-1.1", "scripts": ["latin"], "author": "Georg Duffner, Octavio Pardo" },
+  "LXGW WenKai": { "file": "LXGWWenKai-Regular.ttf", "licence": "OFL-1.1", "scripts": ["cjk", "latin"], "author": "LXGW" },
+  "Ma Shan Zheng": { "file": "MaShanZheng-Regular.ttf", "licence": "OFL-1.1", "scripts": ["cjk"], "author": "Ma ShanZheng" }
+}

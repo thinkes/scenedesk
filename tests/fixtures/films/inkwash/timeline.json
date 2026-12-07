@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "duration": 6.0,
+  "gaps": { "lead": 0.5, "line": 0.25, "chapter": 0.8, "tail": 1.0 },
+  "chapters": [{ "id": "c1", "title": "One", "start": 0.5, "end": 5.0 }],
+  "marks": [],
+  "lines": [
+    { "id": "l01", "chapter": "c1", "text": "Ink on paper.", "start": 0.5, "end": 2.5, "words": [{ "text": "Ink", "start": 0.5, "end": 1.0 }, { "text": "on", "start": 1.0, "end": 1.5 }, { "text": "paper", "start": 1.5, "end": 2.5 }] },
+    { "id": "l02", "chapter": "c1", "text": "Then the next scene.", "start": 3.0, "end": 5.0, "words": [{ "text": "Then", "start": 3.0, "end": 3.4 }, { "text": "the", "start": 3.4, "end": 3.6 }, { "text": "next", "start": 3.6, "end": 4.2 }, { "text": "scene", "start": 4.2, "end": 5.0 }] }
+  ]
+}

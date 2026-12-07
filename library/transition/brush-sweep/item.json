@@ -1,0 +1,48 @@
+{
+  "id": "brush-sweep",
+  "kind": "transition",
+  "title": "Brush sweep",
+  "purpose": "One broad dry-brush stroke wipes across and leaves the next scene: a decisive change, a contrast, a new chapter.",
+  "avoid": "For a gentle passage of time; it is a statement.",
+  "moods": [],
+  "means": [
+    "place",
+    "contrast",
+    "chapter"
+  ],
+  "engine": "brush-sweep",
+  "tags": [
+    "brush",
+    "wipe",
+    "contrast"
+  ],
+  "params": {
+    "dur": {
+      "type": "number",
+      "default": 0.8,
+      "min": 0.5,
+      "max": 1.2,
+      "help": "seconds"
+    },
+    "means": {
+      "type": "enum",
+      "default": "place",
+      "options": [
+        "place",
+        "contrast",
+        "chapter"
+      ],
+      "help": "what this cut means here"
+    },
+    "why": {
+      "type": "string",
+      "default": "",
+      "help": "why the cut means it, for the treatment"
+    }
+  },
+  "styles": [
+    "ink-wash"
+  ],
+  "licence": "MIT",
+  "author": "scenedesk contributors"
+}

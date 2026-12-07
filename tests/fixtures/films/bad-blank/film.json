@@ -1,0 +1,26 @@
+{
+  "name": "bad-blank",
+  "title": "bad-blank",
+  "language": "en",
+  "style": "ink-wash",
+  "profile": null,
+  "preset": "16:9",
+  "fps": 24,
+  "seed": 7,
+  "raster": null,
+  "voice": null,
+  "images": {
+    "provider": null,
+    "model": null
+  },
+  "budget": {
+    "images": 10,
+    "voice": 3,
+    "currency": "USD"
+  },
+  "checks": {},
+  "size": [
+    480,
+    270
+  ]
+}

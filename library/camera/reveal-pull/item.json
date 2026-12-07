@@ -1,0 +1,32 @@
+{
+  "id": "reveal-pull",
+  "kind": "camera",
+  "title": "Reveal by pulling back",
+  "purpose": "A detail first, then the camera pulls back to show what it belongs to: the surprise is in the context.",
+  "avoid": "When the detail means nothing alone, or the whole is already on screen.",
+  "moods": [],
+  "tags": [
+    "pull",
+    "reveal"
+  ],
+  "params": {
+    "push": {
+      "type": "number",
+      "default": 0.12,
+      "min": 0.04,
+      "max": 0.13
+    },
+    "hold": {
+      "type": "number",
+      "default": 1,
+      "min": 0,
+      "max": 3
+    }
+  },
+  "styles": [
+    "ink-wash",
+    "stick-figure"
+  ],
+  "licence": "MIT",
+  "author": "scenedesk contributors"
+}

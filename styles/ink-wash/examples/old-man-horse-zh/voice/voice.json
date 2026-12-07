@@ -1,0 +1,1832 @@
+{
+  "z01": {
+    "key": "b317a22e38cf10244b535b7d23cdaa6f293ff2a4749b6390776f107e4fab9290",
+    "provider": "system",
+    "model": "say:Tingting",
+    "voice": "Tingting",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 4.6574583333333335,
+    "text": "塞翁失马，焉知非福。这句话，你一定听过。",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "塞",
+          "start": 0,
+          "end": 0.24,
+          "prob": 0.723
+        },
+        {
+          "text": "翁",
+          "start": 0.24,
+          "end": 0.46,
+          "prob": 0.993
+        },
+        {
+          "text": "失",
+          "start": 0.46,
+          "end": 0.66,
+          "prob": 0.037
+        },
+        {
+          "text": "马，",
+          "start": 0.66,
+          "end": 0.92,
+          "prob": 0.004
+        },
+        {
+          "text": "焉",
+          "start": 1.26,
+          "end": 1.46,
+          "prob": 0.62
+        },
+        {
+          "text": "知",
+          "start": 1.46,
+          "end": 1.64,
+          "prob": 0.3
+        },
+        {
+          "text": "非",
+          "start": 1.64,
+          "end": 1.84,
+          "prob": 0.84
+        },
+        {
+          "text": "福。",
+          "start": 1.84,
+          "end": 2.18,
+          "prob": 0.709
+        },
+        {
+          "text": "这",
+          "start": 2.46,
+          "end": 2.64,
+          "prob": 0.65
+        },
+        {
+          "text": "句",
+          "start": 2.64,
+          "end": 2.84,
+          "prob": 0.997
+        },
+        {
+          "text": "话，",
+          "start": 2.84,
+          "end": 3.12,
+          "prob": 0.998
+        },
+        {
+          "text": "你",
+          "start": 3.48,
+          "end": 3.58,
+          "prob": 0.715
+        },
+        {
+          "text": "一定",
+          "start": 3.58,
+          "end": 3.9,
+          "prob": 0.981
+        },
+        {
+          "text": "听",
+          "start": 3.9,
+          "end": 4.16,
+          "prob": 0.994
+        },
+        {
+          "text": "过。",
+          "start": 4.16,
+          "end": 4.4,
+          "prob": 0.996
+        }
+      ]
+    }
+  },
+  "z02": {
+    "key": "da26382dc4cc3ca9c5098193d8475622c6f3ff3b61be3507a4d35bc54a0384fa",
+    "provider": "system",
+    "model": "say:Tingting",
+    "voice": "Tingting",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 3.799625,
+    "text": "可这个故事的后半段，很少有人讲完。",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "这",
+          "start": 0,
+          "end": 0.18,
+          "prob": 0.008
+        },
+        {
+          "text": "一",
+          "start": 0.18,
+          "end": 0.18,
+          "prob": 0.059
+        },
+        {
+          "text": "刻",
+          "start": 0.18,
+          "end": 0.18,
+          "prob": 0.714
+        },
+        {
+          "text": "的",
+          "start": 0.18,
+          "end": 0.46,
+          "prob": 0.037
+        },
+        {
+          "text": "故",
+          "start": 0.46,
+          "end": 0.64,
+          "prob": 0.796
+        },
+        {
+          "text": "事",
+          "start": 0.64,
+          "end": 0.9,
+          "prob": 0.998
+        },
+        {
+          "text": "的",
+          "start": 0.9,
+          "end": 1.02,
+          "prob": 0.889
+        },
+        {
+          "text": "后",
+          "start": 1.02,
+          "end": 1.22,
+          "prob": 0.989
+        },
+        {
+          "text": "半",
+          "start": 1.22,
+          "end": 1.46,
+          "prob": 0.99
+        },
+        {
+          "text": "段，",
+          "start": 1.46,
+          "end": 1.7,
+          "prob": 0.967
+        },
+        {
+          "text": "很",
+          "start": 2.1,
+          "end": 2.32,
+          "prob": 0.765
+        },
+        {
+          "text": "少",
+          "start": 2.32,
+          "end": 2.56,
+          "prob": 1
+        },
+        {
+          "text": "有人",
+          "start": 2.56,
+          "end": 2.88,
+          "prob": 0.981
+        },
+        {
+          "text": "讲",
+          "start": 2.88,
+          "end": 3.2,
+          "prob": 0.991
+        },
+        {
+          "text": "完。",
+          "start": 3.2,
+          "end": 3.44,
+          "prob": 0.986
+        }
+      ]
+    }
+  },
+  "z03": {
+    "key": "5459baac46da98d66a10e2070af8810736058d1dedf55d909fe34097a626da65",
+    "provider": "system",
+    "model": "say:Tingting",
+    "voice": "Tingting",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 4.009458333333333,
+    "text": "两千多年前，边塞上住着一位老人。",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "两",
+          "start": 0,
+          "end": 0.14,
+          "prob": 0.11
+        },
+        {
+          "text": "千",
+          "start": 0.14,
+          "end": 0.46,
+          "prob": 0.993
+        },
+        {
+          "text": "多",
+          "start": 0.46,
+          "end": 0.66,
+          "prob": 0.993
+        },
+        {
+          "text": "年前，",
+          "start": 0.66,
+          "end": 1.16,
+          "prob": 0.996
+        },
+        {
+          "text": "边",
+          "start": 1.72,
+          "end": 1.8,
+          "prob": 0.227
+        },
+        {
+          "text": "塞",
+          "start": 1.8,
+          "end": 2.16,
+          "prob": 0.534
+        },
+        {
+          "text": "上",
+          "start": 2.16,
+          "end": 2.38,
+          "prob": 0.994
+        },
+        {
+          "text": "住",
+          "start": 2.38,
+          "end": 2.62,
+          "prob": 0.673
+        },
+        {
+          "text": "着",
+          "start": 2.62,
+          "end": 2.86,
+          "prob": 0.872
+        },
+        {
+          "text": "一",
+          "start": 2.86,
+          "end": 3.04,
+          "prob": 0.972
+        },
+        {
+          "text": "位",
+          "start": 3.04,
+          "end": 3.22,
+          "prob": 0.988
+        },
+        {
+          "text": "老",
+          "start": 3.22,
+          "end": 3.44,
+          "prob": 0.997
+        },
+        {
+          "text": "人。",
+          "start": 3.44,
+          "end": 3.68,
+          "prob": 1
+        }
+      ]
+    }
+  },
+  "z04": {
+    "key": "8148978268744516e7d722a6d158c0bbd5bb15bef17d5d1ca166be91fcc671fc",
+    "provider": "system",
+    "model": "say:Tingting",
+    "voice": "Tingting",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 4.531333333333333,
+    "text": "一天，他家的马无缘无故跑了，跑到了塞外。",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "一",
+          "start": 0,
+          "end": 0.14,
+          "prob": 0.824
+        },
+        {
+          "text": "天，",
+          "start": 0.14,
+          "end": 0.46,
+          "prob": 0.996
+        },
+        {
+          "text": "他",
+          "start": 0.86,
+          "end": 1,
+          "prob": 0.295
+        },
+        {
+          "text": "家",
+          "start": 1,
+          "end": 1.2,
+          "prob": 0.993
+        },
+        {
+          "text": "的",
+          "start": 1.2,
+          "end": 1.38,
+          "prob": 0.992
+        },
+        {
+          "text": "马",
+          "start": 1.38,
+          "end": 1.58,
+          "prob": 0.505
+        },
+        {
+          "text": "无",
+          "start": 1.58,
+          "end": 1.76,
+          "prob": 0.425
+        },
+        {
+          "text": "缘",
+          "start": 1.76,
+          "end": 1.96,
+          "prob": 0.831
+        },
+        {
+          "text": "无",
+          "start": 1.96,
+          "end": 2.18,
+          "prob": 0.978
+        },
+        {
+          "text": "故",
+          "start": 2.18,
+          "end": 2.34,
+          "prob": 0.942
+        },
+        {
+          "text": "跑",
+          "start": 2.34,
+          "end": 2.62,
+          "prob": 0.996
+        },
+        {
+          "text": "了，",
+          "start": 2.62,
+          "end": 2.86,
+          "prob": 0.998
+        },
+        {
+          "text": "跑",
+          "start": 3.18,
+          "end": 3.34,
+          "prob": 0.995
+        },
+        {
+          "text": "到了",
+          "start": 3.34,
+          "end": 3.68,
+          "prob": 0.976
+        },
+        {
+          "text": "塞",
+          "start": 3.68,
+          "end": 4.02,
+          "prob": 0.501
+        },
+        {
+          "text": "外。",
+          "start": 4.02,
+          "end": 4.24,
+          "prob": 0.97
+        }
+      ]
+    }
+  },
+  "z05": {
+    "key": "2ccab2c037db230c97693f5b56facbd6c6381da797d3061e9dc2933bdc98a137",
+    "provider": "system",
+    "model": "say:Tingting",
+    "voice": "Tingting",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 1.8500208333333332,
+    "text": "邻居们都来安慰他。",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "邻",
+          "start": 0,
+          "end": 0.16,
+          "prob": 0.738
+        },
+        {
+          "text": "居",
+          "start": 0.16,
+          "end": 0.34,
+          "prob": 0.999
+        },
+        {
+          "text": "们",
+          "start": 0.34,
+          "end": 0.48,
+          "prob": 0.79
+        },
+        {
+          "text": "都",
+          "start": 0.48,
+          "end": 0.66,
+          "prob": 0.995
+        },
+        {
+          "text": "来",
+          "start": 0.66,
+          "end": 0.88,
+          "prob": 0.991
+        },
+        {
+          "text": "安",
+          "start": 0.88,
+          "end": 1.08,
+          "prob": 0.999
+        },
+        {
+          "text": "慰",
+          "start": 1.08,
+          "end": 1.3,
+          "prob": 0.997
+        },
+        {
+          "text": "他。",
+          "start": 1.3,
+          "end": 1.52,
+          "prob": 0.734
+        }
+      ]
+    }
+  },
+  "z06": {
+    "key": "3039577f18435c3f2ec0f11692cf9fd94be7f52b3f2ab5e19f6ad966170aeb6a",
+    "provider": "system",
+    "model": "say:Tingting",
+    "voice": "Tingting",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 3.102125,
+    "text": "老人却说：这怎么就不是福呢？",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "老",
+          "start": 0,
+          "end": 0.16,
+          "prob": 0.987
+        },
+        {
+          "text": "人",
+          "start": 0.16,
+          "end": 0.4,
+          "prob": 0.987
+        },
+        {
+          "text": "却",
+          "start": 0.4,
+          "end": 0.66,
+          "prob": 0.8
+        },
+        {
+          "text": "说？",
+          "start": 0.66,
+          "end": 1,
+          "prob": 0.968
+        },
+        {
+          "text": "这",
+          "start": 1.4,
+          "end": 1.5,
+          "prob": 0.595
+        },
+        {
+          "text": "怎么",
+          "start": 1.5,
+          "end": 1.76,
+          "prob": 0.895
+        },
+        {
+          "text": "就",
+          "start": 1.76,
+          "end": 1.98,
+          "prob": 0.995
+        },
+        {
+          "text": "不是",
+          "start": 1.98,
+          "end": 2.26,
+          "prob": 0.95
+        },
+        {
+          "text": "福",
+          "start": 2.26,
+          "end": 2.64,
+          "prob": 0.923
+        },
+        {
+          "text": "呢？",
+          "start": 2.64,
+          "end": 2.82,
+          "prob": 0.99
+        }
+      ]
+    }
+  },
+  "z07": {
+    "key": "0f84011f9ee317d152db0756b77341104bc4c760544bbb68e4b1533a099580d0",
+    "provider": "system",
+    "model": "say:Tingting",
+    "voice": "Tingting",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 5.4966875,
+    "text": "几个月后，那匹马自己回来了，还带回一匹塞外的骏马。",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "几",
+          "start": 0,
+          "end": 0.2,
+          "prob": 0.748
+        },
+        {
+          "text": "个",
+          "start": 0.2,
+          "end": 0.32,
+          "prob": 0.987
+        },
+        {
+          "text": "月",
+          "start": 0.32,
+          "end": 0.48,
+          "prob": 0.999
+        },
+        {
+          "text": "后，",
+          "start": 0.48,
+          "end": 0.8,
+          "prob": 0.999
+        },
+        {
+          "text": "那",
+          "start": 1.16,
+          "end": 1.3,
+          "prob": 0.771
+        },
+        {
+          "text": "匹",
+          "start": 1.3,
+          "end": 1.54,
+          "prob": 0.853
+        },
+        {
+          "text": "马",
+          "start": 1.54,
+          "end": 1.74,
+          "prob": 0.987
+        },
+        {
+          "text": "自己",
+          "start": 1.74,
+          "end": 1.98,
+          "prob": 0.989
+        },
+        {
+          "text": "回",
+          "start": 1.98,
+          "end": 2.36,
+          "prob": 0.999
+        },
+        {
+          "text": "来了，",
+          "start": 2.36,
+          "end": 2.72,
+          "prob": 0.989
+        },
+        {
+          "text": "还",
+          "start": 3.18,
+          "end": 3.28,
+          "prob": 0.976
+        },
+        {
+          "text": "带",
+          "start": 3.28,
+          "end": 3.48,
+          "prob": 0.995
+        },
+        {
+          "text": "回",
+          "start": 3.48,
+          "end": 3.7,
+          "prob": 0.995
+        },
+        {
+          "text": "一",
+          "start": 3.7,
+          "end": 3.98,
+          "prob": 0.85
+        },
+        {
+          "text": "匹",
+          "start": 3.98,
+          "end": 4.16,
+          "prob": 0.998
+        },
+        {
+          "text": "塞",
+          "start": 4.16,
+          "end": 4.46,
+          "prob": 0.531
+        },
+        {
+          "text": "外",
+          "start": 4.46,
+          "end": 4.64,
+          "prob": 0.986
+        },
+        {
+          "text": "的",
+          "start": 4.64,
+          "end": 4.8,
+          "prob": 0.998
+        },
+        {
+          "text": "骏",
+          "start": 4.8,
+          "end": 5,
+          "prob": 0.494
+        },
+        {
+          "text": "马。",
+          "start": 5,
+          "end": 5.24,
+          "prob": 0.976
+        }
+      ]
+    }
+  },
+  "z08": {
+    "key": "208994593a41d4718d104b4f7f75838982f4fa70650ecdcee787486bb41f33fd",
+    "provider": "system",
+    "model": "say:Tingting",
+    "voice": "Tingting",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 4.450645833333334,
+    "text": "邻居们都来道贺。老人说：这怎么就不是祸呢？",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "邻",
+          "start": 0,
+          "end": 0.16,
+          "prob": 0.617
+        },
+        {
+          "text": "居",
+          "start": 0.16,
+          "end": 0.34,
+          "prob": 0.999
+        },
+        {
+          "text": "们",
+          "start": 0.34,
+          "end": 0.48,
+          "prob": 0.963
+        },
+        {
+          "text": "都",
+          "start": 0.48,
+          "end": 0.66,
+          "prob": 0.998
+        },
+        {
+          "text": "来",
+          "start": 0.66,
+          "end": 0.88,
+          "prob": 0.997
+        },
+        {
+          "text": "道",
+          "start": 0.88,
+          "end": 1.1,
+          "prob": 0.902
+        },
+        {
+          "text": "贺。",
+          "start": 1.1,
+          "end": 1.42,
+          "prob": 0.735
+        },
+        {
+          "text": "老",
+          "start": 1.58,
+          "end": 1.78,
+          "prob": 0.971
+        },
+        {
+          "text": "人",
+          "start": 1.78,
+          "end": 2.02,
+          "prob": 0.997
+        },
+        {
+          "text": "说：",
+          "start": 2.02,
+          "end": 2.3,
+          "prob": 0.997
+        },
+        {
+          "text": "这",
+          "start": 2.7,
+          "end": 2.84,
+          "prob": 0.905
+        },
+        {
+          "text": "怎么",
+          "start": 2.84,
+          "end": 3.1,
+          "prob": 0.932
+        },
+        {
+          "text": "就",
+          "start": 3.1,
+          "end": 3.32,
+          "prob": 0.998
+        },
+        {
+          "text": "不是",
+          "start": 3.32,
+          "end": 3.58,
+          "prob": 0.973
+        },
+        {
+          "text": "祸",
+          "start": 3.58,
+          "end": 3.98,
+          "prob": 0.49
+        },
+        {
+          "text": "呢？",
+          "start": 3.98,
+          "end": 4.18,
+          "prob": 0.973
+        }
+      ]
+    }
+  },
+  "z09": {
+    "key": "acc5f207c3d06188b26f7f6624b2999f8f0b81d335b8f70eb527e0847b6e249a",
+    "provider": "system",
+    "model": "say:Tingting",
+    "voice": "Tingting",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 3.511375,
+    "text": "家里有了好马，儿子天天骑着玩。",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "家",
+          "start": 0,
+          "end": 0.18,
+          "prob": 0.967
+        },
+        {
+          "text": "里",
+          "start": 0.18,
+          "end": 0.38,
+          "prob": 0.305
+        },
+        {
+          "text": "有",
+          "start": 0.38,
+          "end": 0.6,
+          "prob": 0.997
+        },
+        {
+          "text": "了",
+          "start": 0.6,
+          "end": 0.76,
+          "prob": 0.996
+        },
+        {
+          "text": "好",
+          "start": 0.76,
+          "end": 0.96,
+          "prob": 0.725
+        },
+        {
+          "text": "马，",
+          "start": 0.96,
+          "end": 1.22,
+          "prob": 0.961
+        },
+        {
+          "text": "儿",
+          "start": 1.6,
+          "end": 1.72,
+          "prob": 0.498
+        },
+        {
+          "text": "子",
+          "start": 1.72,
+          "end": 1.96,
+          "prob": 0.992
+        },
+        {
+          "text": "天",
+          "start": 1.96,
+          "end": 2.16,
+          "prob": 0.991
+        },
+        {
+          "text": "天",
+          "start": 2.16,
+          "end": 2.46,
+          "prob": 0.999
+        },
+        {
+          "text": "骑",
+          "start": 2.46,
+          "end": 2.78,
+          "prob": 0.958
+        },
+        {
+          "text": "着",
+          "start": 2.78,
+          "end": 2.94,
+          "prob": 0.974
+        },
+        {
+          "text": "玩。",
+          "start": 2.94,
+          "end": 3.12,
+          "prob": 0.993
+        }
+      ]
+    }
+  },
+  "z10": {
+    "key": "bcd633d6e1c0252fe95f5de8490aaa16de7d2bd1fd1f3ac30118a174516a7cb4",
+    "provider": "system",
+    "model": "say:Tingting",
+    "voice": "Tingting",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 4.380395833333333,
+    "text": "一天，他从马背上摔下来，摔断了腿。",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "一",
+          "start": 0,
+          "end": 0.16,
+          "prob": 0.883
+        },
+        {
+          "text": "天，",
+          "start": 0.16,
+          "end": 0.46,
+          "prob": 0.993
+        },
+        {
+          "text": "他",
+          "start": 0.86,
+          "end": 1,
+          "prob": 0.407
+        },
+        {
+          "text": "从",
+          "start": 1,
+          "end": 1.22,
+          "prob": 0.187
+        },
+        {
+          "text": "马",
+          "start": 1.22,
+          "end": 1.46,
+          "prob": 0.983
+        },
+        {
+          "text": "背",
+          "start": 1.46,
+          "end": 1.68,
+          "prob": 0.985
+        },
+        {
+          "text": "上",
+          "start": 1.68,
+          "end": 1.96,
+          "prob": 0.996
+        },
+        {
+          "text": "摔",
+          "start": 1.96,
+          "end": 2.22,
+          "prob": 0.994
+        },
+        {
+          "text": "下",
+          "start": 2.22,
+          "end": 2.5,
+          "prob": 0.954
+        },
+        {
+          "text": "来，",
+          "start": 2.5,
+          "end": 2.82,
+          "prob": 0.999
+        },
+        {
+          "text": "摔",
+          "start": 3.16,
+          "end": 3.42,
+          "prob": 0.996
+        },
+        {
+          "text": "断",
+          "start": 3.42,
+          "end": 3.62,
+          "prob": 0.999
+        },
+        {
+          "text": "了",
+          "start": 3.62,
+          "end": 3.78,
+          "prob": 0.998
+        },
+        {
+          "text": "腿。",
+          "start": 3.78,
+          "end": 4.08,
+          "prob": 0.999
+        }
+      ]
+    }
+  },
+  "z11": {
+    "key": "c55f306650c66f3e25fd3f0c4b764cc9703f74b1c4f8bfa19a7411835913cbcf",
+    "provider": "system",
+    "model": "say:Tingting",
+    "voice": "Tingting",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 1.5829791666666666,
+    "text": "邻居们又来安慰。",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "邻",
+          "start": 0,
+          "end": 0.16,
+          "prob": 0.501
+        },
+        {
+          "text": "居",
+          "start": 0.16,
+          "end": 0.34,
+          "prob": 0.996
+        },
+        {
+          "text": "们",
+          "start": 0.34,
+          "end": 0.5,
+          "prob": 0.227
+        },
+        {
+          "text": "又",
+          "start": 0.5,
+          "end": 0.68,
+          "prob": 0.987
+        },
+        {
+          "text": "来",
+          "start": 0.68,
+          "end": 0.92,
+          "prob": 0.975
+        },
+        {
+          "text": "安",
+          "start": 0.92,
+          "end": 1.12,
+          "prob": 0.993
+        },
+        {
+          "text": "慰。",
+          "start": 1.12,
+          "end": 1.3,
+          "prob": 0.925
+        }
+      ]
+    }
+  },
+  "z12": {
+    "key": "c039ca986daa7034fd61a76cb5ef481835ccab68879a42b2f75a97761335dd67",
+    "provider": "system",
+    "model": "say:Tingting",
+    "voice": "Tingting",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 3.554875,
+    "text": "老人还是那句话：这怎么就不是福呢？",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "老",
+          "start": 0,
+          "end": 0.16,
+          "prob": 0.88
+        },
+        {
+          "text": "人",
+          "start": 0.16,
+          "end": 0.38,
+          "prob": 0.996
+        },
+        {
+          "text": "还是",
+          "start": 0.38,
+          "end": 0.64,
+          "prob": 0.36
+        },
+        {
+          "text": "那",
+          "start": 0.64,
+          "end": 0.98,
+          "prob": 0.995
+        },
+        {
+          "text": "句",
+          "start": 0.98,
+          "end": 1.2,
+          "prob": 0.999
+        },
+        {
+          "text": "话？",
+          "start": 1.2,
+          "end": 1.48,
+          "prob": 0.996
+        },
+        {
+          "text": "这",
+          "start": 1.84,
+          "end": 1.94,
+          "prob": 0.776
+        },
+        {
+          "text": "怎么",
+          "start": 1.94,
+          "end": 2.22,
+          "prob": 0.796
+        },
+        {
+          "text": "就",
+          "start": 2.22,
+          "end": 2.44,
+          "prob": 0.997
+        },
+        {
+          "text": "不是",
+          "start": 2.44,
+          "end": 2.7,
+          "prob": 0.916
+        },
+        {
+          "text": "福",
+          "start": 2.7,
+          "end": 3.1,
+          "prob": 0.822
+        },
+        {
+          "text": "呢？",
+          "start": 3.1,
+          "end": 3.26,
+          "prob": 0.989
+        }
+      ]
+    }
+  },
+  "z13": {
+    "key": "d1862963ae5304279723c7ae722d4ac4e4bf387018d074f2f3cb6f561a012baa",
+    "provider": "system",
+    "model": "say:Tingting",
+    "voice": "Tingting",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 3.2889791666666666,
+    "text": "一年后，塞外的骑兵大举入关。",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "一",
+          "start": 0,
+          "end": 0.12,
+          "prob": 0.943
+        },
+        {
+          "text": "年",
+          "start": 0.12,
+          "end": 0.36,
+          "prob": 0.995
+        },
+        {
+          "text": "后,",
+          "start": 0.36,
+          "end": 0.64,
+          "prob": 0.331
+        },
+        {
+          "text": "塞",
+          "start": 0.98,
+          "end": 1.24,
+          "prob": 0.628
+        },
+        {
+          "text": "外",
+          "start": 1.24,
+          "end": 1.44,
+          "prob": 0.988
+        },
+        {
+          "text": "的",
+          "start": 1.44,
+          "end": 1.6,
+          "prob": 0.998
+        },
+        {
+          "text": "骑",
+          "start": 1.6,
+          "end": 1.88,
+          "prob": 0.765
+        },
+        {
+          "text": "兵",
+          "start": 1.88,
+          "end": 2.06,
+          "prob": 0.997
+        },
+        {
+          "text": "大",
+          "start": 2.06,
+          "end": 2.28,
+          "prob": 0.994
+        },
+        {
+          "text": "举",
+          "start": 2.28,
+          "end": 2.5,
+          "prob": 0.5
+        },
+        {
+          "text": "入",
+          "start": 2.5,
+          "end": 2.68,
+          "prob": 0.991
+        },
+        {
+          "text": "关。",
+          "start": 2.68,
+          "end": 2.9,
+          "prob": 0.939
+        }
+      ]
+    }
+  },
+  "z14": {
+    "key": "79cdaef0bdb8a292d33299e81356180a10778327973acfb9418bafcf56418102",
+    "provider": "system",
+    "model": "say:Tingting",
+    "voice": "Tingting",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 3.4649375,
+    "text": "青壮年都拿起弓箭，上了战场。",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "青",
+          "start": 0,
+          "end": 0.2,
+          "prob": 0.708
+        },
+        {
+          "text": "壮",
+          "start": 0.2,
+          "end": 0.44,
+          "prob": 0.799
+        },
+        {
+          "text": "年",
+          "start": 0.44,
+          "end": 0.64,
+          "prob": 0.991
+        },
+        {
+          "text": "都",
+          "start": 0.64,
+          "end": 0.88,
+          "prob": 0.968
+        },
+        {
+          "text": "拿",
+          "start": 0.88,
+          "end": 1.08,
+          "prob": 0.997
+        },
+        {
+          "text": "起",
+          "start": 1.08,
+          "end": 1.34,
+          "prob": 0.998
+        },
+        {
+          "text": "弓",
+          "start": 1.34,
+          "end": 1.6,
+          "prob": 0.967
+        },
+        {
+          "text": "箭，",
+          "start": 1.6,
+          "end": 1.88,
+          "prob": 0.999
+        },
+        {
+          "text": "上",
+          "start": 2.28,
+          "end": 2.44,
+          "prob": 0.741
+        },
+        {
+          "text": "了",
+          "start": 2.44,
+          "end": 2.66,
+          "prob": 1
+        },
+        {
+          "text": "战",
+          "start": 2.66,
+          "end": 2.88,
+          "prob": 0.587
+        },
+        {
+          "text": "场。",
+          "start": 2.88,
+          "end": 3.1,
+          "prob": 0.998
+        }
+      ]
+    }
+  },
+  "z15": {
+    "key": "3f79061d7d68f6070ec903a945b4953626cfa22489812facfa76492d4dbe2a8d",
+    "provider": "system",
+    "model": "say:Tingting",
+    "voice": "Tingting",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 3.04175,
+    "text": "边塞一带的人，十个里死了九个。",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "边",
+          "start": 0,
+          "end": 0.12,
+          "prob": 0.067
+        },
+        {
+          "text": "塞",
+          "start": 0.12,
+          "end": 0.44,
+          "prob": 0.703
+        },
+        {
+          "text": "一",
+          "start": 0.44,
+          "end": 0.6,
+          "prob": 0.909
+        },
+        {
+          "text": "带",
+          "start": 0.6,
+          "end": 0.76,
+          "prob": 0.53
+        },
+        {
+          "text": "的人，",
+          "start": 0.76,
+          "end": 1.04,
+          "prob": 0.989
+        },
+        {
+          "text": "十",
+          "start": 1.56,
+          "end": 1.7,
+          "prob": 0.39
+        },
+        {
+          "text": "个",
+          "start": 1.7,
+          "end": 1.84,
+          "prob": 0.965
+        },
+        {
+          "text": "里",
+          "start": 1.84,
+          "end": 2,
+          "prob": 0.069
+        },
+        {
+          "text": "死",
+          "start": 2,
+          "end": 2.22,
+          "prob": 0.997
+        },
+        {
+          "text": "了",
+          "start": 2.22,
+          "end": 2.38,
+          "prob": 0.999
+        },
+        {
+          "text": "九",
+          "start": 2.38,
+          "end": 2.58,
+          "prob": 0.751
+        },
+        {
+          "text": "个。",
+          "start": 2.58,
+          "end": 2.78,
+          "prob": 0.997
+        }
+      ]
+    }
+  },
+  "z16": {
+    "key": "9315d32eabb782de25d13c6c3362541e5f71cfb97ae5708c575bdefcd185aeb0",
+    "provider": "system",
+    "model": "say:Tingting",
+    "voice": "Tingting",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 5.9814375,
+    "text": "老人的儿子因为腿瘸，没有上战场。父子俩，都活了下来。",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "老",
+          "start": 0,
+          "end": 0.14,
+          "prob": 0.937
+        },
+        {
+          "text": "人",
+          "start": 0.14,
+          "end": 0.38,
+          "prob": 0.998
+        },
+        {
+          "text": "的",
+          "start": 0.38,
+          "end": 0.48,
+          "prob": 0.998
+        },
+        {
+          "text": "儿",
+          "start": 0.48,
+          "end": 0.68,
+          "prob": 0.553
+        },
+        {
+          "text": "子",
+          "start": 0.68,
+          "end": 0.9,
+          "prob": 1
+        },
+        {
+          "text": "因为",
+          "start": 0.9,
+          "end": 1.22,
+          "prob": 0.828
+        },
+        {
+          "text": "腿",
+          "start": 1.22,
+          "end": 1.6,
+          "prob": 0.962
+        },
+        {
+          "text": "瘸，",
+          "start": 1.6,
+          "end": 1.88,
+          "prob": 0.802
+        },
+        {
+          "text": "没有",
+          "start": 2.26,
+          "end": 2.46,
+          "prob": 0.846
+        },
+        {
+          "text": "上",
+          "start": 2.46,
+          "end": 2.84,
+          "prob": 0.997
+        },
+        {
+          "text": "战",
+          "start": 2.84,
+          "end": 3.1,
+          "prob": 0.992
+        },
+        {
+          "text": "场。",
+          "start": 3.1,
+          "end": 3.38,
+          "prob": 0.998
+        },
+        {
+          "text": "父",
+          "start": 3.68,
+          "end": 3.9,
+          "prob": 0.911
+        },
+        {
+          "text": "子",
+          "start": 3.9,
+          "end": 4.08,
+          "prob": 0.998
+        },
+        {
+          "text": "俩，",
+          "start": 4.08,
+          "end": 4.38,
+          "prob": 0.994
+        },
+        {
+          "text": "都",
+          "start": 4.66,
+          "end": 4.78,
+          "prob": 0.985
+        },
+        {
+          "text": "活",
+          "start": 4.78,
+          "end": 5.02,
+          "prob": 0.999
+        },
+        {
+          "text": "了",
+          "start": 5.02,
+          "end": 5.22,
+          "prob": 0.998
+        },
+        {
+          "text": "下",
+          "start": 5.22,
+          "end": 5.44,
+          "prob": 0.964
+        },
+        {
+          "text": "来。",
+          "start": 5.44,
+          "end": 5.7,
+          "prob": 0.995
+        }
+      ]
+    }
+  },
+  "z17": {
+    "key": "2de8f73b0c9f92b468f1f29e318987767784555844667e8962a7ade2570731dc",
+    "provider": "system",
+    "model": "say:Tingting",
+    "voice": "Tingting",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 5.446291666666666,
+    "text": "失马换来了骏马，骏马摔断了腿，断腿保住了性命。",
+    "aligned": {
+      "model": "small",
+      "in": 0,
+      "words": [
+        {
+          "text": "失",
+          "start": 0,
+          "end": 0.2,
+          "prob": 0.015
+        },
+        {
+          "text": "马",
+          "start": 0.2,
+          "end": 0.42,
+          "prob": 0.117
+        },
+        {
+          "text": "换",
+          "start": 0.42,
+          "end": 0.64,
+          "prob": 0.808
+        },
+        {
+          "text": "来了",
+          "start": 0.64,
+          "end": 0.94,
+          "prob": 0.991
+        },
+        {
+          "text": "骏",
+          "start": 0.94,
+          "end": 1.24,
+          "prob": 0.405
+        },
+        {
+          "text": "马，",
+          "start": 1.24,
+          "end": 1.56,
+          "prob": 0.968
+        },
+        {
+          "text": "骏",
+          "start": 1.84,
+          "end": 2,
+          "prob": 0.888
+        },
+        {
+          "text": "马",
+          "start": 2,
+          "end": 2.26,
+          "prob": 0.988
+        },
+        {
+          "text": "摔",
+          "start": 2.26,
+          "end": 2.46,
+          "prob": 0.946
+        },
+        {
+          "text": "断",
+          "start": 2.46,
+          "end": 2.72,
+          "prob": 0.998
+        },
+        {
+          "text": "了",
+          "start": 2.72,
+          "end": 2.88,
+          "prob": 0.988
+        },
+        {
+          "text": "腿，",
+          "start": 2.88,
+          "end": 3.22,
+          "prob": 0.999
+        },
+        {
+          "text": "断",
+          "start": 3.54,
+          "end": 3.76,
+          "prob": 0.995
+        },
+        {
+          "text": "腿",
+          "start": 3.76,
+          "end": 4.04,
+          "prob": 0.999
+        },
+        {
+          "text": "保",
+          "start": 4.04,
+          "end": 4.24,
+          "prob": 0.808
+        },
+        {
+          "text": "住",
+          "start": 4.24,
+          "end": 4.46,
+          "prob": 0.975
+        },
+        {
+          "text": "了",
+          "start": 4.46,
+          "end": 4.66,
+          "prob": 0.999
+        },
+        {
+          "text": "性",
+          "start": 4.66,
+          "end": 4.86,
+          "prob": 0.956
+        },
+        {
+          "text": "命。",
+          "start": 4.86,
+          "end": 5.12,
+          "prob": 1
+        }
+      ]
+    }
+  },
+  "z18": {
+    "key": "f73a204a686a4a51bba67b51a6d4302fd54d560a44aeabb773c5fd0f6fe49244",
+    "provider": "system",
+    "model": "say:Tingting",
+    "voice": "Tingting",
+    "words": null,
+    "sampleRate": 48000,
+    "duration": 6.663625,
+    "text": "《淮南子》里说：福之为祸，祸之为福，化不可极，深不可测。",
+    "aligned": {
+      "model": "small",
+      "in": 0.02,
+      "words": [
+        {
+          "text": "《",
+          "start": 0,
+          "end": 0.08,
+          "prob": 0.012
+        },
+        {
+          "text": "淮",
+          "start": 0.08,
+          "end": 0.12,
+          "prob": 0.725
+        },
+        {
+          "text": "南",
+          "start": 0.12,
+          "end": 0.36,
+          "prob": 0.909
+        },
+        {
+          "text": "子",
+          "start": 0.36,
+          "end": 0.6,
+          "prob": 0.299
+        },
+        {
+          "text": "》",
+          "start": 0.6,
+          "end": 0.72,
+          "prob": 0.985
+        },
+        {
+          "text": "里",
+          "start": 0.72,
+          "end": 0.8,
+          "prob": 0.581
+        },
+        {
+          "text": "说，",
+          "start": 0.8,
+          "end": 1.12,
+          "prob": 0.781
+        },
+        {
+          "text": "福",
+          "start": 1.52,
+          "end": 1.68,
+          "prob": 0.291
+        },
+        {
+          "text": "之",
+          "start": 1.68,
+          "end": 1.92,
+          "prob": 0.94
+        },
+        {
+          "text": "为",
+          "start": 1.92,
+          "end": 2.12,
+          "prob": 0.93
+        },
+        {
+          "text": "祸，",
+          "start": 2.12,
+          "end": 2.42,
+          "prob": 0.594
+        },
+        {
+          "text": "祸",
+          "start": 2.82,
+          "end": 3.02,
+          "prob": 0.698
+        },
+        {
+          "text": "之",
+          "start": 3.02,
+          "end": 3.2,
+          "prob": 0.974
+        },
+        {
+          "text": "为",
+          "start": 3.2,
+          "end": 3.42,
+          "prob": 0.994
+        },
+        {
+          "text": "福，",
+          "start": 3.42,
+          "end": 3.74,
+          "prob": 0.783
+        },
+        {
+          "text": "化",
+          "start": 4.16,
+          "end": 4.34,
+          "prob": 0.51
+        },
+        {
+          "text": "不",
+          "start": 4.34,
+          "end": 4.56,
+          "prob": 0.972
+        },
+        {
+          "text": "可",
+          "start": 4.56,
+          "end": 4.82,
+          "prob": 1
+        },
+        {
+          "text": "极，",
+          "start": 4.82,
+          "end": 5.16,
+          "prob": 0.497
+        },
+        {
+          "text": "深",
+          "start": 5.56,
+          "end": 5.7,
+          "prob": 0.438
+        },
+        {
+          "text": "不",
+          "start": 5.7,
+          "end": 5.94,
+          "prob": 0.994
+        },
+        {
+          "text": "可",
+          "start": 5.94,
+          "end": 6.16,
+          "prob": 1
+        },
+        {
+          "text": "测。",
+          "start": 6.16,
+          "end": 6.38,
+          "prob": 0.841
+        }
+      ]
+    }
+  }
+}

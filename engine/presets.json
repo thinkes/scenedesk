@@ -1,0 +1,22 @@
+{
+  "16:9": {
+    "size": [1920, 1080],
+    "safe": { "top": 0.05, "bottom": 0.05, "left": 0.05, "right": 0.05 },
+    "maxChars": { "zh": 20, "ja": 20, "ko": 20, "en": 42 }
+  },
+  "9:16": {
+    "size": [1080, 1920],
+    "safe": { "top": 0.12, "bottom": 0.22, "left": 0.06, "right": 0.14 },
+    "maxChars": { "zh": 14, "ja": 14, "ko": 14, "en": 32 }
+  },
+  "1:1": {
+    "size": [1080, 1080],
+    "safe": { "top": 0.06, "bottom": 0.06, "left": 0.06, "right": 0.06 },
+    "maxChars": { "zh": 16, "ja": 16, "ko": 16, "en": 36 }
+  },
+  "subtitles": {
+    "maxLines": { "zh": 1, "ja": 1, "ko": 1, "en": 2 },
+    "minCue": 0.8,
+    "minGapFrames": 2
+  }
+}

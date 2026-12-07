@@ -1,0 +1,67 @@
+{
+  "slug": "stick-figure",
+  "name": "Stick-figure explainer",
+  "topics": ["modern psychology", "relationships", "choices and habits", "everyday decisions", "how groups behave", "ideas that fit on a napkin"],
+  "showing": "Black pen on white paper; people as a circle and four lines; one accent colour carries the point; from one person to a crowd",
+  "techniques": ["side-by-side", "counting", "relation-map"],
+  "palette": {
+    "paper": "#fdfcf8",
+    "ink": "#1f1f24",
+    "ink2": "#43434a",
+    "ink3": "#5c5c66",
+    "ink4": "#b9b9c1",
+    "accent": "#e8503a",
+    "snow": "#ffffff",
+    "petal": "#e8503a",
+    "leaf": "#5c5c66",
+    "ochre": "#b9b9c1"
+  },
+  "fonts": {
+    "en": { "title": "LXGW WenKai", "label": "LXGW WenKai", "subtitle": "LXGW WenKai", "seal": "LXGW WenKai" },
+    "zh": { "title": "LXGW WenKai", "label": "LXGW WenKai", "subtitle": "LXGW WenKai", "seal": "LXGW WenKai" },
+    "ja": { "title": "LXGW WenKai", "label": "LXGW WenKai", "subtitle": "LXGW WenKai", "seal": "LXGW WenKai" },
+    "default": { "title": "LXGW WenKai", "label": "LXGW WenKai", "subtitle": "LXGW WenKai", "seal": "LXGW WenKai" }
+  },
+  "transitions": {
+    "wipe": { "means": ["place", "chapter", "contrast"], "dur": 0.8, "sound": "air" },
+    "slide": { "means": ["place", "link"], "dur": 0.7, "sound": "air" },
+    "iris": { "means": ["time", "chapter"], "dur": 1.0, "sound": "air" },
+    "match-cut": { "means": ["link"], "dur": 0.5 },
+    "zoom-through": { "means": ["scale"], "dur": 0.9, "sound": "air" },
+    "foreground-pass": { "means": ["place", "time"], "dur": 1.0, "sound": "air" }
+  },
+  "depth": { "haze": 0.55, "maxPush": 0.13 },
+  "light": { "warm": "#fbdcae", "cool": "#c9d8ee", "presets": "library/light" },
+  "atmosphere": {
+    "snow": { "bed": "synth:wind" },
+    "rain": { "bed": "synth:rain" },
+    "petals": { "bed": "synth:wind" },
+    "mist": { "bed": "synth:wind" },
+    "smoke": { "bed": "synth:room" },
+    "dust": { "bed": "synth:room" }
+  },
+  "sound": {
+    "stings": { "perFilm": 3, "comic": false },
+    "bed": "synth:room",
+    "music": { "mood": "bright" },
+    "cues": {
+      "brush": { "sound": "synth:brush", "gainDb": -23, "minSpacing": 1.0 },
+      "ink": { "sound": "synth:tap", "gainDb": -22, "minSpacing": 0.5 },
+      "paper": { "sound": "synth:paper", "gainDb": -22, "minSpacing": 0.6 },
+      "seal": { "sound": "synth:tap", "gainDb": -15, "minSpacing": 0.8 },
+      "tap": { "sound": "synth:tap", "gainDb": -24, "minSpacing": 0.12 },
+      "transition:wipe": { "sound": "synth:air", "gainDb": -22, "minSpacing": 1 },
+      "transition:slide": { "sound": "synth:air", "gainDb": -23, "minSpacing": 1 },
+      "transition:iris": { "sound": "synth:air", "gainDb": -23, "minSpacing": 1 },
+      "transition:zoom-through": { "sound": "synth:air", "gainDb": -21, "minSpacing": 1 },
+      "transition:foreground-pass": { "sound": "synth:air", "gainDb": -22, "minSpacing": 1 },
+      "lightning": { "sound": "synth:thunder", "gainDb": -12, "minSpacing": 2, "layer": "sting" }
+    }
+  },
+  "art": {
+    "alpha": "key",
+    "balance": "code-drawn people, icons, marks, bubbles, text and transitions; generated pictures only for a scene or an object a pen cannot draw",
+    "costNote": "Most films need no generated pictures at all: people, icons and diagrams are drawn by code at no cost."
+  },
+  "checks": { "image": { "cleanBorder": 0.95, "paletteP90": 22 } }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "ink-bloom-quick",
+  "kind": "transition",
+  "title": "Ink bloom, quick",
+  "purpose": "The ink bloom in under a second: a change of time or place that should not stop the story.",
+  "avoid": "For a chapter (it is too light), or where a plain cut would do.",
+  "moods": [],
+  "means": [
+    "time",
+    "place",
+    "chapter"
+  ],
+  "engine": "ink-bloom",
+  "tags": [
+    "bloom",
+    "ink",
+    "quick"
+  ],
+  "params": {
+    "dur": {
+      "type": "number",
+      "default": 0.8,
+      "min": 0.6,
+      "max": 1.1,
+      "help": "seconds"
+    },
+    "means": {
+      "type": "enum",
+      "default": "time",
+      "options": [
+        "time",
+        "place",
+        "chapter"
+      ],
+      "help": "what this cut means here"
+    },
+    "why": {
+      "type": "string",
+      "default": "",
+      "help": "why the cut means it, for the treatment"
+    }
+  },
+  "styles": [
+    "ink-wash"
+  ],
+  "licence": "MIT",
+  "author": "scenedesk contributors"
+}

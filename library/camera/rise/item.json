@@ -1,0 +1,28 @@
+{
+  "id": "rise",
+  "kind": "camera",
+  "title": "Rise",
+  "purpose": "The camera rises: from the ground to the peaks, from the people to the sky; a lift of feeling, or the scale of the land.",
+  "avoid": "In a close shot, or when the top of the picture is empty paper.",
+  "moods": [],
+  "tags": [
+    "rise",
+    "up",
+    "tilt"
+  ],
+  "params": {
+    "dy": {
+      "type": "number",
+      "default": -160,
+      "min": -400,
+      "max": -40,
+      "help": "scene units (negative is up)"
+    }
+  },
+  "styles": [
+    "ink-wash",
+    "stick-figure"
+  ],
+  "licence": "MIT",
+  "author": "scenedesk contributors"
+}

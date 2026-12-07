@@ -1,0 +1,21 @@
+{
+  "name": "scenedesk",
+  "version": "0.1.0",
+  "description": "Make short explainer films in code, driven by an AI agent.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test --test-concurrency=4 --test-timeout=600000 \"tests/**/*.test.mjs\"",
+    "test:py": ".venv/bin/python -I -m unittest discover -s tests/py",
+    "setup": "node cli/scenedesk.mjs setup",
+    "gen:index": "node scripts/gen-index.mjs",
+    "dev-link": "node scripts/dev-link.mjs"
+  },
+  "dependencies": {
+    "playwright-core": "1.65.1"
+  }
+}

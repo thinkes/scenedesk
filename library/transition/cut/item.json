@@ -1,0 +1,26 @@
+{
+  "id": "cut",
+  "kind": "transition",
+  "title": "Cut",
+  "purpose": "The plain cut: the default between shots of one scene, and the right cut whenever no other meaning is wanted.",
+  "avoid": "Between two shots of one scene at the same size and angle (a jump cut: change the size by at least 1.4×).",
+  "moods": [],
+  "means": [
+    "place",
+    "time",
+    "link",
+    "contrast"
+  ],
+  "engine": "cut",
+  "tags": [
+    "cut",
+    "default"
+  ],
+  "params": {},
+  "styles": [
+    "ink-wash",
+    "stick-figure"
+  ],
+  "licence": "MIT",
+  "author": "scenedesk contributors"
+}

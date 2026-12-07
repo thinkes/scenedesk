@@ -1,0 +1,47 @@
+{
+  "id": "return",
+  "kind": "camera",
+  "title": "Return",
+  "purpose": "Back to a framing the film has used before (often the opening): the same view, now understood differently.",
+  "avoid": "When the earlier framing was not memorable; a return no one recognises is just a move.",
+  "moods": [],
+  "tags": [
+    "return",
+    "callback",
+    "echo"
+  ],
+  "params": {
+    "x": {
+      "type": "number",
+      "default": 0,
+      "min": -960,
+      "max": 960,
+      "help": "the framing to return to"
+    },
+    "y": {
+      "type": "number",
+      "default": 0,
+      "min": -540,
+      "max": 540
+    },
+    "push": {
+      "type": "number",
+      "default": 0,
+      "min": 0,
+      "max": 0.13
+    },
+    "away": {
+      "type": "number",
+      "default": 120,
+      "min": 0,
+      "max": 480,
+      "help": "how far from it the shot starts"
+    }
+  },
+  "styles": [
+    "ink-wash",
+    "stick-figure"
+  ],
+  "licence": "MIT",
+  "author": "scenedesk contributors"
+}

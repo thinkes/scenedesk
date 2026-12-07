@@ -1,0 +1,31 @@
+{
+  "name": "sunk-cost-en",
+  "title": "The Ticket You Already Paid For",
+  "language": "en",
+  "style": "stick-figure",
+  "profile": null,
+  "preset": "16:9",
+  "fps": 24,
+  "seed": 1435405229,
+  "raster": "gpu",
+  "voice": {
+    "provider": "system",
+    "voice": "Daniel",
+    "settings": {
+      "rate": 140
+    }
+  },
+  "images": {
+    "provider": null,
+    "model": null
+  },
+  "budget": {
+    "images": 10,
+    "voice": 3,
+    "currency": "USD"
+  },
+  "checks": {},
+  "gaps": {
+    "tail": 2
+  }
+}

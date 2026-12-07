@@ -1,0 +1,29 @@
+{
+  "id": "dawn",
+  "kind": "light",
+  "title": "Dawn",
+  "purpose": "Cool, low light from the east that warms as the sun comes up: a beginning, hope, a new day.",
+  "avoid": "For an ending, unless the ending is a beginning.",
+  "moods": [
+    "hopeful",
+    "calm"
+  ],
+  "tags": [
+    "morning",
+    "cool",
+    "warm"
+  ],
+  "params": {
+    "rise": {
+      "type": "boolean",
+      "default": true,
+      "help": "warm up through the shot"
+    }
+  },
+  "styles": [
+    "ink-wash",
+    "stick-figure"
+  ],
+  "licence": "MIT",
+  "author": "scenedesk contributors"
+}

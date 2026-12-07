@@ -1,0 +1,32 @@
+{
+  "title": "塞翁失马",
+  "language": "zh",
+  "chapters": [
+    {"id": "c1", "title": "引子"},
+    {"id": "c2", "title": "失马"},
+    {"id": "c3", "title": "得马"},
+    {"id": "c4", "title": "折腿"},
+    {"id": "c5", "title": "十之九"},
+    {"id": "c6", "title": "原文"}
+  ],
+  "lines": [
+    {"id": "z01", "chapter": "c1", "text": "塞翁失马，焉知非福。这句话，你一定听过。", "screen": ["塞翁失马", "焉知非福"]},
+    {"id": "z02", "chapter": "c1", "text": "可这个故事的后半段，很少有人讲完。", "marks": [{"kind": "hook", "phrase": "很少有人讲完"}], "pauseAfter": 0.6},
+    {"id": "z03", "chapter": "c2", "text": "两千多年前，边塞上住着一位老人。"},
+    {"id": "z04", "chapter": "c2", "text": "一天，他家的马无缘无故跑了，跑到了塞外。"},
+    {"id": "z05", "chapter": "c2", "text": "邻居们都来安慰他。", "screen": ["是祸"]},
+    {"id": "z06", "chapter": "c2", "text": "老人却说：这怎么就不是福呢？", "screen": ["焉知非福"], "pauseAfter": 1.2},
+    {"id": "z07", "chapter": "c3", "text": "几个月后，那匹马自己回来了，还带回一匹塞外的骏马。"},
+    {"id": "z08", "chapter": "c3", "text": "邻居们都来道贺。老人说：这怎么就不是祸呢？", "marks": [{"kind": "key", "phrase": "这怎么就不是祸呢"}], "pauseAfter": 0.6},
+    {"id": "z09", "chapter": "c4", "text": "家里有了好马，儿子天天骑着玩。"},
+    {"id": "z10", "chapter": "c4", "text": "一天，他从马背上摔下来，摔断了腿。", "marks": [{"kind": "key", "phrase": "摔断了腿"}]},
+    {"id": "z11", "chapter": "c4", "text": "邻居们又来安慰。", "screen": ["大祸"]},
+    {"id": "z12", "chapter": "c4", "text": "老人还是那句话：这怎么就不是福呢？", "screen": ["焉知非福"], "pauseAfter": 1.2},
+    {"id": "z13", "chapter": "c5", "text": "一年后，塞外的骑兵大举入关。"},
+    {"id": "z14", "chapter": "c5", "text": "青壮年都拿起弓箭，上了战场。"},
+    {"id": "z15", "chapter": "c5", "text": "边塞一带的人，十个里死了九个。", "marks": [{"kind": "key", "phrase": "十个里死了九个"}], "screen": ["十之九"]},
+    {"id": "z16", "chapter": "c5", "text": "老人的儿子因为腿瘸，没有上战场。父子俩，都活了下来。", "marks": [{"kind": "key", "phrase": "都活了下来"}], "pauseAfter": 2.5},
+    {"id": "z17", "chapter": "c6", "text": "失马换来了骏马，骏马摔断了腿，断腿保住了性命。", "screen": ["失马", "骏马", "断腿", "保命"], "pauseAfter": 0.8},
+    {"id": "z18", "chapter": "c6", "text": "《淮南子》里说：福之为祸，祸之为福，化不可极，深不可测。", "marks": [{"kind": "key", "phrase": "化不可极，深不可测"}], "screen": ["福之为祸 祸之为福 化不可极 深不可测"]}
+  ]
+}

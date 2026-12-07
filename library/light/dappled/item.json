@@ -1,0 +1,42 @@
+{
+  "id": "dappled",
+  "kind": "light",
+  "title": "Dappled",
+  "purpose": "The shadow of leaves (or a window) moves softly over the scene: shelter, a garden, an afternoon passing.",
+  "avoid": "In open country with no trees, or over text.",
+  "moods": [
+    "calm"
+  ],
+  "tags": [
+    "leaves",
+    "shadow",
+    "garden"
+  ],
+  "params": {
+    "pattern": {
+      "type": "enum",
+      "default": "leaves",
+      "options": [
+        "leaves",
+        "window"
+      ]
+    },
+    "gain": {
+      "type": "number",
+      "default": 0.35,
+      "min": 0.1,
+      "max": 0.6
+    },
+    "drift": {
+      "type": "number",
+      "default": 0.2,
+      "min": 0,
+      "max": 1
+    }
+  },
+  "styles": [
+    "ink-wash"
+  ],
+  "licence": "MIT",
+  "author": "scenedesk contributors"
+}

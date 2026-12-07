@@ -1,0 +1,26 @@
+{
+  "note": "The stick-figure image recipe: how a subject becomes a prompt. Prompts are `${prefix} ${subject}. ${kinds[kind].suffix}`; a scene adds the words for its shot size and angle. Most films need none of this: people, icons and diagrams are drawn by code. Cut-outs are drawn on flat white and keyed to transparency.",
+  "prefix": "A simple hand-drawn explainer illustration in black felt-tip marker on pure white paper, with a single coral-red accent colour used sparingly:",
+  "kinds": {
+    "anchor": { "suffix": "Loose confident marker lines of even width, flat colour only, no shading, no gradients, lots of white space, the look of a sketch on a napkin.", "size": "1536x1024", "cutout": false },
+    "character": { "suffix": "A single stick-figure person with a round head and simple limbs, full body, standing on nothing, isolated on plain flat white paper with a wide empty margin all round; even marker line, no shading, no ground, no shadow, no background.", "size": "1024x1536", "cutout": true },
+    "prop": { "suffix": "A single everyday object drawn in a few marker lines, isolated on plain flat white paper with a wide empty margin all round; no ground, no shadow, no background.", "size": "1024x1024", "cutout": true },
+    "icon": { "suffix": "A small simple pictogram in a few bold marker lines, centred on plain flat white paper with a wide empty margin; no ground, no background.", "size": "1024x1024", "cutout": true },
+    "scene": { "suffix": "A simple scene drawn in marker lines that fills the frame, stick-figure people small within it, flat colour, plenty of white space.", "size": "1536x1024", "cutout": false }
+  },
+  "framing": {
+    "sizes": {
+      "wide": "a wide view, the people small within the scene",
+      "medium": "a medium view, the person seen from the knees up",
+      "close": "a close view, the face or hands filling much of the frame",
+      "detail": "an intimate detail of a single object, very close"
+    },
+    "angles": {
+      "eye": "seen at eye level",
+      "high": "seen from above, looking down",
+      "low": "seen from below, looking up",
+      "top": "seen from directly overhead"
+    }
+  },
+  "avoid": ["photorealism", "3D rendering", "gradients", "shading", "more than one accent colour", "thick outlines of uneven weight", "detailed faces", "anime style"]
+}

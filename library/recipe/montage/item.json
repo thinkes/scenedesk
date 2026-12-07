@@ -1,0 +1,38 @@
+{
+  "id": "montage",
+  "kind": "recipe",
+  "title": "Montage",
+  "purpose": "A run of short shots for a process or passing years, cut on words or beats. It lists the pictures it needs, so the estimate shows their cost.",
+  "avoid": "For anything that needs to be understood step by step (use the relationship map).",
+  "moods": [],
+  "uses": [
+    "cut",
+    "hold-breathe"
+  ],
+  "tags": [
+    "montage",
+    "sequence",
+    "process"
+  ],
+  "params": {
+    "shots": {
+      "type": "number",
+      "default": 4,
+      "min": 3,
+      "max": 8
+    },
+    "seconds": {
+      "type": "number",
+      "default": 1.8,
+      "min": 1.5,
+      "max": 3,
+      "help": "per shot"
+    }
+  },
+  "styles": [
+    "ink-wash",
+    "stick-figure"
+  ],
+  "licence": "MIT",
+  "author": "scenedesk contributors"
+}

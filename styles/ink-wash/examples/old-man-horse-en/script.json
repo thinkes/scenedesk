@@ -1,0 +1,30 @@
+{
+  "title": "The Old Man Lost His Horse",
+  "language": "en",
+  "chapters": [
+    {"id":  "c1", "title":  "Lost"},
+    {"id":  "c2", "title":  "Found"},
+    {"id":  "c3", "title":  "Broken"},
+    {"id":  "c4", "title":  "Spared"},
+    {"id":  "c5", "title":  "Turning"}
+  ],
+  "lines": [
+    {"id": "l01", "chapter": "c1", "text": "Long ago, on China's northern frontier, an old man's horse ran away across the border."},
+    {"id": "l02", "chapter": "c1", "text": "His neighbours came to comfort him.", "screen": ["Bad luck"]},
+    {"id": "l03", "chapter": "c1", "text": "But the old man said: how do you know this isn't good luck?", "marks": [{"kind": "hook", "phrase": "how do you know this isn't good luck"}], "screen": ["Good luck?"], "pauseAfter": 0.7},
+    {"id": "l04", "chapter": "c2", "text": "Months later, the horse came home, and it brought a fine horse of the steppe with it."},
+    {"id": "l05", "chapter": "c2", "text": "Now the neighbours came to congratulate him."},
+    {"id": "l06", "chapter": "c2", "text": "And the old man said: how do you know this isn't bad luck?", "marks": [{"kind": "key", "phrase": "isn't bad luck"}], "pauseAfter": 0.7},
+    {"id": "l07", "chapter": "c3", "text": "His son loved the new horse, and rode it every day."},
+    {"id": "l08", "chapter": "c3", "text": "Then one day it threw him, and he broke his leg.", "marks": [{"kind": "key", "phrase": "broke his leg"}]},
+    {"id": "l09", "chapter": "c3", "text": "The neighbours came again, with long faces.", "screen": ["Terrible luck"]},
+    {"id": "l10", "chapter": "c3", "text": "And again the old man said: how do you know this isn't good luck?", "screen": ["Good luck?"], "pauseAfter": 0.9},
+    {"id": "l11", "chapter": "c4", "text": "A year later, horsemen from the steppe poured across the border."},
+    {"id": "l12", "chapter": "c4", "text": "Every young man who could stand took up his bow to fight."},
+    {"id": "l13", "chapter": "c4", "text": "Of the people near the frontier, nine out of ten died.", "marks": [{"kind": "key", "phrase": "nine out of ten died"}], "screen": ["9 in 10"]},
+    {"id": "l14", "chapter": "c4", "text": "The son could not fight with his broken leg. Father and son both survived.", "marks": [{"kind": "key", "phrase": "Father and son both survived"}], "pauseAfter": 2.5},
+    {"id": "l15", "chapter": "c5", "text": "A loss brought a gift. The gift brought a fall. The fall saved a life.", "screen": ["a loss", "a gift", "a fall", "a life"]},
+    {"id": "l16", "chapter": "c5", "text": "Good luck and bad luck turn into each other, and no one can see where the turning ends.", "pauseAfter": 1.0},
+    {"id": "l17", "chapter": "c5", "text": "More than two thousand years later, when luck turns, people in China still say: the old man lost his horse.", "marks": [{"kind": "key", "phrase": "the old man lost his horse"}], "screen": ["The Old Man Lost His Horse"]}
+  ]
+}

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "fonts/eb-garamond-regular",
+    "url": "https://raw.githubusercontent.com/google/fonts/7af0d90b4d532ffa4b041937b560c6df4e7b1e95/ofl/ebgaramond/EBGaramond%5Bwght%5D.ttf",
+    "sha256": "ef9512f92f6d579e5dc75af59a5a4b1b8b47d2eda89e00b954d44520e5369027",
+    "dest": "fonts/EBGaramond-VariableFont_wght.ttf",
+    "bytes": 851176,
+    "licence": "OFL-1.1"
+  },
+  {
+    "id": "fonts/eb-garamond-italic",
+    "url": "https://raw.githubusercontent.com/google/fonts/7af0d90b4d532ffa4b041937b560c6df4e7b1e95/ofl/ebgaramond/EBGaramond-Italic%5Bwght%5D.ttf",
+    "sha256": "bba2c4499c93c9612b90b9825d32b07da52fce2fe57562a1eb6b833553f93c4e",
+    "dest": "fonts/EBGaramond-Italic-VariableFont_wght.ttf",
+    "bytes": 754468,
+    "licence": "OFL-1.1"
+  },
+  {
+    "id": "fonts/lxgw-wenkai-regular",
+    "url": "https://github.com/lxgw/LxgwWenKai/releases/download/v1.530/LXGWWenKai-Regular.ttf",
+    "sha256": "2d73eea94ad808999d90c0000c239a84a33b09d4bc6ab6c5b8bbf1eda8a7fc8b",
+    "dest": "fonts/LXGWWenKai-Regular.ttf",
+    "bytes": 25928940,
+    "licence": "OFL-1.1"
+  },
+  {
+    "id": "fonts/ma-shan-zheng-regular",
+    "url": "https://raw.githubusercontent.com/google/fonts/7af0d90b4d532ffa4b041937b560c6df4e7b1e95/ofl/mashanzheng/MaShanZheng-Regular.ttf",
+    "sha256": "6d2546bb189c732a8ca29af9e22457b152387d158aa459e4ac2ce1e51788b7fb",
+    "dest": "fonts/MaShanZheng-Regular.ttf",
+    "bytes": 5857936,
+    "licence": "OFL-1.1"
+  },
+  {
+    "id": "ocr/det",
+    "url": "https://www.modelscope.cn/models/RapidAI/RapidOCR/resolve/v3.10.0/onnx/PP-OCRv6/det/PP-OCRv6_det_small.onnx",
+    "sha256": "090f04abcd9d9a7498bc4ebf677e4cb9bdce1fe4197ddb7e529f1ef44e1ff94f",
+    "dest": "models/ocr/PP-OCRv6_det_small.onnx",
+    "bytes": 9929594,
+    "licence": "Apache-2.0"
+  },
+  {
+    "id": "ocr/cls",
+    "url": "https://www.modelscope.cn/models/RapidAI/RapidOCR/resolve/v3.10.0/onnx/PP-OCRv4/cls/ch_ppocr_mobile_v2.0_cls_mobile.onnx",
+    "sha256": "e47acedf663230f8863ff1ab0e64dd2d82b838fceb5957146dab185a89d6215c",
+    "dest": "models/ocr/ch_ppocr_mobile_v2.0_cls_mobile.onnx",
+    "bytes": 585532,
+    "licence": "Apache-2.0"
+  },
+  {
+    "id": "ocr/rec",
+    "url": "https://www.modelscope.cn/models/RapidAI/RapidOCR/resolve/v3.10.0/onnx/PP-OCRv6/rec/PP-OCRv6_rec_small.onnx",
+    "sha256": "6f327246b50388f3c176ae304bd95767ea6dc0c9ae92153ef8cbe210b3c14884",
+    "dest": "models/ocr/PP-OCRv6_rec_small.onnx",
+    "bytes": 21234383,
+    "licence": "Apache-2.0"
+  },
+  {
+    "id": "whisper/small/config.json",
+    "url": "https://huggingface.co/Systran/faster-whisper-small/resolve/536b0662742c02347bc0e980a01041f333bce120/config.json",
+    "sha256": "b55496ac7940a7ae47d2c01eab40edfd8701feec1229d9cce3b40014383fb828",
+    "dest": "models/whisper/small/config.json",
+    "bytes": 2370,
+    "licence": "MIT"
+  },
+  {
+    "id": "whisper/small/model.bin",
+    "url": "https://huggingface.co/Systran/faster-whisper-small/resolve/536b0662742c02347bc0e980a01041f333bce120/model.bin",
+    "sha256": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671",
+    "dest": "models/whisper/small/model.bin",
+    "bytes": 483546902,
+    "licence": "MIT"
+  },
+  {
+    "id": "whisper/small/tokenizer.json",
+    "url": "https://huggingface.co/Systran/faster-whisper-small/resolve/536b0662742c02347bc0e980a01041f333bce120/tokenizer.json",
+    "sha256": "fb7b63191e9bb045082c79fd742a3106a12c99513ab30df4a0d47fa6cb6fd0ab",
+    "dest": "models/whisper/small/tokenizer.json",
+    "bytes": 2203239,
+    "licence": "MIT"
+  },
+  {
+    "id": "whisper/small/vocabulary.txt",
+    "url": "https://huggingface.co/Systran/faster-whisper-small/resolve/536b0662742c02347bc0e980a01041f333bce120/vocabulary.txt",
+    "sha256": "34ce3fe1c5041027b3f8d42912270993f986dbc4bb34cf27f951e34a1e453913",
+    "dest": "models/whisper/small/vocabulary.txt",
+    "bytes": 459861,
+    "licence": "MIT"
+  },
+  {
+    "id": "whisper/medium/config.json",
+    "url": "https://huggingface.co/Systran/faster-whisper-medium/resolve/08e178d48790749d25932bbc082711ddcfdfbc4f/config.json",
+    "sha256": "3622a2ddc41ec0e0fd4e68c13c6830f03b90c38d89aaad184de02c8c642cf807",
+    "dest": "models/whisper/medium/config.json",
+    "bytes": 2257,
+    "licence": "MIT"
+  },
+  {
+    "id": "whisper/medium/model.bin",
+    "url": "https://huggingface.co/Systran/faster-whisper-medium/resolve/08e178d48790749d25932bbc082711ddcfdfbc4f/model.bin",
+    "sha256": "9b45e1009dcc4ab601eff815b61d80e60ce3fd8c74c1a14f4a282258286b51ae",
+    "dest": "models/whisper/medium/model.bin",
+    "bytes": 1527906378,
+    "licence": "MIT"
+  },
+  {
+    "id": "whisper/medium/tokenizer.json",
+    "url": "https://huggingface.co/Systran/faster-whisper-medium/resolve/08e178d48790749d25932bbc082711ddcfdfbc4f/tokenizer.json",
+    "sha256": "fb7b63191e9bb045082c79fd742a3106a12c99513ab30df4a0d47fa6cb6fd0ab",
+    "dest": "models/whisper/medium/tokenizer.json",
+    "bytes": 2203239,
+    "licence": "MIT"
+  },
+  {
+    "id": "whisper/medium/vocabulary.txt",
+    "url": "https://huggingface.co/Systran/faster-whisper-medium/resolve/08e178d48790749d25932bbc082711ddcfdfbc4f/vocabulary.txt",
+    "sha256": "34ce3fe1c5041027b3f8d42912270993f986dbc4bb34cf27f951e34a1e453913",
+    "dest": "models/whisper/medium/vocabulary.txt",
+    "bytes": 459861,
+    "licence": "MIT"
+  }
+]

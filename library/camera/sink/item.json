@@ -1,0 +1,28 @@
+{
+  "id": "sink",
+  "kind": "camera",
+  "title": "Sink",
+  "purpose": "The camera sinks: from the sky to the ground, from the view to the people in it; a descent into detail or into thought.",
+  "avoid": "When the bottom of the picture is empty, or the move would end on nothing.",
+  "moods": [],
+  "tags": [
+    "sink",
+    "down",
+    "tilt"
+  ],
+  "params": {
+    "dy": {
+      "type": "number",
+      "default": 160,
+      "min": 40,
+      "max": 400,
+      "help": "scene units (positive is down)"
+    }
+  },
+  "styles": [
+    "ink-wash",
+    "stick-figure"
+  ],
+  "licence": "MIT",
+  "author": "scenedesk contributors"
+}

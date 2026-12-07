@@ -1,0 +1,69 @@
+[
+  {
+    "id": "score",
+    "file": "music/score.wav",
+    "at": 0,
+    "from": 0,
+    "to": "film.end",
+    "fadeIn": 0,
+    "fadeOut": 0,
+    "gainDb": -5,
+    "why": "a score written to this film's timeline (7 sections), quiet under every line",
+    "meaning": "calm: quiet, open, unhurried: stories, philosophy, landscapes",
+    "composed": {
+      "mood": "calm",
+      "seed": 3277593572,
+      "plan": [
+        {
+          "section": "open",
+          "from": 0,
+          "to": 0.5,
+          "lead": "pluck",
+          "drone": 0
+        },
+        {
+          "section": "chapter",
+          "from": 0.5,
+          "to": 13.3,
+          "lead": "pluck",
+          "drone": 3
+        },
+        {
+          "section": "chapter",
+          "from": 13.3,
+          "to": 26.18,
+          "lead": "flute",
+          "drone": 2
+        },
+        {
+          "section": "chapter",
+          "from": 26.18,
+          "to": 41.35,
+          "lead": "pluck",
+          "drone": 3
+        },
+        {
+          "section": "chapter",
+          "from": 41.35,
+          "to": 59.58,
+          "lead": "flute",
+          "drone": 0
+        },
+        {
+          "section": "chapter",
+          "from": 59.58,
+          "to": 78.91,
+          "lead": "pluck",
+          "drone": 0
+        },
+        {
+          "section": "close",
+          "from": 78.91,
+          "to": 81.11,
+          "lead": "pluck",
+          "drone": 0
+        }
+      ]
+    }
+  }
+]

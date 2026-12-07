@@ -1,0 +1,102 @@
+# scenedesk
+
+scenedesk lets an AI agent make short explainer films in code: from a topic to a finished MP4 with narration,
+pictures, camera moves, transitions, sound, music, subtitles, a cover and credits.
+
+> **Work in progress.** scenedesk is under active development, and nothing in it is stable yet.
+
+A film is a folder: a treatment, a script, a timeline measured from the voice, and one JavaScript module per shot,
+drawn in a style (ink wash for stories of the past, stick-figure for modern ideas). One command, `scenedesk`, drives
+the whole chain: voice, pictures, animation, rendering, sound effects, music, mixing and mastering, subtitles, covers,
+checks and delivery. Every frame is a pure function of time, so a film rebuilds the same on any machine.
+
+## Requirements
+
+- Node 22 or later
+- ffmpeg 6 or later, built with libx264
+- Python 3.11 or later (for word alignment and the speech check)
+
+scenedesk checks for these and says what is missing. It never installs system software. Its own pieces (a Python
+environment, npm packages, a headless browser, fonts and models) go into its own folders with `setup`, which says
+how much it will download and waits for `--yes`:
+
+```sh
+node cli/scenedesk.mjs doctor
+node cli/scenedesk.mjs setup --yes
+```
+
+## Quick start
+
+Install the skill in your agents:
+
+```sh
+node cli/scenedesk.mjs skill install    # ~/.agents/skills (Antigravity, Codex, Cursor, …) and ~/.claude/skills
+```
+
+Claude Code can also take it as a plugin, from `skill/claude-code` or with this repository as a marketplace. See
+[skill/README.md](skill/README.md) for the two entries, project installs, and how they stay up to date. Then say
+one sentence:
+
+> Make a 60-second ink-wash film about the old man who lost his horse.
+
+The agent finds or confirms the topic, writes a treatment and a script, makes the voice, draws the pictures,
+directs the shots with the library's camera moves, light, weather and transitions, composes the music, mixes and
+masters the sound, checks everything that can be measured, and delivers `out/`. It spends money only within a
+per-film budget you set (it asks once), and it tells you plainly that no person has watched the film yet: watch
+it with `out/LISTENING.md` before you publish it.
+
+With no paid service set up, everything still works locally: the computer's own voice (for personal drafts on macOS;
+see Licence below), pictures drawn in code and found in museums' open collections, music composed in code, and sounds
+made in code.
+
+For the agent, the rulebook starts at [AGENTS.md](AGENTS.md). For people, the documents are:
+
+| Document | What it covers |
+|---|---|
+| [directing.md](docs/directing.md) | topic cards, the question chain, hooks, the treatment, the craft |
+| [film-language.md](docs/film-language.md) | shots, cuts, transitions, camera, time, sound, light and weather |
+| [library.md](docs/library.md) | presets, recipes, sounds, previews and the gallery, packs, and recording sounds |
+| [technique.md](docs/technique.md) | the film folder, anchors, shots, the kit, rendering, the mix |
+| [images.md](docs/images.md) | pictures drawn in code, found, generated or imported |
+| [checks.md](docs/checks.md) | every check, and what only a person can judge |
+| [profiles.md](docs/profiles.md) | a channel's private settings |
+
+## Styles
+
+<!-- styles:start -->
+| style | name | topics | techniques |
+|---|---|---|---|
+| `ink-wash` | Ink wash | Eastern stories, fables, people of the past, poetry, philosophy, history before photographs | side-by-side, counting, relation-map |
+| `stick-figure` | Stick-figure explainer | modern psychology, relationships, choices and habits, everyday decisions, how groups behave, ideas that fit on a napkin | side-by-side, counting, relation-map |
+<!-- styles:end -->
+
+## The library
+
+<!-- library:start -->
+| kind | items | by style |
+|---|---|---|
+| atmosphere | 6 | ink-wash 6, stick-figure 4 |
+| camera | 12 | ink-wash 12, stick-figure 12 |
+| light | 11 | ink-wash 11, stick-figure 9 |
+| recipe | 12 | ink-wash 12, stick-figure 10 |
+| sound | 33 | any 33, ink-wash 1 |
+| transition | 14 | ink-wash 11, stick-figure 7 |
+<!-- library:end -->
+
+`npm run gen:index` regenerates `library/index.json` and these tables. `scenedesk library gallery` makes a short
+clip of every item at work (a sound: its audio and waveform) and a page to browse them.
+
+## Tests
+
+```sh
+npm test
+npm run test:py
+```
+
+## Licence
+
+The source code is MIT licensed (see [LICENSE](LICENSE)). The documentation and example film sources are licensed under
+CC BY 4.0 (see [LICENSE-DOCS](LICENSE-DOCS)). Code-synthesised sounds and scores are CC0 1.0. Third-party
+dependencies, models and SIL OFL 1.1 fonts are downloaded at setup and keep their own licences (see
+[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)). Apple macOS `say` system voices are for personal, non-commercial
+local drafts only (Apple's macOS SLA forbids redistribution) and are not included in this repository.

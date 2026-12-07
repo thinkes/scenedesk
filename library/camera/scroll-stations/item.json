@@ -1,0 +1,36 @@
+{
+  "id": "scroll-stations",
+  "kind": "camera",
+  "title": "Along the scroll, station by station",
+  "purpose": "The camera travels along the scroll and rests at each station: a journey, a sequence of places, steps of a story laid side by side.",
+  "avoid": "For a single place; or with more stations than the time allows (each move needs about three seconds).",
+  "moods": [],
+  "tags": [
+    "scroll",
+    "pan",
+    "journey"
+  ],
+  "params": {
+    "stations": {
+      "type": "json",
+      "default": [
+        0,
+        320
+      ],
+      "help": "x positions to rest at, in scene units"
+    },
+    "hold": {
+      "type": "number",
+      "default": 1,
+      "min": 0.4,
+      "max": 3,
+      "help": "seconds resting at each station"
+    }
+  },
+  "styles": [
+    "ink-wash",
+    "stick-figure"
+  ],
+  "licence": "MIT",
+  "author": "scenedesk contributors"
+}

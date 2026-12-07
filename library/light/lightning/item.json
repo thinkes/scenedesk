@@ -1,0 +1,41 @@
+{
+  "id": "lightning",
+  "kind": "light",
+  "title": "Lightning",
+  "purpose": "One flash of lightning in a storm-dark scene, with its thunder: shock, a sudden turn. It counts as a sting.",
+  "avoid": "More than twice in a film; and never as decoration. The flash check keeps it safe.",
+  "moods": [
+    "tension"
+  ],
+  "tags": [
+    "storm",
+    "flash",
+    "sting"
+  ],
+  "params": {
+    "at": {
+      "type": "number",
+      "default": 1.5,
+      "min": 0.2,
+      "max": 10,
+      "help": "seconds into the part"
+    },
+    "gain": {
+      "type": "number",
+      "default": 1.5,
+      "min": 0.5,
+      "max": 2,
+      "help": "stops"
+    },
+    "double": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "styles": [
+    "ink-wash",
+    "stick-figure"
+  ],
+  "licence": "MIT",
+  "author": "scenedesk contributors"
+}

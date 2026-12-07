@@ -1,0 +1,46 @@
+{
+  "id": "mist-dissolve",
+  "kind": "transition",
+  "title": "Mist dissolve",
+  "purpose": "A pale wash rises over the frame and clears on the next scene: time passing quietly, or a journey to another place.",
+  "avoid": "For contrast or a turn (it softens what should be sharp), or twice in a row.",
+  "moods": [],
+  "means": [
+    "time",
+    "place"
+  ],
+  "engine": "mist-dissolve",
+  "tags": [
+    "mist",
+    "dissolve",
+    "soft"
+  ],
+  "params": {
+    "dur": {
+      "type": "number",
+      "default": 1.6,
+      "min": 1,
+      "max": 2.4,
+      "help": "seconds"
+    },
+    "means": {
+      "type": "enum",
+      "default": "time",
+      "options": [
+        "time",
+        "place"
+      ],
+      "help": "what this cut means here"
+    },
+    "why": {
+      "type": "string",
+      "default": "",
+      "help": "why the cut means it, for the treatment"
+    }
+  },
+  "styles": [
+    "ink-wash"
+  ],
+  "licence": "MIT",
+  "author": "scenedesk contributors"
+}

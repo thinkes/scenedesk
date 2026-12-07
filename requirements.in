@@ -1,0 +1,18 @@
+# The direct requirements of the library's Python environment, each pinned exactly.
+#
+# requirements.lock is made from this file. It lists these packages and everything they need, each at one
+# version, with the hashes of its files, for macOS and Linux and for Python 3.11 and newer. To change a pin,
+# edit this file and run:
+#
+#   uv pip compile requirements.in --generate-hashes --universal --python-version 3.11 -o requirements.lock
+#
+# `scenedesk setup` installs the lock with `pip install --require-hashes`. numpy 2.4 is the newest line that
+# still supports Python 3.11. pypinyin lets the speech check compare Chinese by sound, so a homophone the
+# recogniser chose is not reported as a misread word.
+faster-whisper==1.2.1
+rapidocr==3.10.0
+onnxruntime==1.32.0
+numpy==2.4.6
+Pillow==13.0.0
+fonttools==4.68.0
+pypinyin==0.55.0

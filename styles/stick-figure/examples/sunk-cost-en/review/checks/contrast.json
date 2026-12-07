@@ -1,0 +1,232 @@
+{
+  "name": "contrast",
+  "status": "pass",
+  "summary": "25 text(s), each with enough contrast",
+  "items": [
+    {
+      "id": "price",
+      "text": "$15",
+      "role": "title",
+      "t": 4.35,
+      "ratio": 3.26,
+      "need": 3,
+      "status": "pass"
+    },
+    {
+      "id": "coin:mark",
+      "text": "$",
+      "role": "label",
+      "t": 10.56,
+      "ratio": null,
+      "need": 4.5,
+      "status": "n/a"
+    },
+    {
+      "id": "cost",
+      "text": "fifteen dollars",
+      "role": "label",
+      "t": 15.06,
+      "ratio": 4.87,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "thought:t0",
+      "text": "But I paid for it.",
+      "role": "label",
+      "t": 12.71,
+      "ratio": 8.72,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "gone",
+      "text": "gone either way",
+      "role": "label",
+      "t": 19.02,
+      "ratio": 4.88,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "hours",
+      "text": "+ 2 hours",
+      "role": "title",
+      "t": 20.52,
+      "ratio": 3.28,
+      "need": 3,
+      "status": "pass"
+    },
+    {
+      "id": "name",
+      "text": "sunk cost",
+      "role": "title",
+      "t": 25.54,
+      "ratio": 13.08,
+      "need": 3,
+      "status": "pass"
+    },
+    {
+      "id": "sub",
+      "text": "a fallacy",
+      "role": "label",
+      "t": 26.04,
+      "ratio": 5.19,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "axis",
+      "text": "what was spent",
+      "role": "label",
+      "t": 33.79,
+      "ratio": null,
+      "need": 4.5,
+      "status": "n/a"
+    },
+    {
+      "id": "concorde",
+      "text": "Concorde",
+      "role": "title",
+      "t": 34.75,
+      "ratio": null,
+      "need": 3,
+      "status": "n/a"
+    },
+    {
+      "id": "uk:label",
+      "text": "Britain",
+      "role": "label",
+      "t": 33.04,
+      "ratio": null,
+      "need": 4.5,
+      "status": "n/a"
+    },
+    {
+      "id": "fr:label",
+      "text": "France",
+      "role": "label",
+      "t": 33.25,
+      "ratio": null,
+      "need": 4.5,
+      "status": "n/a"
+    },
+    {
+      "id": "n-spent:mark",
+      "text": "$",
+      "role": "label",
+      "t": 39.65,
+      "ratio": 10.63,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "map:spent",
+      "text": "spent",
+      "role": "label",
+      "t": 40,
+      "ratio": 9.03,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "map:hard",
+      "text": "harder to stop",
+      "role": "label",
+      "t": 40.44,
+      "ratio": 8.09,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "n-more:mark",
+      "text": "$",
+      "role": "label",
+      "t": 41.1,
+      "ratio": 9.61,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "map:more",
+      "text": "spend more",
+      "role": "label",
+      "t": 41.44,
+      "ratio": 8.84,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "old",
+      "text": "already put in",
+      "role": "label",
+      "t": 49.6,
+      "ratio": 5.11,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "new",
+      "text": "starting today",
+      "role": "title",
+      "t": 50.65,
+      "ratio": 9.87,
+      "need": 3,
+      "status": "pass"
+    },
+    {
+      "id": "side-by-side:left:title",
+      "text": "a reason to stay",
+      "role": "label",
+      "t": 57.1,
+      "ratio": 9.34,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "coin-l:mark",
+      "text": "$",
+      "role": "label",
+      "t": 56.85,
+      "ratio": 6.14,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "side-by-side:right:title",
+      "text": "the price of a lesson",
+      "role": "label",
+      "t": 57.85,
+      "ratio": 8.93,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "coin-r:mark",
+      "text": "$",
+      "role": "label",
+      "t": 57.6,
+      "ratio": 6.02,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "gone",
+      "text": "What you spent is gone.",
+      "role": "title",
+      "t": 68.69,
+      "ratio": 4.69,
+      "need": 3,
+      "status": "pass"
+    },
+    {
+      "id": "yours",
+      "text": "What you do next is still yours.",
+      "role": "title",
+      "t": 69.94,
+      "ratio": 7.79,
+      "need": 3,
+      "status": "pass"
+    }
+  ]
+}

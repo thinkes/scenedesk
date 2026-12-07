@@ -1,0 +1,33 @@
+{
+  "language": "en",
+  "voice": {
+    "provider": "openai",
+    "voice": "alloy",
+    "settings": { "instructions": "Warm and unhurried, like telling a story to a friend." }
+  },
+  "presets": ["16:9", "9:16"],
+  "safeAreas": {
+    "9:16": { "top": 0.12, "bottom": 0.24, "left": 0.06, "right": 0.14 }
+  },
+  "loudness": { "integrated": -14, "truePeak": -1 },
+  "fonts": {
+    "en": { "title": "EB Garamond", "label": "EB Garamond" }
+  },
+  "music": {
+    "policy": "Licensed recordings only, supplied by the author or under a Creative Commons licence, and always credited."
+  },
+  "gates": [
+    {
+      "name": "outline",
+      "description": "After the script is approved and before any voice is made: the title, the cover idea and the first ten seconds."
+    }
+  ],
+  "checks": {
+    "hook": { "maxSeconds": 12 }
+  },
+  "subtitles": { "burnIn": true, "maxChars": { "en": 38 } },
+  "cards": { "title": "cards/title.js", "end": "cards/end.js" },
+  "labels": { "aiGenerated": "Illustrations made with AI" },
+  "gaps": { "lead": 0.6, "tail": 1.2 },
+  "mode": "express"
+}

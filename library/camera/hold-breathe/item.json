@@ -1,0 +1,27 @@
+{
+  "id": "hold-breathe",
+  "kind": "camera",
+  "title": "Hold, breathing",
+  "purpose": "A held frame with a push so slight it is felt rather than seen: a still picture stays alive while the narration speaks.",
+  "avoid": "When the shot needs a real move, or under two seconds.",
+  "moods": [],
+  "tags": [
+    "hold",
+    "still",
+    "breathe"
+  ],
+  "params": {
+    "push": {
+      "type": "number",
+      "default": 0.015,
+      "min": 0.005,
+      "max": 0.03
+    }
+  },
+  "styles": [
+    "ink-wash",
+    "stick-figure"
+  ],
+  "licence": "MIT",
+  "author": "scenedesk contributors"
+}

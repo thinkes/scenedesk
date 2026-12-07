@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "duration": 110.0,
+  "gaps": {
+    "lead": 0.5,
+    "line": 0.25,
+    "chapter": 0.8,
+    "tail": 1.0
+  },
+  "chapters": [
+    {
+      "id": "c1",
+      "title": "One",
+      "start": 0.5,
+      "end": 2.5
+    }
+  ],
+  "marks": [],
+  "lines": [
+    {
+      "id": "l01",
+      "chapter": "c1",
+      "text": "Presets.",
+      "start": 0.5,
+      "end": 2.5,
+      "words": []
+    }
+  ]
+}

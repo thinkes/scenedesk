@@ -1,0 +1,607 @@
+{
+ "rows": [
+  {
+   "n": 1,
+   "id": "s01",
+   "start": 0,
+   "end": 6.65,
+   "duration": 6.65,
+   "chapter": {
+    "id": "c1",
+    "title": "The ticket"
+   },
+   "scene": "cinema",
+   "size": "wide",
+   "angle": "eye",
+   "narration": [
+    {
+     "id": "l01",
+     "text": "You paid fifteen dollars for a movie ticket. Twenty minutes in, you know the movie is bad.",
+     "continues": false
+    }
+   ],
+   "screen": [
+    "$15"
+   ],
+   "camera": {
+    "move": "pans left 98 px, tilts down 74 px, pushes in 6%",
+    "why": [
+     {
+      "t": 0,
+      "why": "the whole place first, so the viewer knows where we are"
+     },
+     {
+      "t": 6.65,
+      "why": "then in, toward what the story is about"
+     }
+    ]
+   },
+   "light": {
+    "changes": "steady",
+    "why": [
+     {
+      "t": 0,
+      "why": "plain daylight: nothing to remark on"
+     }
+    ]
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": null,
+   "sound": {
+    "brush": 8,
+    "pen": 4,
+    "write": 1
+   },
+   "music": [
+    "score"
+   ]
+  },
+  {
+   "n": 2,
+   "id": "s02",
+   "start": 6.65,
+   "end": 15.53,
+   "duration": 8.88,
+   "chapter": {
+    "id": "c1",
+    "title": "The ticket"
+   },
+   "scene": "cinema",
+   "size": "medium",
+   "angle": "eye",
+   "narration": [
+    {
+     "id": "l02",
+     "text": "So what do you do? Most people stay.",
+     "continues": false
+    },
+    {
+     "id": "l03",
+     "text": "Not because they enjoy it. Because leaving feels like throwing the fifteen dollars away.",
+     "continues": false
+    }
+   ],
+   "screen": [],
+   "camera": {
+    "move": "pushes in 2%",
+    "why": [
+     {
+      "t": 6.65,
+      "why": "hold on the picture while it is spoken about"
+     },
+     {
+      "t": 15.53,
+      "why": "a breath of movement so the picture is alive"
+     }
+    ]
+   },
+   "light": {
+    "changes": "steady",
+    "why": []
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": null,
+   "sound": {
+    "brush": 3,
+    "pen": 4,
+    "write": 2
+   },
+   "music": [
+    "score"
+   ]
+  },
+  {
+   "n": 3,
+   "id": "s03",
+   "start": 15.53,
+   "end": 21.13,
+   "duration": 5.6,
+   "chapter": {
+    "id": "c1",
+    "title": "The ticket"
+   },
+   "scene": "bill",
+   "size": "medium",
+   "angle": "eye",
+   "narration": [
+    {
+     "id": "l04",
+     "text": "But the money is gone either way. Staying only adds two more hours to the bill.",
+     "continues": false
+    }
+   ],
+   "screen": [
+    "+ 2 hours"
+   ],
+   "camera": {
+    "move": "pans left 80 px, pushes in 4%",
+    "why": [
+     {
+      "t": 15.53,
+      "why": "just off the subject"
+     },
+     {
+      "t": 18.03,
+      "why": "the eye finds the subject and rests on it"
+     }
+    ]
+   },
+   "light": {
+    "changes": "steady",
+    "why": []
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": null,
+   "sound": {
+    "brush": 5,
+    "pen": 5,
+    "write": 2
+   },
+   "music": [
+    "score"
+   ]
+  },
+  {
+   "n": 4,
+   "id": "s04",
+   "start": 21.13,
+   "end": 27.91,
+   "duration": 6.78,
+   "chapter": {
+    "id": "c2",
+    "title": "The pull"
+   },
+   "scene": "idea",
+   "size": "medium",
+   "angle": "eye",
+   "narration": [
+    {
+     "id": "l05",
+     "text": "Economists call this the sunk cost fallacy: we let what we already spent decide what we do next.",
+     "continues": false
+    }
+   ],
+   "screen": [
+    "sunk cost"
+   ],
+   "camera": {
+    "move": "pushes in 2%",
+    "why": [
+     {
+      "t": 21.13,
+      "why": "hold on the picture while it is spoken about"
+     },
+     {
+      "t": 27.91,
+      "why": "a breath of movement so the picture is alive"
+     }
+    ]
+   },
+   "light": {
+    "changes": "steady",
+    "why": []
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": {
+    "kind": "wipe",
+    "dur": 0.8,
+    "means": "chapter",
+    "why": "the story ends and the idea begins: a new chapter, so the edge of the page turns"
+   },
+   "sound": {
+    "brush": 2,
+    "transition:wipe": 1,
+    "pen": 3,
+    "write": 2
+   },
+   "music": [
+    "score"
+   ]
+  },
+  {
+   "n": 5,
+   "id": "s05",
+   "start": 27.91,
+   "end": 36.62,
+   "duration": 8.71,
+   "chapter": {
+    "id": "c2",
+    "title": "The pull"
+   },
+   "scene": "chart",
+   "size": "wide",
+   "angle": "high",
+   "narration": [
+    {
+     "id": "l06",
+     "text": "Governments do it too. Britain and France kept paying for the Concorde, long after it was clear the plane would never pay for itself.",
+     "continues": false
+    }
+   ],
+   "screen": [
+    "Concorde"
+   ],
+   "camera": {
+    "move": "tilts up 216 px, pulls out 10%",
+    "why": [
+     {
+      "t": 27.91,
+      "why": "the subject, close and central"
+     },
+     {
+      "t": 36.62,
+      "why": "out: the subject is small in all of this"
+     }
+    ]
+   },
+   "light": {
+    "changes": "steady",
+    "why": []
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": null,
+   "sound": {
+    "brush": 4,
+    "pen": 6,
+    "write": 4
+   },
+   "music": [
+    "score"
+   ]
+  },
+  {
+   "n": 6,
+   "id": "s06",
+   "start": 36.62,
+   "end": 41.99,
+   "duration": 5.37,
+   "chapter": {
+    "id": "c2",
+    "title": "The pull"
+   },
+   "scene": "loop",
+   "size": "wide",
+   "angle": "top",
+   "narration": [
+    {
+     "id": "l07",
+     "text": "The more we have spent, the harder it is to stop. So we spend more.",
+     "continues": false
+    }
+   ],
+   "screen": [
+    "spent",
+    "harder to stop",
+    "spend more"
+   ],
+   "camera": {
+    "move": "pushes in 1%",
+    "why": [
+     {
+      "t": 36.62,
+      "why": "hold on the picture while it is spoken about"
+     },
+     {
+      "t": 41.99,
+      "why": "a breath of movement so the picture is alive"
+     }
+    ]
+   },
+   "light": {
+    "changes": "steady",
+    "why": []
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": null,
+   "sound": {
+    "brush": 9,
+    "write": 3,
+    "pen": 4
+   },
+   "music": [
+    "score"
+   ]
+  },
+  {
+   "n": 7,
+   "id": "s07",
+   "start": 41.99,
+   "end": 51.88,
+   "duration": 9.89,
+   "chapter": {
+    "id": "c3",
+    "title": "The way out"
+   },
+   "scene": "question",
+   "size": "medium",
+   "angle": "eye",
+   "narration": [
+    {
+     "id": "l08",
+     "text": "Here is the way out. Ask a different question.",
+     "continues": false
+    },
+    {
+     "id": "l09",
+     "text": "Not: what have I already put in? But: if I were starting today, would I choose this?",
+     "continues": false
+    }
+   ],
+   "screen": [
+    "already put in",
+    "starting today"
+   ],
+   "camera": {
+    "move": "pans right 80 px, pushes in 4%",
+    "why": [
+     {
+      "t": 41.99,
+      "why": "just off the subject"
+     },
+     {
+      "t": 44.49,
+      "why": "the eye finds the subject and rests on it"
+     }
+    ]
+   },
+   "light": {
+    "changes": "steady",
+    "why": []
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": null,
+   "sound": {
+    "brush": 3,
+    "pen": 1,
+    "write": 2
+   },
+   "music": [
+    "score"
+   ]
+  },
+  {
+   "n": 8,
+   "id": "s08",
+   "start": 51.88,
+   "end": 58.6,
+   "duration": 6.72,
+   "chapter": {
+    "id": "c3",
+    "title": "The way out"
+   },
+   "scene": "price",
+   "size": "wide",
+   "angle": "eye",
+   "narration": [
+    {
+     "id": "l10",
+     "text": "If the answer is no, the fifteen dollars are not a reason to stay. They are the price of a lesson.",
+     "continues": false
+    }
+   ],
+   "screen": [
+    "a reason to stay",
+    "the price of a lesson"
+   ],
+   "camera": {
+    "move": "pushes in 1%",
+    "why": [
+     {
+      "t": 51.88,
+      "why": "hold on the picture while it is spoken about"
+     },
+     {
+      "t": 58.6,
+      "why": "a breath of movement so the picture is alive"
+     }
+    ]
+   },
+   "light": {
+    "changes": "steady",
+    "why": []
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": null,
+   "sound": {
+    "brush": 6,
+    "write": 2,
+    "pen": 4
+   },
+   "music": [
+    "score"
+   ]
+  },
+  {
+   "n": 9,
+   "id": "s09",
+   "start": 58.6,
+   "end": 65.21,
+   "duration": 6.61,
+   "chapter": {
+    "id": "c3",
+    "title": "The way out"
+   },
+   "scene": "road",
+   "size": "wide",
+   "angle": "eye",
+   "narration": [
+    {
+     "id": "l11",
+     "text": "So she stands up, walks out into the evening, and the next two hours are hers.",
+     "continues": false
+    }
+   ],
+   "screen": [],
+   "camera": {
+    "move": "pans right 200 px",
+    "why": [
+     {
+      "t": 58.6,
+      "why": "with the subject as it sets off"
+     },
+     {
+      "t": 65.21,
+      "why": "keep pace with the subject"
+     }
+    ]
+   },
+   "light": {
+    "changes": "steady",
+    "why": [
+     {
+      "t": 58.6,
+      "why": "dusk: warm, low, the day ending"
+     }
+    ]
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": {
+    "kind": "iris",
+    "dur": 1,
+    "means": "time",
+    "why": "she steps out and it is evening: the two hours she kept are hers again"
+   },
+   "sound": {
+    "transition:iris": 1,
+    "brush": 1
+   },
+   "music": [
+    "score"
+   ]
+  },
+  {
+   "n": 10,
+   "id": "s10",
+   "start": 65.21,
+   "end": 70.98,
+   "duration": 5.77,
+   "chapter": {
+    "id": "c3",
+    "title": "The way out"
+   },
+   "scene": "road",
+   "size": "wide",
+   "angle": "high",
+   "narration": [
+    {
+     "id": "l12",
+     "text": "What you spent is gone. What you do next is still yours.",
+     "continues": false
+    }
+   ],
+   "screen": [
+    "What you do next is still yours."
+   ],
+   "camera": {
+    "move": "pans left 120 px",
+    "why": [
+     {
+      "t": 65.21,
+      "why": "near, not yet at, a view we have seen"
+     },
+     {
+      "t": 70.98,
+      "why": "back to that view, which now means something else"
+     }
+    ]
+   },
+   "light": {
+    "changes": "steady",
+    "why": [
+     {
+      "t": 65.21,
+      "why": "dusk: warm, low, the day ending"
+     }
+    ]
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": null,
+   "sound": {
+    "write": 2
+   },
+   "music": [
+    "score"
+   ]
+  }
+ ],
+ "summary": {
+  "shots": 10,
+  "duration": 70.98,
+  "meanShot": 7.1,
+  "shortest": 5.37,
+  "longest": 9.89,
+  "sizes": {
+   "wide": 6,
+   "medium": 4
+  },
+  "angles": {
+   "eye": 7,
+   "high": 2,
+   "top": 1
+  },
+  "transitions": 2,
+  "transitionsPerMinute": 1.69,
+  "unnarrated": [],
+  "unreasoned": []
+ }
+}

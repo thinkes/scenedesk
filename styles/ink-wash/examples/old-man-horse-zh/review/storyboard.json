@@ -1,0 +1,814 @@
+{
+ "rows": [
+  {
+   "n": 1,
+   "id": "s01",
+   "start": 0,
+   "end": 18.18,
+   "duration": 18.18,
+   "chapter": {
+    "id": "c1",
+    "title": "引子"
+   },
+   "scene": "frontier",
+   "size": "wide",
+   "angle": "eye",
+   "narration": [
+    {
+     "id": "z01",
+     "text": "塞翁失马，焉知非福。这句话，你一定听过。",
+     "continues": false
+    },
+    {
+     "id": "z02",
+     "text": "可这个故事的后半段，很少有人讲完。",
+     "continues": false
+    },
+    {
+     "id": "z03",
+     "text": "两千多年前，边塞上住着一位老人。",
+     "continues": false
+    },
+    {
+     "id": "z04",
+     "text": "一天，他家的马无缘无故跑了，跑到了塞外。",
+     "continues": false
+    }
+   ],
+   "screen": [
+    "塞翁失马",
+    "焉知非福"
+   ],
+   "camera": {
+    "move": "pans left 152 px, tilts down 120 px, pushes in 7%",
+    "why": [
+     {
+      "t": 0,
+      "why": "the whole painting, with the saying written in its sky, while the promise is made"
+     },
+     {
+      "t": 9.17,
+      "why": "the whole place first, so the viewer knows where we are"
+     },
+     {
+      "t": 18.18,
+      "why": "then in, toward what the story is about"
+     }
+    ]
+   },
+   "light": {
+    "changes": "steady",
+    "why": [
+     {
+      "t": 0,
+      "why": "dusk: warm, low, the day ending"
+     }
+    ]
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [
+    {
+     "kind": "mist",
+     "why": "autumn mist on the frontier: the year is ending, and something is about to be lost"
+    }
+   ],
+   "transition": null,
+   "sound": {
+    "write": 2,
+    "brush": 3
+   },
+   "music": [
+    "score"
+   ]
+  },
+  {
+   "n": 2,
+   "id": "s02",
+   "start": 18.18,
+   "end": 23.94,
+   "duration": 5.76,
+   "chapter": {
+    "id": "c2",
+    "title": "失马"
+   },
+   "scene": "verdict",
+   "size": "medium",
+   "angle": "eye",
+   "narration": [
+    {
+     "id": "z05",
+     "text": "邻居们都来安慰他。",
+     "continues": false
+    },
+    {
+     "id": "z06",
+     "text": "老人却说：这怎么就不是福呢？",
+     "continues": false
+    }
+   ],
+   "screen": [
+    "是祸",
+    "焉知非福"
+   ],
+   "camera": {
+    "move": "pushes in 1%",
+    "why": [
+     {
+      "t": 18.18,
+      "why": "hold on the picture while it is spoken about"
+     },
+     {
+      "t": 23.94,
+      "why": "a breath of movement so the picture is alive"
+     }
+    ]
+   },
+   "light": {
+    "changes": "steady",
+    "why": [
+     {
+      "t": 18.18,
+      "why": "plain daylight: nothing to remark on"
+     }
+    ]
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": null,
+   "sound": {
+    "brush": 1,
+    "write": 4
+   },
+   "music": [
+    "score"
+   ]
+  },
+  {
+   "n": 3,
+   "id": "s03",
+   "start": 23.94,
+   "end": 29.83,
+   "duration": 5.89,
+   "chapter": {
+    "id": "c3",
+    "title": "得马"
+   },
+   "scene": "return",
+   "size": "wide",
+   "angle": "eye",
+   "narration": [
+    {
+     "id": "z07",
+     "text": "几个月后，那匹马自己回来了，还带回一匹塞外的骏马。",
+     "continues": false
+    }
+   ],
+   "screen": [],
+   "camera": {
+    "move": "pans left 220 px",
+    "why": [
+     {
+      "t": 23.94,
+      "why": "with the subject as it sets off"
+     },
+     {
+      "t": 29.83,
+      "why": "keep pace with the subject"
+     }
+    ]
+   },
+   "light": {
+    "changes": "changes",
+    "why": [
+     {
+      "t": 23.94,
+      "why": "dawn: cool and low, the day not begun"
+     },
+     {
+      "t": 29.83,
+      "why": "the sun comes up and warms the paper"
+     }
+    ]
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [
+    {
+     "kind": "petals",
+     "why": "spring petals: months have passed, and something comes back"
+    }
+   ],
+   "transition": {
+    "kind": "ink-bloom",
+    "dur": 1.8,
+    "means": "time",
+    "why": "months pass: winter goes by off screen"
+   },
+   "sound": {
+    "transition:ink-bloom": 1
+   },
+   "music": [
+    "score"
+   ]
+  },
+  {
+   "n": 4,
+   "id": "s04",
+   "start": 29.83,
+   "end": 34.71,
+   "duration": 4.88,
+   "chapter": {
+    "id": "c3",
+    "title": "得马"
+   },
+   "scene": "yard",
+   "size": "medium",
+   "angle": "eye",
+   "narration": [
+    {
+     "id": "z08",
+     "text": "邻居们都来道贺。老人说：这怎么就不是祸呢？",
+     "continues": false
+    }
+   ],
+   "screen": [],
+   "camera": {
+    "move": "pans right 280 px, pushes in 5%",
+    "why": [
+     {
+      "t": 29.83,
+      "why": "the neighbours crowd round the new horse"
+     },
+     {
+      "t": 33.61,
+      "why": "the eye finds the old man, apart, as he answers"
+     }
+    ]
+   },
+   "light": {
+    "changes": "steady",
+    "why": [
+     {
+      "t": 29.83,
+      "why": "plain daylight: nothing to remark on"
+     }
+    ]
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": null,
+   "sound": {},
+   "music": [
+    "score"
+   ]
+  },
+  {
+   "n": 5,
+   "id": "s05",
+   "start": 34.71,
+   "end": 42.77,
+   "duration": 8.06,
+   "chapter": {
+    "id": "c4",
+    "title": "折腿"
+   },
+   "scene": "steppe",
+   "size": "wide",
+   "angle": "low",
+   "narration": [
+    {
+     "id": "z09",
+     "text": "家里有了好马，儿子天天骑着玩。",
+     "continues": false
+    },
+    {
+     "id": "z10",
+     "text": "一天，他从马背上摔下来，摔断了腿。",
+     "continues": false
+    }
+   ],
+   "screen": [],
+   "camera": {
+    "move": "pans right 400 px",
+    "why": [
+     {
+      "t": 34.71,
+      "why": "with the rider as he sets off"
+     },
+     {
+      "t": 40.26,
+      "why": "keep pace with the galloping horse"
+     },
+     {
+      "t": 40.86,
+      "why": "the horse stops; so does the camera"
+     }
+    ]
+   },
+   "light": {
+    "changes": "changes",
+    "why": [
+     {
+      "t": 34.71,
+      "why": "plain daylight: nothing to remark on"
+     },
+     {
+      "t": 41.46,
+      "why": "daylight on the ride"
+     },
+     {
+      "t": 41.76,
+      "why": "dim the frozen picture while we point"
+     },
+     {
+      "t": 43.42,
+      "why": "back to the day"
+     }
+    ]
+   },
+   "time": {
+    "notes": [
+     "freeze at 41.76 s",
+     "freeze at 43.02 s"
+    ],
+    "why": [
+     {
+      "t": 41.76,
+      "why": "freeze on the fall: this is the turn"
+     },
+     {
+      "t": 43.42,
+      "why": "and the story goes on"
+     }
+    ]
+   },
+   "weather": [
+    {
+     "kind": "dust",
+     "why": "summer dust kicked up by the gallop"
+    }
+   ],
+   "transition": null,
+   "sound": {
+    "gallop": 2,
+    "fall": 1,
+    "brush": 1
+   },
+   "music": [
+    "score"
+   ]
+  },
+  {
+   "n": 6,
+   "id": "s06",
+   "start": 42.77,
+   "end": 48.62,
+   "duration": 5.85,
+   "chapter": {
+    "id": "c4",
+    "title": "折腿"
+   },
+   "scene": "verdict",
+   "size": "medium",
+   "angle": "eye",
+   "narration": [
+    {
+     "id": "z11",
+     "text": "邻居们又来安慰。",
+     "continues": false
+    },
+    {
+     "id": "z12",
+     "text": "老人还是那句话：这怎么就不是福呢？",
+     "continues": false
+    }
+   ],
+   "screen": [
+    "大祸",
+    "焉知非福"
+   ],
+   "camera": {
+    "move": "pushes in 1%",
+    "why": [
+     {
+      "t": 42.77,
+      "why": "hold on the picture while it is spoken about"
+     },
+     {
+      "t": 48.62,
+      "why": "a breath of movement so the picture is alive"
+     }
+    ]
+   },
+   "light": {
+    "changes": "steady",
+    "why": [
+     {
+      "t": 42.77,
+      "why": "overcast: flat and cool, nothing shines"
+     }
+    ]
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": null,
+   "sound": {
+    "brush": 1,
+    "write": 4
+   },
+   "music": [
+    "score"
+   ]
+  },
+  {
+   "n": 7,
+   "id": "s07",
+   "start": 48.62,
+   "end": 55.93,
+   "duration": 7.31,
+   "chapter": {
+    "id": "c5",
+    "title": "十之九"
+   },
+   "scene": "war",
+   "size": "wide",
+   "angle": "high",
+   "narration": [
+    {
+     "id": "z13",
+     "text": "一年后，塞外的骑兵大举入关。",
+     "continues": false
+    },
+    {
+     "id": "z14",
+     "text": "青壮年都拿起弓箭，上了战场。",
+     "continues": false
+    }
+   ],
+   "screen": [],
+   "camera": {
+    "move": "pans left 520 px",
+    "why": [
+     {
+      "t": 48.62,
+      "why": "the first station"
+     },
+     {
+      "t": 54.33,
+      "why": "on along the scroll to the next station"
+     }
+    ]
+   },
+   "light": {
+    "changes": "steady",
+    "why": [
+     {
+      "t": 48.62,
+      "why": "dusk: warm, low, the day ending"
+     }
+    ]
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": {
+    "kind": "brush-sweep",
+    "dur": 0.9,
+    "means": "chapter",
+    "why": "war comes: the story stops being about luck"
+   },
+   "sound": {
+    "transition:brush-sweep": 1,
+    "war-drums": 1,
+    "gallop": 1
+   },
+   "music": [
+    "score"
+   ]
+  },
+  {
+   "n": 8,
+   "id": "s08",
+   "start": 55.93,
+   "end": 59.08,
+   "duration": 3.15,
+   "chapter": {
+    "id": "c5",
+    "title": "十之九"
+   },
+   "scene": "count",
+   "size": "detail",
+   "angle": "eye",
+   "narration": [
+    {
+     "id": "z15",
+     "text": "边塞一带的人，十个里死了九个。",
+     "continues": false
+    }
+   ],
+   "screen": [
+    "十之九"
+   ],
+   "camera": {
+    "move": "holds",
+    "why": []
+   },
+   "light": {
+    "changes": "steady",
+    "why": [
+     {
+      "t": 55.93,
+      "why": "plain paper: only the count"
+     }
+    ]
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": null,
+   "sound": {
+    "tap": 10,
+    "write": 1
+   },
+   "music": [
+    "score"
+   ]
+  },
+  {
+   "n": 9,
+   "id": "s09",
+   "start": 59.08,
+   "end": 64.9,
+   "duration": 5.82,
+   "chapter": {
+    "id": "c5",
+    "title": "十之九"
+   },
+   "scene": "home",
+   "size": "medium",
+   "angle": "eye",
+   "narration": [
+    {
+     "id": "z16",
+     "text": "老人的儿子因为腿瘸，没有上战场。父子俩，都活了下来。",
+     "continues": false
+    }
+   ],
+   "screen": [],
+   "camera": {
+    "move": "pans right 80 px, pushes in 5%",
+    "why": [
+     {
+      "t": 59.08,
+      "why": "just off the subject"
+     },
+     {
+      "t": 61.58,
+      "why": "the eye finds the subject and rests on it"
+     }
+    ]
+   },
+   "light": {
+    "changes": "steady",
+    "why": [
+     {
+      "t": 59.08,
+      "why": "night: one lamp, and only what it lights matters"
+     }
+    ]
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [
+    {
+     "kind": "snow",
+     "why": "winter: the year of the war, and they are alive in it"
+    }
+   ],
+   "transition": null,
+   "sound": {},
+   "music": [
+    "score"
+   ]
+  },
+  {
+   "n": 10,
+   "id": "s10",
+   "start": 64.9,
+   "end": 67.4,
+   "duration": 2.5,
+   "chapter": {
+    "id": "c5",
+    "title": "十之九"
+   },
+   "scene": "pillow",
+   "size": "wide",
+   "angle": "eye",
+   "narration": [],
+   "screen": [],
+   "camera": {
+    "move": "pushes in 1%",
+    "why": [
+     {
+      "t": 64.9,
+      "why": "hold on the picture while it is spoken about"
+     },
+     {
+      "t": 67.4,
+      "why": "a breath of movement so the picture is alive"
+     }
+    ]
+   },
+   "light": {
+    "changes": "steady",
+    "why": [
+     {
+      "t": 64.9,
+      "why": "overcast: flat and cool, nothing shines"
+     }
+    ]
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [
+    {
+     "kind": "snow",
+     "why": "snow on an empty road: a breath for the nine in ten who did not come home"
+    }
+   ],
+   "transition": null,
+   "sound": {},
+   "music": [
+    "score"
+   ]
+  },
+  {
+   "n": 11,
+   "id": "s11",
+   "start": 67.4,
+   "end": 73.28,
+   "duration": 5.88,
+   "chapter": {
+    "id": "c6",
+    "title": "原文"
+   },
+   "scene": "chain",
+   "size": "detail",
+   "angle": "eye",
+   "narration": [
+    {
+     "id": "z17",
+     "text": "失马换来了骏马，骏马摔断了腿，断腿保住了性命。",
+     "continues": false
+    }
+   ],
+   "screen": [
+    "失马",
+    "骏马",
+    "断腿",
+    "保命"
+   ],
+   "camera": {
+    "move": "holds",
+    "why": []
+   },
+   "light": {
+    "changes": "steady",
+    "why": [
+     {
+      "t": 67.4,
+      "why": "plain paper: the chain of events"
+     }
+    ]
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": null,
+   "sound": {
+    "brush": 7,
+    "write": 4
+   },
+   "music": [
+    "score"
+   ]
+  },
+  {
+   "n": 12,
+   "id": "s12",
+   "start": 73.28,
+   "end": 82.38,
+   "duration": 9.1,
+   "chapter": {
+    "id": "c6",
+    "title": "原文"
+   },
+   "scene": "frontier",
+   "size": "wide",
+   "angle": "eye",
+   "narration": [
+    {
+     "id": "z18",
+     "text": "《淮南子》里说：福之为祸，祸之为福，化不可极，深不可测。",
+     "continues": false
+    }
+   ],
+   "screen": [
+    "福之为祸 祸之为福 化不可极 深不可测"
+   ],
+   "camera": {
+    "move": "pans left 120 px",
+    "why": [
+     {
+      "t": 73.28,
+      "why": "near, not yet at, a view we have seen"
+     },
+     {
+      "t": 82.38,
+      "why": "back to that view, which now means something else"
+     }
+    ]
+   },
+   "light": {
+    "changes": "steady",
+    "why": [
+     {
+      "t": 73.28,
+      "why": "dusk: warm, low, the day ending"
+     }
+    ]
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [
+    {
+     "kind": "mist",
+     "why": "the same autumn mist as the opening: the story has come round, and is not over"
+    }
+   ],
+   "transition": {
+    "kind": "mist-dissolve",
+    "dur": 1.6,
+    "means": "time",
+    "why": "two thousand years on, the story is a passage in a book"
+   },
+   "sound": {
+    "transition:mist-dissolve": 1,
+    "write": 5,
+    "seal": 1
+   },
+   "music": [
+    "score"
+   ]
+  }
+ ],
+ "summary": {
+  "shots": 12,
+  "duration": 82.38,
+  "meanShot": 6.86,
+  "shortest": 2.5,
+  "longest": 18.18,
+  "sizes": {
+   "wide": 6,
+   "medium": 4,
+   "detail": 2
+  },
+  "angles": {
+   "eye": 10,
+   "low": 1,
+   "high": 1
+  },
+  "transitions": 3,
+  "transitionsPerMinute": 2.18,
+  "unnarrated": [
+   "s10"
+  ],
+  "unreasoned": []
+ }
+}

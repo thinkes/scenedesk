@@ -1,0 +1,21 @@
+{
+  "id": "day",
+  "kind": "light",
+  "title": "Day",
+  "purpose": "Plain daylight, high and almost neutral: the light that does not comment.",
+  "avoid": "When the scene has a mood that light should carry.",
+  "moods": [
+    "calm"
+  ],
+  "tags": [
+    "daylight",
+    "neutral"
+  ],
+  "params": {},
+  "styles": [
+    "ink-wash",
+    "stick-figure"
+  ],
+  "licence": "MIT",
+  "author": "scenedesk contributors"
+}

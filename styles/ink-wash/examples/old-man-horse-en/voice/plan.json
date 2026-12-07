@@ -1,0 +1,28 @@
+{
+  "voice": {
+    "provider": "system",
+    "voice": "Daniel",
+    "settings": {
+      "rate": 140
+    }
+  },
+  "items": [
+    {
+      "line": "l13",
+      "chars": 54,
+      "estimate": 0,
+      "key": "6fa5397bde0aa00b71d819e844a86b8867a3100e1430818a3b7dc20d51287173"
+    },
+    {
+      "line": "l14",
+      "chars": 74,
+      "estimate": 0,
+      "key": "6aa7d81986d8dae6eacbc4cc09772cf1adc0769b2613d2f65741a1486737b04c"
+    }
+  ],
+  "total": 0,
+  "left": 3,
+  "cached": 15,
+  "planHash": "4734194842c60a2eff13c20486e0db20d55a096ca1d1f1efc742dc057259549b",
+  "made": "2026-11-19T03:40:09.172Z"
+}

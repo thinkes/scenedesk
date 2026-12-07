@@ -1,0 +1,77 @@
+{
+  "name": "camera",
+  "status": "pass",
+  "summary": "10 move(s), all within 274 px/s",
+  "items": [
+    {
+      "kind": "move",
+      "shot": "s01",
+      "from": 0.96,
+      "to": 6.63,
+      "why": "then in, toward what the story is about"
+    },
+    {
+      "kind": "move",
+      "shot": "s02",
+      "from": 6.63,
+      "to": 15.5,
+      "why": "a breath of movement so the picture is alive"
+    },
+    {
+      "kind": "move",
+      "shot": "s03",
+      "from": 15.5,
+      "to": 18,
+      "why": "the eye finds the subject and rests on it"
+    },
+    {
+      "kind": "move",
+      "shot": "s04",
+      "from": 21.13,
+      "to": 27.88,
+      "why": "a breath of movement so the picture is alive"
+    },
+    {
+      "kind": "move",
+      "shot": "s05",
+      "from": 27.88,
+      "to": 36.58,
+      "why": "out: the subject is small in all of this"
+    },
+    {
+      "kind": "move",
+      "shot": "s06",
+      "from": 36.58,
+      "to": 41.96,
+      "why": "a breath of movement so the picture is alive"
+    },
+    {
+      "kind": "move",
+      "shot": "s07",
+      "from": 41.96,
+      "to": 44.46,
+      "why": "the eye finds the subject and rests on it"
+    },
+    {
+      "kind": "move",
+      "shot": "s08",
+      "from": 51.88,
+      "to": 58.58,
+      "why": "a breath of movement so the picture is alive"
+    },
+    {
+      "kind": "move",
+      "shot": "s09",
+      "from": 58.58,
+      "to": 65.21,
+      "why": "keep pace with the subject"
+    },
+    {
+      "kind": "move",
+      "shot": "s10",
+      "from": 65.21,
+      "to": 70.96,
+      "why": "back to that view, which now means something else"
+    }
+  ]
+}

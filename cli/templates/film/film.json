@@ -1,0 +1,15 @@
+{
+  "name": "",
+  "title": "",
+  "language": "",
+  "style": "",
+  "profile": null,
+  "preset": "",
+  "fps": 24,
+  "seed": 0,
+  "raster": null,
+  "voice": null,
+  "images": { "provider": null, "model": null },
+  "budget": {},
+  "checks": {}
+}

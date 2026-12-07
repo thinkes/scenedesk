@@ -1,0 +1,26 @@
+{
+  "id": "vignette",
+  "kind": "light",
+  "title": "Vignette",
+  "purpose": "The edges darken a little and the eye goes to the middle. It stacks with any other light.",
+  "avoid": "When the subject sits near the edge.",
+  "moods": [],
+  "tags": [
+    "edges",
+    "frame"
+  ],
+  "params": {
+    "amount": {
+      "type": "number",
+      "default": 0.3,
+      "min": 0.05,
+      "max": 0.5
+    }
+  },
+  "styles": [
+    "ink-wash",
+    "stick-figure"
+  ],
+  "licence": "MIT",
+  "author": "scenedesk contributors"
+}

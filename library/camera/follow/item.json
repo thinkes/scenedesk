@@ -1,0 +1,34 @@
+{
+  "id": "follow",
+  "kind": "camera",
+  "title": "Follow",
+  "purpose": "The camera keeps pace with something that moves (a rider, a boat, a bird), so it stays where the eye expects it.",
+  "avoid": "When nothing moves; a follow without a subject is a drift.",
+  "moods": [],
+  "tags": [
+    "follow",
+    "track",
+    "motion"
+  ],
+  "params": {
+    "dx": {
+      "type": "number",
+      "default": 240,
+      "min": -960,
+      "max": 960,
+      "help": "travel in scene units"
+    },
+    "dy": {
+      "type": "number",
+      "default": 0,
+      "min": -540,
+      "max": 540
+    }
+  },
+  "styles": [
+    "ink-wash",
+    "stick-figure"
+  ],
+  "licence": "MIT",
+  "author": "scenedesk contributors"
+}

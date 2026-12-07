@@ -1,0 +1,46 @@
+{
+  "id": "ink-drip",
+  "kind": "transition",
+  "title": "Ink drip",
+  "purpose": "Ink runs down over the picture and the next one is under it: time running out or running on, a darker chapter.",
+  "avoid": "For a change of place, or in a light moment: the drip reads as loss.",
+  "moods": [],
+  "means": [
+    "time",
+    "chapter"
+  ],
+  "engine": "ink-drip",
+  "tags": [
+    "drip",
+    "ink",
+    "time"
+  ],
+  "params": {
+    "dur": {
+      "type": "number",
+      "default": 1.4,
+      "min": 1,
+      "max": 2,
+      "help": "seconds"
+    },
+    "means": {
+      "type": "enum",
+      "default": "time",
+      "options": [
+        "time",
+        "chapter"
+      ],
+      "help": "what this cut means here"
+    },
+    "why": {
+      "type": "string",
+      "default": "",
+      "help": "why the cut means it, for the treatment"
+    }
+  },
+  "styles": [
+    "ink-wash"
+  ],
+  "licence": "MIT",
+  "author": "scenedesk contributors"
+}

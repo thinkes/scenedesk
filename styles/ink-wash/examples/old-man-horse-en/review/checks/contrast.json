@@ -1,0 +1,133 @@
+{
+  "name": "contrast",
+  "status": "pass",
+  "summary": "14 text(s), each with enough contrast",
+  "items": [
+    {
+      "id": "side-by-side:left:title",
+      "text": "They said",
+      "role": "label",
+      "t": 10.4,
+      "ratio": 9.01,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "verdict-left",
+      "text": "Bad luck",
+      "role": "title",
+      "t": 11.08,
+      "ratio": 10.43,
+      "need": 3,
+      "status": "pass"
+    },
+    {
+      "id": "side-by-side:right:title",
+      "text": "He said",
+      "role": "label",
+      "t": 10.73,
+      "ratio": 9.89,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "verdict-right",
+      "text": "Good luck?",
+      "role": "title",
+      "t": 12.79,
+      "ratio": 9.97,
+      "need": 3,
+      "status": "pass"
+    },
+    {
+      "id": "side-by-side:left:title",
+      "text": "They said",
+      "role": "label",
+      "t": 37.88,
+      "ratio": 7.95,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "verdict-left-2",
+      "text": "Terrible luck",
+      "role": "title",
+      "t": 38.83,
+      "ratio": 8.34,
+      "need": 3,
+      "status": "pass"
+    },
+    {
+      "id": "side-by-side:right:title",
+      "text": "He said",
+      "role": "label",
+      "t": 38.33,
+      "ratio": 8.42,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "verdict-right-2",
+      "text": "Good luck?",
+      "role": "title",
+      "t": 40.67,
+      "ratio": 8.68,
+      "need": 3,
+      "status": "pass"
+    },
+    {
+      "id": "count:label",
+      "text": "9 in 10",
+      "role": "label",
+      "t": 52.4,
+      "ratio": 10.27,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "map:loss",
+      "text": "a loss",
+      "role": "label",
+      "t": 63,
+      "ratio": 8.53,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "map:gift",
+      "text": "a gift",
+      "role": "label",
+      "t": 63.42,
+      "ratio": 9.42,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "map:fall",
+      "text": "a fall",
+      "role": "label",
+      "t": 64.25,
+      "ratio": 8.93,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "map:life",
+      "text": "a life",
+      "role": "label",
+      "t": 65.1,
+      "ratio": 9.24,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "title",
+      "text": "The Old Man Lost His Horse",
+      "role": "title",
+      "t": 79.96,
+      "ratio": 10.7,
+      "need": 3,
+      "status": "pass"
+    }
+  ]
+}

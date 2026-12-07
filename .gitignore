@@ -1,0 +1,19 @@
+# What `scenedesk setup` downloads or builds into the library's own folders: each keeps its own licence and is
+# fetched again from cli/setup/assets.json, requirements.lock and package-lock.json (see THIRD_PARTY_NOTICES.md).
+/node_modules/
+/.venv/
+/.browsers/
+/fonts/
+/models/
+/.setup.json
+*.part
+
+# User films belong outside the repository (the licence check refuses tracked files under films/).
+/films/
+
+# Python and editor leftovers.
+__pycache__/
+*.pyc
+.DS_Store
+*.swp
+*~

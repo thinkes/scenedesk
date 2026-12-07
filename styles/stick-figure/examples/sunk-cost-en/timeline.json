@@ -1,0 +1,1143 @@
+{
+  "version": 1,
+  "duration": 70.98,
+  "gaps": {
+    "lead": 0.5,
+    "line": 0.25,
+    "chapter": 0.8,
+    "tail": 2
+  },
+  "lines": [
+    {
+      "id": "l01",
+      "chapter": "c1",
+      "text": "You paid fifteen dollars for a movie ticket. Twenty minutes in, you know the movie is bad.",
+      "start": 0.5,
+      "end": 6.15,
+      "audio": "voice/l01.wav",
+      "in": 0,
+      "words": [
+        {
+          "text": "You",
+          "start": 0.5,
+          "end": 0.62
+        },
+        {
+          "text": "paid",
+          "start": 0.62,
+          "end": 0.86
+        },
+        {
+          "text": "fifteen",
+          "start": 0.86,
+          "end": 1.28
+        },
+        {
+          "text": "dollars",
+          "start": 1.28,
+          "end": 1.74
+        },
+        {
+          "text": "for",
+          "start": 1.74,
+          "end": 2.06
+        },
+        {
+          "text": "a",
+          "start": 2.06,
+          "end": 2.22
+        },
+        {
+          "text": "movie",
+          "start": 2.22,
+          "end": 2.48
+        },
+        {
+          "text": "ticket",
+          "start": 2.48,
+          "end": 3
+        },
+        {
+          "text": "Twenty",
+          "start": 3.36,
+          "end": 3.62
+        },
+        {
+          "text": "minutes",
+          "start": 3.62,
+          "end": 4.02
+        },
+        {
+          "text": "in",
+          "start": 4.02,
+          "end": 4.38
+        },
+        {
+          "text": "you",
+          "start": 4.74,
+          "end": 4.86
+        },
+        {
+          "text": "know",
+          "start": 4.86,
+          "end": 5.02
+        },
+        {
+          "text": "the",
+          "start": 5.02,
+          "end": 5.18
+        },
+        {
+          "text": "movie",
+          "start": 5.18,
+          "end": 5.46
+        },
+        {
+          "text": "is",
+          "start": 5.46,
+          "end": 5.7
+        },
+        {
+          "text": "bad",
+          "start": 5.7,
+          "end": 5.96
+        }
+      ]
+    },
+    {
+      "id": "l02",
+      "chapter": "c1",
+      "text": "So what do you do? Most people stay.",
+      "start": 6.65,
+      "end": 9.57,
+      "audio": "voice/l02.wav",
+      "in": 0,
+      "words": [
+        {
+          "text": "So",
+          "start": 6.65,
+          "end": 6.89
+        },
+        {
+          "text": "what",
+          "start": 6.89,
+          "end": 7.15
+        },
+        {
+          "text": "do",
+          "start": 7.15,
+          "end": 7.43
+        },
+        {
+          "text": "you",
+          "start": 7.43,
+          "end": 7.59
+        },
+        {
+          "text": "do",
+          "start": 7.59,
+          "end": 7.85
+        },
+        {
+          "text": "Most",
+          "start": 8.19,
+          "end": 8.47
+        },
+        {
+          "text": "people",
+          "start": 8.47,
+          "end": 8.87
+        },
+        {
+          "text": "stay",
+          "start": 8.87,
+          "end": 9.27
+        }
+      ]
+    },
+    {
+      "id": "l03",
+      "chapter": "c1",
+      "text": "Not because they enjoy it. Because leaving feels like throwing the fifteen dollars away.",
+      "start": 9.82,
+      "end": 15.28,
+      "audio": "voice/l03.wav",
+      "in": 0,
+      "words": [
+        {
+          "text": "Not",
+          "start": 9.82,
+          "end": 10.02
+        },
+        {
+          "text": "because",
+          "start": 10.02,
+          "end": 10.36
+        },
+        {
+          "text": "they",
+          "start": 10.36,
+          "end": 10.64
+        },
+        {
+          "text": "enjoy",
+          "start": 10.64,
+          "end": 11
+        },
+        {
+          "text": "it",
+          "start": 11,
+          "end": 11.32
+        },
+        {
+          "text": "Because",
+          "start": 11.58,
+          "end": 11.94
+        },
+        {
+          "text": "leaving",
+          "start": 11.94,
+          "end": 12.32
+        },
+        {
+          "text": "feels",
+          "start": 12.32,
+          "end": 12.8
+        },
+        {
+          "text": "like",
+          "start": 12.8,
+          "end": 13.12
+        },
+        {
+          "text": "throwing",
+          "start": 13.12,
+          "end": 13.6
+        },
+        {
+          "text": "the",
+          "start": 13.6,
+          "end": 13.74
+        },
+        {
+          "text": "fifteen",
+          "start": 13.74,
+          "end": 14.12
+        },
+        {
+          "text": "dollars",
+          "start": 14.12,
+          "end": 14.56
+        },
+        {
+          "text": "away",
+          "start": 14.56,
+          "end": 14.88
+        }
+      ]
+    },
+    {
+      "id": "l04",
+      "chapter": "c1",
+      "text": "But the money is gone either way. Staying only adds two more hours to the bill.",
+      "start": 15.53,
+      "end": 20.33,
+      "audio": "voice/l04.wav",
+      "in": 0,
+      "words": [
+        {
+          "text": "But",
+          "start": 15.53,
+          "end": 15.67
+        },
+        {
+          "text": "the",
+          "start": 15.67,
+          "end": 15.83
+        },
+        {
+          "text": "money",
+          "start": 15.83,
+          "end": 16.07
+        },
+        {
+          "text": "is",
+          "start": 16.07,
+          "end": 16.33
+        },
+        {
+          "text": "gone",
+          "start": 16.33,
+          "end": 16.55
+        },
+        {
+          "text": "either",
+          "start": 16.55,
+          "end": 16.83
+        },
+        {
+          "text": "way",
+          "start": 16.83,
+          "end": 17.27
+        },
+        {
+          "text": "Staying",
+          "start": 17.65,
+          "end": 18.09
+        },
+        {
+          "text": "only",
+          "start": 18.09,
+          "end": 18.31
+        },
+        {
+          "text": "adds",
+          "start": 18.31,
+          "end": 18.61
+        },
+        {
+          "text": "two",
+          "start": 18.61,
+          "end": 18.89
+        },
+        {
+          "text": "more",
+          "start": 18.89,
+          "end": 19.13
+        },
+        {
+          "text": "hours",
+          "start": 19.13,
+          "end": 19.51
+        },
+        {
+          "text": "to",
+          "start": 19.51,
+          "end": 19.73
+        },
+        {
+          "text": "the",
+          "start": 19.73,
+          "end": 19.87
+        },
+        {
+          "text": "bill",
+          "start": 19.87,
+          "end": 20.05
+        }
+      ]
+    },
+    {
+      "id": "l05",
+      "chapter": "c2",
+      "text": "Economists call this the sunk cost fallacy: we let what we already spent decide what we do next.",
+      "start": 21.13,
+      "end": 27.66,
+      "audio": "voice/l05.wav",
+      "in": 0,
+      "words": [
+        {
+          "text": "Economists",
+          "start": 21.13,
+          "end": 21.79
+        },
+        {
+          "text": "call",
+          "start": 21.79,
+          "end": 22.13
+        },
+        {
+          "text": "this",
+          "start": 22.13,
+          "end": 22.39
+        },
+        {
+          "text": "the",
+          "start": 22.39,
+          "end": 22.53
+        },
+        {
+          "text": "sunk",
+          "start": 22.53,
+          "end": 22.79
+        },
+        {
+          "text": "cost",
+          "start": 22.79,
+          "end": 23.15
+        },
+        {
+          "text": "fallacy",
+          "start": 23.15,
+          "end": 23.81
+        },
+        {
+          "text": "we",
+          "start": 24.13,
+          "end": 24.27
+        },
+        {
+          "text": "let",
+          "start": 24.27,
+          "end": 24.51
+        },
+        {
+          "text": "what",
+          "start": 24.51,
+          "end": 24.75
+        },
+        {
+          "text": "we",
+          "start": 24.75,
+          "end": 24.99
+        },
+        {
+          "text": "already",
+          "start": 24.99,
+          "end": 25.33
+        },
+        {
+          "text": "spent",
+          "start": 25.33,
+          "end": 25.71
+        },
+        {
+          "text": "decide",
+          "start": 25.71,
+          "end": 26.15
+        },
+        {
+          "text": "what",
+          "start": 26.15,
+          "end": 26.53
+        },
+        {
+          "text": "we",
+          "start": 26.53,
+          "end": 26.77
+        },
+        {
+          "text": "do",
+          "start": 26.77,
+          "end": 26.95
+        },
+        {
+          "text": "next",
+          "start": 26.95,
+          "end": 27.21
+        }
+      ]
+    },
+    {
+      "id": "l06",
+      "chapter": "c2",
+      "text": "Governments do it too. Britain and France kept paying for the Concorde, long after it was clear the plane would never pay for itself.",
+      "start": 27.91,
+      "end": 36.37,
+      "audio": "voice/l06.wav",
+      "in": 0,
+      "words": [
+        {
+          "text": "Governments",
+          "start": 27.91,
+          "end": 28.47
+        },
+        {
+          "text": "do",
+          "start": 28.47,
+          "end": 28.69
+        },
+        {
+          "text": "it",
+          "start": 28.69,
+          "end": 28.83
+        },
+        {
+          "text": "too",
+          "start": 28.83,
+          "end": 29.21
+        },
+        {
+          "text": "Britain",
+          "start": 29.59,
+          "end": 29.91
+        },
+        {
+          "text": "and",
+          "start": 29.91,
+          "end": 30.17
+        },
+        {
+          "text": "France",
+          "start": 30.17,
+          "end": 30.65
+        },
+        {
+          "text": "kept",
+          "start": 30.65,
+          "end": 30.99
+        },
+        {
+          "text": "paying",
+          "start": 30.99,
+          "end": 31.37
+        },
+        {
+          "text": "for",
+          "start": 31.37,
+          "end": 31.63
+        },
+        {
+          "text": "the",
+          "start": 31.63,
+          "end": 31.77
+        },
+        {
+          "text": "Concorde",
+          "start": 31.77,
+          "end": 32.45
+        },
+        {
+          "text": "long",
+          "start": 32.67,
+          "end": 32.89
+        },
+        {
+          "text": "after",
+          "start": 32.89,
+          "end": 33.21
+        },
+        {
+          "text": "it",
+          "start": 33.21,
+          "end": 33.49
+        },
+        {
+          "text": "was",
+          "start": 33.49,
+          "end": 33.67
+        },
+        {
+          "text": "clear",
+          "start": 33.67,
+          "end": 33.95
+        },
+        {
+          "text": "the",
+          "start": 33.95,
+          "end": 34.15
+        },
+        {
+          "text": "plane",
+          "start": 34.15,
+          "end": 34.47
+        },
+        {
+          "text": "would",
+          "start": 34.47,
+          "end": 34.65
+        },
+        {
+          "text": "never",
+          "start": 34.65,
+          "end": 34.93
+        },
+        {
+          "text": "pay",
+          "start": 34.93,
+          "end": 35.25
+        },
+        {
+          "text": "for",
+          "start": 35.25,
+          "end": 35.53
+        },
+        {
+          "text": "itself",
+          "start": 35.53,
+          "end": 35.75
+        }
+      ]
+    },
+    {
+      "id": "l07",
+      "chapter": "c2",
+      "text": "The more we have spent, the harder it is to stop. So we spend more.",
+      "start": 36.62,
+      "end": 41.19,
+      "audio": "voice/l07.wav",
+      "in": 0,
+      "words": [
+        {
+          "text": "The",
+          "start": 36.62,
+          "end": 36.76
+        },
+        {
+          "text": "more",
+          "start": 36.76,
+          "end": 36.94
+        },
+        {
+          "text": "we",
+          "start": 36.94,
+          "end": 37.14
+        },
+        {
+          "text": "have",
+          "start": 37.14,
+          "end": 37.32
+        },
+        {
+          "text": "spent",
+          "start": 37.32,
+          "end": 37.72
+        },
+        {
+          "text": "the",
+          "start": 38.12,
+          "end": 38.24
+        },
+        {
+          "text": "harder",
+          "start": 38.24,
+          "end": 38.52
+        },
+        {
+          "text": "it",
+          "start": 38.52,
+          "end": 38.74
+        },
+        {
+          "text": "is",
+          "start": 38.74,
+          "end": 38.9
+        },
+        {
+          "text": "to",
+          "start": 38.9,
+          "end": 39.06
+        },
+        {
+          "text": "stop",
+          "start": 39.06,
+          "end": 39.42
+        },
+        {
+          "text": "So",
+          "start": 39.76,
+          "end": 40.02
+        },
+        {
+          "text": "we",
+          "start": 40.02,
+          "end": 40.22
+        },
+        {
+          "text": "spend",
+          "start": 40.22,
+          "end": 40.52
+        },
+        {
+          "text": "more",
+          "start": 40.52,
+          "end": 40.92
+        }
+      ]
+    },
+    {
+      "id": "l08",
+      "chapter": "c3",
+      "text": "Here is the way out. Ask a different question.",
+      "start": 41.99,
+      "end": 45.12,
+      "audio": "voice/l08.wav",
+      "in": 0.01,
+      "words": [
+        {
+          "text": "Here",
+          "start": 41.99,
+          "end": 42.21
+        },
+        {
+          "text": "is",
+          "start": 42.21,
+          "end": 42.43
+        },
+        {
+          "text": "the",
+          "start": 42.43,
+          "end": 42.55
+        },
+        {
+          "text": "way",
+          "start": 42.55,
+          "end": 42.79
+        },
+        {
+          "text": "out",
+          "start": 42.79,
+          "end": 43.17
+        },
+        {
+          "text": "Ask",
+          "start": 43.47,
+          "end": 43.73
+        },
+        {
+          "text": "a",
+          "start": 43.73,
+          "end": 43.91
+        },
+        {
+          "text": "different",
+          "start": 43.91,
+          "end": 44.21
+        },
+        {
+          "text": "question",
+          "start": 44.21,
+          "end": 44.65
+        }
+      ]
+    },
+    {
+      "id": "l09",
+      "chapter": "c3",
+      "text": "Not: what have I already put in? But: if I were starting today, would I choose this?",
+      "start": 45.37,
+      "end": 51.63,
+      "audio": "voice/l09.wav",
+      "in": 0,
+      "words": [
+        {
+          "text": "Not",
+          "start": 45.37,
+          "end": 45.67
+        },
+        {
+          "text": "what",
+          "start": 46.01,
+          "end": 46.21
+        },
+        {
+          "text": "have",
+          "start": 46.21,
+          "end": 46.43
+        },
+        {
+          "text": "I",
+          "start": 46.43,
+          "end": 46.63
+        },
+        {
+          "text": "already",
+          "start": 46.63,
+          "end": 47.01
+        },
+        {
+          "text": "put",
+          "start": 47.01,
+          "end": 47.35
+        },
+        {
+          "text": "in",
+          "start": 47.35,
+          "end": 47.69
+        },
+        {
+          "text": "But",
+          "start": 47.99,
+          "end": 48.25
+        },
+        {
+          "text": "if",
+          "start": 48.57,
+          "end": 48.75
+        },
+        {
+          "text": "I",
+          "start": 48.75,
+          "end": 48.95
+        },
+        {
+          "text": "were",
+          "start": 48.95,
+          "end": 49.11
+        },
+        {
+          "text": "starting",
+          "start": 49.11,
+          "end": 49.47
+        },
+        {
+          "text": "today",
+          "start": 49.47,
+          "end": 50.23
+        },
+        {
+          "text": "would",
+          "start": 50.45,
+          "end": 50.59
+        },
+        {
+          "text": "I",
+          "start": 50.59,
+          "end": 50.79
+        },
+        {
+          "text": "choose",
+          "start": 50.79,
+          "end": 51.03
+        },
+        {
+          "text": "this",
+          "start": 51.03,
+          "end": 51.39
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "chapter": "c3",
+      "text": "If the answer is no, the fifteen dollars are not a reason to stay. They are the price of a lesson.",
+      "start": 51.88,
+      "end": 58,
+      "audio": "voice/l10.wav",
+      "in": 0,
+      "words": [
+        {
+          "text": "If",
+          "start": 51.88,
+          "end": 52.02
+        },
+        {
+          "text": "the",
+          "start": 52.02,
+          "end": 52.18
+        },
+        {
+          "text": "answer",
+          "start": 52.18,
+          "end": 52.52
+        },
+        {
+          "text": "is",
+          "start": 52.52,
+          "end": 52.8
+        },
+        {
+          "text": "no",
+          "start": 52.8,
+          "end": 53.16
+        },
+        {
+          "text": "the",
+          "start": 53.48,
+          "end": 53.58
+        },
+        {
+          "text": "fifteen",
+          "start": 53.58,
+          "end": 54
+        },
+        {
+          "text": "dollars",
+          "start": 54,
+          "end": 54.42
+        },
+        {
+          "text": "are",
+          "start": 54.42,
+          "end": 54.7
+        },
+        {
+          "text": "not",
+          "start": 54.7,
+          "end": 54.88
+        },
+        {
+          "text": "a",
+          "start": 54.88,
+          "end": 55.04
+        },
+        {
+          "text": "reason",
+          "start": 55.04,
+          "end": 55.3
+        },
+        {
+          "text": "to",
+          "start": 55.3,
+          "end": 55.56
+        },
+        {
+          "text": "stay",
+          "start": 55.56,
+          "end": 55.84
+        },
+        {
+          "text": "They",
+          "start": 56.26,
+          "end": 56.5
+        },
+        {
+          "text": "are",
+          "start": 56.5,
+          "end": 56.68
+        },
+        {
+          "text": "the",
+          "start": 56.68,
+          "end": 56.8
+        },
+        {
+          "text": "price",
+          "start": 56.8,
+          "end": 57.1
+        },
+        {
+          "text": "of",
+          "start": 57.1,
+          "end": 57.32
+        },
+        {
+          "text": "a",
+          "start": 57.32,
+          "end": 57.4
+        },
+        {
+          "text": "lesson",
+          "start": 57.4,
+          "end": 57.7
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "chapter": "c3",
+      "text": "So she stands up, walks out into the evening, and the next two hours are hers.",
+      "start": 58.6,
+      "end": 64.01,
+      "audio": "voice/l11.wav",
+      "in": 0,
+      "words": [
+        {
+          "text": "So",
+          "start": 58.6,
+          "end": 58.84
+        },
+        {
+          "text": "she",
+          "start": 58.84,
+          "end": 59.08
+        },
+        {
+          "text": "stands",
+          "start": 59.08,
+          "end": 59.42
+        },
+        {
+          "text": "up",
+          "start": 59.42,
+          "end": 59.8
+        },
+        {
+          "text": "walks",
+          "start": 60.12,
+          "end": 60.38
+        },
+        {
+          "text": "out",
+          "start": 60.38,
+          "end": 60.64
+        },
+        {
+          "text": "into",
+          "start": 60.64,
+          "end": 60.9
+        },
+        {
+          "text": "the",
+          "start": 60.9,
+          "end": 61.12
+        },
+        {
+          "text": "evening",
+          "start": 61.12,
+          "end": 61.44
+        },
+        {
+          "text": "and",
+          "start": 61.96,
+          "end": 62.08
+        },
+        {
+          "text": "the",
+          "start": 62.08,
+          "end": 62.22
+        },
+        {
+          "text": "next",
+          "start": 62.22,
+          "end": 62.46
+        },
+        {
+          "text": "two",
+          "start": 62.46,
+          "end": 62.82
+        },
+        {
+          "text": "hours",
+          "start": 62.82,
+          "end": 63.1
+        },
+        {
+          "text": "are",
+          "start": 63.1,
+          "end": 63.36
+        },
+        {
+          "text": "hers",
+          "start": 63.36,
+          "end": 63.64
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "chapter": "c3",
+      "text": "What you spent is gone. What you do next is still yours.",
+      "start": 65.21,
+      "end": 68.98,
+      "audio": "voice/l12.wav",
+      "in": 0,
+      "words": [
+        {
+          "text": "What",
+          "start": 65.21,
+          "end": 65.37
+        },
+        {
+          "text": "you",
+          "start": 65.37,
+          "end": 65.55
+        },
+        {
+          "text": "spent",
+          "start": 65.55,
+          "end": 65.81
+        },
+        {
+          "text": "is",
+          "start": 65.81,
+          "end": 66.09
+        },
+        {
+          "text": "gone",
+          "start": 66.09,
+          "end": 66.41
+        },
+        {
+          "text": "What",
+          "start": 66.71,
+          "end": 67.01
+        },
+        {
+          "text": "you",
+          "start": 67.01,
+          "end": 67.17
+        },
+        {
+          "text": "do",
+          "start": 67.17,
+          "end": 67.35
+        },
+        {
+          "text": "next",
+          "start": 67.35,
+          "end": 67.67
+        },
+        {
+          "text": "is",
+          "start": 67.67,
+          "end": 67.97
+        },
+        {
+          "text": "still",
+          "start": 67.97,
+          "end": 68.25
+        },
+        {
+          "text": "yours",
+          "start": 68.25,
+          "end": 68.59
+        }
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": "c1",
+      "title": "The ticket",
+      "start": 0.5,
+      "end": 20.33
+    },
+    {
+      "id": "c2",
+      "title": "The pull",
+      "start": 21.13,
+      "end": 41.19
+    },
+    {
+      "id": "c3",
+      "title": "The way out",
+      "start": 41.99,
+      "end": 68.98
+    }
+  ],
+  "marks": [
+    {
+      "line": "l01",
+      "kind": "hook",
+      "phrase": "you know the movie is bad",
+      "start": 4.74,
+      "end": 5.96
+    },
+    {
+      "line": "l03",
+      "kind": "key",
+      "phrase": "throwing the fifteen dollars away",
+      "start": 13.12,
+      "end": 14.88
+    },
+    {
+      "line": "l04",
+      "kind": "key",
+      "phrase": "two more hours",
+      "start": 18.61,
+      "end": 19.51
+    },
+    {
+      "line": "l07",
+      "kind": "key",
+      "phrase": "So we spend more",
+      "start": 39.76,
+      "end": 40.92
+    },
+    {
+      "line": "l09",
+      "kind": "key",
+      "phrase": "would I choose this",
+      "start": 50.45,
+      "end": 51.39
+    },
+    {
+      "line": "l11",
+      "kind": "key",
+      "phrase": "the next two hours are hers",
+      "start": 62.08,
+      "end": 63.64
+    }
+  ]
+}

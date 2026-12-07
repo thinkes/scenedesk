@@ -1,0 +1,8 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>fetch external</title></head>
+<body>
+<script>
+  // The page tries to reach the outside world; the renderer must block and record it.
+  fetch('https://example.com/x').catch(() => {}).finally(() => { window.__done = true; });
+</script>
+</body></html>

@@ -1,0 +1,46 @@
+{
+  "id": "scroll-pan",
+  "kind": "transition",
+  "title": "Scroll on",
+  "purpose": "The scroll is pulled on to the next scene, as if the eye travels along the painting: another place on the same journey, or a link between two.",
+  "avoid": "For time or a chapter (the scroll is one continuous place), or back and forth.",
+  "moods": [],
+  "means": [
+    "place",
+    "link"
+  ],
+  "engine": "scroll",
+  "tags": [
+    "scroll",
+    "pan",
+    "journey"
+  ],
+  "params": {
+    "dur": {
+      "type": "number",
+      "default": 1.6,
+      "min": 1,
+      "max": 2.4,
+      "help": "seconds"
+    },
+    "means": {
+      "type": "enum",
+      "default": "place",
+      "options": [
+        "place",
+        "link"
+      ],
+      "help": "what this cut means here"
+    },
+    "why": {
+      "type": "string",
+      "default": "",
+      "help": "why the cut means it, for the treatment"
+    }
+  },
+  "styles": [
+    "ink-wash"
+  ],
+  "licence": "MIT",
+  "author": "scenedesk contributors"
+}

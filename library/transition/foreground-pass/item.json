@@ -1,0 +1,47 @@
+{
+  "id": "foreground-pass",
+  "kind": "transition",
+  "title": "Foreground pass",
+  "purpose": "A bank of mist close to the camera crosses the frame and the cut hides behind it: a journey to another place, or time moving on, without a visible seam.",
+  "avoid": "When the shots on either side already have a lot of mist, or in a close shot (nothing passes that close).",
+  "moods": [],
+  "means": [
+    "place",
+    "time"
+  ],
+  "engine": "foreground-pass",
+  "tags": [
+    "pass",
+    "mist",
+    "wipe"
+  ],
+  "params": {
+    "dur": {
+      "type": "number",
+      "default": 1,
+      "min": 0.6,
+      "max": 1.4,
+      "help": "seconds"
+    },
+    "means": {
+      "type": "enum",
+      "default": "place",
+      "options": [
+        "place",
+        "time"
+      ],
+      "help": "what this cut means here"
+    },
+    "why": {
+      "type": "string",
+      "default": "",
+      "help": "why the cut means it, for the treatment"
+    }
+  },
+  "styles": [
+    "ink-wash",
+    "stick-figure"
+  ],
+  "licence": "MIT",
+  "author": "scenedesk contributors"
+}

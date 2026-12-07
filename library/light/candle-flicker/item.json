@@ -1,0 +1,31 @@
+{
+  "id": "candle-flicker",
+  "kind": "light",
+  "title": "Candle",
+  "purpose": "One candle: very warm, dark around it, breathing gently; a room at night, a private thought.",
+  "avoid": "Outdoors, or for long (a flicker held for half a minute tires the eye).",
+  "moods": [
+    "calm",
+    "sorrow"
+  ],
+  "tags": [
+    "candle",
+    "flicker",
+    "night"
+  ],
+  "params": {
+    "amount": {
+      "type": "number",
+      "default": 0.08,
+      "min": 0.02,
+      "max": 0.12,
+      "help": "stops"
+    }
+  },
+  "styles": [
+    "ink-wash",
+    "stick-figure"
+  ],
+  "licence": "MIT",
+  "author": "scenedesk contributors"
+}

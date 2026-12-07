@@ -1,0 +1,29 @@
+{
+  "id": "open-establish",
+  "kind": "recipe",
+  "title": "Open: establish the world",
+  "purpose": "The first shot: a wide view of the place pushes slowly in while the room tone fades up, so the viewer arrives before anything happens.",
+  "avoid": "When the film opens on its hook; establish after it, not before.",
+  "moods": [],
+  "uses": [
+    "establish-push",
+    "dawn"
+  ],
+  "tags": [
+    "open",
+    "start",
+    "establish"
+  ],
+  "params": {
+    "dawn": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "styles": [
+    "ink-wash",
+    "stick-figure"
+  ],
+  "licence": "MIT",
+  "author": "scenedesk contributors"
+}

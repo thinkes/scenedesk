@@ -1,0 +1,84 @@
+{
+  "name": "camera",
+  "status": "pass",
+  "summary": "11 move(s), all within 274 px/s",
+  "items": [
+    {
+      "kind": "move",
+      "shot": "s01",
+      "from": 1.17,
+      "to": 6.54,
+      "why": "then in, toward what the story is about"
+    },
+    {
+      "kind": "move",
+      "shot": "s02",
+      "from": 6.54,
+      "to": 12.96,
+      "why": "a breath of movement so the picture is alive"
+    },
+    {
+      "kind": "move",
+      "shot": "s03",
+      "from": 13,
+      "to": 18.88,
+      "why": "keep pace with the subject"
+    },
+    {
+      "kind": "move",
+      "shot": "s04",
+      "from": 21.79,
+      "to": 24.38,
+      "why": "the eye finds the old man, apart, as he answers"
+    },
+    {
+      "kind": "move",
+      "shot": "s05",
+      "from": 26.17,
+      "to": 30.71,
+      "why": "keep pace with the galloping horse"
+    },
+    {
+      "kind": "move",
+      "shot": "s05",
+      "from": 30.71,
+      "to": 31.29,
+      "why": "the horse stops; so does the camera"
+    },
+    {
+      "kind": "move",
+      "shot": "s06",
+      "from": 33.29,
+      "to": 40.83,
+      "why": "a breath of movement so the picture is alive"
+    },
+    {
+      "kind": "move",
+      "shot": "s07",
+      "from": 42.42,
+      "to": 47.17,
+      "why": "on along the scroll to the next station"
+    },
+    {
+      "kind": "move",
+      "shot": "s09",
+      "from": 52.42,
+      "to": 54.92,
+      "why": "the eye finds the subject and rests on it"
+    },
+    {
+      "kind": "move",
+      "shot": "s10",
+      "from": 57.04,
+      "to": 59.54,
+      "why": "a breath of movement so the picture is alive"
+    },
+    {
+      "kind": "move",
+      "shot": "s12",
+      "from": 65.5,
+      "to": 81.08,
+      "why": "back to that view, which now means something else"
+    }
+  ]
+}

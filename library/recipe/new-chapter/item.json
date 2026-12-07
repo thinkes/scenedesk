@@ -1,0 +1,28 @@
+{
+  "id": "new-chapter",
+  "kind": "recipe",
+  "title": "New chapter",
+  "purpose": "A paper fade, a chapter title written with the brush, and the sound of a page: the story turns a page.",
+  "avoid": "Inside a chapter; or for every small change of subject.",
+  "moods": [],
+  "uses": [
+    "paper-fade"
+  ],
+  "tags": [
+    "chapter",
+    "title",
+    "page"
+  ],
+  "params": {
+    "title": {
+      "type": "string",
+      "default": "",
+      "help": "the chapter title, written by code"
+    }
+  },
+  "styles": [
+    "ink-wash"
+  ],
+  "licence": "MIT",
+  "author": "scenedesk contributors"
+}

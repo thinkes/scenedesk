@@ -1,0 +1,82 @@
+{
+  "slug": "ink-wash",
+  "name": "Ink wash",
+  "topics": ["Eastern stories", "fables", "people of the past", "poetry", "philosophy", "history before photographs"],
+  "showing": "Hand-scroll pans, large empty space, ink-bloom transitions, stillness then one stroke",
+  "techniques": ["side-by-side", "counting", "relation-map"],
+  "palette": {
+    "paper": "#efe8da",
+    "ink": "#1b1a17",
+    "ink2": "#3b3832",
+    "ink3": "#6e685d",
+    "ink4": "#a7a093",
+    "ochre": "#a8733a",
+    "indigo": "#3a4a62",
+    "seal": "#b8312f",
+    "accent": "#b8312f",
+    "snow": "#fbf8f1",
+    "petal": "#d9a3a0",
+    "leaf": "#a8733a"
+  },
+  "fonts": {
+    "en": { "title": "EB Garamond", "label": "EB Garamond", "subtitle": "EB Garamond", "seal": "Ma Shan Zheng" },
+    "zh": { "title": "Ma Shan Zheng", "label": "LXGW WenKai", "subtitle": "LXGW WenKai", "seal": "Ma Shan Zheng" },
+    "ja": { "title": "LXGW WenKai", "label": "LXGW WenKai", "subtitle": "LXGW WenKai", "seal": "Ma Shan Zheng" },
+    "default": { "title": "EB Garamond", "label": "EB Garamond", "subtitle": "EB Garamond", "seal": "Ma Shan Zheng" }
+  },
+  "transitions": {
+    "ink-bloom": { "means": ["time", "place", "chapter"], "dur": 1.2, "sound": "air" },
+    "paper-fade": { "means": ["chapter", "time"], "dur": 1.4, "sound": "paper" },
+    "scroll": { "means": ["place", "link"], "dur": 1.6, "sound": "paper" },
+    "ink-drip": { "means": ["time", "chapter"], "dur": 1.4, "sound": "ink" },
+    "mist-dissolve": { "means": ["time", "place"], "dur": 1.6, "sound": "air" },
+    "brush-sweep": { "means": ["place", "contrast", "chapter"], "dur": 0.8, "sound": "brush" },
+    "match-cut": { "means": ["link"], "dur": 0.5 },
+    "zoom-through": { "means": ["scale"], "dur": 1.0, "sound": "air" },
+    "foreground-pass": { "means": ["place", "time"], "dur": 1.0, "sound": "air" }
+  },
+  "depth": { "haze": 0.5, "blur": 1.6, "maxPush": 0.13 },
+  "light": {
+    "relief": 0.35,
+    "warm": "#f6dcae",
+    "cool": "#c4d0e0",
+    "grain": 0.035,
+    "presets": "library/light"
+  },
+  "atmosphere": {
+    "snow": { "color": "snow", "bed": "synth:wind" },
+    "rain": { "color": "ink3", "bed": "synth:rain" },
+    "petals": { "color": "petal", "leaf": "leaf", "bed": "synth:wind" },
+    "mist": { "color": "paper", "bed": "synth:wind" },
+    "smoke": { "color": "ink4", "bed": "synth:room" },
+    "dust": { "color": "ochre", "bed": "synth:room" }
+  },
+  "sound": {
+    "stings": { "perFilm": 2, "comic": false },
+    "bed": "synth:room",
+    "music": { "mood": "calm" },
+    "cues": {
+      "brush": { "sound": "synth:brush", "gainDb": -20, "minSpacing": 0.35 },
+      "write": { "sound": "synth:brush", "gainDb": -22, "minSpacing": 0.5 },
+      "ink": { "sound": "synth:ink", "gainDb": -21, "minSpacing": 0.6 },
+      "paper": { "sound": "synth:paper", "gainDb": -20, "minSpacing": 0.6 },
+      "seal": { "sound": "synth:seal", "gainDb": -14, "minSpacing": 0.8 },
+      "tap": { "sound": "synth:tap", "gainDb": -24, "minSpacing": 0.12 },
+      "transition:ink-bloom": { "sound": "synth:air", "gainDb": -22, "minSpacing": 1 },
+      "transition:paper-fade": { "sound": "synth:paper", "gainDb": -22, "minSpacing": 1 },
+      "transition:scroll": { "sound": "synth:paper", "gainDb": -21, "minSpacing": 1 },
+      "transition:ink-drip": { "sound": "synth:ink", "gainDb": -20, "minSpacing": 1 },
+      "transition:mist-dissolve": { "sound": "synth:air", "gainDb": -23, "minSpacing": 1 },
+      "transition:brush-sweep": { "sound": "synth:brush", "gainDb": -18, "minSpacing": 1 },
+      "transition:zoom-through": { "sound": "synth:air", "gainDb": -21, "minSpacing": 1 },
+      "transition:foreground-pass": { "sound": "synth:air", "gainDb": -22, "minSpacing": 1 },
+      "lightning": { "sound": "synth:thunder", "gainDb": -12, "minSpacing": 2, "layer": "sting" }
+    }
+  },
+  "art": {
+    "alpha": "key",
+    "balance": "generated subjects (characters, creatures, props, scenery); code-drawn paper, text, marks, transitions, light and air",
+    "costNote": "An art bible of 8-14 images, then one picture per new scene; scenery can also be drawn by code at no cost."
+  },
+  "checks": { "image": { "cleanBorder": 0.95, "paletteP90": 18 } }
+}

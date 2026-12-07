@@ -1,0 +1,18 @@
+{
+  "checked": "2026-11-18",
+  "currency": "USD",
+  "note": "Estimates per million characters, from each provider's published prices on the date checked. Volcano Engine bills in CNY; converted at 7.1 CNY to the dollar and rounded up, since a pay-as-you-go price is above the resource-pack price. Put your own prices in <user data>/prices.json as { \"voice\": { … } }.",
+  "volcengine": {
+    "seed-tts-2.0": { "perMillionChars": 45 },
+    "seed-tts-1.0": { "perMillionChars": 70 },
+    "seed-icl-2.0": { "perMillionChars": 45 },
+    "seed-icl-1.0": { "perMillionChars": 70 }
+  },
+  "openai": {
+    "gpt-4o-mini-tts": { "perMillionChars": 16 },
+    "tts-1": { "perMillionChars": 15 },
+    "tts-1-hd": { "perMillionChars": 30 }
+  },
+  "system": { "*": { "perMillionChars": 0 } },
+  "recording": { "*": { "perMillionChars": 0 } }
+}

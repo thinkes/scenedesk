@@ -1,0 +1,33 @@
+{
+  "id": "time-passes",
+  "kind": "recipe",
+  "title": "Time passes",
+  "purpose": "The same framing as a time-lapse: clouds, mist and shadows run fast while the light sweeps from one wash to the next, then a mist dissolve.",
+  "avoid": "When nothing in the picture can move; or for less than a season.",
+  "moods": [],
+  "uses": [
+    "dawn",
+    "dusk",
+    "mist-drift",
+    "mist-dissolve"
+  ],
+  "tags": [
+    "time",
+    "lapse",
+    "seasons"
+  ],
+  "params": {
+    "rate": {
+      "type": "number",
+      "default": 6,
+      "min": 2,
+      "max": 8,
+      "help": "how fast the shot clock runs"
+    }
+  },
+  "styles": [
+    "ink-wash"
+  ],
+  "licence": "MIT",
+  "author": "scenedesk contributors"
+}

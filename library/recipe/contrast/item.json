@@ -1,0 +1,24 @@
+{
+  "id": "contrast",
+  "kind": "recipe",
+  "title": "Contrast and verdict",
+  "purpose": "Two views side by side, then a hard cut to the verdict, signed with a seal: the comparison, then its answer.",
+  "avoid": "When there is no verdict, or the two sides are not comparable.",
+  "moods": [],
+  "uses": [
+    "hold-breathe",
+    "cut"
+  ],
+  "tags": [
+    "contrast",
+    "compare",
+    "verdict"
+  ],
+  "params": {},
+  "styles": [
+    "ink-wash",
+    "stick-figure"
+  ],
+  "licence": "MIT",
+  "author": "scenedesk contributors"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "pillow-shot",
+  "kind": "recipe",
+  "title": "Pillow shot",
+  "purpose": "After a weighty point, an empty landscape held for a breath with only the bed: time to feel what was said.",
+  "avoid": "Twice in a row, or after a light point; it then reads as padding.",
+  "moods": [],
+  "uses": [
+    "hold-breathe",
+    "mist-drift"
+  ],
+  "tags": [
+    "pause",
+    "breath",
+    "landscape"
+  ],
+  "params": {
+    "seconds": {
+      "type": "number",
+      "default": 3,
+      "min": 2,
+      "max": 6
+    }
+  },
+  "styles": [
+    "ink-wash",
+    "stick-figure"
+  ],
+  "licence": "MIT",
+  "author": "scenedesk contributors"
+}

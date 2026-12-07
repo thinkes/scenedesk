@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>scenedesk preview</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="preview.css">
+</head>
+<body>
+<main>
+  <section class="stage" id="stage">
+    <iframe id="film" title="film" scrolling="no"></iframe>
+    <div class="status" id="status">loading the film…</div>
+  </section>
+  <aside class="notes">
+    <h2>Notes</h2>
+    <p class="hint">Press <kbd>N</kbd> to note what should change at this moment.</p>
+    <ol id="notes"></ol>
+  </aside>
+  <section class="transport">
+    <div class="buttons">
+      <button id="play" title="Play / pause (Space)">Play</button>
+      <button id="back" title="One frame back (←; Shift for one second)">◀</button>
+      <button id="fwd" title="One frame on (→; Shift for one second)">▶</button>
+      <button id="note" title="Add a note here (N)">Note</button>
+    </div>
+    <div class="scrubber" id="scrubber">
+      <div class="lines" id="lines"></div>
+      <div class="shots" id="shots"></div>
+      <div class="marks" id="marks"></div>
+      <div class="playhead" id="playhead"></div>
+    </div>
+    <div class="readout" id="readout">–</div>
+    <div class="warning" id="warning" hidden>Playback is dropping frames. For smooth playback, render a draft: <code>scenedesk render &lt;film&gt; --draft</code></div>
+  </section>
+</main>
+<audio id="audio" preload="auto"></audio>
+<script type="module" src="preview.js"></script>
+</body>
+</html>

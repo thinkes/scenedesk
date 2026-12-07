@@ -1,0 +1,170 @@
+[
+  {
+    "kind": "voice",
+    "provider": "system",
+    "model": "say:Daniel",
+    "units": {
+      "characters": 36
+    },
+    "estimate": 0,
+    "actual": 0,
+    "key": "e1f27b314cedda390173844af6ebdd20ef327581786554388372e93c77fa3823",
+    "line": "l02",
+    "approvedBy": "budget",
+    "at": "2026-11-20T09:23:58.216Z"
+  },
+  {
+    "kind": "voice",
+    "provider": "system",
+    "model": "say:Daniel",
+    "units": {
+      "characters": 90
+    },
+    "estimate": 0,
+    "actual": 0,
+    "key": "fd3c10dba3ee23cc488989e9777bfc8b374c8a3cc52cd80a3271d7bb83aee49b",
+    "line": "l01",
+    "approvedBy": "budget",
+    "at": "2026-11-20T09:23:58.224Z"
+  },
+  {
+    "kind": "voice",
+    "provider": "system",
+    "model": "say:Daniel",
+    "units": {
+      "characters": 88
+    },
+    "estimate": 0,
+    "actual": 0,
+    "key": "477cec827ffc6ce7caee58794c32b310f6e80697a4a83bc801636b61a0ae1084",
+    "line": "l03",
+    "approvedBy": "budget",
+    "at": "2026-11-20T09:23:59.139Z"
+  },
+  {
+    "kind": "voice",
+    "provider": "system",
+    "model": "say:Daniel",
+    "units": {
+      "characters": 79
+    },
+    "estimate": 0,
+    "actual": 0,
+    "key": "e20490abf3b32de0259bd6fdbf053c5182b22d9ad8804a7560ac3c46db6f0f61",
+    "line": "l04",
+    "approvedBy": "budget",
+    "at": "2026-11-20T09:23:59.140Z"
+  },
+  {
+    "kind": "voice",
+    "provider": "system",
+    "model": "say:Daniel",
+    "units": {
+      "characters": 96
+    },
+    "estimate": 0,
+    "actual": 0,
+    "key": "9e9c510f8065a6f640e50bf2b6ae87810d35a756bb9d66b937e3f0bcf81e2002",
+    "line": "l05",
+    "approvedBy": "budget",
+    "at": "2026-11-20T09:24:00.151Z"
+  },
+  {
+    "kind": "voice",
+    "provider": "system",
+    "model": "say:Daniel",
+    "units": {
+      "characters": 133
+    },
+    "estimate": 0,
+    "actual": 0,
+    "key": "c0c94393f27fd6604cd0dd1cbe2f526201deb95cac65d83a8a88daf08895837c",
+    "line": "l06",
+    "approvedBy": "budget",
+    "at": "2026-11-20T09:24:00.151Z"
+  },
+  {
+    "kind": "voice",
+    "provider": "system",
+    "model": "say:Daniel",
+    "units": {
+      "characters": 46
+    },
+    "estimate": 0,
+    "actual": 0,
+    "key": "2ae330b89d5da77a1f901335e2b2a64e9e2274b38a550c8398041b73314b49c3",
+    "line": "l08",
+    "approvedBy": "budget",
+    "at": "2026-11-20T09:24:01.079Z"
+  },
+  {
+    "kind": "voice",
+    "provider": "system",
+    "model": "say:Daniel",
+    "units": {
+      "characters": 67
+    },
+    "estimate": 0,
+    "actual": 0,
+    "key": "3b76f0192a75de6c50fa60f904abe4d73bcbc9f3de9ca78c32191d13773776da",
+    "line": "l07",
+    "approvedBy": "budget",
+    "at": "2026-11-20T09:24:01.089Z"
+  },
+  {
+    "kind": "voice",
+    "provider": "system",
+    "model": "say:Daniel",
+    "units": {
+      "characters": 98
+    },
+    "estimate": 0,
+    "actual": 0,
+    "key": "98a3f20fcccae4fc1a4b597878eb514a1732df1b22fe1c19d8c7d8ed30d7d949",
+    "line": "l10",
+    "approvedBy": "budget",
+    "at": "2026-11-20T09:24:02.032Z"
+  },
+  {
+    "kind": "voice",
+    "provider": "system",
+    "model": "say:Daniel",
+    "units": {
+      "characters": 84
+    },
+    "estimate": 0,
+    "actual": 0,
+    "key": "98f17c299f49a0bc8e796d6b1afb12a594df514855854645c2be946f37713abc",
+    "line": "l09",
+    "approvedBy": "budget",
+    "at": "2026-11-20T09:24:02.039Z"
+  },
+  {
+    "kind": "voice",
+    "provider": "system",
+    "model": "say:Daniel",
+    "units": {
+      "characters": 56
+    },
+    "estimate": 0,
+    "actual": 0,
+    "key": "b3448af3124568b9bb09648df0c03a8a9248568407fb451ebf5d23409e4ef46d",
+    "line": "l12",
+    "approvedBy": "budget",
+    "at": "2026-11-20T09:24:02.986Z"
+  },
+  {
+    "kind": "voice",
+    "provider": "system",
+    "model": "say:Daniel",
+    "units": {
+      "characters": 78
+    },
+    "estimate": 0,
+    "actual": 0,
+    "key": "afb7fc6fc2a3fd6ed618fe6fce7aea197f241e7d7a0cfe5b7890bd7292c3b256",
+    "line": "l11",
+    "approvedBy": "budget",
+    "at": "2026-11-20T09:24:03.011Z"
+  }
+]

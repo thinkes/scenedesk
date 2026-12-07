@@ -1,0 +1,42 @@
+{
+  "id": "focus-pool",
+  "kind": "light",
+  "title": "Focus pool",
+  "purpose": "The frame dims and a soft pool of light stays on the subject: the attention goes where the light is.",
+  "avoid": "When there are two subjects of equal weight (use side by side).",
+  "moods": [
+    "tension",
+    "wonder"
+  ],
+  "tags": [
+    "pool",
+    "attention",
+    "spot"
+  ],
+  "params": {
+    "gain": {
+      "type": "number",
+      "default": 0.8,
+      "min": 0.3,
+      "max": 1.5
+    },
+    "radius": {
+      "type": "number",
+      "default": 0.3,
+      "min": 0.12,
+      "max": 0.6
+    },
+    "dim": {
+      "type": "number",
+      "default": -0.5,
+      "min": -1.2,
+      "max": 0
+    }
+  },
+  "styles": [
+    "ink-wash",
+    "stick-figure"
+  ],
+  "licence": "MIT",
+  "author": "scenedesk contributors"
+}

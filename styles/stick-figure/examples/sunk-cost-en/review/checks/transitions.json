@@ -1,0 +1,21 @@
+{
+  "name": "transitions",
+  "status": "pass",
+  "summary": "2 transition(s), at most 3 allowed, none over the hook or a key phrase",
+  "items": [
+    {
+      "kind": "transition",
+      "shot": "s04",
+      "transition": "wipe",
+      "means": "chapter",
+      "why": "the story ends and the idea begins: a new chapter, so the edge of the page turns"
+    },
+    {
+      "kind": "transition",
+      "shot": "s09",
+      "transition": "iris",
+      "means": "time",
+      "why": "she steps out and it is evening: the two hours she kept are hers again"
+    }
+  ]
+}

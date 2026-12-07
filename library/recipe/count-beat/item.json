@@ -1,0 +1,36 @@
+{
+  "id": "count-beat",
+  "kind": "recipe",
+  "title": "Count beat",
+  "purpose": "Framing for the counting technique: a held, even frame where marks are counted out with soft taps.",
+  "avoid": "For a number that is not the point of the sentence.",
+  "moods": [],
+  "uses": [
+    "hold-breathe"
+  ],
+  "tags": [
+    "count",
+    "number",
+    "proportion"
+  ],
+  "params": {
+    "n": {
+      "type": "number",
+      "default": 10,
+      "min": 2,
+      "max": 100
+    },
+    "highlight": {
+      "type": "number",
+      "default": 9,
+      "min": 0,
+      "max": 100
+    }
+  },
+  "styles": [
+    "ink-wash",
+    "stick-figure"
+  ],
+  "licence": "MIT",
+  "author": "scenedesk contributors"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "tilt-reveal",
+  "kind": "camera",
+  "title": "Tilt to reveal",
+  "purpose": "Start on the ground or the water, then tilt up and settle on the subject: it is revealed where it stands.",
+  "avoid": "When the subject is in frame from the start.",
+  "moods": [],
+  "tags": [
+    "tilt",
+    "reveal"
+  ],
+  "params": {
+    "from": {
+      "type": "number",
+      "default": 200,
+      "min": 60,
+      "max": 400,
+      "help": "how far below the subject it starts, in scene units"
+    }
+  },
+  "styles": [
+    "ink-wash",
+    "stick-figure"
+  ],
+  "licence": "MIT",
+  "author": "scenedesk contributors"
+}

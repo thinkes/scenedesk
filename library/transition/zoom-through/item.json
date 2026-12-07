@@ -1,0 +1,45 @@
+{
+  "id": "zoom-through",
+  "kind": "transition",
+  "title": "Zoom through",
+  "purpose": "The camera pushes into one element until it fills the frame, and the next shot begins inside it: a change of scale, from the world to the detail.",
+  "avoid": "For anything but a change of scale; and never twice in a row.",
+  "moods": [],
+  "means": [
+    "scale"
+  ],
+  "engine": "zoom-through",
+  "tags": [
+    "zoom",
+    "scale",
+    "push"
+  ],
+  "params": {
+    "dur": {
+      "type": "number",
+      "default": 1,
+      "min": 0.6,
+      "max": 1.4,
+      "help": "seconds"
+    },
+    "means": {
+      "type": "enum",
+      "default": "scale",
+      "options": [
+        "scale"
+      ],
+      "help": "what this cut means here"
+    },
+    "why": {
+      "type": "string",
+      "default": "",
+      "help": "why the cut means it, for the treatment"
+    }
+  },
+  "styles": [
+    "ink-wash",
+    "stick-figure"
+  ],
+  "licence": "MIT",
+  "author": "scenedesk contributors"
+}

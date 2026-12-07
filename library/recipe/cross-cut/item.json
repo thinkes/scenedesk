@@ -1,0 +1,38 @@
+{
+  "id": "cross-cut",
+  "kind": "recipe",
+  "title": "Cross-cut",
+  "purpose": "Two lines of action alternate, each keeping its side of the screen and its own light, so they can be compared.",
+  "avoid": "When the two lines are not happening at the same time or do not bear on each other.",
+  "moods": [],
+  "uses": [
+    "cut",
+    "day",
+    "night-lamp"
+  ],
+  "tags": [
+    "cross-cut",
+    "parallel",
+    "compare"
+  ],
+  "params": {
+    "pairs": {
+      "type": "number",
+      "default": 2,
+      "min": 1,
+      "max": 4
+    },
+    "seconds": {
+      "type": "number",
+      "default": 2.5,
+      "min": 1.5,
+      "max": 5
+    }
+  },
+  "styles": [
+    "ink-wash",
+    "stick-figure"
+  ],
+  "licence": "MIT",
+  "author": "scenedesk contributors"
+}

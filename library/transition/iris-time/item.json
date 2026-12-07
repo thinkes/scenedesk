@@ -1,0 +1,46 @@
+{
+  "id": "iris-time",
+  "kind": "transition",
+  "title": "Iris, time",
+  "purpose": "A circle ringed in the accent colour opens on the next scene: time has passed, or a chapter turns, with a soft round close.",
+  "avoid": "In a fast run of shots, or for a change of place (use a wipe or a slide).",
+  "moods": [],
+  "means": [
+    "time",
+    "chapter"
+  ],
+  "engine": "iris",
+  "tags": [
+    "iris",
+    "circle",
+    "time"
+  ],
+  "params": {
+    "dur": {
+      "type": "number",
+      "default": 1.0,
+      "min": 0.7,
+      "max": 1.8,
+      "help": "seconds"
+    },
+    "means": {
+      "type": "enum",
+      "default": "time",
+      "options": [
+        "time",
+        "chapter"
+      ],
+      "help": "what this cut means here"
+    },
+    "why": {
+      "type": "string",
+      "default": "",
+      "help": "why the cut means it, for the treatment"
+    }
+  },
+  "styles": [
+    "stick-figure"
+  ],
+  "licence": "MIT",
+  "author": "scenedesk contributors"
+}

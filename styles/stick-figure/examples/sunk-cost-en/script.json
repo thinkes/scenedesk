@@ -1,0 +1,23 @@
+{
+  "title": "The Ticket You Already Paid For",
+  "language": "en",
+  "chapters": [
+    {"id": "c1", "title": "The ticket"},
+    {"id": "c2", "title": "The pull"},
+    {"id": "c3", "title": "The way out"}
+  ],
+  "lines": [
+    {"id": "l01", "chapter": "c1", "text": "You paid fifteen dollars for a movie ticket. Twenty minutes in, you know the movie is bad.", "marks": [{"kind": "hook", "phrase": "you know the movie is bad"}], "screen": ["$15"], "pauseAfter": 0.5},
+    {"id": "l02", "chapter": "c1", "text": "So what do you do? Most people stay."},
+    {"id": "l03", "chapter": "c1", "text": "Not because they enjoy it. Because leaving feels like throwing the fifteen dollars away.", "marks": [{"kind": "key", "phrase": "throwing the fifteen dollars away"}]},
+    {"id": "l04", "chapter": "c1", "text": "But the money is gone either way. Staying only adds two more hours to the bill.", "marks": [{"kind": "key", "phrase": "two more hours"}], "screen": ["+ 2 hours"], "pauseAfter": 0.8},
+    {"id": "l05", "chapter": "c2", "text": "Economists call this the sunk cost fallacy: we let what we already spent decide what we do next.", "screen": ["sunk cost"]},
+    {"id": "l06", "chapter": "c2", "text": "Governments do it too. Britain and France kept paying for the Concorde, long after it was clear the plane would never pay for itself.", "screen": ["Concorde"]},
+    {"id": "l07", "chapter": "c2", "text": "The more we have spent, the harder it is to stop. So we spend more.", "marks": [{"kind": "key", "phrase": "So we spend more"}], "screen": ["spent", "harder to stop", "spend more"], "pauseAfter": 0.8},
+    {"id": "l08", "chapter": "c3", "text": "Here is the way out. Ask a different question."},
+    {"id": "l09", "chapter": "c3", "text": "Not: what have I already put in? But: if I were starting today, would I choose this?", "marks": [{"kind": "key", "phrase": "would I choose this"}], "screen": ["already put in", "starting today"]},
+    {"id": "l10", "chapter": "c3", "text": "If the answer is no, the fifteen dollars are not a reason to stay. They are the price of a lesson.", "screen": ["a reason to stay", "the price of a lesson"], "pauseAfter": 0.6},
+    {"id": "l11", "chapter": "c3", "text": "So she stands up, walks out into the evening, and the next two hours are hers.", "marks": [{"kind": "key", "phrase": "the next two hours are hers"}], "pauseAfter": 1.2},
+    {"id": "l12", "chapter": "c3", "text": "What you spent is gone. What you do next is still yours.", "screen": ["What you do next is still yours."]}
+  ]
+}

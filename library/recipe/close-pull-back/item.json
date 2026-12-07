@@ -1,0 +1,24 @@
+{
+  "id": "close-pull-back",
+  "kind": "recipe",
+  "title": "Close: pull back",
+  "purpose": "The ending: a pull back to the whole scroll at dusk, the voice gone, only the bed left.",
+  "avoid": "When the film ends on a question it should leave open in close-up.",
+  "moods": [],
+  "uses": [
+    "scale-out",
+    "dusk"
+  ],
+  "tags": [
+    "end",
+    "close",
+    "pull"
+  ],
+  "params": {},
+  "styles": [
+    "ink-wash",
+    "stick-figure"
+  ],
+  "licence": "MIT",
+  "author": "scenedesk contributors"
+}

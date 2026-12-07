@@ -1,0 +1,15 @@
+{
+  "name": "speech",
+  "status": "warn",
+  "summary": "listen to 1 line(s): z17 expected \"骏 / 骏\", heard \"巨 / 巨\"",
+  "compared": "sound",
+  "items": [
+    {
+      "line": "z17",
+      "expected": "骏 / 骏",
+      "small": "巨 / 巨",
+      "medium": "巨 / 巨",
+      "inKeyPhrase": false
+    }
+  ]
+}

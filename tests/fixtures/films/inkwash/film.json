@@ -1,0 +1,16 @@
+{
+  "name": "inkwash",
+  "title": "inkwash",
+  "language": "en",
+  "style": "ink-wash",
+  "profile": null,
+  "preset": "16:9",
+  "fps": 24,
+  "seed": 11,
+  "raster": null,
+  "voice": null,
+  "size": [480, 270],
+  "images": { "provider": null, "model": null },
+  "budget": { "images": 10, "voice": 3, "currency": "USD" },
+  "checks": {}
+}

@@ -1,0 +1,15 @@
+{
+  "voice": {
+    "provider": "system",
+    "voice": "Daniel",
+    "settings": {
+      "rate": 140
+    }
+  },
+  "items": [],
+  "total": 0,
+  "left": 3,
+  "cached": 12,
+  "planHash": "67364f8f86571a86f6f8bc17ecc7805a5de537010a8fe8f612cb0dc9e4051c56",
+  "made": "2026-11-20T10:17:29.771Z"
+}

@@ -1,0 +1,15 @@
+# Made again by `scenedesk render`, `scenedesk mix`, `scenedesk music compose` and `scenedesk deliver`, so they stay out
+# of version control. The voice is kept as FLAC (written at delivery); its WAVs are in the voice cache.
+/out/
+/fonts/
+/mix/
+/subtitles/
+/review/stills/
+/review/storyboard/
+/review/covers/
+/sound/foley.json
+/sound/beds.plan.json
+/music/score.wav
+/voice/*.wav
+.DS_Store
+/voice/.align/

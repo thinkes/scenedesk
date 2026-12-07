@@ -1,0 +1,28 @@
+{
+  "name": "transitions",
+  "status": "pass",
+  "summary": "3 transition(s), at most 3 allowed, none over the hook or a key phrase",
+  "items": [
+    {
+      "kind": "transition",
+      "shot": "s03",
+      "transition": "ink-bloom",
+      "means": "time",
+      "why": "months pass: winter goes by off screen"
+    },
+    {
+      "kind": "transition",
+      "shot": "s07",
+      "transition": "brush-sweep",
+      "means": "chapter",
+      "why": "war comes: the story stops being about luck"
+    },
+    {
+      "kind": "transition",
+      "shot": "s12",
+      "transition": "mist-dissolve",
+      "means": "time",
+      "why": "peace returns, and two thousand years go by"
+    }
+  ]
+}

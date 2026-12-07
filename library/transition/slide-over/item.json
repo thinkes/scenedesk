@@ -1,0 +1,46 @@
+{
+  "id": "slide-over",
+  "kind": "transition",
+  "title": "Slide over",
+  "purpose": "The old picture is pushed off one side as the next arrives on the other, as a page of a notebook is slid across: a new place, or two things that belong together.",
+  "avoid": "When the two pictures have nothing to do with each other, or when the viewer must not notice the change.",
+  "moods": [],
+  "means": [
+    "place",
+    "link"
+  ],
+  "engine": "slide",
+  "tags": [
+    "slide",
+    "push",
+    "place"
+  ],
+  "params": {
+    "dur": {
+      "type": "number",
+      "default": 0.7,
+      "min": 0.4,
+      "max": 1.2,
+      "help": "seconds"
+    },
+    "means": {
+      "type": "enum",
+      "default": "place",
+      "options": [
+        "place",
+        "link"
+      ],
+      "help": "what this cut means here"
+    },
+    "why": {
+      "type": "string",
+      "default": "",
+      "help": "why the cut means it, for the treatment"
+    }
+  },
+  "styles": [
+    "stick-figure"
+  ],
+  "licence": "MIT",
+  "author": "scenedesk contributors"
+}
