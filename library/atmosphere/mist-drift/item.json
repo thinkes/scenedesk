@@ -26,9 +26,13 @@
     }
   },
   "styles": [
+    "cinematic-postcard",
+    "coloured-pencil",
+    "documentary",
+    "film-noir",
     "ink-wash",
-    "stick-figure",
-    "coloured-pencil"
+    "neon-hk",
+    "stick-figure"
   ],
   "licence": "MIT",
   "author": "scenedesk contributors"

@@ -620,7 +620,7 @@ test('scenedesk new makes the film and says where; a refusal is one line, not a 
 });
 
 test('scenedesk new needs a folder and a style, and says how to ask', async () => {
-  const usage = 'usage: scenedesk new <dir> --style <slug> [--profile <name>] [--preset 16:9|9:16|1:1] [--lang <code>]';
+  const usage = 'usage: scenedesk new <dir> --style <slug> [--profile <name>] [--preset 16:9|9:16|1:1] [--lang <code>] [--genre explainer|commercial|cinema|documentary]';
   const wrong = [
     [],
     ['d'],

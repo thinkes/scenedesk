@@ -1,9 +1,9 @@
 # AGENTS.md
 
-scenedesk lets an agent make a short explainer film in code, from a topic to a delivered MP4 with narration,
-pictures, camera moves, transitions, sound, music, subtitles and a cover. This file is the rulebook's front door:
-read it whole, then only the documents the router sends you to. In commands below, `scenedesk` means
-`node "$SCENEDESK/cli/scenedesk.mjs"`, where `$SCENEDESK` is this folder.
+scenedesk lets an agent make short explainer, commercial, cinema and documentary films in code, from a topic to a
+delivered MP4 with narration, pictures or video clips, camera moves, transitions, sound, music, subtitles and a cover.
+This file is the rulebook's front door: read it whole, then only the documents the router sends you to. In commands
+below, `scenedesk` means `node "$SCENEDESK/cli/scenedesk.mjs"`, where `$SCENEDESK` is this folder.
 
 ## Working on scenedesk itself
 
@@ -40,13 +40,13 @@ four gates for a person's decision.
 |---|---|---|---|
 | 0 | Machine | `scenedesk doctor`; `scenedesk setup --yes` only for what doctor reports missing | |
 | 1 | Topic and brief | find a topic if none is given (topic cards); one round of questions, then defaults | |
-| 2 | Film folder | `scenedesk new films/<slug> --style <style> --lang <code> [--profile <name>]` (pick the style whose `topics` in `styles/*/style.json` fit: `ink-wash` for stories and people of the past, `stick-figure` for modern ideas told through people, `sketchnote` for books, methods and frameworks, `archive` for history told from its records, `coloured-pencil` for nature and the body, `cutaway` for how machines work) | |
+| 2 | Film folder | `scenedesk new films/<slug> --style <style> --lang <code> [--genre explainer|commercial|cinema|documentary] [--profile <name>]` (15 built-in styles in `styles/*/style.json` plus private forks via `scenedesk style fork` — Explainers: `ink-wash`, `stick-figure`, `sketchnote`, `archive`, `coloured-pencil`, `cutaway`; Commercial & Promos: `kinetic-type`, `editorial-lookbook`, `cinematic-postcard`, `product-demo`, `vox-collage`; Cinema & Documentary: `neon-hk`, `diorama`, `film-noir`, `documentary`) | |
 | 3 | Treatment and script | write `TREATMENT.md`, then `script.json`; `scenedesk script <film> check`, then `print` | 1: read |
-| 4 | Voice and timeline | `scenedesk voice plan <film>`; `voice synth`; `scenedesk timeline <film>` (reports the hook) | |
-| 5 | Pictures | code-drawn scenery first; `scenedesk art find` / `take`; `scenedesk art providers` (`--provider agent` + `art fulfill` for built-in agent tools, or `art plan` / `generate` via `google`, `openai`, `antigravity` CLI, `codex` CLI or `comfyui`) | 2: look |
+| 4 | Voice and timeline | `scenedesk voice plan <film>`; `voice synth`; `scenedesk timeline <film>` (or `--bpm <n> --duration <s>` for voiceless beat-cut spots) | |
+| 5 | Pictures & clips | code-drawn scenery first; `scenedesk art find` / `take` / `import`; `scenedesk media import` / `sync` for video clips; `scenedesk art providers` (`--provider agent` + `art fulfill` for built-in agent tools, or `art plan` / `generate` via `google`, `openai`, `antigravity` CLI, `codex` CLI or `comfyui`) | 2: look |
 | 6 | Animatic | shots in `film.js` and `shots/*.js` with presets; `scenedesk still`; `scenedesk storyboard <film> [--stills]` (the shot list, `review/storyboard.md`); `scenedesk music compose`; `scenedesk mix <film> --animatic`; `scenedesk preview` | 3: watch and listen |
 | 7 | Production | finish every shot; techniques; `scenedesk check <film>` along the way | |
-| 8 | Final | `scenedesk render`, `mix`, `master`, `subs`, `cover` | 4: on a phone |
+| 8 | Final | `scenedesk render` (incremental segment cache in `out/.segments/`, `--no-cache` to rebuild all), `mix`, `master`, `subs`, `cover` | 4: on a phone |
 | 9 | Delivery | `scenedesk deliver <film>` (every check; out/ package; `build.sh`) | |
 
 **Spending.** Voice and generated pictures may cost money. Before any paid batch, `voice plan` and `art plan` print
@@ -85,14 +85,14 @@ promote`), each with what it is for and when not to use it. See [docs/library.md
 
 | What | Where |
 |---|---|
-| a film | its folder: `film.json`, `TREATMENT.md`, `script.json`, `timeline.json`, `film.js`, `shots/`, `cover.js`, `art/`, `voice/`, `music/`, `sound/`, `mix/`, `review/`, `out/` |
-| styles | `styles/<slug>/` (`style.json`, `STYLE.md`, `engine/`, `template/`, `art/recipe.json`) |
+| a film | its folder: `film.json`, `TREATMENT.md`, `script.json`, `timeline.json`, `film.js`, `shots/`, `cover.js`, `art/`, `media/`, `voice/`, `music/`, `sound/`, `mix/`, `review/`, `out/` |
+| styles | `styles/<slug>/` (`style.json`, `STYLE.md`, `engine/`, `template/`, `art/recipe.json`); private forks in `<user data>/styles/<slug>/` (`scenedesk style fork`) |
 | the library | `library/<kind>/<id>/`, its index `library/index.json` (`npm run gen:index`); the user's in `<user data>/library/` |
 | techniques | `techniques/<name>/` |
-| user data | `$SCENEDESK_HOME` or `~/.scenedesk`: profiles, credentials, prices, settings (budget), caches, the asset library, sound packs |
+| user data | `$SCENEDESK_HOME` or `~/.scenedesk`: profiles (`scenedesk profile init`), private styles, credentials, prices, settings (budget), caches, the asset library, sound packs |
 
 **Precedence**, highest first: the instruction of the moment, what the film has confirmed (`film.json`), the
-profile, the style, the defaults.
+profile, the style, the genre, the defaults.
 
 ## House rules
 

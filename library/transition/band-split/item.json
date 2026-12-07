@@ -1,0 +1,19 @@
+{
+  "id": "band-split",
+  "kind": "transition",
+  "title": "Band split",
+  "purpose": "The typographic card parts horizontally along an accent rule to reveal a contrasting metric or offer behind it.",
+  "avoid": "More than once or twice in a short commercial; over busy visual clutter.",
+  "moods": ["bright"],
+  "means": ["contrast", "chapter", "scale"],
+  "engine": "band-split",
+  "tags": ["split", "commercial", "reveal"],
+  "params": {
+    "dur": { "type": "number", "default": 0.55, "min": 0.3, "max": 1.0, "help": "seconds" },
+    "means": { "type": "enum", "default": "contrast", "options": ["contrast", "chapter", "scale"], "help": "what this cut means here" },
+    "why": { "type": "string", "default": "", "help": "why the cut means it, for the treatment" }
+  },
+  "styles": ["kinetic-type"],
+  "licence": "MIT",
+  "author": "scenedesk contributors"
+}

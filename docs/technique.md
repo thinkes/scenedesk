@@ -164,3 +164,22 @@ under −1 dBTP and muxes `out/film.mp4`.
   (`<name>.mp4`, `<name>.srt`, covers, `CREDITS.md`, `LISTENING.md`, `TREATMENT.md`, `review/`) and `build.sh`.
 - `scenedesk build <film> [--offline]`: timeline, render, mix, master, subtitles, covers and checks from the cached
   voice and pictures; it never makes or buys any.
+
+## Video clips, beat grids, grading and private styles
+
+- **Video clips (`media/`):** `scenedesk media import <film> <file> --name <id> --licence <id> [--fps N] [--audio]`
+  extracts a deterministic JPEG frame sequence into `media/frames/<id>/` (and optional 48 kHz WAV into `media/audio/`)
+  with provenance stored in `media/manifest.json`. Draw clips in shots with `kit.clip(name, { t, loop, fit, rate, stepPrint })`.
+  Schedule native clip audio with `scenedesk media sync <film> <name> --at <sec> [--dur <sec>] [--gain <db>]`; `scenedesk mix`
+  writes `mix/sync.wav` and ducks beds and music under sync windows automatically.
+- **Beat-grid timelines:** for voiceless commercials or rhythmic promos, `scenedesk timeline <film> --bpm <n> --duration <s>`
+  generates a beat grid so shots and tracks can anchor to `beat.1`, `bar.2`, `drop.1`, and offsets such as `bar.2+0.25`.
+- **Cinematic post-processing:** `engine/runtime/grade.js` provides deterministic split-toning, monochrome, tiled film
+  grain, vignette, widescreen letterboxing (`1.85` / `2.39`), foreground occlusions (`doorframe`, `blinds`, `rain-glass`),
+  and optical step-printing smear. Sheet styles hook it in via `def.grade`.
+- **Private style forks:** `scenedesk style fork <base> <new-slug> [--name "..."] [--genre ...] [--accent #hex]` copies
+  any style into `<user data>/styles/<new-slug>/`. `scenedesk new --style <new-slug>` and the render server resolve user
+  styles alongside built-in styles.
+- **Incremental segment rendering:** `scenedesk render` hashes global film settings, style code, assets, and each
+  segment's contributing shot modules (including upstream transition overlaps) into `out/.segments/`. Unchanged shots
+  reuse their encoded `.mp4` segments bit-for-bit; pass `--no-cache` to render every segment fresh.

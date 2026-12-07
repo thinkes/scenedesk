@@ -421,15 +421,18 @@ export function defineFilm(def) {
     // shot modules
     for (const shot of shots) {
       let mod = shot.module;
-      if (typeof mod === 'string') mod = await import(new URL(mod, document.baseURI).href);
+      if (typeof mod === 'string') {
+        shot.modulePath = mod;
+        mod = await import(new URL(mod, document.baseURI).href);
+      }
       if (!mod || typeof mod.draw !== 'function') throw new Error(`shot ${shot.id}: its module must export draw(f)`);
       shot.module = mod;
       shot.clockDuration = shotClock(shot.time, shot, shot.end, timeline);
       shot.clockAt = (t) => shotClock(shot.time, shot, t, timeline);
     }
 
-    film.shots = shots.map(({ id, start, end, scene, size, angle, transition, atmosphere }) => ({
-      id, start, end, module: `shots/${id}.js`, scene, size, angle, air: (atmosphere ?? []).map((a) => a.kind),
+    film.shots = shots.map(({ id, start, end, modulePath, scene, size, angle, transition, atmosphere }) => ({
+      id, start, end, module: modulePath ?? `shots/${id}.js`, scene, size, angle, air: (atmosphere ?? []).map((a) => a.kind),
       transition: transition ? { kind: transition.kind, dur: transition.dur, means: transition.means, why: transition.why } : null,
     }));
 

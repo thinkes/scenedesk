@@ -4,7 +4,8 @@
 import { pageFactsFor } from './page.mjs';
 
 export function cameraCheck(film, facts) {
-  const limit = (facts.size.w / 7) * (facts.fps / 24);
+  const maxPanShare = film?.settings?.checks?.camera?.maxPanShare ?? 1 / 7;
+  const limit = facts.size.w * maxPanShare * (facts.fps / 24);
   const breaches = [];
   const moves = [];
   let run = null;

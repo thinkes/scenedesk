@@ -1,0 +1,26 @@
+{
+  "note": "Neon Hong Kong cinema combines atmospheric nocturnal photographs or AI stills with code-drawn neon bokeh, rain glass, foreground doorframes and step-printed typography.",
+  "prefix": "Atmospheric 1990s Hong Kong cinema 35mm film still in the mood of Wong Kar-wai and Christopher Doyle, emerald jade shadows, crimson and sodium-amber neon reflections on rain-slicked pavement, shallow depth of field, foreground doorframe framing:",
+  "kinds": {
+    "anchor": { "suffix": "Moody nocturnal Hong Kong street or dimly lit corridor bathed in emerald and amber neon, rich 35mm grain, poetic loneliness.", "size": "1536x1024", "cutout": false },
+    "character": { "suffix": "Solitary figure in a trench coat or retro dress seen through a doorway or rain-streaked glass at night, soft neon rim light, contemplative stillness.", "size": "1024x1536", "cutout": false },
+    "prop": { "suffix": "Close-up of a steaming noodle bowl, vintage wristwatch, rotary phone or umbrella under warm amber diner light, 35mm grain.", "size": "1024x1024", "cutout": false },
+    "icon": { "suffix": "Minimalist nocturnal motif silhouetted on dark jade ground.", "size": "1024x1024", "cutout": false },
+    "scene": { "suffix": "Rain-soaked Hong Kong alley, late-night diner or empty stairwell lit by green fluorescent and red neon signs, rich atmospheric depth.", "size": "1536x1024", "cutout": false }
+  },
+  "framing": {
+    "sizes": {
+      "wide": "wide nocturnal street view framed through a dark foreground doorway",
+      "medium": "intimate medium shot partially obscured by glass or blinds",
+      "close": "tight emotional close-up lit by warm crimson-amber neon",
+      "detail": "macro detail of raindrops, wristwatch hands or neon reflection"
+    },
+    "angles": {
+      "eye": "intimate eye-level camera",
+      "high": "high-angle look down a wet neon alley",
+      "low": "low angle looking up toward glowing wet neon signs",
+      "top": "overhead table view in a dim midnight diner"
+    }
+  },
+  "avoid": ["bright flat daylight", "clinical white studio", "cartoon", "embedded readable text", "watermarks", "HDR oversharpening"]
+}

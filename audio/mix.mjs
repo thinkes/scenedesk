@@ -9,6 +9,8 @@ import { existsSync } from 'node:fs';
 import { mkdir, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { withFilmPage } from '../engine/render/open.mjs';
+import { resolveAnchor } from '../engine/runtime/anchors.js';
+import { readMediaManifest, readSyncPlan } from '../lib/media.mjs';
 import { readWav, writeWav } from '../lib/wav.mjs';
 import { writeVoiceStem } from './timeline.mjs';
 import { readBeds, renderBeds } from './beds.mjs';
@@ -69,6 +71,46 @@ export function levelVoice(voice, timeline) {
   return filter(voice, biquad('highpass', 70, 0.7));
 }
 
+/** Render native clip sync audio scheduled in `media/sync.json` into a stereo Float32Array stem + duck windows. */
+export function renderSyncStem(film, timeline) {
+  const n = Math.round(timeline.duration * SR);
+  const L = new Float32Array(n);
+  const R = new Float32Array(n);
+  const windows = [];
+  const plan = readSyncPlan(film.dir);
+  if (plan.length === 0) return { stem: [L, R], windows, count: 0 };
+  const manifest = readMediaManifest(film.dir);
+  const fade = Math.round(0.015 * SR);
+  for (const item of plan) {
+    const entry = manifest.clips?.[item.clip];
+    if (!entry?.audio) continue;
+    const wavPath = join(film.dir, entry.audio);
+    if (!existsSync(wavPath)) continue;
+    const wav = readWav(wavPath);
+    const srcL = wav.channels[0];
+    const srcR = wav.channels[1] ?? wav.channels[0];
+    const at = resolveAnchor(item.at ?? 0, timeline);
+    const inSec = Math.max(0, Number(item.in ?? 0));
+    const maxDur = Math.max(0, srcL.length / SR - inSec);
+    const dur = Math.min(item.dur !== undefined ? Number(item.dur) : maxDur, maxDur);
+    if (dur <= 0) continue;
+    const dst0 = Math.max(0, Math.round(at * SR));
+    const src0 = Math.round(inSec * SR);
+    const len = Math.min(Math.round(dur * SR), n - dst0, srcL.length - src0);
+    if (len <= 0) continue;
+    const gain = 10 ** (Number(item.gainDb ?? 0) / 20);
+    for (let i = 0; i < len; i++) {
+      let env = 1;
+      if (i < fade) env = i / fade;
+      else if (i > len - fade) env = (len - i) / fade;
+      L[dst0 + i] += srcL[src0 + i] * gain * env;
+      R[dst0 + i] += srcR[src0 + i] * gain * env;
+    }
+    windows.push({ start: at, end: at + len / SR, audio: entry.audio });
+  }
+  return { stem: [L, R], windows, count: windows.length };
+}
+
 /**
  * @param {object} film from loadFilm()
  * @param {{ animatic?: boolean, facts?: { events: object[], shots: object[] } }} [options] facts: the page's
@@ -99,22 +141,25 @@ export async function mix(film, { animatic = false, facts } = {}) {
 
   const placed = animatic ? [] : placeFoley(events, cues, { fps: film.json.fps ?? 24, seed: film.json.seed ?? 0, takes: takesOf, layerOf: (s) => resolved.get(s).layer, stings: sound.stings });
   const foley = renderFoley(placed, timeline.duration, takesOf);
-  const bedStem = renderBeds(beds, timeline, (s) => resolved.get(s));
+  const sync = renderSyncStem(film, timeline);
+  const duckTimeline = sync.count > 0 ? { ...timeline, lines: [...(timeline.lines ?? []), ...sync.windows] } : timeline;
+  const bedStem = renderBeds(beds, duckTimeline, (s) => resolved.get(s));
   const musicCues = readMusicCues(film);
-  const music = await renderMusic(film, musicCues, timeline);
+  const music = await renderMusic(film, musicCues, duckTimeline);
 
   writeWav(join(film.dir, 'mix', 'voice.wav'), [voice]);
   writeWav(join(film.dir, 'mix', 'beds.wav'), bedStem);
   writeWav(join(film.dir, 'mix', 'foley.wav'), foley);
   writeWav(join(film.dir, 'mix', 'music.wav'), music);
+  if (sync.count > 0) writeWav(join(film.dir, 'mix', 'sync.wav'), sync.stem);
   await writeFile(join(film.dir, 'sound', 'foley.json'), `${JSON.stringify(placed, null, 2)}\n`);
   await writeFile(join(film.dir, 'sound', 'beds.plan.json'), `${JSON.stringify(beds, null, 2)}\n`);
 
   const L = new Float32Array(n);
   const R = new Float32Array(n);
   for (let i = 0; i < n; i++) {
-    L[i] = voice[i] + bedStem[0][i] + music[0][i] + foley[0][i];
-    R[i] = voice[i] + bedStem[1][i] + music[1][i] + foley[1][i];
+    L[i] = voice[i] + bedStem[0][i] + music[0][i] + foley[0][i] + sync.stem[0][i];
+    R[i] = voice[i] + bedStem[1][i] + music[1][i] + foley[1][i] + sync.stem[1][i];
   }
   const out = join(film.dir, 'mix', animatic ? 'preview.wav' : 'premaster.wav');
   writeWav(out, [L, R]);

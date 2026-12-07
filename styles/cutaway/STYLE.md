@@ -68,7 +68,9 @@ On top of the shared kit ([technique.md](../../docs/technique.md)); every call n
 A part is `{ id, kind, size, at, rotate, explode, cut, wall, ghost, tint, p }`: `kind` is `box` (`{ w, h, d }`),
 `cylinder` (`{ r, h }`), `cone` (`{ r1, r2, h }`), `sphere` (`{ r }`) or `gear` (`{ r, h, teeth }`); cylinders stand
 on the y axis (`rotate: [0, 0, 90]` lays one along x); `explode` is where it goes when pulled apart; `cut: true`
-opens it when the machine's `cut` rises, `wall` makes it hollow; `ghost: true` shows it see-through. Hang callouts
+opens it when the machine's `cut` rises, `wall` makes it hollow; `ghost: true` shows it see-through. A part inside
+a cut, hollow or ghosted one is drawn between that part's far faces and its near ones, so the walls hide it where
+they stand in front of it. Hang callouts
 and flows on `machine.of(id, point)`, so they follow the part as it turns or comes apart. Marks (`kit.mark`) are
 the pen's: a circle, an underline, a cross and a tag (`seal`, a word in a double box) in the accent; an arrow, a
 bracket and a dot in ink.

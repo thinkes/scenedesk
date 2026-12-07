@@ -1,0 +1,39 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  cross-platform-unit:
+    name: Unit & repo checks (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Verify library index is up to date
+        run: npm run gen:index && git diff --exit-code library/index.json README.md
+      - name: Repository hygiene & licence checks
+        run: node cli/scenedesk.mjs check --repo
+      - name: Cross-platform unit tests
+        run: >-
+          node --test
+          tests/docs.test.mjs
+          tests/foundation.test.mjs
+          tests/film.test.mjs
+          tests/library.test.mjs
+          tests/phase3a.test.mjs
+          tests/script.test.mjs
+          tests/skill.test.mjs
+          tests/sound.test.mjs
+          tests/subtitles.test.mjs
+          tests/tracks.test.mjs
+          tests/voice.test.mjs

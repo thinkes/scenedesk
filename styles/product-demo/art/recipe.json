@@ -1,0 +1,16 @@
+{
+  "note": "Product demos typically import real app screenshots or screen recordings. Optional hardware packshots are rendered on dark slate with crisp rim light.",
+  "prefix": "Clean studio hardware keynote photography, dark brushed slate backdrop, crisp cool-blue and warm rim lighting, precision industrial design:",
+  "kinds": {
+    "anchor": { "suffix": "Sleek hero consumer device floating over matte dark slate surface with subtle studio rim light.", "size": "1536x1024", "cutout": false },
+    "character": { "suffix": "Minimalist hand interacting with a sleek modern device on dark studio background.", "size": "1024x1536", "cutout": false },
+    "prop": { "suffix": "Precision consumer electronics device, three-quarter studio view on plain dark slate.", "size": "1024x1024", "cutout": false },
+    "icon": { "suffix": "Clean geometric product feature icon on plain flat white.", "size": "1024x1024", "cutout": true },
+    "scene": { "suffix": "Minimalist modern designer desk with soft directional monitor glow and dark slate backdrop.", "size": "1536x1024", "cutout": false }
+  },
+  "framing": {
+    "sizes": { "wide": "wide studio desk establishing shot", "medium": "medium hero hardware framing", "close": "close-up on tactile dial, port or screen edge", "detail": "macro precision finish detail" },
+    "angles": { "eye": "level product view", "high": "clean 30-degree product angle", "low": "heroic slight low angle", "top": "straight overhead view" }
+  },
+  "avoid": ["cluttered wires", "embedded text", "watermarks", "low-res UI artifacts", "neon clutter"]
+}

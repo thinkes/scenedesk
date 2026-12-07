@@ -1,0 +1,62 @@
+{
+  "slug": "cinematic-postcard",
+  "name": "Cinematic postcard",
+  "genre": "commercial",
+  "topics": ["travel and destination marketing films", "landscape and nature showcase reels", "city and tourism promos", "boutique resorts and scenic journeys", "golden-hour mood pieces and photo essays", "quiet minimalist visual poetry"],
+  "showing": "Widescreen 2.39:1 cinematic travel and landscape film: full-bleed aerial video clips or high-resolution photographs with Ken Burns parallax, golden-hour or blue-hour colour grading, fine 35mm grain, poetic serif titles, and minimal geographic coordinates",
+  "techniques": ["side-by-side", "counting", "relation-map"],
+  "palette": {
+    "paper": "#121a21",
+    "skyTop": "#1b2e3c",
+    "skyBot": "#d68d54",
+    "earth": "#242c2a",
+    "ink": "#f7f3eb",
+    "ink2": "#d6cfc2",
+    "ink3": "#999387",
+    "ink4": "#525c64",
+    "accent": "#e8a556",
+    "teal": "#3b7a85",
+    "white": "#ffffff",
+    "black": "#07090b"
+  },
+  "fonts": {
+    "en": { "title": "EB Garamond", "label": "Courier Prime", "subtitle": "EB Garamond", "seal": "EB Garamond" },
+    "zh": { "title": "LXGW WenKai", "label": "LXGW WenKai", "subtitle": "LXGW WenKai", "seal": "Ma Shan Zheng" },
+    "ja": { "title": "LXGW WenKai", "label": "LXGW WenKai", "subtitle": "LXGW WenKai", "seal": "Ma Shan Zheng" },
+    "default": { "title": "EB Garamond", "label": "Courier Prime", "subtitle": "EB Garamond", "seal": "EB Garamond" }
+  },
+  "transitions": {
+    "film-dissolve": { "means": ["time", "place", "chapter", "link"], "dur": 1.1, "sound": "air" },
+    "fade-black": { "means": ["chapter", "time"], "dur": 1.2, "sound": "air" },
+    "match-cut": { "means": ["link"], "dur": 0.5 },
+    "zoom-through": { "means": ["scale"], "dur": 0.9, "sound": "air" }
+  },
+  "depth": { "haze": 0.25, "maxPush": 0.13 },
+  "light": { "warm": "#f7c27c", "cool": "#9ec1e6", "presets": "library/light" },
+  "atmosphere": {
+    "mist": { "bed": "synth:wind" },
+    "snow": { "bed": "synth:wind" },
+    "rain": { "bed": "synth:rain" },
+    "dust": { "bed": "synth:wind" }
+  },
+  "sound": {
+    "stings": { "perFilm": 2, "comic": false },
+    "bed": "synth:wind",
+    "music": { "mood": "wonder" },
+    "cues": {
+      "brush": { "sound": "synth:air", "gainDb": -28, "minSpacing": 1.0 },
+      "write": { "sound": "synth:tap", "gainDb": -32, "minSpacing": 0.6 },
+      "seal": { "sound": "synth:bell", "gainDb": -22, "minSpacing": 1.0 },
+      "tap": { "sound": "synth:tap", "gainDb": -26, "minSpacing": 0.2 },
+      "transition:film-dissolve": { "sound": "synth:air", "gainDb": -22, "minSpacing": 1.0 },
+      "transition:fade-black": { "sound": "synth:air", "gainDb": -24, "minSpacing": 1.0 },
+      "transition:zoom-through": { "sound": "synth:air", "gainDb": -22, "minSpacing": 1.0 }
+    }
+  },
+  "art": {
+    "alpha": "none",
+    "balance": "imported aerial video clips (`kit.clip`) or landscape photography (`kit.backdrop`) enhanced with golden-hour/blue-hour grading, parallax horizons, atmospheric particles and poetic geographic typography",
+    "costNote": "Import your own drone/travel footage or photographs for free; code-drawn twilight horizons stand in when no footage is supplied."
+  },
+  "checks": { "image": { "cleanBorder": 0.85, "paletteP90": 28 } }
+}

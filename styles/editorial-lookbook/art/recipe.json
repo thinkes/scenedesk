@@ -1,0 +1,26 @@
+{
+  "note": "Editorial lookbook plates frame real product photography or quiet natural-light still-life photographs inside code-drawn magazine spreads.",
+  "prefix": "Editorial luxury print magazine photography in the style of Kinfolk, soft directional window daylight, natural linen and stone surfaces, fine 35mm film grain:",
+  "kinds": {
+    "anchor": { "suffix": "Calm natural-light editorial still life, balanced composition with warm alabaster tones and negative space.", "size": "1536x1024", "cutout": false },
+    "character": { "suffix": "Editorial portrait or artisan hands at work in soft daylight, muted natural wardrobe, serene composition.", "size": "1024x1536", "cutout": false },
+    "prop": { "suffix": "Hero craft object resting on warm travertine stone or raw linen, raking afternoon light, editorial stillness.", "size": "1024x1024", "cutout": false },
+    "icon": { "suffix": "Minimalist fine-line botanical or craft emblem on plain flat white with wide margin.", "size": "1024x1024", "cutout": true },
+    "scene": { "suffix": "Architectural interior or craft studio bathed in soft afternoon sunlight, warm muted earth tones, quiet luxury.", "size": "1536x1024", "cutout": false }
+  },
+  "framing": {
+    "sizes": {
+      "wide": "wide architectural room view with generous calm margins",
+      "medium": "medium still-life framing on a minimalist table",
+      "close": "close-up showing material weave, ceramic glaze or metal patina",
+      "detail": "macro texture study of surface grain"
+    },
+    "angles": {
+      "eye": "level eye-height editorial camera",
+      "high": "gentle 35-degree tabletop view",
+      "low": "subtle sculptural low angle",
+      "top": "minimalist overhead flat-lay composition"
+    }
+  },
+  "avoid": ["neon colours", "harsh flash", "embedded text", "logos", "watermarks", "plastic shine", "clutter"]
+}

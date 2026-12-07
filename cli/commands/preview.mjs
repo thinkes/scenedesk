@@ -24,7 +24,11 @@ export async function startPreview(dir) {
 export const run = command('preview', USAGE, { positionals: [1, 1], options: { open: { type: 'boolean' } } }, async ({ values, positionals }, { stdout }) => {
   const preview = await startPreview(positionals[0]);
   stdout.write(`preview: ${preview.url}\nPress N in the preview to note a moment. Ctrl-C stops the preview.\n`);
-  if (values.open) execFile(process.platform === 'darwin' ? 'open' : 'xdg-open', [preview.url], () => {});
+  if (values.open) {
+    if (process.platform === 'darwin') execFile('open', [preview.url], () => {});
+    else if (process.platform === 'win32') execFile('cmd', ['/c', 'start', '', preview.url], () => {});
+    else execFile('xdg-open', [preview.url], () => {});
+  }
   await new Promise((resolve) => {
     const stop = () => resolve();
     process.once('SIGINT', stop);

@@ -2,10 +2,10 @@
 import { parseArgs as parseOptions } from 'node:util';
 import { newFilm } from '../../lib/film.mjs';
 import { redact } from '../../lib/home.mjs';
-import { PRESETS } from '../../lib/settings.mjs';
+import { GENRES, PRESETS } from '../../lib/settings.mjs';
 
 const USAGE =
-  `usage: scenedesk new <dir> --style <slug> [--profile <name>] [--preset ${PRESETS.join('|')}] [--lang <code>]`;
+  `usage: scenedesk new <dir> --style <slug> [--profile <name>] [--preset ${PRESETS.join('|')}] [--lang <code>] [--genre ${GENRES.join('|')}]`;
 
 class UsageError extends Error {}
 
@@ -27,6 +27,7 @@ export function parseArgs(args) {
         profile: { type: 'string' },
         preset: { type: 'string' },
         lang: { type: 'string' },
+        genre: { type: 'string' },
       },
     });
   } catch (err) {

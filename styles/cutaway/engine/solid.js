@@ -228,13 +228,10 @@ const overlap2 = (a, b) => a.x0 < b.x1 && b.x0 < a.x1 && a.y0 < b.y1 && b.y0 < a
 const container = (P) => Boolean(P.part.cut || P.part.wall > 0 || P.part.ghost);
 
 /**
- * Should part A be drawn before part B? A container (cut open, hollow or ghosted) comes before what is inside it;
- * two parts whose boxes are apart along an axis are ordered by which side of the gap the viewer is on; otherwise
- * the farther centre first.
+ * Should part A be drawn before part B, neither holding the other? Two parts whose boxes are apart along an axis
+ * are ordered by which side of the gap the viewer is on; otherwise the farther centre first.
  */
 function before(A, B, toward) {
-  if (container(A) && inside(B.centre, A.box)) return true;
-  if (container(B) && inside(A.centre, B.box)) return false;
   let axis = -1;
   for (let i = 0; i < 3; i++) {
     const apart = A.box.hi[i] <= B.box.lo[i] + 1e-6 || B.box.hi[i] <= A.box.lo[i] + 1e-6;
@@ -248,11 +245,23 @@ function before(A, B, toward) {
 }
 
 /**
+ * Must node A be drawn before node B? A container (cut open, hollow or ghosted) that holds other parts is two
+ * nodes: its faces behind what it holds (drawn first) and its faces in front of it (drawn after).
+ */
+function precedes(A, B, toward) {
+  if (A.id === B.id) return A.half === 'back';
+  if (A.held.includes(B.id)) return A.half === 'back';
+  if (B.held.includes(A.id)) return B.half === 'front';
+  return before(A, B, toward);
+}
+
+/**
  * The parts placed, projected and put in drawing order, far to near. explode (0 → 1) pushes each part along its
  * `explode` vector; cut (0 → 1) opens the wedge of every part with `cut: true`, up to `cutAngle` degrees (100 by
- * default), facing the viewer unless `cutAt` (degrees) says where. Each part: { id, part, faces, centre }, its faces
- * in drawing order, each { kind, screen, depth, front, eyeNormal, lines: [{ a, b, heavy }], hidden: [{ a, b }] }:
- * lines are the edges seen (heavy on the outline), hidden the sharp edges of faces turned away.
+ * default), facing the viewer unless `cutAt` (degrees) says where. Each entry: { id, part, faces, centre, half },
+ * its faces in drawing order, each { kind, screen, depth, front, eyeNormal, lines: [{ a, b, heavy }], hidden }:
+ * lines are the edges seen (heavy on the outline), hidden the sharp edges of faces turned away. A container that
+ * holds other parts comes twice (half 'back', then 'front'), its faces shared between the two.
  */
 export function assemble(list, view, { explode = 0, cut = 0 } = {}) {
   const placed = list.map((part, index) => {
@@ -309,14 +318,25 @@ export function assemble(list, view, { explode = 0, cut = 0 } = {}) {
       rect: { x0: Math.min(...xs), x1: Math.max(...xs), y0: Math.min(...ys), y1: Math.max(...ys) },
     };
   });
+  // a container holding other parts splits at the nearest of them: its faces behind, then them, then its faces in front
+  const nodes = placed.flatMap((P) => {
+    const held = container(P) ? placed.filter((B) => B !== P && inside(B.centre, P.box)) : [];
+    if (!held.length) return [{ ...P, half: null, held: [] }];
+    const line = Math.min(...held.map((B) => B.depth));
+    const ids = held.map((B) => B.id);
+    return [
+      { ...P, half: 'back', held: ids, faces: P.faces.filter((f) => f.depth <= line) },
+      { ...P, half: 'front', held: ids, faces: P.faces.filter((f) => f.depth > line) },
+    ];
+  });
   // the drawing order: by `order` first, then far to near, corrected wherever two parts overlap on screen
   const out = [];
-  const groups = [...new Set(placed.map((p) => p.part.order ?? 0))].sort((a, b) => a - b);
+  const groups = [...new Set(nodes.map((p) => p.part.order ?? 0))].sort((a, b) => a - b);
   for (const g of groups) {
-    const left = placed.filter((p) => (p.part.order ?? 0) === g).sort((a, b) => a.depth - b.depth || a.index - b.index);
+    const left = nodes.filter((p) => (p.part.order ?? 0) === g).sort((a, b) => a.depth - b.depth || a.index - b.index);
     while (left.length) {
-      // the first part that no other part left must come before (in a cycle, the farthest)
-      const i = left.findIndex((A) => !left.some((B) => B !== A && overlap2(A.rect, B.rect) && before(B, A, view.toward)));
+      // the first node that no other node left must come before (in a cycle, the farthest)
+      const i = left.findIndex((A) => !left.some((B) => B !== A && (A.id === B.id || overlap2(A.rect, B.rect)) && precedes(B, A, view.toward)));
       out.push(...left.splice(Math.max(0, i), 1));
     }
   }

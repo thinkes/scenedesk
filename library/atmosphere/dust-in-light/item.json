@@ -20,10 +20,18 @@
     }
   },
   "styles": [
-    "ink-wash",
     "archive",
+    "cinematic-postcard",
     "coloured-pencil",
-    "cutaway"
+    "cutaway",
+    "diorama",
+    "documentary",
+    "editorial-lookbook",
+    "ink-wash",
+    "kinetic-type",
+    "neon-hk",
+    "product-demo",
+    "vox-collage"
   ],
   "licence": "MIT",
   "author": "scenedesk contributors"

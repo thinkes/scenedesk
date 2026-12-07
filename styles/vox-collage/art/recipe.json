@@ -1,0 +1,16 @@
+{
+  "note": "Mixed-media collage combines real press/editorial photography cutouts with code-drawn clippings, highlighter sweeps and charts.",
+  "prefix": "Crisp editorial magazine photograph suitable for paper cutout collage, natural lighting, clear subject separation:",
+  "kinds": {
+    "anchor": { "suffix": "Editorial news photography scene with tactile texture and clean composition.", "size": "1536x1024", "cutout": false },
+    "character": { "suffix": "Single subject isolated cleanly on plain flat white with wide margin, realistic magazine photography.", "size": "1024x1536", "cutout": true },
+    "prop": { "suffix": "Single everyday object or product isolated cleanly on plain flat white with wide margin, crisp studio daylight.", "size": "1024x1024", "cutout": true },
+    "icon": { "suffix": "Bold flat editorial print icon on plain flat white.", "size": "1024x1024", "cutout": true },
+    "scene": { "suffix": "Editorial documentary cityscape or workplace photograph with warm daylight.", "size": "1536x1024", "cutout": false }
+  },
+  "framing": {
+    "sizes": { "wide": "wide editorial context view", "medium": "medium magazine feature shot", "close": "close-up product or gesture detail", "detail": "tight textural detail" },
+    "angles": { "eye": "straight editorial eye level", "high": "slight top-down desk view", "low": "emphatic low angle", "top": "clean overhead flat-lay" }
+  },
+  "avoid": ["watermarks", "embedded text", "3D glossy cartoon", "neon cyber glow"]
+}

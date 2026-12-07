@@ -1,0 +1,19 @@
+{
+  "id": "snap-wipe",
+  "kind": "transition",
+  "title": "Snap wipe",
+  "purpose": "An accent colour band sweeps sharply across the frame to snap onto the next commercial beat or proof card.",
+  "avoid": "In calm contemplative narratives or over a delicate spoken phrase.",
+  "moods": ["bright"],
+  "means": ["chapter", "contrast", "place"],
+  "engine": "snap-wipe",
+  "tags": ["wipe", "commercial", "fast", "accent"],
+  "params": {
+    "dur": { "type": "number", "default": 0.45, "min": 0.25, "max": 0.9, "help": "seconds" },
+    "means": { "type": "enum", "default": "chapter", "options": ["chapter", "contrast", "place"], "help": "what this cut means here" },
+    "why": { "type": "string", "default": "", "help": "why the cut means it, for the treatment" }
+  },
+  "styles": ["kinetic-type"],
+  "licence": "MIT",
+  "author": "scenedesk contributors"
+}

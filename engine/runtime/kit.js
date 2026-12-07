@@ -23,6 +23,7 @@
 // event the sound layer can follow (§6.14): a stroke's `sound` (default 'brush'), a revealed text 'write', a
 // revealed asset 'ink' or 'brush', a seal 'seal' when it touches the paper. A call drawn whole reports none.
 import { layerTransform, project } from './camera.js';
+import { frameOfClip } from './media.js';
 import { drawText, drawTextWritten, measureText, wrapText } from './text.js';
 
 const clamp01 = (x) => (x <= 0 ? 0 : x >= 1 ? 1 : x);
@@ -214,6 +215,54 @@ export function createKit(painter, env) {
       } finally {
         ctx.restore();
       }
+    },
+
+    image(name) {
+      return painter.image?.(name);
+    },
+
+    /** Draw a deterministic video clip frame from `media/manifest.json` through the multiplane camera at depth z. */
+    clip(name, opts = {}) {
+      calls++;
+      if (mode === 'events') return { x: 0, y: 0, w: 0, h: 0 };
+      const entry = painter.clip?.(name);
+      if (!entry) throw new Error(`kit.clip: unknown clip '${name}' (not in media/manifest.json)`);
+      const img = frameOfClip(entry, opts);
+      if (!img) return { x: 0, y: 0, w: 0, h: 0 };
+      const z = opts.z ?? 1;
+      const ctx = at(z, opts.layer);
+      const x = opts.x ?? 0;
+      const y = opts.y ?? 0;
+      const w = opts.w ?? size.w;
+      const h = opts.h ?? size.h;
+      const fit = opts.fit ?? 'cover';
+      const iw = img.naturalWidth || img.width || 1;
+      const ih = img.naturalHeight || img.height || 1;
+      const scale = fit === 'contain' ? Math.min(w / iw, h / ih) : Math.max(w / iw, h / ih);
+      const dw = iw * scale;
+      const dh = ih * scale;
+      const dx = x + (w - dw) / 2;
+      const dy = y + (h - dh) / 2;
+      logAsset(`clip:${name}`, ctx, x, y, w, h, z);
+      ctx.save();
+      ctx.beginPath();
+      ctx.rect(x, y, w, h);
+      ctx.clip();
+      const baseAlpha = (opts.alpha ?? 1) * clamp01(opts.p ?? 1) * (painter.haze(z)?.alpha ?? 1);
+      if (opts.filter) ctx.filter = opts.filter;
+      ctx.globalAlpha *= baseAlpha;
+      ctx.drawImage(img, dx, dy, dw, dh);
+      if (opts.stepPrint) {
+        const dt = 1 / (opts.stepFps || 8);
+        const prev = frameOfClip(entry, { ...opts, t: Math.max(0, (opts.t ?? 0) - dt) });
+        if (prev && prev !== img) {
+          ctx.globalCompositeOperation = 'screen';
+          ctx.globalAlpha = baseAlpha * 0.28;
+          ctx.drawImage(prev, dx + (opts.smearX ?? 12), dy + (opts.smearY ?? 0), dw, dh);
+        }
+      }
+      ctx.restore();
+      return { x, y, w, h };
     },
 
     cue(type, value, key) {

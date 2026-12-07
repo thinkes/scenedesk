@@ -99,6 +99,7 @@ export async function pageSettings(filmDir, { libDir = libRoot(), preset: asked 
     subtitles: { burnIn: Boolean(film.settings.subtitles?.burnIn), cues },
     labels: film.settings.labels ?? {},
     hasArt: existsSync(join(filmDir, 'art', 'manifest.json')),
+    hasMedia: existsSync(join(filmDir, 'media', 'manifest.json')),
     // the sound the preview plays: the master, else the animatic mix, else the voice alone
     audio: ['mix/master.wav', 'mix/preview.wav', 'mix/voice.wav'].find((f) => existsSync(join(filmDir, f))) ?? null,
     settings: {

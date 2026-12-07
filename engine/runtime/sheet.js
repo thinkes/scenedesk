@@ -23,6 +23,7 @@
 import { createKit } from './kit.js';
 import { makeCanvas } from './canvas.js';
 import { loadArt } from './art.js';
+import { loadMedia } from './media.js';
 import { project } from './camera.js';
 import { drawText } from './text.js';
 import { rngSeeded } from './random.js';
@@ -272,6 +273,7 @@ export function sheetStyle(def, options = {}) {
   let overUsed = false;
   let plates = [];
   let art = new Map();
+  let media = new Map();
   let current;
   let kit;
   let haze = 0.55;
@@ -355,6 +357,7 @@ export function sheetStyle(def, options = {}) {
       return current.ctx;
     },
     image: (name) => art.get(name),
+    clip: (name) => media.get(name),
     haze: hazeOf,
     stroke: (ctx, points, o) => def.stroke(ctx, points, o, tokens),
     asset: (ctx, img, o) => (def.asset ?? asset)(ctx, img, o, tokens),
@@ -398,6 +401,7 @@ export function sheetStyle(def, options = {}) {
       const seed = env.seed ?? 0;
       paper = def.paper?.make ? def.paper.make({ w, h, seed, tokens, json }) : makePaper({ w, h, seed, base: tokens.paper });
       art = await loadArt('./art/', { hasManifest: env.hasArt !== false });
+      media = await loadMedia('./media/', { hasManifest: Boolean(env.hasMedia) });
       kit = createKit(painter, env);
       // the style's own calls work in every mode, so that their sounds reach the sound layer
       def.helpers?.(kit, { tokens, env, json, size: env.size });
@@ -452,6 +456,9 @@ export function sheetStyle(def, options = {}) {
           lay(plates[i].ctx, cams[i]);
           plates[i].ctx.drawImage(slots[i].canvas, 0, 0);
         });
+        // the arriving shot's paper under the composition, so no transition leaves the last frame showing at its edges
+        lay(ctx, cams[1]);
+        ctx.setTransform(1, 0, 0, 1, 0, 0);
         def.transition.compose(ctx, plates[0].canvas, plates[1].canvas, tr ?? { kind: 'match-cut', e: 1, p: 1 }, env.size, tokens);
       } else {
         lay(ctx, cams[0]);
@@ -465,6 +472,12 @@ export function sheetStyle(def, options = {}) {
         light.pools = (draws[0].light?.pools ?? []).map((pool) => ({ x: w / 2 + (pool.x - w / 2) * sc.scale + sc.dx, y: h / 2 + (pool.y - h / 2) * sc.scale + sc.dy, r: pool.r * sc.scale, gain: pool.gain ?? 0.6 }));
       }
       (def.light ?? paintLight)(ctx, env.size, light, json.light);
+      if (def.grade) {
+        ctx.save();
+        ctx.setTransform(1, 0, 0, 1, 0, 0);
+        def.grade(ctx, { t, size: env.size, tokens, draw: incoming, light, seed: env.seed ?? 0, canvas: screen.canvas });
+        ctx.restore();
+      }
       const cue = style.subtitles.find((c) => t >= c.t0 && t < c.t1);
       if (cue) {
         const size = Math.round(Math.min(w, h) * 0.046);

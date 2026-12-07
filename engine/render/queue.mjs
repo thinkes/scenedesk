@@ -13,12 +13,14 @@
 // Stopping (a signal, an error, a worker that dies) closes every browser and encoder and removes the
 // temporary folder.
 import { availableParallelism, freemem } from 'node:os';
-import { mkdir, readFile, rename, rm, writeFile } from 'node:fs/promises';
+import { existsSync } from 'node:fs';
+import { copyFile, mkdir, readFile, rename, rm, writeFile } from 'node:fs/promises';
 import { join, resolve } from 'node:path';
 import { loadFilm } from '../../lib/film.mjs';
 import { runFfmpeg, probeVideo } from '../../lib/ffmpeg.mjs';
 import { killAllTracked } from '../../lib/proc.mjs';
 import { detectRaster, launchBrowser, newFilmPage, waitForFilm } from './browser.mjs';
+import { computeSegmentKeys, pruneSegmentCache, segmentCacheDir, storeCachedSegment } from './cache.mjs';
 import { renderRange } from './capture.mjs';
 import { startEncoder } from './encode.mjs';
 import { filmServer } from './page-settings.mjs';
@@ -84,7 +86,12 @@ async function openWorker({ index, raster, server, settings, override }) {
   const ready = await page.evaluate(async () => {
     try {
       await window.film.ready;
-      return { ok: true, duration: film.duration, fps: film.fps, shots: film.shots.map(({ id, start, end }) => ({ id, start, end })) };
+      return {
+        ok: true,
+        duration: film.duration,
+        fps: film.fps,
+        shots: film.shots.map(({ id, start, end, module, transition }) => ({ id, start, end, module, transition })),
+      };
     } catch (err) {
       return { ok: false, message: String(err?.message ?? err) };
     }
@@ -111,7 +118,7 @@ async function openWorker({ index, raster, server, settings, override }) {
  * @param {{ crf?: number, preset?: string }} [options.encoder]
  * @returns {Promise<{ out: string, frames: number, raster: string, renderer: string, seconds: number }>}
  */
-export async function renderFilm({ filmDir, out = 'picture.mp4', workers, raster, relock = false, frames, signal, onProgress, env = {}, encoder = {} } = {}) {
+export async function renderFilm({ filmDir, out = 'picture.mp4', workers, raster, relock = false, frames, signal, onProgress, env = {}, encoder = {}, cache = true } = {}) {
   const started = Date.now();
   const film = loadFilm(filmDir);
   const outDir = join(film.dir, 'out');
@@ -167,7 +174,41 @@ export async function renderFilm({ filmDir, out = 'picture.mp4', workers, raster
     segments.forEach((s, i) => {
       s.file = join(tempDir, `seg-${String(i).padStart(4, '0')}.mp4`);
     });
-    const count = Math.max(1, Math.min(workers ?? defaultWorkers(mode), segments.length));
+
+    // Incremental segment cache: reuse bit-exact cached shot segments whose inputs have not changed.
+    const cacheDir = segmentCacheDir(film.dir);
+    const browserVersion = first.browser.version();
+    let cachedSegments = 0;
+    const keys = cache
+      ? computeSegmentKeys({
+          film,
+          settings,
+          mode,
+          reference,
+          browserVersion,
+          encoder,
+          engineVersion: ENGINE_VERSION,
+          segments,
+          shots: first.film.shots,
+          fps,
+        })
+      : [];
+    const pending = [];
+    for (let i = 0; i < segments.length; i++) {
+      const s = segments[i];
+      s.cacheKey = keys[i] ?? null;
+      const hit = cache && s.cacheKey ? join(cacheDir, `${s.cacheKey}.mp4`) : null;
+      if (hit && existsSync(hit)) {
+        await copyFile(hit, s.file);
+        s.cached = true;
+        cachedSegments++;
+      } else {
+        s.cached = false;
+        pending.push(s);
+      }
+    }
+
+    const count = pending.length === 0 ? 1 : Math.max(1, Math.min(workers ?? defaultWorkers(mode), pending.length));
     for (let i = 1; i < count; i++) {
       if (stop.signal.aborted) throw abortError();
       open.push(await openWorker({ index: i, raster: mode, server, settings, override }));
@@ -180,9 +221,15 @@ export async function renderFilm({ filmDir, out = 'picture.mp4', workers, raster
       }
     }
 
-    // 4. the queue, longest segments first
-    const queue = [...segments].sort((a, b) => b.to - b.from - (a.to - a.from));
+    // 4. the queue, longest uncached segments first
     let done = 0;
+    for (const s of segments) {
+      if (s.cached) {
+        done++;
+        onProgress?.({ done, total: segments.length, segment: s, cached: true });
+      }
+    }
+    const queue = [...pending].sort((a, b) => b.to - b.from - (a.to - a.from));
     const runWorker = async (w) => {
       for (;;) {
         if (stop.signal.aborted) throw abortError();
@@ -200,16 +247,19 @@ export async function renderFilm({ filmDir, out = 'picture.mp4', workers, raster
           encoders.delete(enc);
         }
         if (w.errors.length > 0) throw new Error(`worker ${w.index}: the page reported an error: ${w.errors[0]}`);
+        if (cache && segment.cacheKey) await storeCachedSegment(cacheDir, segment.cacheKey, segment.file);
         done++;
-        onProgress?.({ done, total: segments.length, segment });
+        onProgress?.({ done, total: segments.length, segment, cached: false });
       }
     };
-    await Promise.all(open.map((w) =>
-      runWorker(w).catch((err) => {
-        stop.abort();
-        throw err;
-      }),
-    ));
+    if (queue.length > 0) {
+      await Promise.all(open.map((w) =>
+        runWorker(w).catch((err) => {
+          stop.abort();
+          throw err;
+        }),
+      ));
+    }
 
     // the renderer check, after the last segment
     for (const w of open) {
@@ -234,10 +284,10 @@ export async function renderFilm({ filmDir, out = 'picture.mp4', workers, raster
     await rename(partial, outFile);
 
     // 5. records
+    if (cache && keys.length > 0) await pruneSegmentCache(cacheDir, keys);
     const seconds = (Date.now() - started) / 1000;
-    const browserVersion = first.browser.version();
     const full = !frames || (frames[0] <= 0 && frames[1] >= total);
-    const record = { raster: mode, renderer: reference, browser: browserVersion, engine: ENGINE_VERSION, fps, size: settings.size, frames: expected, total, full, seconds, workers: open.length, file: out, made: new Date().toISOString() };
+    const record = { raster: mode, renderer: reference, browser: browserVersion, engine: ENGINE_VERSION, fps, size: settings.size, frames: expected, total, full, seconds, workers: open.length, cachedSegments, renderedSegments: pending.length, file: out, made: new Date().toISOString() };
     if (out === 'picture.mp4') await writeJson(join(outDir, 'render.json'), record);
     if (full && !film.json.raster) {
       const filmJsonFile = join(film.dir, 'film.json');
@@ -251,7 +301,7 @@ export async function renderFilm({ filmDir, out = 'picture.mp4', workers, raster
       await writeJson(filmJsonFile, json);
     }
     finished = true;
-    return { out: outFile, frames: expected, raster: mode, renderer: reference, seconds, workers: open.length };
+    return { out: outFile, frames: expected, raster: mode, renderer: reference, seconds, workers: open.length, cachedSegments, renderedSegments: pending.length };
   } finally {
     signal?.removeEventListener('abort', onAbort);
     stop.abort();

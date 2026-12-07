@@ -5,10 +5,18 @@
   "title": "Dust in the light",
   "purpose": "Motes of dust floating in a shaft of light: an old room, the past, stillness.",
   "styles": [
-   "ink-wash",
    "archive",
+   "cinematic-postcard",
    "coloured-pencil",
-   "cutaway"
+   "cutaway",
+   "diorama",
+   "documentary",
+   "editorial-lookbook",
+   "ink-wash",
+   "kinetic-type",
+   "neon-hk",
+   "product-demo",
+   "vox-collage"
   ],
   "moods": [],
   "means": [],
@@ -43,7 +51,9 @@
   "title": "Incense smoke",
   "purpose": "Smoke rising from a point (incense, a fire, a pipe): a temple, a room, thought, time standing still.",
   "styles": [
-   "ink-wash"
+   "film-noir",
+   "ink-wash",
+   "neon-hk"
   ],
   "moods": [],
   "means": [],
@@ -59,9 +69,13 @@
   "title": "Mist drift",
   "purpose": "Banks of mist drifting between the far layers: distance, mystery, mountains, morning.",
   "styles": [
+   "cinematic-postcard",
+   "coloured-pencil",
+   "documentary",
+   "film-noir",
    "ink-wash",
-   "stick-figure",
-   "coloured-pencil"
+   "neon-hk",
+   "stick-figure"
   ],
   "moods": [],
   "means": [],
@@ -77,9 +91,13 @@
   "title": "Rain",
   "purpose": "Rain through the scene, near and far: grief, a hard journey, a storm coming.",
   "styles": [
+   "cinematic-postcard",
+   "coloured-pencil",
+   "documentary",
+   "film-noir",
    "ink-wash",
-   "stick-figure",
-   "coloured-pencil"
+   "neon-hk",
+   "stick-figure"
   ],
   "moods": [],
   "means": [],
@@ -95,9 +113,11 @@
   "title": "Snowfall",
   "purpose": "Snow falling through the depth of the scene: winter, cold, hardship, silence.",
   "styles": [
+   "cinematic-postcard",
+   "coloured-pencil",
+   "diorama",
    "ink-wash",
-   "stick-figure",
-   "coloured-pencil"
+   "stick-figure"
   ],
   "moods": [],
   "means": [],
@@ -113,12 +133,21 @@
   "title": "Establish, then push in",
   "purpose": "The whole place first, so the viewer knows where they are; then a slow push toward what the story is about.",
   "styles": [
-   "ink-wash",
-   "stick-figure",
-   "sketchnote",
    "archive",
+   "cinematic-postcard",
    "coloured-pencil",
-   "cutaway"
+   "cutaway",
+   "diorama",
+   "documentary",
+   "editorial-lookbook",
+   "film-noir",
+   "ink-wash",
+   "kinetic-type",
+   "neon-hk",
+   "product-demo",
+   "sketchnote",
+   "stick-figure",
+   "vox-collage"
   ],
   "moods": [],
   "means": [],
@@ -134,12 +163,21 @@
   "title": "Follow",
   "purpose": "The camera keeps pace with something that moves (a rider, a boat, a bird), so it stays where the eye expects it.",
   "styles": [
-   "ink-wash",
-   "stick-figure",
-   "sketchnote",
    "archive",
+   "cinematic-postcard",
    "coloured-pencil",
-   "cutaway"
+   "cutaway",
+   "diorama",
+   "documentary",
+   "editorial-lookbook",
+   "film-noir",
+   "ink-wash",
+   "kinetic-type",
+   "neon-hk",
+   "product-demo",
+   "sketchnote",
+   "stick-figure",
+   "vox-collage"
   ],
   "moods": [],
   "means": [],
@@ -155,12 +193,21 @@
   "title": "Hold, breathing",
   "purpose": "A held frame with a push so slight it is felt rather than seen: a still picture stays alive while the narration speaks.",
   "styles": [
-   "ink-wash",
-   "stick-figure",
-   "sketchnote",
    "archive",
+   "cinematic-postcard",
    "coloured-pencil",
-   "cutaway"
+   "cutaway",
+   "diorama",
+   "documentary",
+   "editorial-lookbook",
+   "film-noir",
+   "ink-wash",
+   "kinetic-type",
+   "neon-hk",
+   "product-demo",
+   "sketchnote",
+   "stick-figure",
+   "vox-collage"
   ],
   "moods": [],
   "means": [],
@@ -176,12 +223,21 @@
   "title": "Return",
   "purpose": "Back to a framing the film has used before (often the opening): the same view, now understood differently.",
   "styles": [
-   "ink-wash",
-   "stick-figure",
-   "sketchnote",
    "archive",
+   "cinematic-postcard",
    "coloured-pencil",
-   "cutaway"
+   "cutaway",
+   "diorama",
+   "documentary",
+   "editorial-lookbook",
+   "film-noir",
+   "ink-wash",
+   "kinetic-type",
+   "neon-hk",
+   "product-demo",
+   "sketchnote",
+   "stick-figure",
+   "vox-collage"
   ],
   "moods": [],
   "means": [],
@@ -197,12 +253,21 @@
   "title": "Reveal by pulling back",
   "purpose": "A detail first, then the camera pulls back to show what it belongs to: the surprise is in the context.",
   "styles": [
-   "ink-wash",
-   "stick-figure",
-   "sketchnote",
    "archive",
+   "cinematic-postcard",
    "coloured-pencil",
-   "cutaway"
+   "cutaway",
+   "diorama",
+   "documentary",
+   "editorial-lookbook",
+   "film-noir",
+   "ink-wash",
+   "kinetic-type",
+   "neon-hk",
+   "product-demo",
+   "sketchnote",
+   "stick-figure",
+   "vox-collage"
   ],
   "moods": [],
   "means": [],
@@ -217,12 +282,21 @@
   "title": "Rise",
   "purpose": "The camera rises: from the ground to the peaks, from the people to the sky; a lift of feeling, or the scale of the land.",
   "styles": [
-   "ink-wash",
-   "stick-figure",
-   "sketchnote",
    "archive",
+   "cinematic-postcard",
    "coloured-pencil",
-   "cutaway"
+   "cutaway",
+   "diorama",
+   "documentary",
+   "editorial-lookbook",
+   "film-noir",
+   "ink-wash",
+   "kinetic-type",
+   "neon-hk",
+   "product-demo",
+   "sketchnote",
+   "stick-figure",
+   "vox-collage"
   ],
   "moods": [],
   "means": [],
@@ -238,12 +312,21 @@
   "title": "Scale in",
   "purpose": "Push all the way in, bringing the subject to the centre: something small is about to matter.",
   "styles": [
-   "ink-wash",
-   "stick-figure",
-   "sketchnote",
    "archive",
+   "cinematic-postcard",
    "coloured-pencil",
-   "cutaway"
+   "cutaway",
+   "diorama",
+   "documentary",
+   "editorial-lookbook",
+   "film-noir",
+   "ink-wash",
+   "kinetic-type",
+   "neon-hk",
+   "product-demo",
+   "sketchnote",
+   "stick-figure",
+   "vox-collage"
   ],
   "moods": [],
   "means": [],
@@ -259,12 +342,21 @@
   "title": "Scale out",
   "purpose": "From the subject at the centre out to the whole: how small it is, how far it has come, how much is around it.",
   "styles": [
-   "ink-wash",
-   "stick-figure",
-   "sketchnote",
    "archive",
+   "cinematic-postcard",
    "coloured-pencil",
-   "cutaway"
+   "cutaway",
+   "diorama",
+   "documentary",
+   "editorial-lookbook",
+   "film-noir",
+   "ink-wash",
+   "kinetic-type",
+   "neon-hk",
+   "product-demo",
+   "sketchnote",
+   "stick-figure",
+   "vox-collage"
   ],
   "moods": [],
   "means": [],
@@ -279,12 +371,21 @@
   "title": "Along the scroll, station by station",
   "purpose": "The camera travels along the scroll and rests at each station: a journey, a sequence of places, steps of a story laid side by side.",
   "styles": [
-   "ink-wash",
-   "stick-figure",
-   "sketchnote",
    "archive",
+   "cinematic-postcard",
    "coloured-pencil",
-   "cutaway"
+   "cutaway",
+   "diorama",
+   "documentary",
+   "editorial-lookbook",
+   "film-noir",
+   "ink-wash",
+   "kinetic-type",
+   "neon-hk",
+   "product-demo",
+   "sketchnote",
+   "stick-figure",
+   "vox-collage"
   ],
   "moods": [],
   "means": [],
@@ -300,12 +401,21 @@
   "title": "Settle on",
   "purpose": "A short move that lands on the subject and settles, like an eye finding it: after a cut, or to hand the attention over.",
   "styles": [
-   "ink-wash",
-   "stick-figure",
-   "sketchnote",
    "archive",
+   "cinematic-postcard",
    "coloured-pencil",
-   "cutaway"
+   "cutaway",
+   "diorama",
+   "documentary",
+   "editorial-lookbook",
+   "film-noir",
+   "ink-wash",
+   "kinetic-type",
+   "neon-hk",
+   "product-demo",
+   "sketchnote",
+   "stick-figure",
+   "vox-collage"
   ],
   "moods": [],
   "means": [],
@@ -320,12 +430,21 @@
   "title": "Sink",
   "purpose": "The camera sinks: from the sky to the ground, from the view to the people in it; a descent into detail or into thought.",
   "styles": [
-   "ink-wash",
-   "stick-figure",
-   "sketchnote",
    "archive",
+   "cinematic-postcard",
    "coloured-pencil",
-   "cutaway"
+   "cutaway",
+   "diorama",
+   "documentary",
+   "editorial-lookbook",
+   "film-noir",
+   "ink-wash",
+   "kinetic-type",
+   "neon-hk",
+   "product-demo",
+   "sketchnote",
+   "stick-figure",
+   "vox-collage"
   ],
   "moods": [],
   "means": [],
@@ -358,12 +477,21 @@
   "title": "Tilt to reveal",
   "purpose": "Start on the ground or the water, then tilt up and settle on the subject: it is revealed where it stands.",
   "styles": [
-   "ink-wash",
-   "stick-figure",
-   "sketchnote",
    "archive",
+   "cinematic-postcard",
    "coloured-pencil",
-   "cutaway"
+   "cutaway",
+   "diorama",
+   "documentary",
+   "editorial-lookbook",
+   "film-noir",
+   "ink-wash",
+   "kinetic-type",
+   "neon-hk",
+   "product-demo",
+   "sketchnote",
+   "stick-figure",
+   "vox-collage"
   ],
   "moods": [],
   "means": [],
@@ -434,12 +562,21 @@
   "title": "Dawn",
   "purpose": "Cool, low light from the east that warms as the sun comes up: a beginning, hope, a new day.",
   "styles": [
-   "ink-wash",
-   "stick-figure",
-   "sketchnote",
    "archive",
+   "cinematic-postcard",
    "coloured-pencil",
-   "cutaway"
+   "cutaway",
+   "diorama",
+   "documentary",
+   "editorial-lookbook",
+   "film-noir",
+   "ink-wash",
+   "kinetic-type",
+   "neon-hk",
+   "product-demo",
+   "sketchnote",
+   "stick-figure",
+   "vox-collage"
   ],
   "moods": [
    "hopeful",
@@ -458,12 +595,21 @@
   "title": "Day",
   "purpose": "Plain daylight, high and almost neutral: the light that does not comment.",
   "styles": [
-   "ink-wash",
-   "stick-figure",
-   "sketchnote",
    "archive",
+   "cinematic-postcard",
    "coloured-pencil",
-   "cutaway"
+   "cutaway",
+   "diorama",
+   "documentary",
+   "editorial-lookbook",
+   "film-noir",
+   "ink-wash",
+   "kinetic-type",
+   "neon-hk",
+   "product-demo",
+   "sketchnote",
+   "stick-figure",
+   "vox-collage"
   ],
   "moods": [
    "calm"
@@ -480,12 +626,21 @@
   "title": "Dusk",
   "purpose": "Warm, low light from the west, the paper glowing and the edges darkening: an ending, memory, a day that is over.",
   "styles": [
-   "ink-wash",
-   "stick-figure",
-   "sketchnote",
    "archive",
+   "cinematic-postcard",
    "coloured-pencil",
-   "cutaway"
+   "cutaway",
+   "diorama",
+   "documentary",
+   "editorial-lookbook",
+   "film-noir",
+   "ink-wash",
+   "kinetic-type",
+   "neon-hk",
+   "product-demo",
+   "sketchnote",
+   "stick-figure",
+   "vox-collage"
   ],
   "moods": [
    "sorrow",
@@ -504,12 +659,21 @@
   "title": "Focus pool",
   "purpose": "The frame dims and a soft pool of light stays on the subject: the attention goes where the light is.",
   "styles": [
-   "ink-wash",
-   "stick-figure",
-   "sketchnote",
    "archive",
+   "cinematic-postcard",
    "coloured-pencil",
-   "cutaway"
+   "cutaway",
+   "diorama",
+   "documentary",
+   "editorial-lookbook",
+   "film-noir",
+   "ink-wash",
+   "kinetic-type",
+   "neon-hk",
+   "product-demo",
+   "sketchnote",
+   "stick-figure",
+   "vox-collage"
   ],
   "moods": [
    "tension",
@@ -548,11 +712,20 @@
   "title": "Night, lamplit",
   "purpose": "Night with a lamp: dark paper and one warm pool on the subject, the rest falling away.",
   "styles": [
-   "ink-wash",
-   "stick-figure",
-   "sketchnote",
    "archive",
-   "cutaway"
+   "cinematic-postcard",
+   "cutaway",
+   "diorama",
+   "documentary",
+   "editorial-lookbook",
+   "film-noir",
+   "ink-wash",
+   "kinetic-type",
+   "neon-hk",
+   "product-demo",
+   "sketchnote",
+   "stick-figure",
+   "vox-collage"
   ],
   "moods": [
    "calm",
@@ -571,12 +744,21 @@
   "title": "Overcast",
   "purpose": "Flat, cool light from a grey sky: quiet, plain, a little sad; the paper loses its relief.",
   "styles": [
-   "ink-wash",
-   "stick-figure",
-   "sketchnote",
    "archive",
+   "cinematic-postcard",
    "coloured-pencil",
-   "cutaway"
+   "cutaway",
+   "diorama",
+   "documentary",
+   "editorial-lookbook",
+   "film-noir",
+   "ink-wash",
+   "kinetic-type",
+   "neon-hk",
+   "product-demo",
+   "sketchnote",
+   "stick-figure",
+   "vox-collage"
   ],
   "moods": [
    "sorrow"
@@ -594,12 +776,21 @@
   "title": "Vignette",
   "purpose": "The edges darken a little and the eye goes to the middle. It stacks with any other light.",
   "styles": [
-   "ink-wash",
-   "stick-figure",
-   "sketchnote",
    "archive",
+   "cinematic-postcard",
    "coloured-pencil",
-   "cutaway"
+   "cutaway",
+   "diorama",
+   "documentary",
+   "editorial-lookbook",
+   "film-noir",
+   "ink-wash",
+   "kinetic-type",
+   "neon-hk",
+   "product-demo",
+   "sketchnote",
+   "stick-figure",
+   "vox-collage"
   ],
   "moods": [],
   "means": [],
@@ -614,12 +805,21 @@
   "title": "Close: pull back",
   "purpose": "The ending: a pull back to the whole scroll at dusk, the voice gone, only the bed left.",
   "styles": [
-   "ink-wash",
-   "stick-figure",
-   "sketchnote",
    "archive",
+   "cinematic-postcard",
    "coloured-pencil",
-   "cutaway"
+   "cutaway",
+   "diorama",
+   "documentary",
+   "editorial-lookbook",
+   "film-noir",
+   "ink-wash",
+   "kinetic-type",
+   "neon-hk",
+   "product-demo",
+   "sketchnote",
+   "stick-figure",
+   "vox-collage"
   ],
   "moods": [],
   "means": [],
@@ -635,12 +835,21 @@
   "title": "Contrast and verdict",
   "purpose": "Two views side by side, then a hard cut to the verdict, signed with a seal: the comparison, then its answer.",
   "styles": [
-   "ink-wash",
-   "stick-figure",
-   "sketchnote",
    "archive",
+   "cinematic-postcard",
    "coloured-pencil",
-   "cutaway"
+   "cutaway",
+   "diorama",
+   "documentary",
+   "editorial-lookbook",
+   "film-noir",
+   "ink-wash",
+   "kinetic-type",
+   "neon-hk",
+   "product-demo",
+   "sketchnote",
+   "stick-figure",
+   "vox-collage"
   ],
   "moods": [],
   "means": [],
@@ -656,12 +865,21 @@
   "title": "Count beat",
   "purpose": "Framing for the counting technique: a held, even frame where marks are counted out with soft taps.",
   "styles": [
-   "ink-wash",
-   "stick-figure",
-   "sketchnote",
    "archive",
+   "cinematic-postcard",
    "coloured-pencil",
-   "cutaway"
+   "cutaway",
+   "diorama",
+   "documentary",
+   "editorial-lookbook",
+   "film-noir",
+   "ink-wash",
+   "kinetic-type",
+   "neon-hk",
+   "product-demo",
+   "sketchnote",
+   "stick-figure",
+   "vox-collage"
   ],
   "moods": [],
   "means": [],
@@ -677,12 +895,21 @@
   "title": "Cross-cut",
   "purpose": "Two lines of action alternate, each keeping its side of the screen and its own light, so they can be compared.",
   "styles": [
-   "ink-wash",
-   "stick-figure",
-   "sketchnote",
    "archive",
+   "cinematic-postcard",
    "coloured-pencil",
-   "cutaway"
+   "cutaway",
+   "diorama",
+   "documentary",
+   "editorial-lookbook",
+   "film-noir",
+   "ink-wash",
+   "kinetic-type",
+   "neon-hk",
+   "product-demo",
+   "sketchnote",
+   "stick-figure",
+   "vox-collage"
   ],
   "moods": [],
   "means": [],
@@ -715,12 +942,21 @@
   "title": "Freeze and annotate",
   "purpose": "The picture freezes and dims a little; code circles, points and labels what matters; then it runs on.",
   "styles": [
-   "ink-wash",
-   "stick-figure",
-   "sketchnote",
    "archive",
+   "cinematic-postcard",
    "coloured-pencil",
-   "cutaway"
+   "cutaway",
+   "diorama",
+   "documentary",
+   "editorial-lookbook",
+   "film-noir",
+   "ink-wash",
+   "kinetic-type",
+   "neon-hk",
+   "product-demo",
+   "sketchnote",
+   "stick-figure",
+   "vox-collage"
   ],
   "moods": [],
   "means": [],
@@ -753,12 +989,21 @@
   "title": "Montage",
   "purpose": "A run of short shots for a process or passing years, cut on words or beats. It lists the pictures it needs, so the estimate shows their cost.",
   "styles": [
-   "ink-wash",
-   "stick-figure",
-   "sketchnote",
    "archive",
+   "cinematic-postcard",
    "coloured-pencil",
-   "cutaway"
+   "cutaway",
+   "diorama",
+   "documentary",
+   "editorial-lookbook",
+   "film-noir",
+   "ink-wash",
+   "kinetic-type",
+   "neon-hk",
+   "product-demo",
+   "sketchnote",
+   "stick-figure",
+   "vox-collage"
   ],
   "moods": [],
   "means": [],
@@ -790,12 +1035,21 @@
   "title": "Open: establish the world",
   "purpose": "The first shot: a wide view of the place pushes slowly in while the room tone fades up, so the viewer arrives before anything happens.",
   "styles": [
-   "ink-wash",
-   "stick-figure",
-   "sketchnote",
    "archive",
+   "cinematic-postcard",
    "coloured-pencil",
-   "cutaway"
+   "cutaway",
+   "diorama",
+   "documentary",
+   "editorial-lookbook",
+   "film-noir",
+   "ink-wash",
+   "kinetic-type",
+   "neon-hk",
+   "product-demo",
+   "sketchnote",
+   "stick-figure",
+   "vox-collage"
   ],
   "moods": [],
   "means": [],
@@ -811,9 +1065,18 @@
   "title": "Pillow shot",
   "purpose": "After a weighty point, an empty landscape held for a breath with only the bed: time to feel what was said.",
   "styles": [
+   "cinematic-postcard",
+   "coloured-pencil",
+   "diorama",
+   "documentary",
+   "editorial-lookbook",
+   "film-noir",
    "ink-wash",
+   "kinetic-type",
+   "neon-hk",
+   "product-demo",
    "stick-figure",
-   "coloured-pencil"
+   "vox-collage"
   ],
   "moods": [],
   "means": [],
@@ -829,12 +1092,21 @@
   "title": "Reveal",
   "purpose": "A detail pulls back to the whole scene while the light comes up: the meaning of the detail arrives with its context.",
   "styles": [
-   "ink-wash",
-   "stick-figure",
-   "sketchnote",
    "archive",
+   "cinematic-postcard",
    "coloured-pencil",
-   "cutaway"
+   "cutaway",
+   "diorama",
+   "documentary",
+   "editorial-lookbook",
+   "film-noir",
+   "ink-wash",
+   "kinetic-type",
+   "neon-hk",
+   "product-demo",
+   "sketchnote",
+   "stick-figure",
+   "vox-collage"
   ],
   "moods": [],
   "means": [],
@@ -900,12 +1172,21 @@
   "title": "Turn of fortune",
   "purpose": "Warm light turns cool (or back), the picture holds, then a single stroke is drawn slowly: the moment luck changes.",
   "styles": [
-   "ink-wash",
-   "stick-figure",
-   "sketchnote",
    "archive",
+   "cinematic-postcard",
    "coloured-pencil",
-   "cutaway"
+   "cutaway",
+   "diorama",
+   "documentary",
+   "editorial-lookbook",
+   "film-noir",
+   "ink-wash",
+   "kinetic-type",
+   "neon-hk",
+   "product-demo",
+   "sketchnote",
+   "stick-figure",
+   "vox-collage"
   ],
   "moods": [],
   "means": [],
@@ -1528,6 +1809,28 @@
   "licence": "CC0-1.0"
  },
  {
+  "id": "band-split",
+  "kind": "transition",
+  "title": "Band split",
+  "purpose": "The typographic card parts horizontally along an accent rule to reveal a contrasting metric or offer behind it.",
+  "styles": [
+   "kinetic-type"
+  ],
+  "moods": [
+   "bright"
+  ],
+  "means": [
+   "contrast",
+   "chapter",
+   "scale"
+  ],
+  "tags": [
+   "split",
+   "commercial",
+   "reveal"
+  ]
+ },
+ {
   "id": "brush-sweep",
   "kind": "transition",
   "title": "Brush sweep",
@@ -1573,12 +1876,21 @@
   "title": "Cut",
   "purpose": "The plain cut: the default between shots of one scene, and the right cut whenever no other meaning is wanted.",
   "styles": [
-   "ink-wash",
-   "stick-figure",
-   "sketchnote",
    "archive",
+   "cinematic-postcard",
    "coloured-pencil",
-   "cutaway"
+   "cutaway",
+   "diorama",
+   "documentary",
+   "editorial-lookbook",
+   "film-noir",
+   "ink-wash",
+   "kinetic-type",
+   "neon-hk",
+   "product-demo",
+   "sketchnote",
+   "stick-figure",
+   "vox-collage"
   ],
   "moods": [],
   "means": [
@@ -1612,6 +1924,60 @@
   ]
  },
  {
+  "id": "fade-black",
+  "kind": "transition",
+  "title": "Fade through black",
+  "purpose": "A classic cinema dip to black separating major acts, nights, or years with emotional weight.",
+  "styles": [
+   "cinematic-postcard",
+   "diorama",
+   "documentary",
+   "film-noir",
+   "neon-hk"
+  ],
+  "moods": [
+   "sorrow",
+   "tension"
+  ],
+  "means": [
+   "chapter",
+   "time"
+  ],
+  "tags": [
+   "cinema",
+   "black",
+   "chapter",
+   "pause"
+  ]
+ },
+ {
+  "id": "film-dissolve",
+  "kind": "transition",
+  "title": "Film dissolve",
+  "purpose": "A soft photographic cross-dissolve bridging passage of time or quiet mood continuity between plates.",
+  "styles": [
+   "cinematic-postcard",
+   "diorama",
+   "documentary",
+   "editorial-lookbook",
+   "film-noir"
+  ],
+  "moods": [
+   "calm",
+   "wonder"
+  ],
+  "means": [
+   "time",
+   "chapter",
+   "link"
+  ],
+  "tags": [
+   "dissolve",
+   "editorial",
+   "cinema"
+  ]
+ },
+ {
   "id": "foreground-pass",
   "kind": "transition",
   "title": "Foreground pass",
@@ -1640,7 +2006,8 @@
   "title": "Highlighter wipe",
   "purpose": "A broad stroke of yellow highlighter crosses the page and the next picture is behind it: a hard contrast (but, instead, on the other hand), or a new chapter.",
   "styles": [
-   "sketchnote"
+   "sketchnote",
+   "vox-collage"
   ],
   "moods": [],
   "means": [
@@ -1777,12 +2144,21 @@
   "title": "Match cut",
   "purpose": "A shape that is in both shots is held in the same place across the cut (a moon becomes a seal, a wheel a sun): the two things are linked.",
   "styles": [
-   "ink-wash",
-   "stick-figure",
-   "sketchnote",
    "archive",
+   "cinematic-postcard",
    "coloured-pencil",
-   "cutaway"
+   "cutaway",
+   "diorama",
+   "documentary",
+   "editorial-lookbook",
+   "film-noir",
+   "ink-wash",
+   "kinetic-type",
+   "neon-hk",
+   "product-demo",
+   "sketchnote",
+   "stick-figure",
+   "vox-collage"
   ],
   "moods": [],
   "means": [
@@ -1870,6 +2246,29 @@
    "fade",
    "paper",
    "chapter"
+  ]
+ },
+ {
+  "id": "paper-rip",
+  "kind": "transition",
+  "title": "Paper rip",
+  "purpose": "A torn newsprint edge tears across the frame to reveal the next editorial clipping or data evidence.",
+  "styles": [
+   "vox-collage"
+  ],
+  "moods": [
+   "bright"
+  ],
+  "means": [
+   "contrast",
+   "chapter",
+   "place"
+  ],
+  "tags": [
+   "collage",
+   "paper",
+   "editorial",
+   "rip"
   ]
  },
  {
@@ -1971,6 +2370,29 @@
   ]
  },
  {
+  "id": "slide-panel",
+  "kind": "transition",
+  "title": "Slide panel",
+  "purpose": "The current product window slides smoothly off stage as the next screen enters horizontally.",
+  "styles": [
+   "product-demo"
+  ],
+  "moods": [
+   "bright"
+  ],
+  "means": [
+   "chapter",
+   "place",
+   "contrast"
+  ],
+  "tags": [
+   "saas",
+   "panel",
+   "slide",
+   "product"
+  ]
+ },
+ {
   "id": "smudge",
   "kind": "transition",
   "title": "Smudge",
@@ -1991,6 +2413,29 @@
   ]
  },
  {
+  "id": "snap-wipe",
+  "kind": "transition",
+  "title": "Snap wipe",
+  "purpose": "An accent colour band sweeps sharply across the frame to snap onto the next commercial beat or proof card.",
+  "styles": [
+   "kinetic-type"
+  ],
+  "moods": [
+   "bright"
+  ],
+  "means": [
+   "chapter",
+   "contrast",
+   "place"
+  ],
+  "tags": [
+   "wipe",
+   "commercial",
+   "fast",
+   "accent"
+  ]
+ },
+ {
   "id": "split",
   "kind": "transition",
   "title": "Split open",
@@ -2008,6 +2453,76 @@
    "inside",
    "section",
    "technical"
+  ]
+ },
+ {
+  "id": "spread-wipe",
+  "kind": "transition",
+  "title": "Spread wipe",
+  "purpose": "A clean magazine column hairline sweeps horizontally to reveal the next editorial spread.",
+  "styles": [
+   "editorial-lookbook"
+  ],
+  "moods": [
+   "calm"
+  ],
+  "means": [
+   "chapter",
+   "place",
+   "contrast"
+  ],
+  "tags": [
+   "editorial",
+   "magazine",
+   "wipe"
+  ]
+ },
+ {
+  "id": "step-dissolve",
+  "kind": "transition",
+  "title": "Step dissolve",
+  "purpose": "An optically step-printed smeared dissolve carrying longing, memory and dreamlike temporal drift between nocturnal scenes.",
+  "styles": [
+   "neon-hk"
+  ],
+  "moods": [
+   "sorrow",
+   "wonder"
+  ],
+  "means": [
+   "time",
+   "place",
+   "chapter"
+  ],
+  "tags": [
+   "cinema",
+   "step-print",
+   "neon",
+   "memory"
+  ]
+ },
+ {
+  "id": "whip-slide",
+  "kind": "transition",
+  "title": "Whip slide",
+  "purpose": "A brisk lateral whip-pan with motion streak gliding from one symmetrical room or tabletop directly into the next.",
+  "styles": [
+   "diorama"
+  ],
+  "moods": [
+   "bright",
+   "wonder"
+  ],
+  "means": [
+   "place",
+   "chapter",
+   "contrast"
+  ],
+  "tags": [
+   "whip",
+   "pan",
+   "diorama",
+   "cinema"
   ]
  },
  {
@@ -2036,12 +2551,20 @@
   "title": "Zoom through",
   "purpose": "The camera pushes into one element until it fills the frame, and the next shot begins inside it: a change of scale, from the world to the detail.",
   "styles": [
-   "ink-wash",
-   "stick-figure",
-   "sketchnote",
    "archive",
+   "cinematic-postcard",
    "coloured-pencil",
-   "cutaway"
+   "cutaway",
+   "documentary",
+   "editorial-lookbook",
+   "film-noir",
+   "ink-wash",
+   "kinetic-type",
+   "neon-hk",
+   "product-demo",
+   "sketchnote",
+   "stick-figure",
+   "vox-collage"
   ],
   "moods": [],
   "means": [

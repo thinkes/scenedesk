@@ -15,12 +15,21 @@
   ],
   "params": {},
   "styles": [
-    "ink-wash",
-    "stick-figure",
-    "sketchnote",
     "archive",
+    "cinematic-postcard",
     "coloured-pencil",
-    "cutaway"
+    "cutaway",
+    "diorama",
+    "documentary",
+    "editorial-lookbook",
+    "film-noir",
+    "ink-wash",
+    "kinetic-type",
+    "neon-hk",
+    "product-demo",
+    "sketchnote",
+    "stick-figure",
+    "vox-collage"
   ],
   "licence": "MIT",
   "author": "scenedesk contributors"

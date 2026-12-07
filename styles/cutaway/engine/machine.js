@@ -79,7 +79,8 @@ export function machine(kit, o = {}) {
     if (p >= 1) return { line: 1, fill: 1 };
     return { line: span(p, (0.6 * P.index) / n, (0.6 * (P.index + 1)) / n), fill: span(p, 0.6, 1) };
   };
-  for (const P of order) if (P.part.p !== undefined || o.p !== undefined) kit.cue('brush', phase(P).line, `${key}:${P.id}`);
+  // one cue a part (a container holding others comes twice in the order: its far half, then its near half)
+  for (const P of order) if (P.half !== 'front' && (P.part.p !== undefined || o.p !== undefined)) kit.cue('brush', phase(P).line, `${key}:${P.id}`);
   kit.raw((ctx, haze) => {
     const alpha = haze?.alpha ?? 1;
     const line = lineFor(kit, o.weight ?? 1);

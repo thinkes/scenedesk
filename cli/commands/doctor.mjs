@@ -7,6 +7,7 @@ import { promisify } from 'node:util';
 import { libRoot, redact } from '../../lib/home.mjs';
 import { sha256 } from '../../lib/hash.mjs';
 import { browserFolder, readInstalled } from '../../lib/installed.mjs';
+import { venvPythonPath } from '../../lib/py.mjs';
 import { ENTRIES, entryStatus, userHome } from '../../lib/skills.mjs';
 
 const execFileAsync = promisify(execFile);
@@ -16,7 +17,7 @@ const UNFINISHED = 'incomplete: setup did not finish it';
 const FFMPEG_FIX = 'install ffmpeg 6 or newer, built with libx264, with your package manager';
 const PYTHON_FIX = 'install Python 3.11 or newer, or point SCENEDESK_PYTHON at one';
 // SCENEDESK_PYTHON comes first; then these, newest-but-proven first. Only 3.11 or newer is accepted.
-const PYTHON_COMMANDS = ['python3.12', 'python3.11', 'python3.13', 'python3'];
+const PYTHON_COMMANDS = ['python3.12', 'python3.11', 'python3.13', 'python3', 'python'];
 const PYTHON_VERSION_CODE = 'import sys; print("%d.%d.%d" % sys.version_info[:3])';
 
 /**
@@ -131,7 +132,7 @@ async function checkPython(env) {
 }
 
 function checkVenv(libDir, installed) {
-  const python = join(libDir, '.venv', 'bin', 'python');
+  const python = venvPythonPath(libDir);
   const there = isExecutableFile(python);
   const lock = join(libDir, 'requirements.lock');
   // setup records the lock it installed; a lock changed since (a pull, a new pin) means other packages are pinned
@@ -216,9 +217,9 @@ function checkSkills(libDir, homeDir) {
 
 // ---------------------------------------------------------------- finding and running tools
 
-function isExecutableFile(file) {
+function isExecutableFile(file, platform = process.platform) {
   try {
-    accessSync(file, constants.X_OK);
+    if (platform !== 'win32') accessSync(file, constants.X_OK);
     return statSync(file).isFile();
   } catch {
     return false;
@@ -226,13 +227,29 @@ function isExecutableFile(file) {
 }
 
 // Resolve a command the way a shell would, but with the PATH of `env` rather than our own. A name with a
-// slash is a path. An empty PATH entry is skipped (a shell would read it as the current folder).
-function findExecutable(command, env) {
-  if (command.includes('/')) return isExecutableFile(command) ? resolve(command) : undefined;
-  for (const dir of (env.PATH ?? '').split(delimiter)) {
+// slash is a path. On Windows, PATHEXT extensions (.exe, .cmd, .bat) are tried when the name has none.
+export function findExecutable(command, env = process.env, platform = process.platform) {
+  const exts =
+    platform === 'win32'
+      ? ['', ...(env.PATHEXT ?? '.EXE;.CMD;.BAT;.COM').split(';').filter(Boolean).flatMap((e) => [e.toLowerCase(), e.toUpperCase()])]
+      : [''];
+  const tryFile = (base) => {
+    for (const ext of exts) {
+      const candidate = ext && !base.toLowerCase().endsWith(ext.toLowerCase()) ? `${base}${ext}` : base;
+      if (isExecutableFile(candidate, platform)) return candidate;
+    }
+    return undefined;
+  };
+  if (command.includes('/') || (platform === 'win32' && command.includes('\\'))) {
+    const found = tryFile(resolve(command));
+    return found;
+  }
+  const pathKey = platform === 'win32' ? Object.keys(env).find((k) => k.toLowerCase() === 'path') ?? 'PATH' : 'PATH';
+  const sep = platform === 'win32' ? ';' : delimiter;
+  for (const dir of (env[pathKey] ?? '').split(sep)) {
     if (dir === '') continue;
-    const file = join(dir, command);
-    if (isExecutableFile(file)) return file;
+    const found = tryFile(join(dir, command));
+    if (found) return found;
   }
   return undefined;
 }

@@ -35,6 +35,7 @@ Every key is optional. An unknown key is refused, so a misspelt key never passes
 | `gaps` | `{ lead, line, chapter, tail }`: the pauses of the timeline, in seconds |
 | `mode` | `express` (one-sentence mode, the default) or `gated` (a person decides at each gate) |
 | `budget` | `{ voice, images, currency }`: what one film may spend without asking |
+| `genre` | default film genre: `explainer`, `commercial`, `cinema`, or `documentary` |
 
 The budget is the user's own decision: the example profile leaves it out, so the first one-sentence film asks for
 it. A user may also set it once for every film with `scenedesk budget --voice <n> --images <n>`
@@ -81,6 +82,8 @@ files: the channel's name, the narrator's name, local paths, links, email addres
 when a tracked file holds one ([checks.md](checks.md#the-repository)). The file itself is never committed.
 
 ## Making a profile
+
+Run `scenedesk profile init <name> [--lang <code>] [--genre explainer|commercial|cinema|documentary] [--presets 16:9,9:16] [--mode express|gated] [--hook <sec>] [--burn-in] [--cards]` (`profile list` and `profile show <name>` inspect installed profiles), or create one by hand:
 
 1. Copy `examples/profiles/demo-channel/` to `<user data>/profiles/<name>/`.
 2. Edit `profile.json`; take out what you do not need. `scenedesk new <dir> --profile <name>` refuses a profile with

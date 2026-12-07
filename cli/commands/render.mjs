@@ -10,7 +10,7 @@ import { loadFilm } from '../../lib/film.mjs';
 import { subsetFonts } from '../../lib/fonts.mjs';
 import { command, UsageError, withSignals } from '../command.mjs';
 
-const USAGE = 'usage: scenedesk render <film> [--workers N] [--frames A:B] [--out FILE] [--raster gpu|software] [--relock] [--skip-checks] [--draft]';
+const USAGE = 'usage: scenedesk render <film> [--workers N] [--frames A:B] [--out FILE] [--raster gpu|software] [--relock] [--skip-checks] [--draft] [--no-cache]';
 
 export const run = command('render', USAGE, {
   positionals: [1, 1],
@@ -22,6 +22,7 @@ export const run = command('render', USAGE, {
     relock: { type: 'boolean' },
     'skip-checks': { type: 'boolean' },
     draft: { type: 'boolean' },
+    'no-cache': { type: 'boolean' },
   },
 }, async ({ values, positionals }, { stdout }) => {
   const film = loadFilm(positionals[0]);
@@ -62,9 +63,11 @@ export const run = command('render', USAGE, {
       frames,
       signal,
       encoder: values.draft ? { preset: 'veryfast', crf: 20 } : {},
-      onProgress: ({ done, total }) => stdout.write(`segment ${done}/${total} done\n`),
+      cache: !values['no-cache'],
+      onProgress: ({ done, total, cached }) => stdout.write(`segment ${done}/${total} done${cached ? ' (cached)' : ''}\n`),
     }),
   );
-  stdout.write(`rendered ${result.frames} frames in ${result.seconds.toFixed(1)} s (${result.raster}, ${result.workers} workers): ${result.out}\n`);
+  const cacheNote = result.cachedSegments ? `, ${result.cachedSegments} cached` : '';
+  stdout.write(`rendered ${result.frames} frames in ${result.seconds.toFixed(1)} s (${result.raster}, ${result.workers} workers${cacheNote}): ${result.out}\n`);
   return 0;
 });

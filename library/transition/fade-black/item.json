@@ -1,0 +1,54 @@
+{
+  "id": "fade-black",
+  "kind": "transition",
+  "title": "Fade through black",
+  "purpose": "A classic cinema dip to black separating major acts, nights, or years with emotional weight.",
+  "avoid": "Between beats of a single continuous conversation or more than twice in a short film.",
+  "moods": [
+    "sorrow",
+    "tension"
+  ],
+  "means": [
+    "chapter",
+    "time"
+  ],
+  "engine": "fade-black",
+  "tags": [
+    "cinema",
+    "black",
+    "chapter",
+    "pause"
+  ],
+  "params": {
+    "dur": {
+      "type": "number",
+      "default": 1.2,
+      "min": 0.7,
+      "max": 2.2,
+      "help": "seconds"
+    },
+    "means": {
+      "type": "enum",
+      "default": "chapter",
+      "options": [
+        "chapter",
+        "time"
+      ],
+      "help": "what this cut means here"
+    },
+    "why": {
+      "type": "string",
+      "default": "",
+      "help": "why the cut means it, for the treatment"
+    }
+  },
+  "styles": [
+    "cinematic-postcard",
+    "diorama",
+    "documentary",
+    "film-noir",
+    "neon-hk"
+  ],
+  "licence": "MIT",
+  "author": "scenedesk contributors"
+}

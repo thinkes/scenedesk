@@ -33,7 +33,9 @@
     }
   },
   "styles": [
-    "ink-wash"
+    "film-noir",
+    "ink-wash",
+    "neon-hk"
   ],
   "licence": "MIT",
   "author": "scenedesk contributors"

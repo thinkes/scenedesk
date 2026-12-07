@@ -1,29 +1,30 @@
 # scenedesk
 
+[![CI](https://github.com/thinkes/scenedesk/actions/workflows/ci.yml/badge.svg)](https://github.com/thinkes/scenedesk/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Docs: CC BY 4.0](https://img.shields.io/badge/Docs-CC%20BY%204.0-lightgrey.svg)](LICENSE-DOCS)
 [![Node >= 22](https://img.shields.io/badge/node-%3E%3D22-339933?logo=node.js&logoColor=white)](#环境要求)
-[![Styles: 6](https://img.shields.io/badge/styles-6-0f766e)](#六种风格)
-[![Library: 105 items](https://img.shields.io/badge/library-105%20items-2563eb)](#视听素材库)
+[![Styles: 15](https://img.shields.io/badge/styles-15-0f766e)](#十五种风格)
+[![Library: 114 items](https://img.shields.io/badge/library-114%20items-2563eb)](#视听素材库)
 [![Agent Skill](https://img.shields.io/badge/agent%20skill-Claude%20Code%20%7C%20Codex%20%7C%20Antigravity-6d28d9)](skill/README.md)
 [![GitHub Stars](https://img.shields.io/github/stars/thinkes/scenedesk?style=flat&logo=github)](https://github.com/thinkes/scenedesk/stargazers)
 [![Last Commit](https://img.shields.io/github/last-commit/thinkes/scenedesk)](https://github.com/thinkes/scenedesk/commits/main)
 
 [English](README.md) | **简体中文**
 
-scenedesk 让 AI Agent 用代码制作科普与叙事短片：从一个选题出发，自动完成旁白、画面、运镜、转场、光影天气、音效、原创配乐、混音母带、字幕、封面与片尾署名，并交付可直接播放的 MP4 成片。
+scenedesk 让 AI Agent 用代码制作科普短片、商业广告/宣传片、电影美学短片与纪录片：从一个选题出发，自动完成旁白或节拍轴、代码绘图与实拍视频片段、运镜、转场、电影级调色与胶片质感、音效、原创配乐、混音母带、字幕、封面与片尾署名，并交付可直接播放的 MP4 成片。
 
 > **开发进行中**：scenedesk 正处于活跃开发阶段，接口与风格规范尚未完全定型。
 
-每一部影片都是一个独立文件夹：包含导演阐述（treatment）、脚本、根据真实配音测出的时间轴，以及每个镜头对应的一个 JavaScript 模块，并以六种视觉风格之一绘制（水墨适合历史与寓言、火柴人适合现代心理学与日常观念、手绘笔记适合书评与方法论、档案观片台适合史料考证、彩铅剖面适合自然与生命科学、机械剖视图适合拆解机器原理，详见下方[六种风格](#六种风格)）。一条 `scenedesk` 命令驱动整条管线：配音、美术、动画、渲染、音效、配乐、混音母带、字幕、封面、自动化质检与打包交付。每一帧都是时间的纯函数，因此在任何机器上都能像素一致地复现重建。
+每一部影片都是一个独立文件夹：包含导演阐述（treatment）、脚本、根据真实配音测出的时间轴（或面向无旁白广告的 `--bpm` 节拍时间轴），以及每个镜头对应的一个 JavaScript 模块，支持 **15 种内置视觉风格**（覆盖科普与叙事、商业广告与宣传片、电影美学与纪录片三大体系，详见下方[十五种风格](#十五种风格)），还可通过 `scenedesk style fork` 派生个人/品牌私有风格、`scenedesk profile init` 沉淀频道档案。一条 `scenedesk` 命令驱动整条管线：配音、美术、视频片段导入与原生音轨混音（`scenedesk media`）、动画、增量分段缓存渲染、音效、配乐、混音母带、字幕、封面、自动化质检与打包交付。每一帧都是时间的纯函数，因此在任何机器上都能像素一致地复现重建。
 
 ## 环境要求
 
 **支持的操作系统：**
 
 - **macOS**（Apple Silicon / Intel）：完整支持并已完成全链路实测。
-- **Linux**（x86_64 / ARM64）与 **Windows（WSL2）**：代码层面已兼容（POSIX Shell、跨平台 Python 依赖锁、本地草稿语音使用 `espeak-ng`），目前全量测试主要在 macOS 上完成。
-- **Windows 原生（PowerShell / CMD）**：**暂不推荐直接使用**——当前 `setup`、`doctor`、`bootstrap.sh` 等脚本仍有若干 POSIX 假设（如 `.venv/bin/python`、`sh` 入口等）。Windows 用户现阶段建议使用 **WSL2** 运行。
+- **Linux**（x86_64 / ARM64）与 **Windows（WSL2）**：完整支持，并已接入 Ubuntu CI 自动化测试（本地草稿语音使用 `espeak-ng`）。
+- **Windows 原生（PowerShell / CMD）**：**已原生支持**——兼容 `.venv\Scripts\python.exe`、`PATHEXT` 可执行文件探测、PowerShell SAPI 本机离线语音草稿、原生浏览器预览、纯 Node 入口 `skill/bootstrap.mjs`，并纳入 GitHub Actions `windows-latest` CI 矩阵（若偏好 POSIX Shell 仍可选择 WSL2）。
 
 **所需系统软件：**
 
@@ -67,27 +68,50 @@ Agent 会确认或发掘选题，撰写导演阐述与脚本，合成旁白，�
 | [checks.md](docs/checks.md) | 全部自动化检查项，以及只能由人判断的部分 |
 | [profiles.md](docs/profiles.md) | 个人/频道私有配置（预算、口播词表、隐私词过滤等） |
 
-## 六种风格
+## 十五种风格
 
-| 风格标识 | 名称 | 适用主题 | 视觉手法 | 规范 |
-|---|---|---|---|---|
-| `archive` | 档案观片台（Archive light table） | 基于史料与档案的历史、证据链与考证、事件时间线、发明发现、信件地图与老照片 | 对比、计数、关系图 | [STYLE.md](styles/archive/STYLE.md) |
-| `coloured-pencil` | 彩铅插画（Coloured pencil） | 自然与生态原理、动植物、人体结构、地球圈层与水循环、天气季节、微观世界 | 对比、计数、关系图 | [STYLE.md](styles/coloured-pencil/STYLE.md) |
-| `cutaway` | 线稿剖视图（Line-art cutaway） | 机器与装置原理、发动机/电机/水泵/涡轮、建筑桥梁结构、日常器物内部、能量与流体路径 | 对比、计数、关系图 | [STYLE.md](styles/cutaway/STYLE.md) |
-| `ink-wash` | 水墨画（Ink wash） | 东方故事、寓言、历史人物、诗词、哲学、摄影术之前的历史 | 对比、计数、关系图 | [STYLE.md](styles/ink-wash/STYLE.md) |
-| `sketchnote` | 手绘笔记（Sketchnote） | 书籍拆解与观点、方法论与教程、演讲笔记、思维模型、学习与工作习惯、一页纸总结 | 对比、计数、关系图 | [STYLE.md](styles/sketchnote/STYLE.md) |
-| `stick-figure` | 火柴人讲解（Stick-figure explainer） | 现代心理学、人际关系、选择与习惯、日常决策、群体行为、餐巾纸就能讲清的观点 | 对比、计数、关系图 | [STYLE.md](styles/stick-figure/STYLE.md) |
+### 科普与叙事（Explainers & Stories）
+
+| 风格标识 | 名称 | 适用主题 | 规范 |
+|---|---|---|---|
+| `ink-wash` | 水墨画（Ink wash） | 东方故事、寓言、历史人物、诗词、哲学、古代史 | [STYLE.md](styles/ink-wash/STYLE.md) |
+| `stick-figure` | 火柴人讲解（Stick-figure） | 现代心理学、人际关系、习惯与决策、群体行为 | [STYLE.md](styles/stick-figure/STYLE.md) |
+| `sketchnote` | 手绘笔记（Sketchnote） | 书籍拆解、方法论、思维模型、演讲笔记、一页纸总结 | [STYLE.md](styles/sketchnote/STYLE.md) |
+| `archive` | 档案观片台（Archive light table） | 基于史料与档案的历史考证、时间线、发明发现、信件与老照片 | [STYLE.md](styles/archive/STYLE.md) |
+| `coloured-pencil` | 彩铅插画（Coloured pencil） | 自然与生态、动植物、人体结构、地球圈层、微观生命 | [STYLE.md](styles/coloured-pencil/STYLE.md) |
+| `cutaway` | 线稿剖视图（Line-art cutaway） | 发动机/电机/泵机原理、建筑桥梁结构、日常器物内部剖析 | [STYLE.md](styles/cutaway/STYLE.md) |
+
+### 商业广告与宣传片（Commercial Ads & Promos）
+
+| 风格标识 | 名称 | 适用主题 | 规范 |
+|---|---|---|---|
+| `kinetic-type` | 动感排版广告（Kinetic typography） | 新品发布预告、无声信息流广告、数据亮点、品牌宣言 | [STYLE.md](styles/kinetic-type/STYLE.md) |
+| `editorial-lookbook` | 杂志画册风（Editorial lookbook） | 服饰/咖啡/香氛/器物静物广告、精品酒店与建筑宣传片 | [STYLE.md](styles/editorial-lookbook/STYLE.md) |
+| `cinematic-postcard` | 电影明信片（Cinematic postcard） | 文旅与城市宣传片、自然风光短片、实拍/空镜风景片 | [STYLE.md](styles/cinematic-postcard/STYLE.md) |
+| `product-demo` | 产品与软件演示（Product & SaaS demo） | SaaS / App / AI 工具演示、光标点击与功能对比、产品发布会 | [STYLE.md](styles/product-demo/STYLE.md) |
+| `vox-collage` | 混合拼贴数据风（Mixed-media collage） | Vox 式媒体短片、含数据图表佐证的品牌故事、行业解读 | [STYLE.md](styles/vox-collage/STYLE.md) |
+
+### 电影美学与纪录片（Cinema & Documentary）
+
+| 风格标识 | 名称 | 适用主题 | 规范 |
+|---|---|---|---|
+| `neon-hk` | 霓虹港风电影（Neon Hong Kong cinema） | 王家卫式霓虹雨夜、抽帧残影、前景框景、日期戳与独白短片 | [STYLE.md](styles/neon-hk/STYLE.md) |
+| `diorama` | 对称微缩剧场（Symmetry diorama） | 韦斯·安德森式中心对称构图、粉彩房间、章节卡片与平拍物品清单 | [STYLE.md](styles/diorama/STYLE.md) |
+| `film-noir` | 黑色电影（Film noir chiaroscuro） | 1940s 高反差黑白影调、百叶窗光影、雨窗剪影与侦探档案 | [STYLE.md](styles/film-noir/STYLE.md) |
+| `documentary` | 纪实纪录片（Documentary） | 人物/历史/自然/企业微纪录片、漂白银盐影调、下三分之一字幕条与史料出处 | [STYLE.md](styles/documentary/STYLE.md) |
+
+> 想要打造专属品牌视觉？运行 `scenedesk style fork <基础风格> <新风格名> --accent "#ff4d6d"` 将任意内置风格派生到 `~/.scenedesk/styles/` 自由定制，并用 `scenedesk profile init <频道名>` 沉淀长期片头片尾、词表与预算规则。
 
 ## 视听素材库
 
-| 类别 | 数量 | 覆盖风格 |
+| 类别 | 数量 | 说明 |
 |---|---|---|
-| `atmosphere`（天气与氛围） | 6 | archive 1, coloured-pencil 5, cutaway 1, ink-wash 6, stick-figure 4 |
-| `camera`（运镜） | 13 | archive 12, coloured-pencil 12, cutaway 12, ink-wash 12, sketchnote 13, stick-figure 12 |
-| `light`（光影） | 11 | archive 7, coloured-pencil 7, cutaway 7, ink-wash 11, sketchnote 7, stick-figure 9 |
-| `recipe`（镜头配方） | 16 | archive 10, coloured-pencil 11, cutaway 10, ink-wash 12, sketchnote 10, stick-figure 10 |
-| `sound`（代码合成音效） | 33 | 通用 33, ink-wash 1 |
-| `transition`（转场） | 26 | archive 7, coloured-pencil 7, cutaway 6, ink-wash 11, sketchnote 7, stick-figure 7 |
+| `atmosphere`（天气与氛围） | 6 | 尘埃光束、细雨、雪花、薄雾、烟霭、落花 |
+| `camera`（运镜） | 13 | 推进建立、呼吸定镜、跟随、后拉揭示、缩放、画卷漫游等 |
+| `light`（光影） | 11 | 逆光、晨光、暮色、暗角聚光、烛火闪烁、夜灯、闪电等 |
+| `recipe`（镜头配方） | 16 | 开场建立、转折反转、对比对照、定格标注、蒙太奇、爆炸视图等 |
+| `sound`（代码合成音效） | 33 | 通用合成音效与环境底噪，零版权风险 |
+| `transition`（转场） | 35 | 水墨晕染、纸页翻动、胶片叠化、渐黑、抽帧叠化、甩镜滑移、荧光笔扫过、撕纸拼贴等 |
 
 运行 `npm run gen:index` 会重新生成 `library/index.json` 以及英文 README 中的统计表；运行 `scenedesk library gallery` 会为每个素材项生成演示短片（音效会生成试听与波形）及可浏览的画廊页面。
 

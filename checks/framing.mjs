@@ -7,6 +7,7 @@ import { pageFactsFor } from './page.mjs';
 const tallest = (frame) => Math.max(0, ...(frame?.assets ?? []).map((a) => a.h));
 
 export function framingCheck(film, facts) {
+  const minRatio = film?.settings?.checks?.framing?.minRatio ?? 1.4;
   const items = [];
   const shots = facts.shots;
   for (let i = 1; i < shots.length; i++) {
@@ -26,8 +27,8 @@ export function framingCheck(film, facts) {
     const hb = tallest(after);
     if (ha > 0 && hb > 0) {
       const ratio = Math.max(ha, hb) / Math.min(ha, hb);
-      const ok = ratio >= 1.4;
-      items.push({ cut, status: ok ? 'pass' : 'fail', ratio: Math.round(ratio * 100) / 100, message: ok ? `${cut}: the subject changes size ×${ratio.toFixed(2)}` : `${cut}: the subject is ${ha.toFixed(0)} px then ${hb.toFixed(0)} px tall (×${ratio.toFixed(2)}); between shots of one scene change the size by at least 1.4×, or make the cut a link` });
+      const ok = ratio >= minRatio;
+      items.push({ cut, status: ok ? 'pass' : 'fail', ratio: Math.round(ratio * 100) / 100, message: ok ? `${cut}: the subject changes size ×${ratio.toFixed(2)}` : `${cut}: the subject is ${ha.toFixed(0)} px then ${hb.toFixed(0)} px tall (×${ratio.toFixed(2)}); between shots of one scene change the size by at least ${minRatio}×, or make the cut a link` });
     } else if (a.size === b.size && a.angle === b.angle) {
       items.push({ cut, status: 'warn', message: `${cut}: one scene, the same size (${a.size}) and angle (${a.angle}) on both sides of a cut: it may read as a jump` });
     } else {

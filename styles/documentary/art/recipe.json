@@ -1,0 +1,16 @@
+{
+  "note": "Documentaries prioritise real archival photographs (`scenedesk art find`) and real video clips (`scenedesk media import`). Generated reconstructions are labelled clearly via `kit.citation`.",
+  "prefix": "Naturalistic documentary 35mm still photograph, available daylight, candid observational realism, muted documentary grading:",
+  "kinds": {
+    "anchor": { "suffix": "Wide observational documentary photograph capturing real place and atmosphere in natural light.", "size": "1536x1024", "cutout": false },
+    "character": { "suffix": "Candid environmental portrait in natural light, authentic posture, shallow depth of field.", "size": "1024x1536", "cutout": false },
+    "prop": { "suffix": "Tactile real-world evidence object or archival artifact photographed in natural light.", "size": "1024x1024", "cutout": false },
+    "icon": { "suffix": "Simple flat journalistic map marker or documentary icon on plain dark ground.", "size": "1024x1024", "cutout": false },
+    "scene": { "suffix": "Unstaged field location photograph with natural available lighting and authentic texture.", "size": "1536x1024", "cutout": false }
+  },
+  "framing": {
+    "sizes": { "wide": "wide establishing location view", "medium": "observational medium interview or work shot", "close": "intimate close-up of hands or expression", "detail": "tight archival document or environmental detail" },
+    "angles": { "eye": "honest eye-level documentary camera", "high": "elevated overview of site", "low": "subtle grounded low angle", "top": "overhead archival desk view" }
+  },
+  "avoid": ["glossy studio glamour", "cartoon", "neon sci-fi", "embedded text", "watermarks", "AI plastic skin"]
+}

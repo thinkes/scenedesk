@@ -16,6 +16,7 @@ import { sha256 } from '../../lib/hash.mjs';
 import { libRoot, redact } from '../../lib/home.mjs';
 import { browserFolder, forgetInstalled, readInstalled, recordInstalled } from '../../lib/installed.mjs';
 import { spawnTracked } from '../../lib/proc.mjs';
+import { venvPythonPath } from '../../lib/py.mjs';
 import { doctor } from './doctor.mjs';
 
 const USAGE = 'usage: scenedesk setup [--yes] [--only <item>[,<item>...]]';
@@ -289,10 +290,10 @@ function itemsFor({ libDir, env, assets, say, retryPauseMs }) {
       approximate: true,
       needs: [],
       version: () => hashOfFile(at('requirements.lock')),
-      inPlace: () => existsSync(at('.venv', 'bin', 'python')),
+      inPlace: () => existsSync(venvPythonPath(libDir)),
       async install() {
         const base = await findPython(env, libDir);
-        const python = at('.venv', 'bin', 'python');
+        const python = venvPythonPath(libDir);
         await run('creating the Python environment', base, ['-I', '-m', 'venv', '--clear', at('.venv')]);
         await run('installing the Python packages with pip', python, [
           '-I', '-m', 'pip', 'install',
@@ -313,7 +314,8 @@ function itemsFor({ libDir, env, assets, say, retryPauseMs }) {
       version: () => hashOfFile(at('package-lock.json')),
       inPlace: () => existsSync(at('node_modules', 'playwright-core', 'package.json')),
       async install() {
-        await run('installing the npm packages', 'npm', ['ci', '--ignore-scripts', '--no-audit', '--no-fund']);
+        const npm = process.platform === 'win32' ? 'npm.cmd' : 'npm';
+        await run('installing the npm packages', npm, ['ci', '--ignore-scripts', '--no-audit', '--no-fund']);
         return 'installed';
       },
     },

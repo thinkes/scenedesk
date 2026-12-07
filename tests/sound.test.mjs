@@ -203,10 +203,11 @@ test('the mix: four stems and a premaster; the score ducks under the line; music
   assert.equal(pre.channels[0].length, 6 * SR);
   const voice = readWav(join(dir, 'mix', 'voice.wav')).channels[0];
   assert.ok(near(speechLevel(voice, 1.2 * SR, 2.8 * SR), -20, 0.6));
+  const score = readWav(join(dir, 'music', 'score.wav')).channels[0];
   const music = readWav(join(dir, 'mix', 'music.wav')).channels[0];
-  const under = db(rms(music, 1.5 * SR, 2.5 * SR));
-  const around = db(rms(music, 4.0 * SR, 4.6 * SR));
-  assert.ok(under < around - 6, `music under the line ${under} vs after it ${around}`);
+  const underDuck = db(rms(music, 1.5 * SR, 2.5 * SR)) - db(rms(score, 1.5 * SR, 2.5 * SR));
+  const aroundDuck = db(rms(music, 4.0 * SR, 4.6 * SR)) - db(rms(score, 4.0 * SR, 4.6 * SR));
+  assert.ok(underDuck < aroundDuck - 11.5, `music ducking under the line ${underDuck.toFixed(2)} dB vs after it ${aroundDuck.toFixed(2)} dB`);
   const foley = JSON.parse(await (await import('node:fs/promises')).readFile(join(dir, 'sound', 'foley.json'), 'utf8'));
   assert.deepEqual(foley.map((f) => f.type), ['brush', 'seal', 'transition:ink-bloom']);
   // the animatic preview leaves the foley out

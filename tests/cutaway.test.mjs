@@ -37,6 +37,19 @@ test('every kind of part has faces, a cutaway adds section faces, and a ghost st
   assert.ok(open.faces.some((f) => f.kind === 'inside'), 'cut open: its inside shows');
 });
 
+test('a part inside a cut-open casing is drawn between the casing’s far faces and its near ones', () => {
+  const view = makeView({ x: 0, y: 0, yaw: -28, pitch: 20 });
+  const order = assemble([
+    { id: 'casing', kind: 'cylinder', size: { r: 70, h: 160 }, wall: 10, cut: true },
+    { id: 'piston', kind: 'cylinder', size: { r: 58, h: 30 }, at: [0, 20, 0] },
+  ], view, { cut: 1 });
+  assert.deepEqual(order.map((P) => `${P.id}${P.half ? `/${P.half}` : ''}`), ['casing/back', 'piston', 'casing/front']);
+  const [back, , front] = order;
+  assert.ok(front.faces.some((f) => f.kind === 'section'), 'the cut faces, near the viewer, come after the piston');
+  assert.ok(back.faces.some((f) => f.kind === 'inside' && f.front), 'the far inside wall comes before it');
+  assert.equal(back.faces.length + front.faces.length, assemble([order[0].part], view, { cut: 1 })[0].faces.length, 'every face once');
+});
+
 test('machines, flows, callouts, dimensions and the title block render without pre-render failures', async () => {
   const result = await prerenderChecks(fixturePath('cutaway'), { raster: 'software' });
   assert.equal(result.status, 'pass', JSON.stringify(result.items?.filter((i) => i.status === 'fail'), null, 1));
@@ -57,6 +70,11 @@ test('the grid is the same on every load, the flow moves, and each transition ch
     // the flow at rest and a moment later (s1), then inside each transition: detail view 3, scan line 6, split 9,
     // zoom-through 12, and the push in s5 (12 → 13.9)
     hashes.push([await at(2.5), await at(2.8), await at(3.5), await at(6.5), await at(9.5), await at(12.5), await at(13.5)]);
+    if (i === 0) {
+      // a frame is the same whatever was drawn before it: the zoom-through's margins show paper, not the last frame
+      await at(2.5);
+      assert.equal(await at(12.5), hashes[0][5], 'the zoom-through frame does not depend on the frame before it');
+    }
   }
   assert.deepEqual(hashes[0], hashes[1]);
   assert.equal(new Set(hashes[0]).size, hashes[0].length, 'seven different pictures');

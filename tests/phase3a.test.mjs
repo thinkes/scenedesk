@@ -1,0 +1,161 @@
+// Phase 3A: Windows native compatibility helpers, Node bootstrap, genre contracts, genre-aware checks,
+// and the `scenedesk profile` CLI (init, list, show).
+import assert from 'node:assert/strict';
+import { spawnSync } from 'node:child_process';
+import { existsSync, mkdirSync, symlinkSync, writeFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { test } from 'node:test';
+import { cameraCheck } from '../checks/camera.mjs';
+import { framingCheck } from '../checks/framing.mjs';
+import { hookCheck } from '../checks/hook.mjs';
+import { transitionsCheck } from '../checks/transitions.mjs';
+import { findExecutable } from '../cli/commands/doctor.mjs';
+import { run as runProfile } from '../cli/commands/profile.mjs';
+import { newFilm } from '../lib/film.mjs';
+import { libRoot } from '../lib/home.mjs';
+import { initProfile, listProfiles, loadProfile } from '../lib/profile.mjs';
+import { venvPythonPath } from '../lib/py.mjs';
+import { GENRES, GENRE_CHECKS, genreLayer } from '../lib/settings.mjs';
+import { tmpDir } from './helpers/index.mjs';
+
+const ROOT = libRoot();
+
+test('venvPythonPath and findExecutable handle Windows paths and PATHEXT extensions', () => {
+  assert.match(venvPythonPath('/repo', 'darwin'), /\.venv[\\/]bin[\\/]python$/);
+  assert.match(venvPythonPath('/repo', 'linux'), /\.venv[\\/]bin[\\/]python$/);
+  assert.match(venvPythonPath('C:\\repo', 'win32'), /\.venv[\\/]Scripts[\\/]python\.exe$/);
+
+  const bin = tmpDir('win-bin');
+  writeFileSync(join(bin, 'ffmpeg.exe'), 'stub');
+  writeFileSync(join(bin, 'npm.CMD'), 'stub');
+  const env = { Path: bin, PATHEXT: '.EXE;.CMD;.BAT' };
+  assert.equal(findExecutable('ffmpeg', env, 'win32').toLowerCase(), join(bin, 'ffmpeg.exe').toLowerCase());
+  assert.equal(findExecutable('npm', env, 'win32').toLowerCase(), join(bin, 'npm.cmd').toLowerCase());
+  assert.equal(findExecutable('missing-tool', env, 'win32'), undefined);
+});
+
+test('skill/bootstrap.mjs resolves a linked library and prints SCENEDESK=<path>', () => {
+  const homeDir = tmpDir('boot-mjs-home');
+  symlinkSync(ROOT, join(homeDir, 'lib'), 'dir');
+  const r = spawnSync(process.execPath, [join(ROOT, 'skill', 'bootstrap.mjs')], {
+    encoding: 'utf8',
+    env: { ...process.env, SCENEDESK_HOME: homeDir, SCENEDESK_REPO: '' },
+  });
+  assert.equal(r.status, 0, r.stderr);
+  const last = r.stdout.trim().split(/\r?\n/).at(-1);
+  assert.equal(last, `SCENEDESK=${ROOT}`);
+});
+
+test('genre contracts provide per-genre defaults and allow profile/film overrides', async () => {
+  assert.deepEqual([...GENRES], ['explainer', 'commercial', 'cinema', 'documentary']);
+  assert.equal(genreLayer('commercial').checks.hook.maxSeconds, 3.5);
+  assert.equal(genreLayer('explainer').checks.transitions.perMinute, 2);
+
+  const dir = join(tmpDir('genre-film'), 'spot');
+  const film = await newFilm(dir, { style: 'stick-figure', genre: 'commercial', lang: 'en' });
+  assert.equal(film.json.genre, 'commercial');
+  assert.equal(film.settings.genre, 'commercial');
+  assert.equal(film.settings.checks.hook.maxSeconds, GENRE_CHECKS.commercial.hook.maxSeconds);
+  assert.equal(film.settings.checks.transitions.perMinute, GENRE_CHECKS.commercial.transitions.perMinute);
+  assert.equal(film.settings.checks.camera.maxPanShare, GENRE_CHECKS.commercial.camera.maxPanShare);
+  assert.equal(film.settings.checks.framing.minRatio, GENRE_CHECKS.commercial.framing.minRatio);
+});
+
+test('camera, framing, transitions and hook checks honour genre thresholds', () => {
+  // Pan of 400 px/s at 1920x1080@24fps: > 1920/7 (~274 px/s) fails explainer, passes commercial (0.35 * 1920 = 672)
+  const frames = [];
+  for (let k = 0; k <= 24; k++) {
+    frames.push({ t: k / 24, shot: 's1', camera: { x: (k / 24) * 400, y: 0, push: 0, moving: true, why: 'fast ad pan', follow: false } });
+  }
+  const facts = { fps: 24, size: { w: 1920, h: 1080 }, frames };
+  assert.equal(cameraCheck({ settings: genreLayer('explainer') }, facts).status, 'fail');
+  assert.equal(cameraCheck({ settings: genreLayer('commercial') }, facts).status, 'pass');
+
+  // Framing ratio 1.3x: fails explainer (1.4x), passes commercial (1.25x) and cinema (1.3x)
+  const frameFacts = {
+    shots: [
+      { id: 's1', scene: 'a', size: 'wide', angle: 'eye' },
+      { id: 's2', scene: 'a', size: 'medium', angle: 'eye' },
+    ],
+    frames: [
+      { shot: 's1', assets: [{ h: 100 }] },
+      { shot: 's2', assets: [{ h: 130 }] },
+    ],
+  };
+  assert.equal(framingCheck({ settings: genreLayer('explainer') }, frameFacts).status, 'fail');
+  assert.equal(framingCheck({ settings: genreLayer('commercial') }, frameFacts).status, 'pass');
+  assert.equal(framingCheck({ settings: genreLayer('cinema') }, frameFacts).status, 'pass');
+
+  // 4 transitions in 60s: fails explainer (max 2), passes commercial (max 6)
+  const trFacts = {
+    duration: 60,
+    shots: [10, 20, 30, 40].map((start, i) => ({
+      id: `s${i + 1}`,
+      start,
+      transition: { kind: 'wipe', dur: 0.4, means: 'chapter', why: 'beat' },
+    })),
+  };
+  assert.equal(transitionsCheck({ settings: genreLayer('explainer'), timeline: { marks: [] } }, trFacts).status, 'fail');
+  assert.equal(transitionsCheck({ settings: genreLayer('commercial'), timeline: { marks: [] } }, trFacts).status, 'pass');
+
+  // Hook at 4.2s: commercial fails (> 3.5s), documentary passes (<= 6s), explainer reports info
+  const timeline = { marks: [{ kind: 'hook', line: 'l01', phrase: 'hook', start: 0.5, end: 4.2 }] };
+  assert.equal(hookCheck({ settings: genreLayer('commercial'), timeline }).status, 'fail');
+  assert.equal(hookCheck({ settings: genreLayer('documentary'), timeline }).status, 'pass');
+  assert.equal(hookCheck({ settings: genreLayer('explainer'), timeline }).status, 'info');
+});
+
+test('scenedesk profile init, list, show create and inspect private profiles cleanly', async () => {
+  const prevHome = process.env.SCENEDESK_HOME;
+  const userHome = tmpDir('sd-home');
+  process.env.SCENEDESK_HOME = userHome;
+  try {
+    assert.deepEqual(listProfiles(), []);
+    let out = '';
+    let err = '';
+    const io = {
+      stdout: { write: (s) => (out += s) },
+      stderr: { write: (s) => (err += s) },
+    };
+    const code1 = await runProfile(
+      ['init', 'my-brand', '--lang', 'zh-CN', '--genre', 'commercial', '--presets', '9:16,16:9', '--mode', 'gated', '--hook', '3', '--burn-in', '--cards'],
+      io,
+    );
+    assert.equal(code1, 0, err);
+    assert.match(out, /Created profile 'my-brand'/);
+    assert.deepEqual(listProfiles(), ['my-brand']);
+
+    const p = loadProfile('my-brand');
+    assert.equal(p.json.language, 'zh-CN');
+    assert.equal(p.json.genre, 'commercial');
+    assert.equal(p.json.mode, 'gated');
+    assert.deepEqual(p.json.presets, ['9:16', '16:9']);
+    assert.equal(p.json.checks.hook.maxSeconds, 3);
+    assert.equal(p.json.subtitles.burnIn, true);
+    assert.ok(existsSync(join(p.dir, 'cards', 'title.js')));
+    assert.ok(existsSync(join(p.dir, 'cards', 'end.js')));
+    assert.ok(existsSync(join(p.dir, 'lexicon.json')));
+
+    // Refuses overwrite without --force
+    assert.throws(() => initProfile('my-brand'), /already exists/);
+
+    out = '';
+    assert.equal(await runProfile(['list'], io), 0);
+    assert.equal(out.trim(), 'my-brand');
+
+    out = '';
+    assert.equal(await runProfile(['show', 'my-brand'], io), 0);
+    assert.match(out, /"genre": "commercial"/);
+
+    // New film inherits profile's genre, language, mode and hook threshold
+    const filmDir = join(tmpDir('brand-film'), 'launch');
+    const film = await newFilm(filmDir, { style: 'stick-figure', profile: 'my-brand' });
+    assert.equal(film.settings.genre, 'commercial');
+    assert.equal(film.settings.mode, 'gated');
+    assert.equal(film.settings.checks.hook.maxSeconds, 3);
+    assert.equal(film.json.language, 'zh-CN');
+  } finally {
+    if (prevHome === undefined) delete process.env.SCENEDESK_HOME;
+    else process.env.SCENEDESK_HOME = prevHome;
+  }
+});

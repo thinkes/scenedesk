@@ -1,0 +1,60 @@
+{
+  "slug": "kinetic-type",
+  "name": "Kinetic typography",
+  "genre": "commercial",
+  "topics": ["product launches and teasers", "brand statements and manifestos", "social media ads readable without sound", "bold metrics and pricing comparisons", "event announcements and promos", "fast-paced feature highlights"],
+  "showing": "High-contrast Swiss typographic poster in motion: bold condensed headlines snapping onto a dark obsidian or light studio grid, rolling numbers, sharp accent bars, feature cards and clear call-to-action pills designed to read at a glance even muted",
+  "techniques": ["side-by-side", "counting", "relation-map"],
+  "palette": {
+    "paper": "#101216",
+    "surface": "#1a1e26",
+    "grid": "#242934",
+    "ink": "#f7f7f5",
+    "ink2": "#c6cbd4",
+    "ink3": "#8c94a3",
+    "ink4": "#4c5362",
+    "accent": "#ff4d24",
+    "cobalt": "#38bdf8",
+    "lime": "#a3e635",
+    "white": "#ffffff",
+    "black": "#090a0d"
+  },
+  "fonts": {
+    "en": { "title": "Barlow Semi Condensed", "label": "Barlow Semi Condensed", "subtitle": "Barlow Semi Condensed", "seal": "Barlow Semi Condensed" },
+    "zh": { "title": "LXGW WenKai", "label": "LXGW WenKai", "subtitle": "LXGW WenKai", "seal": "LXGW WenKai" },
+    "ja": { "title": "LXGW WenKai", "label": "LXGW WenKai", "subtitle": "LXGW WenKai", "seal": "LXGW WenKai" },
+    "default": { "title": "Barlow Semi Condensed", "label": "Barlow Semi Condensed", "subtitle": "Barlow Semi Condensed", "seal": "Barlow Semi Condensed" }
+  },
+  "transitions": {
+    "snap-wipe": { "means": ["chapter", "contrast", "place"], "dur": 0.45, "sound": "air" },
+    "band-split": { "means": ["contrast", "chapter", "scale"], "dur": 0.55, "sound": "tap" },
+    "match-cut": { "means": ["link"], "dur": 0.35 },
+    "zoom-through": { "means": ["scale"], "dur": 0.5, "sound": "air" }
+  },
+  "depth": { "haze": 0.12, "maxPush": 0.13 },
+  "light": { "warm": "#ffe1b8", "cool": "#b8d4ff", "presets": "library/light" },
+  "atmosphere": {
+    "dust": { "bed": "synth:room" }
+  },
+  "sound": {
+    "stings": { "perFilm": 4, "comic": false },
+    "bed": "synth:room",
+    "music": { "mood": "bright" },
+    "cues": {
+      "brush": { "sound": "synth:tap", "gainDb": -22, "minSpacing": 0.18 },
+      "write": { "sound": "synth:tap", "gainDb": -24, "minSpacing": 0.2 },
+      "seal": { "sound": "synth:drum", "gainDb": -16, "minSpacing": 0.5 },
+      "tap": { "sound": "synth:tap", "gainDb": -20, "minSpacing": 0.1 },
+      "transition:snap-wipe": { "sound": "synth:air", "gainDb": -18, "minSpacing": 0.5 },
+      "transition:band-split": { "sound": "synth:tap", "gainDb": -18, "minSpacing": 0.5 },
+      "transition:zoom-through": { "sound": "synth:air", "gainDb": -18, "minSpacing": 0.5 },
+      "lightning": { "sound": "synth:drum", "gainDb": -12, "minSpacing": 1.5, "layer": "sting" }
+    }
+  },
+  "art": {
+    "alpha": "key",
+    "balance": "code-drawn typography, grids, counters, bars, cards and call-to-action pills; optional studio product cut-outs or logos imported from the brand",
+    "costNote": "Pure typographic and graphic ads render entirely in code at no cost; product packshots are imported or generated once."
+  },
+  "checks": { "image": { "cleanBorder": 0.92, "paletteP90": 26 } }
+}

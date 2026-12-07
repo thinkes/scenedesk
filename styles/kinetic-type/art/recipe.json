@@ -1,0 +1,26 @@
+{
+  "note": "Kinetic typography ads rely primarily on code-drawn type, counters and cards. Optional product packshots or brand objects are shot on flat studio white and keyed to transparency.",
+  "prefix": "Clean minimalist commercial studio product photography, sharp edges, crisp rim light, Swiss graphic poster clarity:",
+  "kinds": {
+    "anchor": { "suffix": "Minimalist studio commercial visual, high contrast, uncluttered dark slate backdrop, bold silhouette.", "size": "1536x1024", "cutout": false },
+    "character": { "suffix": "A modern stylized figure or hand holding a device, isolated on plain flat white with wide margin, clean studio lighting, no background.", "size": "1024x1536", "cutout": true },
+    "prop": { "suffix": "A single hero consumer product, three-quarter studio packshot, isolated on plain flat white with wide empty margin, no ground shadow, no background.", "size": "1024x1024", "cutout": true },
+    "icon": { "suffix": "A crisp geometric minimalist symbol, flat bold silhouette on plain flat white with wide margin.", "size": "1024x1024", "cutout": true },
+    "scene": { "suffix": "Minimalist architectural studio scene with dramatic clean lighting and negative space for bold typography.", "size": "1536x1024", "cutout": false }
+  },
+  "framing": {
+    "sizes": {
+      "wide": "wide architectural framing with generous negative space",
+      "medium": "medium hero product framing centered cleanly",
+      "close": "close tactile material shot",
+      "detail": "macro precision detail shot"
+    },
+    "angles": {
+      "eye": "clean straight-on eye-level view",
+      "high": "elevated 30-degree product view",
+      "low": "heroic slight low-angle view",
+      "top": "crisp flat-lay overhead view"
+    }
+  },
+  "avoid": ["cluttered backgrounds", "watermarks", "embedded text", "logos", "cheap clip art", "blurry edges"]
+}

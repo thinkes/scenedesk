@@ -27,9 +27,11 @@
     }
   },
   "styles": [
+    "cinematic-postcard",
+    "coloured-pencil",
+    "diorama",
     "ink-wash",
-    "stick-figure",
-    "coloured-pencil"
+    "stick-figure"
   ],
   "licence": "MIT",
   "author": "scenedesk contributors"

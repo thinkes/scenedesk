@@ -23,9 +23,18 @@
     }
   },
   "styles": [
+    "cinematic-postcard",
+    "coloured-pencil",
+    "diorama",
+    "documentary",
+    "editorial-lookbook",
+    "film-noir",
     "ink-wash",
+    "kinetic-type",
+    "neon-hk",
+    "product-demo",
     "stick-figure",
-    "coloured-pencil"
+    "vox-collage"
   ],
   "licence": "MIT",
   "author": "scenedesk contributors"

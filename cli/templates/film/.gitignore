@@ -13,3 +13,6 @@
 /voice/*.wav
 .DS_Store
 /voice/.align/
+/media/clips/
+/media/frames/
+/media/audio/

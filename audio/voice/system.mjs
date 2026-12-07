@@ -1,5 +1,5 @@
-// The computer's own voice, free and offline: macOS `say`, or `espeak-ng` on Linux. It sounds plainer than a
-// paid voice, but a film can be drafted end to end with it, and the timeline aligns it like any other.
+// The computer's own voice, free and offline: macOS `say`, Windows SAPI via PowerShell, or `espeak-ng` on Linux.
+// It sounds plainer than a paid voice, but a film can be drafted end to end with it, and the timeline aligns it.
 // Note: Apple's macOS Software License Agreement restricts System Voices (`say`) to personal, non-commercial use
 // and forbids public sharing or redistribution; replace them with recordings or a licensed voice before publishing.
 import { execFile } from 'node:child_process';
@@ -37,6 +37,7 @@ const baseName = (name) => name.replace(/\s*[(（].*$/, '');
 /** The best installed voice for a language: a premium or enhanced one first, then the usual narrators. */
 export async function bestVoice(language) {
   const base = String(language).split('-')[0];
+  if (process.platform === 'win32') return base === 'zh' ? 'zh-CN' : base === 'ja' ? 'ja-JP' : 'en-US';
   if (process.platform !== 'darwin') return base === 'zh' ? 'cmn' : base;
   const voices = (await macVoices()).filter((v) => !NOVELTY.test(v.name));
   const loc = base === 'zh' ? 'zh_CN' : base === 'en' ? 'en_US' : null;
@@ -60,6 +61,23 @@ export async function synthesize({ text, voice, language = 'en', settings = {} }
       const args = ['-v', chosen, '--file-format=WAVE', '--data-format=LEF32@48000', '-o', file];
       if (settings.rate) args.push('-r', String(settings.rate));
       await run('say', [...args, '--', text]);
+    } else if (process.platform === 'win32') {
+      // Windows SAPI offline speech via PowerShell; text & output path come from env so quotes never break.
+      const ps = [
+        'Add-Type -AssemblyName System.Speech;',
+        '$s = New-Object System.Speech.Synthesis.SpeechSynthesizer;',
+        '$v = $s.GetInstalledVoices() | Where-Object { $_.VoiceInfo.Name -eq $env:SD_VOICE -or $_.VoiceInfo.Culture.Name -like ($env:SD_VOICE + "*") } | Select-Object -First 1;',
+        'if ($v) { $s.SelectVoice($v.VoiceInfo.Name) }',
+        'if ($env:SD_RATE) { $s.Rate = [int]$env:SD_RATE }',
+        '$s.SetOutputToWaveFile($env:SD_OUT);',
+        '$s.Speak($env:SD_TEXT);',
+        '$s.Dispose();',
+      ].join(' ');
+      const env = { ...process.env, SD_VOICE: chosen, SD_OUT: file, SD_TEXT: text, ...(settings.rate ? { SD_RATE: String(settings.rate) } : {}) };
+      await run('powershell', ['-NoProfile', '-NonInteractive', '-Command', ps], { env }).catch((err) => {
+        if (err.code === 'ENOENT') throw new ProviderError('the system voice needs PowerShell with System.Speech on Windows, or choose another provider', { code: 'no-voice' });
+        throw err;
+      });
     } else {
       await run('espeak-ng', ['-v', chosen, '-w', file, ...(settings.rate ? ['-s', String(settings.rate)] : []), '--', text]).catch((err) => {
         if (err.code === 'ENOENT') throw new ProviderError('the system voice needs espeak-ng on Linux; install it with your package manager, or choose another provider', { code: 'no-voice' });
@@ -67,7 +85,8 @@ export async function synthesize({ text, voice, language = 'en', settings = {} }
       });
     }
     const { channels } = await decodeAudio(file);
-    return { pcm: channels[0], sampleRate: 48000, units: { characters: [...text].length }, billed: 0, model: `${process.platform === 'darwin' ? 'say' : 'espeak-ng'}:${chosen}` };
+    const engine = process.platform === 'darwin' ? 'say' : process.platform === 'win32' ? 'sapi' : 'espeak-ng';
+    return { pcm: channels[0], sampleRate: 48000, units: { characters: [...text].length }, billed: 0, model: `${engine}:${chosen}` };
   } finally {
     await rm(dir, { recursive: true, force: true });
   }

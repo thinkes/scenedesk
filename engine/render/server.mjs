@@ -182,6 +182,7 @@ export async function startServer({
   libDir = libRoot(),
   profileDir,
   userLibraryDir = join(home().root, 'library'),
+  userStylesDir = home().styles,
   onNote,
   settings,
 } = {}) {
@@ -221,6 +222,14 @@ export async function startServer({
     if (first === '@scenedesk') {
       const [top, ...inside] = rest;
       if (!LIBRARY_TOPS.has(top)) throw new NotFound();
+      if (top === 'styles' && inside.length > 0) {
+        const [slug, ...restStyle] = inside;
+        const userStyleRoot = join(userStylesDir, slug);
+        if (existsSync(join(userStyleRoot, 'style.json'))) {
+          sendFile(req, res, await fileUnder(userStyleRoot, restStyle));
+          return;
+        }
+      }
       sendFile(req, res, await fileUnder(join(libDir, top), inside));
       return;
     }

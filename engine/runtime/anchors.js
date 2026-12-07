@@ -16,6 +16,7 @@
 // punctuation ignored.
 
 const LINE_ID = /^[a-z0-9-]+$/;
+const BEAT_REF = /^(beat|bar|drop)\.(\d+)$/;
 const OFFSET = /([+-])(\d+(?:\.\d+)?|\.\d+)$/;
 const EDGE = /\.(start|end)$/;
 const PUNCT = /[\p{P}\p{S}\s]/gu;
@@ -30,7 +31,7 @@ const fold = (text) => String(text).normalize('NFKC').toLowerCase().replace(PUNC
 export function parseAnchor(spec) {
   const text = String(spec).trim();
   if (text === '') throw new Error('an anchor must not be empty');
-  const parts = { text, line: null, word: null, n: 1, edge: null, offset: 0, film: false };
+  const parts = { text, line: null, word: null, n: 1, edge: null, offset: 0, film: false, beat: null };
   let rest = text;
   const offset = OFFSET.exec(rest);
   if (offset && offset.index > 0) {
@@ -44,6 +45,13 @@ export function parseAnchor(spec) {
   }
   if (rest === 'film') {
     parts.film = true;
+    return parts;
+  }
+  const beatMatch = BEAT_REF.exec(rest);
+  if (beatMatch) {
+    const index = Number(beatMatch[2]);
+    if (index < 1) throw new Error(`anchor '${text}': ${beatMatch[1]} index starts at 1`);
+    parts.beat = { kind: beatMatch[1], index };
     return parts;
   }
   const at = rest.indexOf('@');
@@ -107,6 +115,19 @@ export function resolveAnchor(spec, timeline) {
   let time;
   if (parts.film) {
     time = parts.edge === 'end' ? timeline.duration : 0;
+  } else if (parts.beat) {
+    const { kind, index } = parts.beat;
+    if (kind === 'drop') {
+      const drops = timeline.drops ?? [];
+      if (index > drops.length) throw new Error(`anchor '${parts.text}': timeline has only ${drops.length} drop(s)`);
+      time = drops[index - 1];
+    } else {
+      const beats = timeline.beats ?? [];
+      const bpb = timeline.beatsPerBar ?? 4;
+      const idx = kind === 'bar' ? (index - 1) * bpb : index - 1;
+      if (idx < 0 || idx >= beats.length) throw new Error(`anchor '${parts.text}': ${kind}.${index} is outside the timeline's ${beats.length} beat(s)`);
+      time = beats[idx];
+    }
   } else {
     const line = byId(parts.line);
     if (!line) throw new Error(`anchor '${parts.text}': there is no line '${parts.line}' in the timeline`);

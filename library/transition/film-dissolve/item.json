@@ -1,0 +1,55 @@
+{
+  "id": "film-dissolve",
+  "kind": "transition",
+  "title": "Film dissolve",
+  "purpose": "A soft photographic cross-dissolve bridging passage of time or quiet mood continuity between plates.",
+  "avoid": "When a sharp contrast or rapid commercial punch is needed.",
+  "moods": [
+    "calm",
+    "wonder"
+  ],
+  "means": [
+    "time",
+    "chapter",
+    "link"
+  ],
+  "engine": "film-dissolve",
+  "tags": [
+    "dissolve",
+    "editorial",
+    "cinema"
+  ],
+  "params": {
+    "dur": {
+      "type": "number",
+      "default": 0.9,
+      "min": 0.4,
+      "max": 1.8,
+      "help": "seconds"
+    },
+    "means": {
+      "type": "enum",
+      "default": "time",
+      "options": [
+        "time",
+        "chapter",
+        "link"
+      ],
+      "help": "what this cut means here"
+    },
+    "why": {
+      "type": "string",
+      "default": "",
+      "help": "why the cut means it, for the treatment"
+    }
+  },
+  "styles": [
+    "cinematic-postcard",
+    "diorama",
+    "documentary",
+    "editorial-lookbook",
+    "film-noir"
+  ],
+  "licence": "MIT",
+  "author": "scenedesk contributors"
+}

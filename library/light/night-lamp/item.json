@@ -30,11 +30,20 @@
     }
   },
   "styles": [
-    "ink-wash",
-    "stick-figure",
-    "sketchnote",
     "archive",
-    "cutaway"
+    "cinematic-postcard",
+    "cutaway",
+    "diorama",
+    "documentary",
+    "editorial-lookbook",
+    "film-noir",
+    "ink-wash",
+    "kinetic-type",
+    "neon-hk",
+    "product-demo",
+    "sketchnote",
+    "stick-figure",
+    "vox-collage"
   ],
   "licence": "MIT",
   "author": "scenedesk contributors"

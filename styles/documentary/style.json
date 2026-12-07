@@ -1,0 +1,61 @@
+{
+  "slug": "documentary",
+  "name": "Documentary",
+  "genre": "documentary",
+  "topics": ["non-fiction mini-documentaries", "biographical profiles and interviews", "historical essays from archival footage", "nature and field reporting", "company origin and founder stories", "investigative journalism and case studies"],
+  "showing": "Broadcast-grade documentary canvas supporting four modes (archival Ken Burns, natural epic, investigative essay, and observational vérité): muted bleach-bypass film grain, full-bleed footage or archival plates, crisp lower-third interviewee titles, source citations, chapter slates and native sync audio",
+  "techniques": ["side-by-side", "counting", "relation-map"],
+  "palette": {
+    "paper": "#16191d",
+    "slate": "#0d1014",
+    "surface": "#22272e",
+    "rule": "#4a5360",
+    "ink": "#f2f1ec",
+    "ink2": "#c9c8c0",
+    "ink3": "#8e9299",
+    "ink4": "#525861",
+    "accent": "#d99b38",
+    "red": "#c44536",
+    "white": "#ffffff",
+    "black": "#090b0e"
+  },
+  "fonts": {
+    "en": { "title": "EB Garamond", "label": "Barlow Semi Condensed", "subtitle": "Barlow Semi Condensed", "seal": "Courier Prime" },
+    "zh": { "title": "LXGW WenKai", "label": "LXGW WenKai", "subtitle": "LXGW WenKai", "seal": "LXGW WenKai" },
+    "ja": { "title": "LXGW WenKai", "label": "LXGW WenKai", "subtitle": "LXGW WenKai", "seal": "LXGW WenKai" },
+    "default": { "title": "EB Garamond", "label": "Barlow Semi Condensed", "subtitle": "Barlow Semi Condensed", "seal": "Courier Prime" }
+  },
+  "transitions": {
+    "film-dissolve": { "means": ["time", "place", "chapter", "link"], "dur": 1.0, "sound": "air" },
+    "fade-black": { "means": ["chapter", "time"], "dur": 1.1, "sound": "air" },
+    "match-cut": { "means": ["link"], "dur": 0.45 },
+    "zoom-through": { "means": ["scale"], "dur": 0.85, "sound": "air" }
+  },
+  "depth": { "haze": 0.2, "maxPush": 0.13 },
+  "light": { "warm": "#f5dfb8", "cool": "#bfd0e2", "presets": "library/light" },
+  "atmosphere": {
+    "dust": { "bed": "synth:room" },
+    "rain": { "bed": "synth:rain" },
+    "mist": { "bed": "synth:wind" }
+  },
+  "sound": {
+    "stings": { "perFilm": 2, "comic": false },
+    "bed": "synth:room",
+    "music": { "mood": "calm" },
+    "cues": {
+      "brush": { "sound": "synth:paper", "gainDb": -26, "minSpacing": 0.8 },
+      "write": { "sound": "synth:tap", "gainDb": -30, "minSpacing": 0.5 },
+      "seal": { "sound": "synth:tap", "gainDb": -22, "minSpacing": 0.8 },
+      "tap": { "sound": "synth:tap", "gainDb": -26, "minSpacing": 0.2 },
+      "transition:film-dissolve": { "sound": "synth:air", "gainDb": -23, "minSpacing": 0.9 },
+      "transition:fade-black": { "sound": "synth:air", "gainDb": -24, "minSpacing": 0.9 },
+      "transition:zoom-through": { "sound": "synth:air", "gainDb": -22, "minSpacing": 0.9 }
+    }
+  },
+  "art": {
+    "alpha": "none",
+    "balance": "real documentary video clips (`kit.clip`) with native sync audio (`scenedesk media sync`), museum or archival photographs (`scenedesk art find`), paired with broadcast lower-thirds, source citations and chapter slates",
+    "costNote": "Real footage, interviews and museum archival photographs cost nothing; keep citations and licences recorded in manifest.json."
+  },
+  "checks": { "image": { "cleanBorder": 0.85, "paletteP90": 28 } }
+}
