@@ -19,6 +19,14 @@ scenedesk 让 AI Agent 用代码制作科普与叙事短片：从一个选题出
 
 ## 环境要求
 
+**支持的操作系统：**
+
+- **macOS**（Apple Silicon / Intel）：完整支持并已完成全链路实测。
+- **Linux**（x86_64 / ARM64）与 **Windows（WSL2）**：代码层面已兼容（POSIX Shell、跨平台 Python 依赖锁、本地草稿语音使用 `espeak-ng`），目前全量测试主要在 macOS 上完成。
+- **Windows 原生（PowerShell / CMD）**：**暂不推荐直接使用**——当前 `setup`、`doctor`、`bootstrap.sh` 等脚本仍有若干 POSIX 假设（如 `.venv/bin/python`、`sh` 入口等）。Windows 用户现阶段建议使用 **WSL2** 运行。
+
+**所需系统软件：**
+
 - Node.js 22 或更高版本
 - ffmpeg 6 或更高版本（需包含 `libx264`）
 - Python 3.11 或更高版本（用于词级时间对齐与语音核对）

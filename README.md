@@ -25,6 +25,14 @@ checks and delivery. Every frame is a pure function of time, so a film rebuilds 
 
 ## Requirements
 
+**Supported platforms:**
+
+- **macOS** (Apple Silicon / Intel): fully supported and tested end-to-end.
+- **Linux** (x86_64 / ARM64) & **Windows via WSL2**: supported in code (POSIX shell, cross-platform Python lockfile, `espeak-ng` for local drafts), though full end-to-end tests have so far been run on macOS.
+- **Windows (native PowerShell / CMD)**: **not recommended yet** — several setup, doctor and shell scripts currently assume a POSIX environment (`.venv/bin/python`, `sh`, `espeak-ng`). Use **WSL2** on Windows for now.
+
+**System software:**
+
 - Node 22 or later
 - ffmpeg 6 or later, built with libx264
 - Python 3.11 or later (for word alignment and the speech check)
