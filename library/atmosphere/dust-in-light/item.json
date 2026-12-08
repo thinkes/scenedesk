@@ -21,11 +21,12 @@
   },
   "styles": [
     "archive",
+    "cinematic-postcard",
     "coloured-pencil",
     "cutaway",
+    "evolution-arena",
     "ink-wash",
-    "kinetic-type",
-    "cinematic-postcard"
+    "kinetic-type"
   ],
   "genres": [
     "any"

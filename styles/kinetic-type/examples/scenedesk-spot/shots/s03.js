@@ -7,7 +7,7 @@ export function draw(f) {
   const b = f.lt / BEAT;
   if (b < 4) {
     const p = Math.min(1, Math.max(0.08, b / 2.6));
-    k.counter({ key: 's3-c1', from: 1, to: 8, suffix: ' STYLES', label: 'EXPLAINER · COMMERCIAL · ONE ENGINE', y: h * 0.44, p });
+    k.counter({ key: 's3-c1', from: 1, to: 9, suffix: ' STYLES', label: 'EXPLAINER · COMMERCIAL · ONE ENGINE', y: h * 0.44, p });
     k.bar({ key: 's3-b1', x: w * 0.2, y: h * 0.72, w: w * 0.6, h: 16, value: 1, p });
   } else {
     const p = Math.min(1, Math.max(0.08, (b - 4) / 2.6));
@@ -15,7 +15,7 @@ export function draw(f) {
       ctx.fillStyle = '#f5f2eb';
       ctx.fillRect(-w * 0.15, -h * 0.15, w * 1.3, h * 1.3);
     }, { z: 1.05 });
-    k.counter({ key: 's3-c2', from: 10, to: 133, suffix: '', label: 'PRESETS · CAMERAS · SOUNDS · RECIPES', color: '#090a0d', y: h * 0.44, p });
+    k.counter({ key: 's3-c2', from: 10, to: 137, suffix: '', label: 'PRESETS · CAMERAS · SOUNDS · RECIPES', color: '#090a0d', y: h * 0.44, p });
     k.text('s3-sub', 'EVERY FRAME DETERMINISTIC', { x: w / 2, y: h * 0.72, size: Math.max(26, h * 0.036), role: 'label', align: 'center', weight: 700, color: '#7a1204', alpha: Math.min(1, p * 2.5) });
   }
 }

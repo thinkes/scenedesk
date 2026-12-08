@@ -1,0 +1,439 @@
+{
+  "name": "contrast",
+  "status": "pass",
+  "summary": "48 text(s), each with enough contrast",
+  "items": [
+    {
+      "id": "co-eyebrow",
+      "text": "SVG CODING BENCHMARK · 2024 – 2026",
+      "role": "label",
+      "t": 2.98,
+      "ratio": 10.89,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "co-title-top",
+      "text": "36 Seconds",
+      "role": "title",
+      "t": 2.98,
+      "ratio": 16.29,
+      "need": 3,
+      "status": "pass"
+    },
+    {
+      "id": "co-title-acc",
+      "text": "3 Labs · 6 Eras",
+      "role": "title",
+      "t": 2.98,
+      "ratio": 10.98,
+      "need": 3,
+      "status": "pass"
+    },
+    {
+      "id": "co-sub",
+      "text": "Same prompt: draw a pelican riding a bicycle in pure SVG",
+      "role": "label",
+      "t": 3.13,
+      "ratio": 10.16,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "co-pill-0",
+      "text": "OpenAI · GPT",
+      "role": "label",
+      "t": 3.28,
+      "ratio": 12.34,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "co-pill-1",
+      "text": "Anthropic · Claude",
+      "role": "label",
+      "t": 3.28,
+      "ratio": 13.13,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "co-pill-2",
+      "text": "Google · Gemini",
+      "role": "label",
+      "t": 3.28,
+      "ratio": 13.44,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "co-wintitle",
+      "text": "pelican-riding-bicycle.svg",
+      "role": "label",
+      "t": 2.38,
+      "ratio": 10.16,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "co-prompt",
+      "text": "> <svg> pelican riding a bicycle",
+      "role": "label",
+      "t": 2.38,
+      "ratio": 10.23,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "lane-0-meta-g0",
+      "text": "OpenAI · 2024.05",
+      "role": "label",
+      "t": 7.58,
+      "ratio": 11.35,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "lane-0-ver-g0",
+      "text": "GPT-4o",
+      "role": "title",
+      "t": 7.58,
+      "ratio": 17.22,
+      "need": 3,
+      "status": "pass"
+    },
+    {
+      "id": "lane-1-meta-g0",
+      "text": "Anthropic · 2024.06",
+      "role": "label",
+      "t": 7.58,
+      "ratio": 11.45,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "lane-1-ver-g0",
+      "text": "Claude 3.5 Sonnet",
+      "role": "title",
+      "t": 7.58,
+      "ratio": 17.34,
+      "need": 3,
+      "status": "pass"
+    },
+    {
+      "id": "lane-2-meta-g0",
+      "text": "Google · 2024.05",
+      "role": "label",
+      "t": 7.58,
+      "ratio": 11.38,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "lane-2-ver-g0",
+      "text": "Gemini 1.5 Pro",
+      "role": "title",
+      "t": 7.58,
+      "ratio": 17.04,
+      "need": 3,
+      "status": "pass"
+    },
+    {
+      "id": "tl-title",
+      "text": "Three Labs · Pelican-on-Bicycle SVG Chronicle",
+      "role": "label",
+      "t": 20.68,
+      "ratio": 14.24,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "tl-start",
+      "text": "2024.05",
+      "role": "label",
+      "t": 20.68,
+      "ratio": 5.09,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "tl-end",
+      "text": "2026.11",
+      "role": "label",
+      "t": 20.68,
+      "ratio": 5.21,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "lane-0-meta-g1",
+      "text": "OpenAI · 2024.09",
+      "role": "label",
+      "t": 12.15,
+      "ratio": 11.15,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "lane-0-ver-g1",
+      "text": "o1-preview",
+      "role": "title",
+      "t": 12.15,
+      "ratio": 17.13,
+      "need": 3,
+      "status": "pass"
+    },
+    {
+      "id": "lane-1-meta-g1",
+      "text": "Anthropic · 2024.10",
+      "role": "label",
+      "t": 12.15,
+      "ratio": 11.32,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "lane-1-ver-g1",
+      "text": "Claude 3.5 (1022)",
+      "role": "title",
+      "t": 12.15,
+      "ratio": 17.27,
+      "need": 3,
+      "status": "pass"
+    },
+    {
+      "id": "lane-2-meta-g1",
+      "text": "Google · 2024.12",
+      "role": "label",
+      "t": 12.15,
+      "ratio": 11.31,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "lane-2-ver-g1",
+      "text": "Gemini 2.0 Flash",
+      "role": "title",
+      "t": 12.15,
+      "ratio": 16.94,
+      "need": 3,
+      "status": "pass"
+    },
+    {
+      "id": "lane-0-meta-g2",
+      "text": "OpenAI · 2025.04",
+      "role": "label",
+      "t": 16.95,
+      "ratio": 11.27,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "lane-0-ver-g2",
+      "text": "OpenAI o3",
+      "role": "title",
+      "t": 16.95,
+      "ratio": 17.11,
+      "need": 3,
+      "status": "pass"
+    },
+    {
+      "id": "lane-1-meta-g2",
+      "text": "Anthropic · 2025.02",
+      "role": "label",
+      "t": 16.95,
+      "ratio": 11.4,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "lane-1-ver-g2",
+      "text": "Claude 3.7 Sonnet",
+      "role": "title",
+      "t": 16.95,
+      "ratio": 17.26,
+      "need": 3,
+      "status": "pass"
+    },
+    {
+      "id": "lane-2-meta-g2",
+      "text": "Google · 2025.03",
+      "role": "label",
+      "t": 16.95,
+      "ratio": 11.27,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "lane-2-ver-g2",
+      "text": "Gemini 2.5 Pro",
+      "role": "title",
+      "t": 16.95,
+      "ratio": 17.05,
+      "need": 3,
+      "status": "pass"
+    },
+    {
+      "id": "lane-0-meta-g3",
+      "text": "OpenAI · 2025.08",
+      "role": "label",
+      "t": 21.75,
+      "ratio": 11.21,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "lane-0-ver-g3",
+      "text": "GPT-5",
+      "role": "title",
+      "t": 21.75,
+      "ratio": 17.27,
+      "need": 3,
+      "status": "pass"
+    },
+    {
+      "id": "lane-1-meta-g3",
+      "text": "Anthropic · 2025.09",
+      "role": "label",
+      "t": 21.75,
+      "ratio": 11.28,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "lane-1-ver-g3",
+      "text": "Claude Sonnet 4.5",
+      "role": "title",
+      "t": 21.75,
+      "ratio": 17.33,
+      "need": 3,
+      "status": "pass"
+    },
+    {
+      "id": "lane-2-meta-g3",
+      "text": "Google · 2025.11",
+      "role": "label",
+      "t": 21.75,
+      "ratio": 11.34,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "lane-2-ver-g3",
+      "text": "Gemini 3 Pro",
+      "role": "title",
+      "t": 21.75,
+      "ratio": 17.12,
+      "need": 3,
+      "status": "pass"
+    },
+    {
+      "id": "lane-0-meta-g4",
+      "text": "OpenAI · 2026.04",
+      "role": "label",
+      "t": 26.55,
+      "ratio": 11.25,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "lane-0-ver-g4",
+      "text": "GPT-5.4 Pro",
+      "role": "title",
+      "t": 26.55,
+      "ratio": 17.17,
+      "need": 3,
+      "status": "pass"
+    },
+    {
+      "id": "lane-1-meta-g4",
+      "text": "Anthropic · 2026.05",
+      "role": "label",
+      "t": 26.55,
+      "ratio": 11.3,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "lane-1-ver-g4",
+      "text": "Claude Opus 5",
+      "role": "title",
+      "t": 26.55,
+      "ratio": 17.33,
+      "need": 3,
+      "status": "pass"
+    },
+    {
+      "id": "lane-2-meta-g4",
+      "text": "Google · 2026.06",
+      "role": "label",
+      "t": 26.55,
+      "ratio": 11.24,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "lane-2-ver-g4",
+      "text": "Gemini 3.8",
+      "role": "title",
+      "t": 26.55,
+      "ratio": 17.26,
+      "need": 3,
+      "status": "pass"
+    },
+    {
+      "id": "lane-0-meta-g5",
+      "text": "OpenAI · 2026.09",
+      "role": "label",
+      "t": 32.45,
+      "ratio": 11.18,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "lane-0-ver-g5",
+      "text": "GPT-6",
+      "role": "title",
+      "t": 32.45,
+      "ratio": 17.34,
+      "need": 3,
+      "status": "pass"
+    },
+    {
+      "id": "lane-1-meta-g5",
+      "text": "Anthropic · 2026.10",
+      "role": "label",
+      "t": 32.45,
+      "ratio": 11.32,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "lane-1-ver-g5",
+      "text": "Claude Opus 5.5",
+      "role": "title",
+      "t": 32.45,
+      "ratio": 17.32,
+      "need": 3,
+      "status": "pass"
+    },
+    {
+      "id": "lane-2-meta-g5",
+      "text": "Google · 2026.11",
+      "role": "label",
+      "t": 32.45,
+      "ratio": 11.27,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "lane-2-ver-g5",
+      "text": "Gemini 4",
+      "role": "title",
+      "t": 32.45,
+      "ratio": 17.21,
+      "need": 3,
+      "status": "pass"
+    }
+  ]
+}

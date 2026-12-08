@@ -1,0 +1,20 @@
+{
+  "id": "portal-zoom",
+  "kind": "transition",
+  "title": "Portal zoom",
+  "purpose": "Exponential camera dive into a 3D preview window with directional radial motion blur, emerging into a multi-lane comparison arena.",
+  "avoid": "More than once per film, or between two equal-scale arena shots.",
+  "styles": ["evolution-arena"],
+  "genres": ["commercial", "explainer"],
+  "moods": ["bright", "wonder", "epic"],
+  "means": ["scale", "chapter"],
+  "engine": "portal-zoom",
+  "params": {
+    "dur": { "type": "number", "default": 0.65, "min": 0.4, "max": 1.1, "help": "seconds" },
+    "means": { "type": "enum", "default": "scale", "options": ["scale", "chapter"], "help": "what this cut means here" },
+    "why": { "type": "string", "default": "dive through the cold-open blueprint portal into the live multi-lane comparison arena", "help": "why the cut means it, for the treatment" }
+  },
+  "tags": ["zoom", "portal", "blur", "3d", "arena"],
+  "licence": "MIT",
+  "author": "scenedesk contributors"
+}

@@ -4,8 +4,8 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Docs: CC BY 4.0](https://img.shields.io/badge/Docs-CC%20BY%204.0-lightgrey.svg)](LICENSE-DOCS)
 [![Node >= 22](https://img.shields.io/badge/node-%3E%3D22-339933?logo=node.js&logoColor=white)](#环境要求)
-[![Styles: 8](https://img.shields.io/badge/styles-8-0f766e)](#八种风格)
-[![Library: 133 items](https://img.shields.io/badge/library-133%20items-2563eb)](#视听素材库)
+[![Styles: 9](https://img.shields.io/badge/styles-9-0f766e)](#九种风格)
+[![Library: 137 items](https://img.shields.io/badge/library-137%20items-2563eb)](#视听素材库)
 [![Agent Skill](https://img.shields.io/badge/agent%20skill-Claude%20Code%20%7C%20Codex%20%7C%20Antigravity-6d28d9)](skill/README.md)
 [![GitHub Stars](https://img.shields.io/github/stars/thinkes/scenedesk?style=flat&logo=github)](https://github.com/thinkes/scenedesk/stargazers)
 [![Last Commit](https://img.shields.io/github/last-commit/thinkes/scenedesk)](https://github.com/thinkes/scenedesk/commits/main)
@@ -16,7 +16,7 @@ scenedesk 让 AI Agent 用代码制作科普短片、商业广告/宣传片、�
 
 > **开发进行中**：scenedesk 正处于活跃开发阶段，接口与风格规范尚未完全定型。
 
-每一部影片都是一个独立文件夹：包含导演阐述（treatment）、脚本、根据真实配音测出的时间轴（或面向无旁白广告的 `--bpm` 节拍时间轴），以及每个镜头对应的一个 JavaScript 模块，目前内置 **8 种精雕视觉风格**（6 种科普与叙事风格 + 2 种商业广告/宣传片标杆风格，详见下方[八种风格](#八种风格)，更多新风格将逐个打磨达标后陆续加入），还可通过 `scenedesk style fork` 派生个人/品牌私有风格、`scenedesk profile init` 沉淀频道档案。一条 `scenedesk` 命令驱动整条管线：配音、美术、视频片段导入与原生音轨混音（`scenedesk media`）、动画、增量分段缓存渲染、音效、配乐、混音母带、字幕、封面、自动化质检与打包交付。每一帧都是时间的纯函数，因此在任何机器上都能像素一致地复现重建。
+每一部影片都是一个独立文件夹：包含导演阐述（treatment）、脚本、根据真实配音测出的时间轴（或面向无旁白广告的 `--bpm` 节拍时间轴），以及每个镜头对应的一个 JavaScript 模块，目前内置 **9 种精雕视觉风格**（6 种科普与叙事风格 + 3 种商业广告/宣传片/多阵营对比标杆风格，详见下方[九种风格](#九种风格)，更多新风格将逐个打磨达标后陆续加入），还可通过 `scenedesk style fork` 派生个人/品牌私有风格、`scenedesk profile init` 沉淀频道档案。一条 `scenedesk` 命令驱动整条管线：配音、美术、视频片段导入与原生音轨混音（`scenedesk media`）、动画、增量分段缓存渲染、音效、配乐、混音母带、字幕、封面、自动化质检与打包交付。每一帧都是时间的纯函数，因此在任何机器上都能像素一致地复现重建。
 
 ## 环境要求
 
@@ -69,7 +69,7 @@ Agent 会确认或发掘选题，撰写导演阐述与脚本，合成旁白，�
 | [checks.md](docs/checks.md) | 全部自动化检查项，以及只能由人判断的部分 |
 | [profiles.md](docs/profiles.md) | 个人/频道私有配置（预算、口播词表、隐私词过滤等） |
 
-## 八种风格
+## 九种风格
 
 ### 科普与叙事（Explainers & Stories）
 
@@ -82,12 +82,13 @@ Agent 会确认或发掘选题，撰写导演阐述与脚本，合成旁白，�
 | `coloured-pencil` | 彩铅插画（Coloured pencil） | 自然与生态、动植物、人体结构、地球圈层、微观生命 | [STYLE.md](styles/coloured-pencil/STYLE.md) |
 | `cutaway` | 线稿剖视图（Line-art cutaway） | 发动机/电机/泵机原理、建筑桥梁结构、日常器物内部剖析 | [STYLE.md](styles/cutaway/STYLE.md) |
 
-### 商业广告与宣传片（Commercial & Anthem）
+### 商业广告、宣传片与多阵营对比（Commercial, Anthem & Benchmark）
 
 | 风格标识 | 名称 | 适用主题 | 规范 |
 |---|---|---|---|
 | `kinetic-type` | 动感排版广告（Kinetic typography） | 苹果 *Don't Blink* 式节拍卡点快闪广告、新品预告、无声信息流、数据宣言 | [STYLE.md](styles/kinetic-type/STYLE.md) |
 | `cinematic-postcard` | 电影明信片（Cinematic postcard） | 城市/文旅宣传片、品牌形象片、工艺美学与风光弧线视觉匹配快切（无旁白、加速鼓点、弧形极简排版） | [STYLE.md](styles/cinematic-postcard/STYLE.md) |
+| `evolution-arena` | 演进竞技场（Evolution arena） | 大模型/产品/技术编年史多阵营同屏对比：3D 分栏极光蓝图开场、穿镜动态模糊、多栏 3D 弹簧翻牌齐步换代与零底噪纯音阶配乐 | [STYLE.md](styles/evolution-arena/STYLE.md) |
 
 > 想要打造专属品牌视觉？运行 `scenedesk style fork <基础风格> <新风格名> --accent "#ff4d6d"` 将任意内置风格派生到 `~/.scenedesk/styles/` 自由定制，并用 `scenedesk profile init <频道名>` 沉淀长期片头片尾、词表与预算规则。
 
@@ -98,9 +99,9 @@ Agent 会确认或发掘选题，撰写导演阐述与脚本，合成旁白，�
 | `atmosphere`（天气与氛围） | 6 | 尘埃光束、细雨、雪花、薄雾、烟霭、落花 |
 | `camera`（运镜） | 16 | 推进建立、呼吸定镜、跟随、后拉揭示、拉焦（`rack-focus`）、荷兰倾角（`dutch-tilt`）、急推（`snap-zoom`）、画卷漫游等 |
 | `light`（光影） | 11 | 逆光、晨光、暮色、暗角聚光、烛火闪烁、夜灯、闪电等 |
-| `recipe`（镜头配方） | 29 | 科普、商业广告、剧情与纪录片体裁通用镜头配方（开场、反转、卖点、正反打、访谈、落版等） |
-| `sound`（CC0 音效与电影音效包） | 41 | 33 个代码合成通用音效 + 8 个内置 CC0 电影级音效（`pack:cine-*`：转场呼啸、4 秒张力上升、重低音落点、大锣、铃音、晨风底噪；另内置 17 个 VSCO-2-CE 音乐厅 CC0 乐器采样，并支持 `scenedesk library audio-dir` 挂载本地私有音频库） |
-| `transition`（转场） | 30 | 水墨晕染、纸页翻动、荧光笔扫过、卡点擦除、分屏揭幕、光学光晕（`light-bloom`）、地平线叠化（`horizon-dissolve`）等 |
+| `recipe`（镜头配方） | 30 | 科普、商业广告、剧情、纪录片与多阵营编年史对比（`evolution-chronicle`）镜头配方 |
+| `sound`（CC0 音效与电影音效包） | 43 | 33 个代码合成通用音效 + 10 个内置 CC0 电影级音效（`pack:cine-*`：转场呼啸、零底噪穿镜低频扫频 `cine-sub-whoosh`、纯音阶换代提示 `cine-step-chime`、4 秒张力上升、重低音落点、大锣、铃音、晨风；另内置 17 个 VSCO-2-CE 音乐厅 CC0 乐器采样，并支持 `scenedesk library audio-dir` 挂载本地私有音频库） |
+| `transition`（转场） | 31 | 水墨晕染、纸页翻动、荧光笔扫过、卡点擦除、分屏揭幕、光学光晕（`light-bloom`）、地平线叠化（`horizon-dissolve`）、穿镜动态模糊（`portal-zoom`）等 |
 
 运行 `npm run gen:index` 会重新生成 `library/index.json` 以及英文 README 中的统计表；运行 `scenedesk library gallery` 会为每个素材项生成演示短片（音效会生成试听与波形）及可浏览的画廊页面。
 

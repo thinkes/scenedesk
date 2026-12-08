@@ -26,8 +26,9 @@
     }
   },
   "styles": [
-    "ink-wash",
-    "cinematic-postcard"
+    "cinematic-postcard",
+    "evolution-arena",
+    "ink-wash"
   ],
   "genres": [
     "any"

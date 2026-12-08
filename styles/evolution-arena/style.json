@@ -1,0 +1,62 @@
+{
+  "slug": "evolution-arena",
+  "name": "Evolution arena",
+  "genre": "commercial",
+  "topics": [
+    "multi-faction AI model and benchmark chronicles",
+    "product and hardware generational comparisons",
+    "software, UI and graphics evolution timelines",
+    "side-by-side technical showdowns without narration",
+    "multi-era visual progress reels with 3D cold open"
+  ],
+  "showing": "Dark obsidian-aurora widescreen stage with a 3D split-hero blueprint cold open, radial motion-blur portal zoom, and a clean 2-to-4-lane synchronous evolution arena with 3D spring-flip version headers, uncluttered live animated viewports, and zero-noise tonal audio",
+  "techniques": ["side-by-side", "counting"],
+  "palette": {
+    "paper": "#060913",
+    "surface": "#0e1526",
+    "surface2": "#141d33",
+    "grid": "#1a243b",
+    "ink": "#f4f7fc",
+    "ink2": "#a3b1c6",
+    "ink3": "#64748b",
+    "teal": "#2dd4bf",
+    "amber": "#fb923c",
+    "sky": "#60a5fa",
+    "violet": "#a78bfa",
+    "accent": "#2dd4bf",
+    "white": "#ffffff",
+    "black": "#04060c"
+  },
+  "fonts": {
+    "en": { "title": "Barlow Semi Condensed", "label": "Barlow Semi Condensed", "subtitle": "Barlow Semi Condensed", "seal": "Courier Prime" },
+    "zh": { "title": "LXGW WenKai", "label": "LXGW WenKai", "subtitle": "LXGW WenKai", "seal": "Courier Prime" },
+    "ja": { "title": "LXGW WenKai", "label": "LXGW WenKai", "subtitle": "LXGW WenKai", "seal": "Courier Prime" },
+    "default": { "title": "Barlow Semi Condensed", "label": "Barlow Semi Condensed", "subtitle": "Barlow Semi Condensed", "seal": "Courier Prime" }
+  },
+  "transitions": {
+    "portal-zoom": { "means": ["scale", "chapter"], "dur": 0.65, "sound": "air" },
+    "match-cut": { "means": ["link"], "dur": 0.35 }
+  },
+  "depth": { "haze": 0.08, "maxPush": 0.1 },
+  "light": { "warm": "#ffe1b8", "cool": "#b8d4ff", "presets": "library/light" },
+  "atmosphere": {
+    "dust": { "bed": "synth:room" }
+  },
+  "sound": {
+    "stings": { "perFilm": 2, "comic": false },
+    "bed": null,
+    "music": { "mood": "bright", "world": "chrono-pulse" },
+    "cues": {
+      "brush": { "sound": "pack:cine-step-chime", "gainDb": -22, "minSpacing": 1.2 },
+      "write": { "sound": "synth:tap", "gainDb": -26, "minSpacing": 0.4 },
+      "tap": { "sound": "pack:cine-step-chime", "gainDb": -16, "minSpacing": 1.2 },
+      "transition:portal-zoom": { "sound": "pack:cine-sub-whoosh", "gainDb": -12, "minSpacing": 0.8 }
+    }
+  },
+  "art": {
+    "alpha": "none",
+    "balance": "live code-drawn animations, interactive SVG/Canvas renders, or synchronized imported clips/screenshots displayed inside clean multi-lane comparison viewports with zero in-frame clutter",
+    "costNote": "Live procedural code comparisons and SVG benchmarks render entirely in code at no cost; real clips or screenshots are imported once with provenance."
+  },
+  "checks": { "image": { "cleanBorder": 0, "paletteP90": 90 } }
+}

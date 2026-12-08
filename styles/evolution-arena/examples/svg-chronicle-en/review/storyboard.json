@@ -1,0 +1,123 @@
+{
+ "rows": [
+  {
+   "n": 1,
+   "id": "s01",
+   "start": 0,
+   "end": 4.8,
+   "duration": 4.8,
+   "chapter": null,
+   "scene": "cold-open",
+   "size": "wide",
+   "angle": "eye",
+   "narration": [],
+   "screen": [],
+   "camera": {
+    "move": "pushes in 1%",
+    "why": [
+     {
+      "t": 0,
+      "why": "hold on the picture while it is spoken about"
+     },
+     {
+      "t": 4.8,
+      "why": "a breath of movement so the picture is alive"
+     }
+    ]
+   },
+   "light": {
+    "changes": "steady",
+    "why": [
+     {
+      "t": 0,
+      "why": "plain daylight: nothing to remark on"
+     }
+    ]
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": null,
+   "cut": null,
+   "sound": {},
+   "music": [
+    "score"
+   ]
+  },
+  {
+   "n": 2,
+   "id": "s02",
+   "start": 4.8,
+   "end": 36,
+   "duration": 31.2,
+   "chapter": null,
+   "scene": "arena",
+   "size": "wide",
+   "angle": "eye",
+   "narration": [],
+   "screen": [],
+   "camera": {
+    "move": "pushes in 1%",
+    "why": [
+     {
+      "t": 4.8,
+      "why": "hold on the picture while it is spoken about"
+     },
+     {
+      "t": 36,
+      "why": "a breath of movement so the picture is alive"
+     }
+    ]
+   },
+   "light": {
+    "changes": "steady",
+    "why": [
+     {
+      "t": 4.8,
+      "why": "plain daylight: nothing to remark on"
+     }
+    ]
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": {
+    "kind": "portal-zoom",
+    "dur": 0.65,
+    "means": "scale",
+    "why": "dive through the cold-open blueprint portal into the live multi-lane comparison arena"
+   },
+   "cut": null,
+   "sound": {
+    "transition:portal-zoom": 1
+   },
+   "music": [
+    "score"
+   ]
+  }
+ ],
+ "summary": {
+  "shots": 2,
+  "duration": 36,
+  "meanShot": 18,
+  "shortest": 4.8,
+  "longest": 31.2,
+  "sizes": {
+   "wide": 2
+  },
+  "angles": {
+   "eye": 2
+  },
+  "transitions": 1,
+  "transitionsPerMinute": 1.67,
+  "unnarrated": [
+   "s01",
+   "s02"
+  ],
+  "unreasoned": []
+ }
+}

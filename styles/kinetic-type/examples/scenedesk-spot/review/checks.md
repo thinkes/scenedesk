@@ -7,7 +7,7 @@
 | framing | pass | 0 cut(s) within a scene, none a jump |
 | camera | pass | 6 move(s), all within 864 px/s |
 | transitions | pass | 3 transition(s), at most 6 allowed, none over the hook or a key phrase |
-| contrast | pass | 46 text(s), each with enough contrast |
+| contrast | pass | 47 text(s), each with enough contrast |
 | render | pass | all 10 pre-render checks pass (gpu) |
 | loudness | pass | -14.1 LUFS (target -14), true peak -2.2 dBTP (ceiling -1), range 4.8 LU |
 | speech | info | no narration to check yet |

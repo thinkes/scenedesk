@@ -162,7 +162,7 @@ Cues name sounds by where they come from:
 | Name | Where it comes from |
 |---|---|
 | `synth:<kind>` | made in code on the spot: paper, brush, seal, ink, tap, room, wind, rain, air, heartbeat, bubble, tick, static, thunder, gong, bell, drum, coin, abacus, bird, hooves, beep, boing |
-| `pack:<id>` | built-in CC0 sound packs: `scenedesk-v1` (33 synth sounds rendered on the spot) and `scenedesk-cinema-v1` (`library/sounds/scenedesk-cinema-v1/`, 8 cinema FX: `cine-whoosh-fast`, `cine-whoosh-deep`, `cine-sub-drop`, `cine-riser-4s`, `cine-impact-hit`, `cine-gong-swell`, `cine-chime-shimmer`, `cine-wind-dawn`; plus 17 VSCO-2-CE concert-hall samples in `library/audio/samples/` powering `anthem` scores) |
+| `pack:<id>` | built-in CC0 sound packs: `scenedesk-v1` (33 synth sounds rendered on the spot) and `scenedesk-cinema-v1` (`library/sounds/scenedesk-cinema-v1/`, 10 cinema FX: `cine-whoosh-fast`, `cine-whoosh-deep`, `cine-sub-drop`, `cine-riser-4s`, `cine-impact-hit`, `cine-gong-swell`, `cine-chime-shimmer`, `cine-wind-dawn`, `cine-sub-whoosh`, `cine-step-chime`; plus 17 VSCO-2-CE concert-hall samples in `library/audio/samples/` powering `anthem` & `chrono-pulse` scores) |
 | `user:<id>` | your own: promoted or installed, a folder `<user data>/sounds/<id>/` of takes, or a relative path inside your local audio folder (`scenedesk library audio-dir <folder>`) |
 
 If you keep your own sound and music collection in a folder on your machine, point scenedesk at it once instead of

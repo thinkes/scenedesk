@@ -3,8 +3,9 @@
   "kind": "camera",
   "title": "Snap zoom",
   "styles": [
-    "kinetic-type",
-    "cinematic-postcard"
+    "cinematic-postcard",
+    "evolution-arena",
+    "kinetic-type"
   ],
   "genres": [
     "cinema",

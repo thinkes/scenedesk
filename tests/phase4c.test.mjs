@@ -311,11 +311,17 @@ test('bundled CC0 acoustic samples and cinema FX pack decode cleanly and resolve
 
   const fxManifest = bundledFx();
   assert.ok(fxManifest && fxManifest.licence === 'CC0-1.0');
-  assert.equal(fxManifest.sounds.length, 8);
+  assert.ok(fxManifest.sounds.length >= 10);
   const riser = sampleFx('cine-riser-4s', { velocity: 0.8 });
   assert.ok(riser && riser[0].length > 3 * SR && rms(riser[0], 0, riser[0].length) > 0.01);
   const subDrop = sampleFx('cine-sub-drop', { velocity: 0.8 });
   assert.ok(subDrop && rms(subDrop[0], 0, subDrop[0].length) > 0.01);
+  const subWhoosh = await resolveSound('pack:cine-sub-whoosh');
+  assert.equal(subWhoosh.layer, 'transition');
+  assert.ok(rms(subWhoosh.takes[0].pcm) > 0.01);
+  const stepChime = await resolveSound('pack:cine-step-chime');
+  assert.equal(stepChime.layer, 'accent');
+  assert.ok(rms(stepChime.takes[0].pcm) > 0.01);
 
   const whoosh = await resolveSound('pack:cine-whoosh-deep');
   assert.equal(whoosh.layer, 'transition');

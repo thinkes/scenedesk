@@ -1,0 +1,18 @@
+{
+  "id": "evolution-chronicle",
+  "kind": "recipe",
+  "title": "Multi-faction evolution chronicle",
+  "purpose": "Two-act 3D split-hero cold open diving via radial portal-zoom into a clean 2-to-4-lane synchronous generational arena with 3D spring-flip headers and zero in-frame clutter.",
+  "avoid": "Single-subject narrative stories or voiceover explainers that need sequential single-frame reveals.",
+  "styles": ["evolution-arena"],
+  "genres": ["commercial", "explainer"],
+  "moods": ["bright", "wonder", "epic"],
+  "uses": ["hold-breathe", "portal-zoom", "day"],
+  "params": {
+    "generations": { "type": "number", "default": 6, "min": 3, "max": 10, "help": "synchronous generational milestones" },
+    "stepSeconds": { "type": "number", "default": 4.8, "min": 3.0, "max": 8.0, "help": "seconds per generation before the finale" }
+  },
+  "tags": ["chronicle", "comparison", "benchmark", "timeline", "evolution", "arena", "3d"],
+  "licence": "MIT",
+  "author": "scenedesk contributors"
+}

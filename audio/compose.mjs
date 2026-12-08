@@ -9,6 +9,7 @@
 //   chamber-whimsy Wes Anderson diorama: dry staccato pizzicato, glockenspiel, harpsichord, crisp snare march
 //   jazz-noir      1940s Film Noir: walking upright double bass, smoky tremolo vibraphone, swung brushed ride
 //   doc-pulse      Investigative documentary: understated pulsing muted piano ostinato & solemn cello pedal
+//   chrono-pulse   Clean noise-free dark-tech pulse: warm sine sub, plucked piano/harp arpeggios, soft harmonic step chimes
 import { rngSeeded } from '../engine/runtime/random.js';
 import { SR, addInto, biquad, filter, noise, normalizePeak, pan, reverb } from './dsp.mjs';
 import { sampleChord, sampleFx, sampleHit, sampleNote } from './sampler.mjs';
@@ -25,6 +26,7 @@ export const WORLDS = Object.freeze({
   'chamber-whimsy': 'dry symmetrical chamber score: staccato pizzicato strings, glockenspiel, harpsichord and toy snare',
   'jazz-noir': '1940s smoky midnight jazz: walking upright bass, tremolo vibraphone minor-9th chords and brushed ride',
   'doc-pulse': 'understated documentary bed: pulsing muted piano ostinato and solemn sustained cello',
+  'chrono-pulse': 'clean noise-free tech chronicle pulse: warm sub-bass, soft piano/harp arpeggios, ambient chords and crystalline milestone chimes',
 });
 
 export const MOODS = {
@@ -1134,11 +1136,142 @@ function composeAnthem(timeline, { mood, seed }) {
   return { left, right, mood, world: 'anthem', plan };
 }
 
+/** Clean, zero-noise dark-tech pulse for multi-lane evolution chronicles and benchmark arenas. */
+function composeChronoPulse(timeline, { mood, seed }) {
+  const duration = timeline.duration;
+  const n = Math.round((duration + 0.5) * SR);
+  const L = new Float32Array(n);
+  const R = new Float32Array(n);
+  const grid = gridOf(timeline);
+  const bpm = grid ? grid.bpm : 100;
+  const beat = 60 / bpm;
+  const bpb = grid?.beatsPerBar ?? 4;
+  const lines = timeline.lines ?? [];
+  const speaking = (t) => lines.some((l) => t >= l.start - 0.1 && t < l.end + 0.2);
+
+  const place = (mono, at, panTo, g = 1) => {
+    if (at < -0.01 || at >= duration) return;
+    const [l, rr] = pan(mono, panTo);
+    addInto(L, l, Math.max(0, Math.round(at * SR)), g);
+    addInto(R, rr, Math.max(0, Math.round(at * SR)), g);
+  };
+  const placeStereo = (pair, at, g = 1) => {
+    if (!pair || at < -0.01 || at >= duration) return;
+    const s = Math.max(0, Math.round(at * SR));
+    addInto(L, pair[0], s, g);
+    addInto(R, pair[1], s, g);
+  };
+
+  // Pure tonal soft kick (zero noise hiss — pure pitched sine drop 105 Hz -> 42 Hz)
+  const softSubKick = (vel) => {
+    const kn = Math.round(0.24 * SR);
+    const out = new Float32Array(kn);
+    let ph = 0;
+    for (let i = 0; i < kn; i++) {
+      const t = i / SR;
+      ph += (2 * Math.PI * (42 + 65 * Math.exp(-t / 0.032))) / SR;
+      out[i] = Math.sin(ph) * Math.min(1, t / 0.004) * Math.exp(-t / 0.095) * vel * 0.72;
+    }
+    return out;
+  };
+
+  // Pure glassy marimba-sine pluck (zero broadband noise)
+  const cleanPluck = (f, durS, vel) => {
+    const pn = Math.round(durS * SR);
+    const out = new Float32Array(pn);
+    for (let i = 0; i < pn; i++) {
+      const t = i / SR;
+      const e = Math.min(1, t / 0.004) * Math.exp(-t / (durS * 0.34));
+      out[i] = (Math.sin(2 * Math.PI * f * t) * 0.78 + Math.sin(2 * Math.PI * f * 2 * t) * 0.16 * Math.exp(-t / 0.08)) * e * vel;
+    }
+    return out;
+  };
+
+  // Sleek modern Lydian / Minor-9th tech progression: Am9 -> Fmaj7 -> Cmaj9 -> G6
+  const prog = [
+    { bass: 45, pad: [57, 64, 67, 71], arp: [69, 71, 76, 79, 76, 71, 69, 64] },
+    { bass: 41, pad: [53, 60, 64, 69], arp: [65, 69, 72, 76, 72, 69, 65, 60] },
+    { bass: 48, pad: [60, 64, 67, 74], arp: [72, 74, 76, 79, 76, 74, 72, 67] },
+    { bass: 43, pad: [55, 62, 64, 71], arp: [67, 71, 74, 76, 74, 71, 67, 62] },
+  ];
+
+  // Optional step marks (generation flips) and portal mark in timeline.marks
+  const stepMarks = (timeline.marks ?? []).filter((m) => m.kind === 'step');
+  const portalMark = (timeline.marks ?? []).find((m) => m.kind === 'portal');
+  const startPulse = portalMark ? portalMark.start : beat * 4;
+
+  const barLen = beat * bpb;
+  const totalHalf = Math.floor(duration / (beat * 0.5));
+  for (let h = 0; h <= totalHalf; h++) {
+    const at = h * (beat * 0.5);
+    if (at >= duration - 0.5) break;
+    const barIdx = Math.floor(h / (bpb * 2));
+    const step = h % (bpb * 2);
+    const ch = prog[barIdx % prog.length];
+    const inIntro = at < startPulse - 0.05;
+    const quiet = speaking(at);
+    const q = (quiet ? 0.6 : 1) * (inIntro ? 0.62 : 1);
+
+    // Warm airy chord bed on each bar downbeat (zero hiss)
+    if (step === 0) {
+      const padLen = Math.min(barLen * 1.06, duration - at);
+      const [pl, pr] = warmPad(ch.pad, Math.max(0.4, padLen), 0.28 * q);
+      addInto(L, pl, Math.round(at * SR));
+      addInto(R, pr, Math.round(at * SR));
+      // Warm sustained low sine bass root
+      const bLen = Math.min(barLen * 0.96, duration - at);
+      const bN = Math.round(bLen * SR);
+      const bassBuf = new Float32Array(bN);
+      const bf = hz(ch.bass);
+      for (let i = 0; i < bN; i++) {
+        const t = i / SR;
+        const env = Math.min(1, t / 0.035) * Math.min(1, (bLen - t) / 0.14) * (0.34 + 0.12 * Math.exp(-t / 0.5));
+        bassBuf[i] = (Math.sin(2 * Math.PI * bf * t) * 0.85 + Math.sin(2 * Math.PI * bf * 2 * t) * 0.15) * env * q;
+      }
+      place(bassBuf, at, 0, 0.82);
+    }
+
+    // Gentle muted sub-kick heartbeat once the arena opens
+    if (!inIntro && (step === 0 || step === 4)) {
+      place(softSubKick((step === 0 ? 0.72 : 0.48) * q), at, 0, 0.82);
+    }
+
+    // Crisp crystalline plucked arpeggio moving steadily forward
+    const midi = ch.arp[step % ch.arp.length];
+    const accent = step === 0 || step === 3 || step === 6 ? 0.42 : 0.26;
+    const panPos = step % 2 === 0 ? -0.26 : 0.26;
+    if (!inIntro || step % 2 === 0) {
+      const hp = sampleNote('harp', midi, beat * 1.1, accent * 0.65 * q, { attack: 0.004, release: 0.25, panBias: panPos });
+      if (hp && step % 2 === 0) placeStereo(hp, at, 0.78);
+      else place(cleanPluck(hz(midi), beat * 0.95, accent * 0.52 * q), at, panPos, 0.72);
+    }
+  }
+
+  // Layer clean noise-free tonal step chimes on every synchronous generation milestone mark
+  stepMarks.forEach((m, idx) => {
+    const ch = sampleFx('cine-step-chime', { velocity: idx === stepMarks.length - 1 ? 0.68 : 0.48, rate: idx === stepMarks.length - 1 ? 1.122 : 1.0 });
+    if (ch) placeStereo(ch, m.start, 0.72);
+    else place(cleanPluck(hz(81 + (idx % 3) * 2), 1.1, 0.36), m.start, 0, 0.7);
+  });
+
+  // Gentle open final chord decay
+  const closeAt = Math.max(0, duration - 3.2);
+  const finPiano = sampleChord('piano', [57, 64, 69, 71, 76], Math.min(3.1, duration - closeAt), 0.46, { attack: 0.02, release: 1.1 });
+  if (finPiano) placeStereo(finPiano, closeAt, 0.65);
+
+  const plan = [
+    { section: 'cold-open', from: 0, to: Math.min(duration, startPulse), lead: 'ambient aurora pad & sparse harp' },
+    { section: 'arena', from: Math.min(duration, startPulse), to: duration, lead: 'clean sub-pulse, plucked arpeggios & harmonic step chimes' },
+  ];
+  const { left, right } = finishScore(L, R, duration, { room: 0.58, damp: 0.46, wet: 0.18, fadeIn: 0.25, fadeOut: 1.6 });
+  return { left, right, mood, world: 'chrono-pulse', plan };
+}
+
 // ------------------------------------------------------------------------------------------- main entrypoint
 
 /**
  * Compose a score for a timeline. Pass `world` to select a genre-authentic sound world
- * (`pentatonic`, `stomp`, `groove`, `cinematic`, `anthem`, `waltz-noir`, `chamber-whimsy`, `jazz-noir`, `doc-pulse`).
+ * (`pentatonic`, `stomp`, `groove`, `cinematic`, `anthem`, `waltz-noir`, `chamber-whimsy`, `jazz-noir`, `doc-pulse`, `chrono-pulse`).
  * Defaults to `pentatonic` for full compatibility with classic explainer styles.
  * @param {object} timeline
  * @param {{ mood?: string, world?: string, seed?: number }} [options]
@@ -1157,6 +1290,7 @@ export function compose(timeline, { mood = 'calm', world = 'pentatonic', seed = 
   if (world === 'chamber-whimsy') return composeChamberWhimsy(timeline, { mood, seed });
   if (world === 'jazz-noir') return composeJazzNoir(timeline, { mood, seed });
   if (world === 'doc-pulse') return composeDocPulse(timeline, { mood, seed });
+  if (world === 'chrono-pulse') return composeChronoPulse(timeline, { mood, seed });
 
   // Classic Chinese pentatonic composer (ink-wash & hand-drawn explainers)
   const r = rngSeeded(seed, 'score', mood);

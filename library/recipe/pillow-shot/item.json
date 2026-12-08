@@ -23,11 +23,12 @@
     }
   },
   "styles": [
+    "cinematic-postcard",
     "coloured-pencil",
+    "evolution-arena",
     "ink-wash",
     "kinetic-type",
-    "stick-figure",
-    "cinematic-postcard"
+    "stick-figure"
   ],
   "genres": [
     "explainer",

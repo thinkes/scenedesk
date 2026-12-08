@@ -6,11 +6,12 @@
   "purpose": "Motes of dust floating in a shaft of light: an old room, the past, stillness.",
   "styles": [
    "archive",
+   "cinematic-postcard",
    "coloured-pencil",
    "cutaway",
+   "evolution-arena",
    "ink-wash",
-   "kinetic-type",
-   "cinematic-postcard"
+   "kinetic-type"
   ],
   "genres": [
    "any"
@@ -134,8 +135,9 @@
   "title": "Dutch tilt",
   "purpose": "tilt the horizon off-kilter to create immediate noir suspense, unease, or visual tension",
   "styles": [
-   "kinetic-type",
-   "cinematic-postcard"
+   "cinematic-postcard",
+   "evolution-arena",
+   "kinetic-type"
   ],
   "genres": [
    "cinema",
@@ -155,13 +157,14 @@
   "purpose": "The whole place first, so the viewer knows where they are; then a slow push toward what the story is about.",
   "styles": [
    "archive",
+   "cinematic-postcard",
    "coloured-pencil",
    "cutaway",
+   "evolution-arena",
    "ink-wash",
    "kinetic-type",
    "sketchnote",
-   "stick-figure",
-   "cinematic-postcard"
+   "stick-figure"
   ],
   "genres": [
    "any"
@@ -181,13 +184,14 @@
   "purpose": "The camera keeps pace with something that moves (a rider, a walker, a car, a bird), so it stays where the eye expects it.",
   "styles": [
    "archive",
+   "cinematic-postcard",
    "coloured-pencil",
    "cutaway",
+   "evolution-arena",
    "ink-wash",
    "kinetic-type",
    "sketchnote",
-   "stick-figure",
-   "cinematic-postcard"
+   "stick-figure"
   ],
   "genres": [
    "any"
@@ -207,13 +211,14 @@
   "purpose": "A held frame with a push so slight it is felt rather than seen: a still picture stays alive while the voice speaks or the silence holds.",
   "styles": [
    "archive",
+   "cinematic-postcard",
    "coloured-pencil",
    "cutaway",
+   "evolution-arena",
    "ink-wash",
    "kinetic-type",
    "sketchnote",
-   "stick-figure",
-   "cinematic-postcard"
+   "stick-figure"
   ],
   "genres": [
    "any"
@@ -233,13 +238,14 @@
   "purpose": "Shift sharpness from one depth plane to another without moving the frame, guiding the eye from foreground to background (or back) to reveal a second presence or detail.",
   "styles": [
    "archive",
+   "cinematic-postcard",
    "coloured-pencil",
    "cutaway",
+   "evolution-arena",
    "ink-wash",
    "kinetic-type",
    "sketchnote",
-   "stick-figure",
-   "cinematic-postcard"
+   "stick-figure"
   ],
   "genres": [
    "cinema",
@@ -264,13 +270,14 @@
   "purpose": "Back to a framing the film has used before (often the opening): the same view, now understood differently.",
   "styles": [
    "archive",
+   "cinematic-postcard",
    "coloured-pencil",
    "cutaway",
+   "evolution-arena",
    "ink-wash",
    "kinetic-type",
    "sketchnote",
-   "stick-figure",
-   "cinematic-postcard"
+   "stick-figure"
   ],
   "genres": [
    "any"
@@ -290,13 +297,14 @@
   "purpose": "A detail first, then the camera pulls back to show what it belongs to: the surprise is in the context.",
   "styles": [
    "archive",
+   "cinematic-postcard",
    "coloured-pencil",
    "cutaway",
+   "evolution-arena",
    "ink-wash",
    "kinetic-type",
    "sketchnote",
-   "stick-figure",
-   "cinematic-postcard"
+   "stick-figure"
   ],
   "genres": [
    "any"
@@ -315,13 +323,14 @@
   "purpose": "The camera rises: from the ground to the sky, from the people to the city or the peaks; a lift of feeling, or the scale of the place.",
   "styles": [
    "archive",
+   "cinematic-postcard",
    "coloured-pencil",
    "cutaway",
+   "evolution-arena",
    "ink-wash",
    "kinetic-type",
    "sketchnote",
-   "stick-figure",
-   "cinematic-postcard"
+   "stick-figure"
   ],
   "genres": [
    "any"
@@ -341,13 +350,14 @@
   "purpose": "Push all the way in, bringing the subject to the centre: something small is about to matter.",
   "styles": [
    "archive",
+   "cinematic-postcard",
    "coloured-pencil",
    "cutaway",
+   "evolution-arena",
    "ink-wash",
    "kinetic-type",
    "sketchnote",
-   "stick-figure",
-   "cinematic-postcard"
+   "stick-figure"
   ],
   "genres": [
    "any"
@@ -367,13 +377,14 @@
   "purpose": "From the subject at the centre out to the whole: how small it is, how far it has come, how much is around it.",
   "styles": [
    "archive",
+   "cinematic-postcard",
    "coloured-pencil",
    "cutaway",
+   "evolution-arena",
    "ink-wash",
    "kinetic-type",
    "sketchnote",
-   "stick-figure",
-   "cinematic-postcard"
+   "stick-figure"
   ],
   "genres": [
    "any"
@@ -392,13 +403,14 @@
   "purpose": "The camera travels along a wide view and rests at each station: a journey, a sequence of places, the steps of a story or a process laid side by side.",
   "styles": [
    "archive",
+   "cinematic-postcard",
    "coloured-pencil",
    "cutaway",
+   "evolution-arena",
    "ink-wash",
    "kinetic-type",
    "sketchnote",
-   "stick-figure",
-   "cinematic-postcard"
+   "stick-figure"
   ],
   "genres": [
    "any"
@@ -419,13 +431,14 @@
   "purpose": "A short move that lands on the subject and settles, like an eye finding it: after a cut, or to hand the attention over.",
   "styles": [
    "archive",
+   "cinematic-postcard",
    "coloured-pencil",
    "cutaway",
+   "evolution-arena",
    "ink-wash",
    "kinetic-type",
    "sketchnote",
-   "stick-figure",
-   "cinematic-postcard"
+   "stick-figure"
   ],
   "genres": [
    "any"
@@ -444,13 +457,14 @@
   "purpose": "The camera sinks: from the sky to the ground, from the view to the people in it; a descent into detail or into thought.",
   "styles": [
    "archive",
+   "cinematic-postcard",
    "coloured-pencil",
    "cutaway",
+   "evolution-arena",
    "ink-wash",
    "kinetic-type",
    "sketchnote",
-   "stick-figure",
-   "cinematic-postcard"
+   "stick-figure"
   ],
   "genres": [
    "any"
@@ -469,8 +483,9 @@
   "title": "Snap zoom",
   "purpose": "punch rapidly straight into a symmetrical subject or prop for deadpan Wes Anderson comedy or kinetic emphasis",
   "styles": [
-   "kinetic-type",
-   "cinematic-postcard"
+   "cinematic-postcard",
+   "evolution-arena",
+   "kinetic-type"
   ],
   "genres": [
    "cinema",
@@ -510,13 +525,14 @@
   "purpose": "Start on the ground or the water, then tilt up and settle on the subject: it is revealed where it stands.",
   "styles": [
    "archive",
+   "cinematic-postcard",
    "coloured-pencil",
    "cutaway",
+   "evolution-arena",
    "ink-wash",
    "kinetic-type",
    "sketchnote",
-   "stick-figure",
-   "cinematic-postcard"
+   "stick-figure"
   ],
   "genres": [
    "any"
@@ -600,13 +616,14 @@
   "purpose": "Cool, low light from the east that warms as the sun comes up: a beginning, hope, a new day.",
   "styles": [
    "archive",
+   "cinematic-postcard",
    "coloured-pencil",
    "cutaway",
+   "evolution-arena",
    "ink-wash",
    "kinetic-type",
    "sketchnote",
-   "stick-figure",
-   "cinematic-postcard"
+   "stick-figure"
   ],
   "genres": [
    "any"
@@ -629,13 +646,14 @@
   "purpose": "Plain daylight, high and almost neutral: the light that does not comment.",
   "styles": [
    "archive",
+   "cinematic-postcard",
    "coloured-pencil",
    "cutaway",
+   "evolution-arena",
    "ink-wash",
    "kinetic-type",
    "sketchnote",
-   "stick-figure",
-   "cinematic-postcard"
+   "stick-figure"
   ],
   "genres": [
    "any"
@@ -656,13 +674,14 @@
   "purpose": "Warm, low light from the west, everything glowing and the edges darkening: an ending, memory, a day that is over.",
   "styles": [
    "archive",
+   "cinematic-postcard",
    "coloured-pencil",
    "cutaway",
+   "evolution-arena",
    "ink-wash",
    "kinetic-type",
    "sketchnote",
-   "stick-figure",
-   "cinematic-postcard"
+   "stick-figure"
   ],
   "genres": [
    "any"
@@ -685,13 +704,14 @@
   "purpose": "The frame dims and a soft pool of light stays on the subject: the attention goes where the light is.",
   "styles": [
    "archive",
+   "cinematic-postcard",
    "coloured-pencil",
    "cutaway",
+   "evolution-arena",
    "ink-wash",
    "kinetic-type",
    "sketchnote",
-   "stick-figure",
-   "cinematic-postcard"
+   "stick-figure"
   ],
   "genres": [
    "any"
@@ -737,12 +757,13 @@
   "purpose": "Night with a lamp: the frame dark, one warm pool on the subject, the rest falling away.",
   "styles": [
    "archive",
+   "cinematic-postcard",
    "cutaway",
+   "evolution-arena",
    "ink-wash",
    "kinetic-type",
    "sketchnote",
-   "stick-figure",
-   "cinematic-postcard"
+   "stick-figure"
   ],
   "genres": [
    "any"
@@ -765,13 +786,14 @@
   "purpose": "Flat, cool light from a grey sky: quiet, plain, a little sad; shapes lose their shadows.",
   "styles": [
    "archive",
+   "cinematic-postcard",
    "coloured-pencil",
    "cutaway",
+   "evolution-arena",
    "ink-wash",
    "kinetic-type",
    "sketchnote",
-   "stick-figure",
-   "cinematic-postcard"
+   "stick-figure"
   ],
   "genres": [
    "any"
@@ -793,13 +815,14 @@
   "purpose": "The edges darken a little and the eye goes to the middle. It stacks with any other light.",
   "styles": [
    "archive",
+   "cinematic-postcard",
    "coloured-pencil",
    "cutaway",
+   "evolution-arena",
    "ink-wash",
    "kinetic-type",
    "sketchnote",
-   "stick-figure",
-   "cinematic-postcard"
+   "stick-figure"
   ],
   "genres": [
    "any"
@@ -817,14 +840,15 @@
   "title": "Montage on the beat",
   "purpose": "Short shots cut on the beat grid, each a whole number of beats long, the last one held: energy with an order the ear can feel.",
   "styles": [
-   "kinetic-type",
    "archive",
+   "cinematic-postcard",
    "coloured-pencil",
    "cutaway",
+   "evolution-arena",
    "ink-wash",
+   "kinetic-type",
    "sketchnote",
-   "stick-figure",
-   "cinematic-postcard"
+   "stick-figure"
   ],
   "genres": [
    "commercial"
@@ -873,13 +897,14 @@
   "purpose": "Two views side by side, then a hard cut to the verdict, stamped with the style's seal mark: the comparison, then its answer.",
   "styles": [
    "archive",
+   "cinematic-postcard",
    "coloured-pencil",
    "cutaway",
+   "evolution-arena",
    "ink-wash",
    "kinetic-type",
    "sketchnote",
-   "stick-figure",
-   "cinematic-postcard"
+   "stick-figure"
   ],
   "genres": [
    "any"
@@ -1004,14 +1029,15 @@
   "title": "End lockup",
   "purpose": "The ending of a commercial: the brand, its line and the action on a quiet frame, held two seconds or more while the music lands its last note; nothing new happens after it.",
   "styles": [
-   "kinetic-type",
    "archive",
+   "cinematic-postcard",
    "coloured-pencil",
    "cutaway",
+   "evolution-arena",
    "ink-wash",
+   "kinetic-type",
    "sketchnote",
-   "stick-figure",
-   "cinematic-postcard"
+   "stick-figure"
   ],
   "genres": [
    "commercial"
@@ -1026,6 +1052,34 @@
    "logo",
    "action",
    "close"
+  ]
+ },
+ {
+  "id": "evolution-chronicle",
+  "kind": "recipe",
+  "title": "Multi-faction evolution chronicle",
+  "purpose": "Two-act 3D split-hero cold open diving via radial portal-zoom into a clean 2-to-4-lane synchronous generational arena with 3D spring-flip headers and zero in-frame clutter.",
+  "styles": [
+   "evolution-arena"
+  ],
+  "genres": [
+   "commercial",
+   "explainer"
+  ],
+  "moods": [
+   "bright",
+   "wonder",
+   "epic"
+  ],
+  "means": [],
+  "tags": [
+   "chronicle",
+   "comparison",
+   "benchmark",
+   "timeline",
+   "evolution",
+   "arena",
+   "3d"
   ]
  },
  {
@@ -1108,14 +1162,15 @@
   "title": "Hero reveal",
   "purpose": "The product is found in the dark, an edge at a time; then the light comes up and it is held at its best: the first full sight of it is an event.",
   "styles": [
-   "kinetic-type",
    "archive",
+   "cinematic-postcard",
    "coloured-pencil",
    "cutaway",
+   "evolution-arena",
    "ink-wash",
+   "kinetic-type",
    "sketchnote",
-   "stick-figure",
-   "cinematic-postcard"
+   "stick-figure"
   ],
   "genres": [
    "commercial"
@@ -1210,13 +1265,14 @@
   "purpose": "A run of short shots for a process or passing years, cut on words or beats. It lists the pictures it needs, so the estimate shows their cost.",
   "styles": [
    "archive",
+   "cinematic-postcard",
    "coloured-pencil",
    "cutaway",
+   "evolution-arena",
    "ink-wash",
    "kinetic-type",
    "sketchnote",
-   "stick-figure",
-   "cinematic-postcard"
+   "stick-figure"
   ],
   "genres": [
    "any"
@@ -1283,13 +1339,14 @@
   "purpose": "The first shot: a wide view of the place pushes slowly in while the room tone fades up, so the viewer arrives before anything happens.",
   "styles": [
    "archive",
+   "cinematic-postcard",
    "coloured-pencil",
    "cutaway",
+   "evolution-arena",
    "ink-wash",
    "kinetic-type",
    "sketchnote",
-   "stick-figure",
-   "cinematic-postcard"
+   "stick-figure"
   ],
   "genres": [
    "explainer",
@@ -1310,11 +1367,12 @@
   "title": "Pillow shot",
   "purpose": "After a weighty point, an empty place (a landscape, a street, a room) held for a breath with only its bed: time to feel what was said.",
   "styles": [
+   "cinematic-postcard",
    "coloured-pencil",
+   "evolution-arena",
    "ink-wash",
    "kinetic-type",
-   "stick-figure",
-   "cinematic-postcard"
+   "stick-figure"
   ],
   "genres": [
    "explainer",
@@ -1510,8 +1568,9 @@
   "title": "Time passes",
   "purpose": "The same framing as a time-lapse: clouds, mist and shadows run fast while the light sweeps from one wash to the next, then a mist dissolve.",
   "styles": [
-   "ink-wash",
-   "cinematic-postcard"
+   "cinematic-postcard",
+   "evolution-arena",
+   "ink-wash"
   ],
   "genres": [
    "any"
@@ -1855,6 +1914,34 @@
   "licence": "CC0-1.0"
  },
  {
+  "id": "cine-step-chime",
+  "kind": "sound",
+  "title": "Cinema step harmonic chime",
+  "purpose": "Noise-free crystalline major-9th chime for synchronous generation flips and milestones",
+  "styles": [
+   "any"
+  ],
+  "genres": [
+   "any"
+  ],
+  "moods": [
+   "bright",
+   "wonder",
+   "calm"
+  ],
+  "means": [],
+  "tags": [
+   "chime",
+   "step",
+   "milestone",
+   "flip",
+   "clean",
+   "tech"
+  ],
+  "layer": "accent",
+  "licence": "CC0-1.0"
+ },
+ {
   "id": "cine-sub-drop",
   "kind": "sound",
   "title": "Cinema sub drop",
@@ -1881,6 +1968,34 @@
    "cinema"
   ],
   "layer": "sting",
+  "licence": "CC0-1.0"
+ },
+ {
+  "id": "cine-sub-whoosh",
+  "kind": "sound",
+  "title": "Cinema tonal sub-whoosh",
+  "purpose": "Noise-free pure low-frequency sine sweep for portal-zoom and tech transitions",
+  "styles": [
+   "any"
+  ],
+  "genres": [
+   "any"
+  ],
+  "moods": [
+   "bright",
+   "wonder",
+   "calm"
+  ],
+  "means": [],
+  "tags": [
+   "whoosh",
+   "portal",
+   "sub",
+   "tonal",
+   "clean",
+   "tech"
+  ],
+  "layer": "transition",
   "licence": "CC0-1.0"
  },
  {
@@ -2562,13 +2677,14 @@
   "purpose": "The plain cut: the default between shots of one scene, and the right cut whenever no other meaning is wanted.",
   "styles": [
    "archive",
+   "cinematic-postcard",
    "coloured-pencil",
    "cutaway",
+   "evolution-arena",
    "ink-wash",
    "kinetic-type",
    "sketchnote",
-   "stick-figure",
-   "cinematic-postcard"
+   "stick-figure"
   ],
   "genres": [
    "any"
@@ -2859,13 +2975,14 @@
   "purpose": "A shape that is in both shots is held in the same place across the cut (a full moon becomes a clock face, a coin the sun): the two things are linked.",
   "styles": [
    "archive",
+   "cinematic-postcard",
    "coloured-pencil",
    "cutaway",
+   "evolution-arena",
    "ink-wash",
    "kinetic-type",
    "sketchnote",
-   "stick-figure",
-   "cinematic-postcard"
+   "stick-figure"
   ],
   "genres": [
    "any"
@@ -2968,6 +3085,35 @@
    "fade",
    "paper",
    "chapter"
+  ]
+ },
+ {
+  "id": "portal-zoom",
+  "kind": "transition",
+  "title": "Portal zoom",
+  "purpose": "Exponential camera dive into a 3D preview window with directional radial motion blur, emerging into a multi-lane comparison arena.",
+  "styles": [
+   "evolution-arena"
+  ],
+  "genres": [
+   "commercial",
+   "explainer"
+  ],
+  "moods": [
+   "bright",
+   "wonder",
+   "epic"
+  ],
+  "means": [
+   "scale",
+   "chapter"
+  ],
+  "tags": [
+   "zoom",
+   "portal",
+   "blur",
+   "3d",
+   "arena"
   ]
  },
  {

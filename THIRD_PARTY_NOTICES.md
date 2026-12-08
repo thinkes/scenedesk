@@ -12,10 +12,10 @@ released under **CC0 1.0**, and a compact curated set of 17 concert-hall acousti
   (`https://github.com/sgossner/VSCO-2-CE`). Includes concert bass drum, concert snare, wooden claves, tambourine,
   concert gong, glockenspiel, cello section, violin section, concert harp and upright piano samples encoded to Opus
   (`~740 KB` total).
-- **scenedesk-cinema-v1 (`library/sounds/scenedesk-cinema-v1/*.opus`, `~212 KB` total)** — 8 cinema sound-design
+- **scenedesk-cinema-v1 (`library/sounds/scenedesk-cinema-v1/*.opus`, `~230 KB` total)** — 10 cinema sound-design
   effects (`cine-whoosh-fast`, `cine-whoosh-deep`, `cine-sub-drop`, `cine-riser-4s`, `cine-impact-hit`,
-  `cine-gong-swell`, `cine-chime-shimmer`, `cine-wind-dawn`) mastered by scenedesk contributors from VSCO-2-CE CC0
-  samples and deterministic DSP, dedicated under **CC0 1.0**.
+  `cine-gong-swell`, `cine-chime-shimmer`, `cine-wind-dawn`, `cine-sub-whoosh`, `cine-step-chime`) mastered by
+  scenedesk contributors from VSCO-2-CE CC0 samples and deterministic DSP, dedicated under **CC0 1.0**.
 
 Third-party software, fonts, and models are **not** bundled in this repository. They are either installed by the
 user or downloaded at setup (`scenedesk setup --yes`) into gitignored local directories (`node_modules/`, `.venv/`,

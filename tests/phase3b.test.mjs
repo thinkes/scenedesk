@@ -121,3 +121,40 @@ defineFilm({
   assert.deepEqual(hashes[0], hashes[1]);
   assert.equal(new Set(hashes[0]).size, 5);
 });
+
+test('evolution-arena renders 3D cold open, portal-zoom blur & synchronous lanes deterministically and passes pre-render checks', async (t) => {
+  const dir = await scaffold(
+    'evolution-arena',
+    `import { defineFilm } from '/@scenedesk/engine/runtime/film.js';
+import { presetContext, usePreset } from '/@scenedesk/engine/runtime/library.js';
+import { evolutionArena } from '/@scenedesk/styles/evolution-arena/engine/index.js';
+const { size } = await (await fetch('/@settings')).json();
+const c1 = presetContext({ from: 'film.start', to: 'l02', dur: 3, size });
+const c2 = presetContext({ from: 'l02', to: 'film.end', dur: 6, size });
+defineFilm({
+  style: evolutionArena(),
+  shots: [
+    { id: 's01', from: 'film.start', to: 'l02', module: './shots/s01.js', scene: 'open', size: 'wide', angle: 'eye', camera: await usePreset('camera', 'hold-breathe', { push: 0.01 }, c1), light: await usePreset('light', 'day', {}, c1) },
+    { id: 's02', from: 'l02', to: 'film.end', module: './shots/s02.js', scene: 'arena', size: 'wide', angle: 'eye', transition: await usePreset('transition', 'portal-zoom', { dur: 0.65, means: 'scale' }, c2), camera: await usePreset('camera', 'hold-breathe', { push: 0.008 }, c2), light: await usePreset('light', 'day', {}, c2) },
+  ],
+});`,
+    {
+      's01.js': `export function draw(f) { f.kit.coldOpen3D({ t: f.t, p: f.p, titleTop: 'Test Arena', titleAccent: '3 Factions', subtitle: 'Side by side', factions: [{ label: 'Alpha', color: '#2dd4bf' }, { label: 'Beta', color: '#fb923c' }], drawPreview(ctx, box) { ctx.strokeStyle = '#2dd4bf'; ctx.strokeRect(box.x + 20, box.y + 20, box.w - 40, box.h - 40); } }); }`,
+      's02.js': `const LANES = [{ name: 'Alpha', color: '#2dd4bf', generations: [{ version: 'v1.0', date: '2024' }, { version: 'v2.0', date: '2026' }] }, { name: 'Beta', color: '#fb923c', generations: [{ version: 'v1.0', date: '2024' }, { version: 'v2.0', date: '2026' }] }]; export function draw(f) { const g = f.lt < 3 ? 0 : 1; const sp = g === 0 ? 1 : Math.min(1, (f.lt - 3) / 0.7); f.kit.timelineBar({ title: 'Arena Test', startLabel: '2024', endLabel: '2026', total: 2, active: g }); f.kit.arenaLanes({ t: f.t, lanes: LANES, genIndex: g, prevGenIndex: 0, stepP: sp, drawLane(ctx, box, { lane }) { ctx.fillStyle = lane.color; ctx.fillRect(box.x + 40, box.y + 40, 80, 80); } }); }`,
+    },
+  );
+  const res = await prerenderChecks(dir, { raster: 'software' });
+  assert.equal(res.status, 'pass', JSON.stringify(res.items?.filter((i) => i.status === 'fail'), null, 1));
+  const hashes = [];
+  for (let i = 0; i < 2; i++) {
+    const open = await openFilm(dir);
+    t.after(() => open.close());
+    const snap = async (tm) => {
+      await open.page.evaluate((s) => { window.__scenedesk.setTime(s * 1000); window.film.render(s); }, tm);
+      return sha256(await open.page.screenshot({ type: 'png' }));
+    };
+    hashes.push([await snap(1.5), await snap(3.25), await snap(4.5), await snap(6.25), await snap(7.8)]);
+  }
+  assert.deepEqual(hashes[0], hashes[1]);
+  assert.equal(new Set(hashes[0]).size, 5);
+});

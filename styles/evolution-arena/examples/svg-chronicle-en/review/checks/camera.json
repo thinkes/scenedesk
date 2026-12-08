@@ -1,0 +1,21 @@
+{
+  "name": "camera",
+  "status": "pass",
+  "summary": "2 move(s), all within 1080 px/s",
+  "items": [
+    {
+      "kind": "move",
+      "shot": "s01",
+      "from": 0,
+      "to": 4.77,
+      "why": "a breath of movement so the picture is alive"
+    },
+    {
+      "kind": "move",
+      "shot": "s02",
+      "from": 4.8,
+      "to": 35.97,
+      "why": "a breath of movement so the picture is alive"
+    }
+  ]
+}

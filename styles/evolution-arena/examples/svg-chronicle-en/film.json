@@ -1,0 +1,27 @@
+{
+  "name": "svg-chronicle-en",
+  "title": "SVG Benchmark Chronicle",
+  "language": "en",
+  "style": "evolution-arena",
+  "profile": null,
+  "preset": "16:9",
+  "fps": 30,
+  "seed": 88421903,
+  "raster": "gpu",
+  "voice": null,
+  "images": {
+    "provider": null,
+    "model": null
+  },
+  "budget": {
+    "images": 0,
+    "voice": 0,
+    "currency": "USD"
+  },
+  "checks": {
+    "credits": {
+      "allow": ["OpenAI", "Anthropic", "Claude", "Google", "Gemini"]
+    }
+  },
+  "genre": "commercial"
+}

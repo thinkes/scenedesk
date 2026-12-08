@@ -258,6 +258,70 @@
           "bytes": 44790
         }
       ]
+    },
+    {
+      "id": "cine-sub-whoosh",
+      "title": "Cinema tonal sub-whoosh",
+      "purpose": "Noise-free pure low-frequency sine sweep for portal-zoom and tech transitions",
+      "category": "cinema",
+      "layer": "transition",
+      "duration": 0.75,
+      "styles": [
+        "any"
+      ],
+      "moods": [
+        "bright",
+        "wonder",
+        "calm"
+      ],
+      "tags": [
+        "whoosh",
+        "portal",
+        "sub",
+        "tonal",
+        "clean",
+        "tech"
+      ],
+      "licence": "CC0-1.0",
+      "author": "scenedesk contributors (mastered from VSCO-2-CE CC0 samples & DSP)",
+      "takes": [
+        {
+          "file": "cine-sub-whoosh.opus",
+          "bytes": 10893
+        }
+      ]
+    },
+    {
+      "id": "cine-step-chime",
+      "title": "Cinema step harmonic chime",
+      "purpose": "Noise-free crystalline major-9th chime for synchronous generation flips and milestones",
+      "category": "cinema",
+      "layer": "accent",
+      "duration": 1.2,
+      "styles": [
+        "any"
+      ],
+      "moods": [
+        "bright",
+        "wonder",
+        "calm"
+      ],
+      "tags": [
+        "chime",
+        "step",
+        "milestone",
+        "flip",
+        "clean",
+        "tech"
+      ],
+      "licence": "CC0-1.0",
+      "author": "scenedesk contributors (mastered from VSCO-2-CE CC0 samples & DSP)",
+      "takes": [
+        {
+          "file": "cine-step-chime.opus",
+          "bytes": 18665
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,7 @@
+{
+  "style": "evolution-arena",
+  "medium": "clean dark-aurora technical benchmark showcase: high-contrast crisp UI chrome around uncluttered live-animated comparison viewports",
+  "palette": ["#060913", "#0e1526", "#f4f7fc", "#2dd4bf", "#fb923c", "#60a5fa", "#a78bfa"],
+  "framing": "16:9 widescreen dark stage, neutral equal-width side-by-side viewports, zero decorative chrome inside artwork",
+  "negative": "cluttered callout circles, pointer lines, subjective scores, winner crowns, low-contrast micro-text, noisy paper grain"
+}

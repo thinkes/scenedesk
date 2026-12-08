@@ -40,13 +40,14 @@
   },
   "styles": [
     "archive",
+    "cinematic-postcard",
     "coloured-pencil",
     "cutaway",
+    "evolution-arena",
     "ink-wash",
     "kinetic-type",
     "sketchnote",
-    "stick-figure",
-    "cinematic-postcard"
+    "stick-figure"
   ],
   "genres": [
     "any"

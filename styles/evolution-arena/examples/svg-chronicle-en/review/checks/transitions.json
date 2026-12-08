@@ -1,0 +1,14 @@
+{
+  "name": "transitions",
+  "status": "pass",
+  "summary": "1 transition(s), at most 9 allowed, none over the hook or a key phrase",
+  "items": [
+    {
+      "kind": "transition",
+      "shot": "s02",
+      "transition": "portal-zoom",
+      "means": "scale",
+      "why": "dive through the cold-open blueprint portal into the live multi-lane comparison arena"
+    }
+  ]
+}
