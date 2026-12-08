@@ -1,0 +1,50 @@
+{
+  "id": "dutch-tilt",
+  "kind": "camera",
+  "title": "Dutch tilt",
+  "styles": [
+    "kinetic-type"
+  ],
+  "genres": [
+    "cinema",
+    "commercial"
+  ],
+  "moods": [
+    "tension",
+    "sorrow"
+  ],
+  "licence": "MIT",
+  "author": "scenedesk",
+  "purpose": "tilt the horizon off-kilter to create immediate noir suspense, unease, or visual tension",
+  "avoid": "avoid in calm explainers, symmetrical dioramas, or landscapes meant to feel grounded and peaceful",
+  "params": {
+    "angle": {
+      "type": "number",
+      "default": -0.085,
+      "min": -0.22,
+      "max": 0.22,
+      "unit": "rad",
+      "description": "target roll angle in radians (negative tilts left, positive right)"
+    },
+    "push": {
+      "type": "number",
+      "default": 0.05,
+      "min": 0,
+      "max": 0.12,
+      "description": "slight push-in so rotated corners stay cleanly inside the frame"
+    },
+    "hold": {
+      "type": "number",
+      "default": 0.6,
+      "min": 0,
+      "max": 5,
+      "unit": "s",
+      "description": "hold level before tilting"
+    },
+    "why": {
+      "type": "string",
+      "default": "",
+      "description": "what the unease or tilt tells the viewer"
+    }
+  }
+}

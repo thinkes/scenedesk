@@ -1,0 +1,29 @@
+{
+  "name": "scenedesk-spot",
+  "title": "One Sentence In",
+  "language": "en",
+  "style": "kinetic-type",
+  "profile": null,
+  "preset": "16:9",
+  "fps": 24,
+  "seed": 265293338,
+  "raster": "gpu",
+  "voice": null,
+  "images": {
+    "provider": null,
+    "model": null
+  },
+  "budget": {
+    "images": 10,
+    "voice": 3,
+    "currency": "USD"
+  },
+  "checks": {
+    "credits": {
+      "allow": [
+        "scenedesk"
+      ]
+    }
+  },
+  "genre": "commercial"
+}

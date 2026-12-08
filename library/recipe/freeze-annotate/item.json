@@ -24,20 +24,15 @@
   },
   "styles": [
     "archive",
-    "cinematic-postcard",
     "coloured-pencil",
     "cutaway",
-    "diorama",
-    "documentary",
-    "editorial-lookbook",
-    "film-noir",
     "ink-wash",
     "kinetic-type",
-    "neon-hk",
-    "product-demo",
     "sketchnote",
-    "stick-figure",
-    "vox-collage"
+    "stick-figure"
+  ],
+  "genres": [
+    "any"
   ],
   "licence": "MIT",
   "author": "scenedesk contributors"

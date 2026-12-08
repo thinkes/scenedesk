@@ -43,7 +43,7 @@ test('media import, kit.clip deterministic rendering, and native sync audio mix 
   ]);
 
   const filmDir = join(work, 'clip-demo');
-  await newFilm(filmDir, { style: 'neon-hk', lang: 'en' });
+  await newFilm(filmDir, { style: 'kinetic-type', lang: 'en' });
   const tl = beatTimeline({ bpm: 120, duration: 2.5, drops: [1.0] });
   writeFileSync(join(filmDir, 'timeline.json'), JSON.stringify(tl, null, 2));
 
@@ -68,9 +68,9 @@ test('media import, kit.clip deterministic rendering, and native sync audio mix 
   writeFileSync(
     join(filmDir, 'film.js'),
     `import { defineFilm } from '/@scenedesk/engine/runtime/film.js';
-import { neonHk } from '/@scenedesk/styles/neon-hk/engine/index.js';
+import { kineticType } from '/@scenedesk/styles/kinetic-type/engine/index.js';
 defineFilm({
-  style: neonHk(),
+  style: kineticType(),
   shots: [{ id: 's01', from: 'film.start', module: './shots/s01.js', scene: 'clip', size: 'wide', angle: 'eye' }],
 });`,
   );
@@ -80,7 +80,7 @@ defineFilm({
     `export function draw(f) {
   const k = f.kit;
   k.clip('city-night', { t: f.lt, loop: true, stepPrint: true, stepFps: 12, fit: 'cover' });
-  k.timestamp({ key: 'ts', date: '2026.12.07', time: '22:00' });
+  k.pill({ key: 'ts', text: '2026.12.07', x: k.size.w / 2, y: k.size.h * 0.85 });
 }`,
   );
 

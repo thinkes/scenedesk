@@ -16,6 +16,7 @@ import { ledger } from '../lib/ledger.mjs';
 import { writeListening } from '../lib/listening.mjs';
 import { writeWav } from '../lib/wav.mjs';
 import { readJson, tmpDir, tmpHome, writeJson } from './helpers/index.mjs';
+import { smallFilm } from './helpers/small-film.mjs';
 
 const SR = 48000;
 
@@ -28,33 +29,6 @@ test('a title crossing the 9:16 bottom safe margin fails the cover check; centre
   assert.match(coverProblems({ texts: [title(600), { ...title(650), id: 'sub', text: 'a tale' }], size, safe, preset: '9:16' }).join(), /overlap/);
   assert.deepEqual(coverProblems({ texts: [title(600)], size, safe, preset: '9:16' }), []);
 });
-
-/** A small film with one spoken line (a tone), a timeline and a score: everything but the picture. */
-async function smallFilm(name = 'film', root = tmpDir('deliver')) {
-  const dir = join(root, name);
-  await newFilm(dir, { style: 'ink-wash', lang: 'en' });
-  const json = readJson(dir, 'film.json');
-  json.size = [480, 270];
-  writeJson(join(dir, 'film.json'), json);
-  writeJson(join(dir, 'script.json'), { title: 'A test', language: 'en', chapters: [{ id: 'c1', title: 'One' }], lines: [{ id: 'l01', chapter: 'c1', text: 'A horse ran away.', marks: [{ kind: 'hook', phrase: 'ran away' }] }] });
-  mkdirSync(join(dir, 'voice'), { recursive: true });
-  const line = new Float32Array(2 * SR);
-  for (let i = 0; i < line.length; i++) line[i] = 0.1 * Math.sin((2 * Math.PI * 180 * i) / SR + 3 * Math.sin((2 * Math.PI * 5 * i) / SR));
-  writeWav(join(dir, 'voice', 'l01.wav'), [line]);
-  writeJson(join(dir, 'voice', 'voice.json'), { l01: { provider: 'recording', model: 'recording', words: null, sampleRate: SR, duration: 2, text: 'A horse ran away.' } });
-  writeJson(join(dir, 'timeline.json'), {
-    version: 1, duration: 4, gaps: { lead: 0.5, line: 0.25, chapter: 0.8, tail: 1.5 },
-    lines: [{ id: 'l01', chapter: 'c1', text: 'A horse ran away.', start: 0.5, end: 2.5, in: 0, audio: 'voice/l01.wav', words: [{ text: 'A', start: 0.5, end: 0.7 }, { text: 'horse', start: 0.7, end: 1.3 }, { text: 'ran', start: 1.3, end: 1.8 }, { text: 'away', start: 1.8, end: 2.5 }] }],
-    chapters: [{ id: 'c1', title: 'One', start: 0.5, end: 2.5 }],
-    marks: [{ kind: 'hook', line: 'l01', phrase: 'ran away', start: 1.3, end: 2.5 }],
-  });
-  writeJson(join(dir, 'music', 'cues.json'), [{ id: 'theme', file: 'music/theme.wav', from: 0, to: 'film.end', at: 0, gainDb: -8, why: 'a test', meaning: 'calm' }]);
-  writeJson(join(dir, 'music', 'licenses.json'), { 'music/theme.wav': { title: 'Theme', author: 'scenedesk contributors', licence: 'CC0-1.0', url: '', attribution: '' } });
-  const theme = new Float32Array(4 * SR);
-  for (let i = 0; i < theme.length; i++) theme[i] = 0.05 * Math.sin((2 * Math.PI * 220 * i) / SR);
-  writeWav(join(dir, 'music', 'theme.wav'), [theme, theme]);
-  return dir;
-}
 
 test('LISTENING.md has the hook time and every music cue', async () => {
   tmpHome();
@@ -207,18 +181,4 @@ test('a film whose voice is in its own folder (as FLAC) needs nothing from the c
   const { materialize } = await import('../audio/voice/index.mjs');
   assert.deepEqual(await materialize(loadFilm(dir)), []);
   assert.ok(existsSync(join(dir, 'voice', 'l01.wav')), 'the WAV the timeline reads is decoded from the FLAC');
-});
-
-test('deliver skips exporting FLAC for macOS say voices and notes the Apple SLA restriction in CREDITS.md', async () => {
-  tmpHome();
-  const dir = await smallFilm('say-draft', tmpDir('deliver-say'));
-  writeJson(join(dir, 'voice', 'voice.json'), { l01: { provider: 'system', model: 'say:Daniel', voice: 'Daniel', words: null, sampleRate: SR, duration: 2, text: 'A horse ran away.' } });
-  await renderFilm({ filmDir: dir, raster: 'software', workers: 1 });
-  const film = loadFilm(dir);
-  await mix(film);
-  const m = await master(film);
-  await mux(join(dir, 'out', 'picture.mp4'), m.out, join(dir, 'out', 'film.mp4'), { fps: 24 });
-  await deliver(dir, { raster: 'software' });
-  assert.equal(existsSync(join(dir, 'voice', 'l01.flac')), false, 'macOS say audio is not archived as FLAC');
-  assert.match(readFileSync(join(dir, 'out', 'CREDITS.md'), 'utf8'), /Apple macOS SLA forbids public sharing or redistribution/);
 });

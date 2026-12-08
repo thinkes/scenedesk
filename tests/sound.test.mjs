@@ -5,14 +5,15 @@ import { existsSync, mkdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { test } from 'node:test';
 import { planBeds, renderBeds } from '../audio/beds.mjs';
-import { compose, MOODS, sectionsOf } from '../audio/compose.mjs';
+import { gridSections, compose, MOODS, sectionsOf } from '../audio/compose.mjs';
+import { beatTimeline } from '../audio/beats.mjs';
 import { peak, peakTime, rms, SR } from '../audio/dsp.mjs';
 import { bedGain, duckGain } from '../audio/ducking.mjs';
 import { placeFoley } from '../audio/foley.mjs';
 import { LOOPS, SYNTH_KINDS, synthSound } from '../audio/foley-synth.mjs';
 import { master, mux } from '../audio/master.mjs';
 import { levelVoice, mix, speechLevel } from '../audio/mix.mjs';
-import { composeScore, readMusicCues } from '../audio/music.mjs';
+import { composeScore, readMusicCues, scoreBasis } from '../audio/music.mjs';
 import { resolveSound } from '../audio/sounds.mjs';
 import { measureLoudness, probeDuration, runFfmpeg } from '../lib/ffmpeg.mjs';
 import { loadFilm, newFilm } from '../lib/film.mjs';
@@ -140,6 +141,17 @@ test('beds: room tone under the film, weather from the shots, faded and ducked',
   assert.ok(at(open, 0, 0.05) < at(open, 1.5, 2) - 10, 'the room fades in');
 });
 
+test('a composed score knows the timeline it was made to: a moved line, a new mood or seed is another basis', () => {
+  const tl = { duration: 10, lines: [{ id: 'l01', chapter: 'c1', start: 0.5, end: 3 }], chapters: [{ id: 'c1', start: 0.5, end: 3 }] };
+  const basis = scoreBasis(tl, 'calm', 7);
+  assert.equal(scoreBasis(structuredClone(tl), 'calm', 7), basis);
+  const moved = structuredClone(tl);
+  moved.lines[0].end = 3.4; // the line said again, a little longer
+  assert.notEqual(scoreBasis(moved, 'calm', 7), basis);
+  assert.notEqual(scoreBasis(tl, 'wonder', 7), basis);
+  assert.notEqual(scoreBasis(tl, 'calm', 8), basis);
+});
+
 test('a composed score: the timeline’s length, one section per chapter, the same for the same seed', () => {
   const timeline = {
     duration: 24,
@@ -159,6 +171,37 @@ test('a composed score: the timeline’s length, one section per chapter, the sa
   assert.deepEqual(compose(timeline, { seed: 3 }).left, compose(timeline, { seed: 3 }).left);
   assert.notDeepEqual(compose(timeline, { seed: 4 }).left, compose(timeline, { seed: 3 }).left);
   assert.throws(() => compose(timeline, { mood: 'jazzy' }), /no mood called 'jazzy'/);
+});
+
+test('a voiceless film cut to a beat grid gets a score at its tempo: a pulse on the beats, the cadence on the last two bars', () => {
+  const timeline = beatTimeline({ bpm: 120, duration: 20 });
+  assert.deepEqual(gridSections(timeline).map((s) => [s.kind, s.from, s.to]), [['open', 0, 2], ['chapter', 2, 16], ['close', 16, 20]]);
+  const a = compose(timeline, { mood: 'bright', seed: 5 });
+  assert.equal(a.left.length, 20 * SR);
+  assert.deepEqual(a.plan.map((s) => s.section), ['open', 'chapter', 'close']);
+  assert.deepEqual(compose(timeline, { mood: 'bright', seed: 5 }).left, a.left);
+  // the pulse: the music is louder just after each beat than just after each off-beat, in every mood; a score at its
+  // mood's own tempo is not
+  const beats = timeline.beats.filter((t) => t > 0.5 && t < 15.5);
+  const onset = (x, t) => rms(x, Math.round(t * SR), Math.round((t + 0.04) * SR));
+  const ratio = (x) => beats.reduce((s, t) => s + onset(x, t), 0) / beats.reduce((s, t) => s + onset(x, t + 0.25), 0);
+  for (const mood of Object.keys(MOODS)) assert.ok(ratio(compose(timeline, { mood, seed: 5 }).left) > 1.25, `${mood}: the beats are heard`);
+  assert.ok(ratio(compose({ duration: 20, lines: [], chapters: [] }, { mood: 'bright', seed: 5 }).left) < 1.2, 'without a grid, no pulse on it');
+  // in at once and still sounding under the lockup, not faded over its last three seconds
+  assert.ok(db(rms(a.left, 0, Math.round(0.5 * SR))) > -50, 'the music starts with the hook');
+  assert.ok(db(rms(a.left, 17 * SR, 18.5 * SR)) > -40, 'the cadence rings under the lockup');
+});
+
+test('composing the score again keeps the span, fades and level the film gave its cue', async () => {
+  const dir = await soundFilm();
+  await composeScore(loadFilm(dir), { mood: 'calm' });
+  const cues = readJson(dir, 'music', 'cues.json');
+  Object.assign(cues[0], { to: 'l01.end', fadeOut: 1.5, gainDb: -9 });
+  writeJson(join(dir, 'music', 'cues.json'), cues);
+  const { cue } = await composeScore(loadFilm(dir), { mood: 'sorrow' });
+  assert.deepEqual([cue.to, cue.fadeOut, cue.gainDb], ['l01.end', 1.5, -9]);
+  assert.equal(cue.composed.mood, 'sorrow');
+  assert.equal((await composeScore(loadFilm(dir), { mood: 'sorrow', gainDb: -4 })).cue.gainDb, -4, 'a level given now wins');
 });
 
 test('voice levelling brings a quiet line and a loud line to the same speech level', () => {

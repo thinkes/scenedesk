@@ -1,8 +1,8 @@
 | name | status | summary |
 |---|---|---|
-| hook | info | hook ends at 12.4 s |
+| hook | warn | hook ends at 12.4 s (over the 8 s suggested for this genre) |
 | render | pass | all 10 pre-render checks pass (gpu) |
-| subtitles | pass | 36 cues; no overlaps, none empty, every line within the limit |
+| subtitles | pass | 21 cues; no overlaps, none empty, every line within the limit |
 | reading | pass | 14 text(s), each on screen long enough to read |
 | credits | pass | nothing on screen names a tool, and the credits name everything used |
 | framing | pass | 0 cut(s) within a scene, none a jump |
@@ -17,3 +17,5 @@
 | sound | warn | 10 sounds in the 10 s from 40.7 s: crowded |
 | flashes | pass | no more than three flashes in any second |
 | cover | pass | the cover is inside the safe area in 16:9 |
+| reconstruction | pass | not a factual film |
+| eye-trace | pass | 1 hard cut(s) checked, eye trace holds |

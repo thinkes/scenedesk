@@ -2,7 +2,7 @@
   "id": "rain",
   "kind": "atmosphere",
   "title": "Rain",
-  "purpose": "Rain through the scene, near and far: grief, a hard journey, a storm coming.",
+  "purpose": "Rain through the scene, near and far: grief, longing, a hard journey, a city at night, a storm coming.",
   "avoid": "For a light or happy moment, or indoors.",
   "moods": [],
   "bed": "synth:rain",
@@ -26,13 +26,12 @@
     }
   },
   "styles": [
-    "cinematic-postcard",
     "coloured-pencil",
-    "documentary",
-    "film-noir",
     "ink-wash",
-    "neon-hk",
     "stick-figure"
+  ],
+  "genres": [
+    "any"
   ],
   "licence": "MIT",
   "author": "scenedesk contributors"

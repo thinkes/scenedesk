@@ -1,0 +1,44 @@
+{
+  "id": "problem-solution",
+  "kind": "recipe",
+  "title": "Problem, then solution",
+  "purpose": "The problem first, in a flat light the viewer knows from their own day; then the same moment side by side, without the product and with it: the difference is the proof.",
+  "avoid": "When the problem is invented or exaggerated for the comparison (a straw man is a false claim), or when the difference cannot be seen on screen.",
+  "moods": [],
+  "uses": [
+    "overcast",
+    "day",
+    "hold-breathe"
+  ],
+  "tags": [
+    "problem",
+    "solution",
+    "before",
+    "after",
+    "compare",
+    "demonstration"
+  ],
+  "params": {
+    "seconds": {
+      "type": "number",
+      "default": 2.5,
+      "min": 1.5,
+      "max": 5,
+      "help": "the problem, before the comparison"
+    }
+  },
+  "styles": [
+    "kinetic-type",
+    "archive",
+    "coloured-pencil",
+    "cutaway",
+    "ink-wash",
+    "sketchnote",
+    "stick-figure"
+  ],
+  "genres": [
+    "commercial"
+  ],
+  "licence": "MIT",
+  "author": "scenedesk contributors"
+}

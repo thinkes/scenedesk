@@ -1,21 +1,27 @@
 # Film language
 
-Cuts, transitions, camera, time, sound, light and weather form a grammar. Each device means something the viewer can
-read; each use gives its reason (`why`); and whatever can be measured is checked (`scenedesk check`, see
-[checks.md](checks.md)). The library supplies the devices ready-made ([library.md](library.md)); the code that
-plays them is described in [technique.md](technique.md).
+Cuts, transitions, camera, time, sound, light and weather form a grammar, the same in every genre. Each device means
+something the viewer can read; each use gives its reason (`why`); and whatever can be measured is checked
+(`scenedesk check`, see [checks.md](checks.md)). How much of it a film may use (how many transitions, how fast a
+pan) is set by its genre ([genres.md](genres.md#at-a-glance)) and its style (`styles/<style>/STYLE.md`). The library
+supplies the devices ready-made ([library.md](library.md)); the code that plays them is described in
+[technique.md](technique.md).
 
 ## Shot changes
 
 - **The default is a hard cut.** It needs no reason.
 - **Sizes**: wide, medium, close, detail. Two shots in a row from one scene differ by at least 1.4× in the size of the
-  subject, or the cut reads as a jump. *Checked* (`framing`), unless the cut is a link (a match cut).
+  subject (the genre's `framing.minRatio`: 1.25× in a commercial), or the cut reads as a jump. *Checked*
+  (`framing`), unless the cut is a link (a match cut).
 - **Angles**: eye level is neutral; high makes the subject small or exposed; low makes it strong; straight above reads
   as a map. Each shot names its `size` and `angle`, and its art is drawn that way: a close shot is drawn close, never
-  cropped from a wide picture.
+  cropped from a wide picture (a photograph or footage may be reframed within itself while it stays sharp).
 - **J and L cuts**: the next line's sound arrives before its picture, or the last line runs on under the new picture.
   Write them as anchor offsets (`from: 'l05-0.6'`).
-- **Match cut**: one shape in the same place on both sides of the cut (a moon becomes a seal): the two things belong
+- **Eye trace**: across a hard cut, the eye is still where the last shot left it. Put what matters in the next shot
+  near that point, unless the jump is the point (a shock, a contrast); then say so on the cut:
+  `transition: { kind: 'cut', means: 'contrast', why: '…' }` (it draws nothing; `eye-trace` reads the meaning).
+- **Match cut**: one shape in the same place on both sides of the cut (a full moon becomes a clock face): the two things belong
   together.
 - **Empty (pillow) shot**: a place with no one in it, held for a breath after a weighty point, with only its bed
   (recipe `pillow-shot`).
@@ -23,32 +29,29 @@ plays them is described in [technique.md](technique.md).
   picture, so its cost shows in the estimate.
 - **Cross-cutting**: two lines of action alternate to be compared, each keeping its side of the screen and its own
   light (recipe `cross-cut`).
-- **Screen direction**: within a scene, characters keep their side of the screen. *A question in the treatment.*
+- **Screen direction**: within a scene, characters keep their side of the screen, and two people facing each other
+  keep facing that way from shot to shot. *A question in the treatment.*
 
 ## Transitions
 
 A transition other than a cut means exactly one thing: **time** passes, the **place** changes, a **chapter**
 begins, the **scale** changes, two things are **linked**, or two things **contrast**. Each style's `style.json`
-lists its transitions and the meanings each may carry; a shot's transition names its meaning and its reason:
+lists its transitions and the meanings each may carry (`scenedesk library search --kind transition --style <style>`
+shows the ready-made ones and what they are for); a shot's transition names its meaning and its reason:
 
 ```js
 transition: { kind: 'ink-bloom', dur: 1.2, means: 'time', why: 'years pass at the frontier' }
 ```
 
-| Ink wash | Means |
-|---|---|
-| ink-bloom | time, place, chapter |
-| paper-fade | chapter, time |
-| scroll | place, link |
-| ink-drip | time, chapter |
-| mist-dissolve | time, place |
-| brush-sweep | place, contrast, chapter |
-| match-cut | link |
-| zoom-through | scale |
-| foreground-pass | place, time |
+| Style | Transition | Means |
+|---|---|---|
+| ink wash | ink-bloom | time, place, chapter |
+| sketchnote | page-turn | chapter, time |
+| kinetic type | snap-wipe | chapter, contrast, place |
+| every style | match-cut | link |
 
-- No transition covers the hook or a key phrase, and there are at most two a minute (the profile may change it).
-  *Checked* (`transitions`).
+- No transition covers the hook or a key phrase, and there are at most as many a minute as the genre allows (two in
+  an explainer, six in a commercial; the profile may change it). *Checked* (`transitions`).
 - Used for decoration, a transition is a fault: if it means none of the six, cut.
 
 ## Camera
@@ -73,8 +76,9 @@ more.
 
 - Every move states what it tells the viewer (`why` on its key). Moves ease in and out (`sine` for long pans) or
   settle without overshoot.
-- **Pans stay slow**: at most a seventh of the frame width a second at 24 fps, unless the camera follows a subject
-  (marked `follow: true`, a warning). *Checked* (`camera`), which also lists every move with its reason.
+- **Pans keep to the genre's pace**: at most a seventh of the frame width a second in an explainer, a fifth in a
+  documentary, a quarter in cinema and about a third in a commercial (at 24 fps), unless the camera follows a
+  subject (marked `follow: true`, a warning). *Checked* (`camera`), which also lists every move with its reason.
 - The push is limited by the style (ink wash: 0.13, a 1.15× enlargement); a close picture is drawn, not zoomed.
 
 ## Time
@@ -98,12 +102,14 @@ Under the voice and the music lie three layers, plus accents:
 - **Transition sounds**: soft air, or paper brushing past.
 - **Accents and stings**: drums, gongs, bells, rolls, heartbeats; each style limits them. Ink wash: no comic sounds,
   at most two stings in a film; a lightning flash with its thunder is one sting.
+- **Silence**, the strongest accent: take the music out, and even the bed, for a breath before a turn or after a
+  weighty line, and what comes next lands.
 
 Rules, *checked* (`sound`): every foley and transition sound comes from a picture event and peaks 0–2 frames after
 it (viewers notice sound about 45 ms early or 125 ms late, ITU-R BT.1359); variants rotate; sounds of one type keep
 a minimum spacing; more than eight in ten seconds is crowded; no sting lands on the hook or a key phrase. The music
-ducks 12 dB and the beds 6 dB under every line, and the final mix is mastered to −14 LUFS with a true peak at or
-under −1 dBTP (`loudness`).
+ducks under every line by the genre's depth (12 dB, 10 in cinema, 9 in a commercial) and the beds 6 dB, and the final
+mix is mastered to −14 LUFS with a true peak at or under −1 dBTP (`loudness`).
 
 Never shipped: sounds whose terms forbid standalone redistribution or commercial use.
 
@@ -132,11 +138,28 @@ layers (presets `snowfall`, `rain`, `falling-petals`, `mist-drift`, `incense-smo
 what it tells (the season, the weather, the mood) and brings its bed: rain comes with the sound of rain. Near layers
 stay sparse, so the subject stays clear; the weather follows the shot's clock, so slow motion slows the rain too.
 
+## Formats
+
+A film is composed for the format it is shown in (`--preset`), never cropped from another one.
+
+- **9:16, for phones.** The frame is a column: one subject, centred, its face or its point in the upper middle third;
+  words inside the safe area, clear of the platform's buttons along the bottom and the right edge (the profile's
+  `safeAreas`), and larger than in 16:9. The first frame is often the cover. Most phones start muted, so burn the
+  subtitles in (`subtitles.burnIn`) and put what matters on screen. A move may travel up and down as readily as
+  across.
+- **1:1.** A centred, balanced frame, its words in the middle four-fifths.
+- **16:9.** Room for wide views, lateral pans and two subjects side by side.
+
 ## Left out
 
-Glitches, chromatic splits, light leaks, lens flares, god rays, strobing; whip pans, dolly zooms, handheld shake, 3D
-flips, shatters; synthesised bass hits, braams and risers; interface clicks and dings. Real drums, gongs, bells and
-swells take their place, within each style's limits.
+Glitches, chromatic splits, light leaks, lens flares, god rays, strobing (never exceed 3 flashes/s), 3D flips,
+shatters, and generic interface dings. Real drums, percussion, strings, brass, bells and swells take their place
+within each style's sound world (`pentatonic`, `stomp`, `groove`, `cinematic`, `waltz-noir`, `chamber-whimsy`,
+`jazz-noir`, `doc-pulse`).
+
+Genre-specific camera grammar belongs only to the styles that earn it: `kinetic-type`'s center-anchored
+`role: 'flash'` beat cuts, `snap-zoom`, and `dutch-tilt`, plus `kit.splitMatch` split-screen match-cuts for
+commercial promos. Keep calm explainers grounded and steady.
 
 ## References
 

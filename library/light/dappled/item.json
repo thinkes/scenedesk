@@ -37,6 +37,9 @@
   "styles": [
     "ink-wash"
   ],
+  "genres": [
+    "any"
+  ],
   "licence": "MIT",
   "author": "scenedesk contributors"
 }

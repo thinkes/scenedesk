@@ -418,6 +418,7 @@ export function sheetStyle(def, options = {}) {
         return;
       }
       const { w, h } = env.size;
+      const logging = Boolean(globalThis.__scenedesk?.textLog || globalThis.__scenedesk?.assetLog);
       over.ctx.setTransform(1, 0, 0, 1, 0, 0);
       over.ctx.clearRect(0, 0, w, h);
       overUsed = false;
@@ -428,9 +429,11 @@ export function sheetStyle(def, options = {}) {
         ctx.setTransform(1, 0, 0, 1, 0, 0);
         ctx.globalAlpha = 1;
         ctx.globalCompositeOperation = 'source-over';
-        ctx.clearRect(0, 0, w, h);
+        if (!logging) ctx.clearRect(0, 0, w, h);
         kit.bind(draw, mode);
         draw.paint();
+        if ('filter' in ctx) ctx.filter = 'none';
+        if (logging) return;
         (def.air ?? paintAir)(ctx, draw.air, tokens);
         if (def.afterPaint) {
           ctx.save();
@@ -439,6 +442,20 @@ export function sheetStyle(def, options = {}) {
           ctx.restore();
         }
       });
+      if (logging) {
+        const cue = style.subtitles.find((c) => t >= c.t0 && t < c.t1);
+        if (cue) {
+          const size = Math.round(Math.min(w, h) * 0.046);
+          const lines = cue.text.split('\n').length;
+          const colours = def.subtitle?.(tokens) ?? { color: tokens.ink, halo: tokens.paper };
+          over.ctx.setTransform(1, 0, 0, 1, 0, 0);
+          drawText(over.ctx, {
+            id: 'subtitle', text: cue.text, role: 'subtitle', x: w / 2, y: h * (1 - (env.safe?.bottom ?? 0.05)) - (size * 1.3 * lines) / 2 - size * 0.2, size, lineHeight: 1.3,
+            family: env.fontRoles?.subtitle ?? env.fontRoles?.label ?? 'sans-serif', color: colours.color, stroke: { color: colours.halo, width: Math.max(4, size * 0.22) },
+          });
+        }
+        return;
+      }
       const { ctx } = screen;
       const lay = (target, cam) => (def.paper?.draw ? def.paper.draw(target, paper, env.size, cam, tokens) : drawPaper(target, paper, env.size, cam));
       const two = draws.length === 2;

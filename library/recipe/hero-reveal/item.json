@@ -1,0 +1,42 @@
+{
+  "id": "hero-reveal",
+  "kind": "recipe",
+  "title": "Hero reveal",
+  "purpose": "The product is found in the dark, an edge at a time; then the light comes up and it is held at its best: the first full sight of it is an event.",
+  "avoid": "When the viewer must meet the problem first (problem-solution), or for a product already in every shot; never cut away from the hero before it can be looked at.",
+  "moods": [],
+  "uses": [
+    "focus-pool",
+    "settle-on",
+    "hold-breathe"
+  ],
+  "tags": [
+    "product",
+    "hero",
+    "reveal",
+    "packshot"
+  ],
+  "params": {
+    "hold": {
+      "type": "number",
+      "default": 2.2,
+      "min": 1.5,
+      "max": 5,
+      "help": "seconds the product is held at its best"
+    }
+  },
+  "styles": [
+    "kinetic-type",
+    "archive",
+    "coloured-pencil",
+    "cutaway",
+    "ink-wash",
+    "sketchnote",
+    "stick-figure"
+  ],
+  "genres": [
+    "commercial"
+  ],
+  "licence": "MIT",
+  "author": "scenedesk contributors"
+}

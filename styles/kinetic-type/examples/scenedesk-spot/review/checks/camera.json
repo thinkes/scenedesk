@@ -1,0 +1,49 @@
+{
+  "name": "camera",
+  "status": "pass",
+  "summary": "6 move(s), all within 864 px/s",
+  "items": [
+    {
+      "kind": "move",
+      "shot": "s01",
+      "from": 0,
+      "to": 3.79,
+      "why": "a breath of movement so the picture is alive"
+    },
+    {
+      "kind": "move",
+      "shot": "s02",
+      "from": 3.79,
+      "to": 7.58,
+      "why": "a breath of movement so the picture is alive"
+    },
+    {
+      "kind": "move",
+      "shot": "s03",
+      "from": 7.92,
+      "to": 11.42,
+      "why": "then in, toward what the story is about"
+    },
+    {
+      "kind": "move",
+      "shot": "s04",
+      "from": 11.42,
+      "to": 14.25,
+      "why": "a breath of movement so the picture is alive"
+    },
+    {
+      "kind": "move",
+      "shot": "s05",
+      "from": 14.38,
+      "to": 14.58,
+      "why": "punch straight in as the bass drops back into rapid genre hits"
+    },
+    {
+      "kind": "move",
+      "shot": "s06",
+      "from": 18.08,
+      "to": 22.83,
+      "why": "a breath of movement so the picture is alive"
+    }
+  ]
+}

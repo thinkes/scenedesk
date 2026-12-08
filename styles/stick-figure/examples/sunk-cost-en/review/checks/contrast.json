@@ -8,7 +8,7 @@
       "text": "$15",
       "role": "title",
       "t": 4.35,
-      "ratio": 3.26,
+      "ratio": 3.28,
       "need": 3,
       "status": "pass"
     },
@@ -17,16 +17,16 @@
       "text": "$",
       "role": "label",
       "t": 10.56,
-      "ratio": null,
-      "need": 4.5,
-      "status": "n/a"
+      "ratio": 3.5,
+      "need": 3,
+      "status": "pass"
     },
     {
       "id": "cost",
       "text": "fifteen dollars",
       "role": "label",
       "t": 15.06,
-      "ratio": 4.87,
+      "ratio": 4.83,
       "need": 4.5,
       "status": "pass"
     },
@@ -35,7 +35,7 @@
       "text": "But I paid for it.",
       "role": "label",
       "t": 12.71,
-      "ratio": 8.72,
+      "ratio": 8.71,
       "need": 4.5,
       "status": "pass"
     },
@@ -53,7 +53,7 @@
       "text": "+ 2 hours",
       "role": "title",
       "t": 20.52,
-      "ratio": 3.28,
+      "ratio": 3.29,
       "need": 3,
       "status": "pass"
     },
@@ -62,7 +62,7 @@
       "text": "sunk cost",
       "role": "title",
       "t": 25.54,
-      "ratio": 13.08,
+      "ratio": 13.07,
       "need": 3,
       "status": "pass"
     },
@@ -71,7 +71,7 @@
       "text": "a fallacy",
       "role": "label",
       "t": 26.04,
-      "ratio": 5.19,
+      "ratio": 5.18,
       "need": 4.5,
       "status": "pass"
     },
@@ -80,36 +80,36 @@
       "text": "what was spent",
       "role": "label",
       "t": 33.79,
-      "ratio": null,
+      "ratio": 4.9,
       "need": 4.5,
-      "status": "n/a"
+      "status": "pass"
     },
     {
       "id": "concorde",
       "text": "Concorde",
       "role": "title",
       "t": 34.75,
-      "ratio": null,
+      "ratio": 10.46,
       "need": 3,
-      "status": "n/a"
+      "status": "pass"
     },
     {
       "id": "uk:label",
       "text": "Britain",
       "role": "label",
       "t": 33.04,
-      "ratio": null,
+      "ratio": 8.49,
       "need": 4.5,
-      "status": "n/a"
+      "status": "pass"
     },
     {
       "id": "fr:label",
       "text": "France",
       "role": "label",
       "t": 33.25,
-      "ratio": null,
+      "ratio": 8.1,
       "need": 4.5,
-      "status": "n/a"
+      "status": "pass"
     },
     {
       "id": "n-spent:mark",
@@ -117,7 +117,7 @@
       "role": "label",
       "t": 39.65,
       "ratio": 10.63,
-      "need": 4.5,
+      "need": 3,
       "status": "pass"
     },
     {
@@ -125,7 +125,7 @@
       "text": "spent",
       "role": "label",
       "t": 40,
-      "ratio": 9.03,
+      "ratio": 8.98,
       "need": 4.5,
       "status": "pass"
     },
@@ -144,7 +144,7 @@
       "role": "label",
       "t": 41.1,
       "ratio": 9.61,
-      "need": 4.5,
+      "need": 3,
       "status": "pass"
     },
     {
@@ -152,7 +152,7 @@
       "text": "spend more",
       "role": "label",
       "t": 41.44,
-      "ratio": 8.84,
+      "ratio": 8.83,
       "need": 4.5,
       "status": "pass"
     },
@@ -161,7 +161,7 @@
       "text": "already put in",
       "role": "label",
       "t": 49.6,
-      "ratio": 5.11,
+      "ratio": 5.16,
       "need": 4.5,
       "status": "pass"
     },
@@ -170,7 +170,7 @@
       "text": "starting today",
       "role": "title",
       "t": 50.65,
-      "ratio": 9.87,
+      "ratio": 9.8,
       "need": 3,
       "status": "pass"
     },
@@ -179,7 +179,7 @@
       "text": "a reason to stay",
       "role": "label",
       "t": 57.1,
-      "ratio": 9.34,
+      "ratio": 9.31,
       "need": 4.5,
       "status": "pass"
     },
@@ -189,7 +189,7 @@
       "role": "label",
       "t": 56.85,
       "ratio": 6.14,
-      "need": 4.5,
+      "need": 3,
       "status": "pass"
     },
     {
@@ -206,8 +206,8 @@
       "text": "$",
       "role": "label",
       "t": 57.6,
-      "ratio": 6.02,
-      "need": 4.5,
+      "ratio": 6.01,
+      "need": 3,
       "status": "pass"
     },
     {
@@ -215,7 +215,7 @@
       "text": "What you spent is gone.",
       "role": "title",
       "t": 68.69,
-      "ratio": 4.69,
+      "ratio": 4.7,
       "need": 3,
       "status": "pass"
     },
@@ -224,7 +224,7 @@
       "text": "What you do next is still yours.",
       "role": "title",
       "t": 69.94,
-      "ratio": 7.79,
+      "ratio": 7.82,
       "need": 3,
       "status": "pass"
     }

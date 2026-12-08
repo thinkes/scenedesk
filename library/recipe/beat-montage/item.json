@@ -1,0 +1,55 @@
+{
+  "id": "beat-montage",
+  "kind": "recipe",
+  "title": "Montage on the beat",
+  "purpose": "Short shots cut on the beat grid, each a whole number of beats long, the last one held: energy with an order the ear can feel.",
+  "avoid": "For a point that must be followed step by step, or with a cut that falls off the beat; never faster than the eye can take in each picture, about a second.",
+  "moods": [],
+  "uses": [
+    "cut",
+    "hold-breathe"
+  ],
+  "tags": [
+    "montage",
+    "beat",
+    "rhythm",
+    "music",
+    "energy"
+  ],
+  "params": {
+    "bpm": {
+      "type": "number",
+      "default": 120,
+      "min": 60,
+      "max": 180,
+      "help": "the music's tempo (scenedesk timeline --bpm)"
+    },
+    "beats": {
+      "type": "number",
+      "default": 2,
+      "min": 1,
+      "max": 8,
+      "help": "beats a shot"
+    },
+    "shots": {
+      "type": "number",
+      "default": 5,
+      "min": 3,
+      "max": 12
+    }
+  },
+  "styles": [
+    "kinetic-type",
+    "archive",
+    "coloured-pencil",
+    "cutaway",
+    "ink-wash",
+    "sketchnote",
+    "stick-figure"
+  ],
+  "genres": [
+    "commercial"
+  ],
+  "licence": "MIT",
+  "author": "scenedesk contributors"
+}

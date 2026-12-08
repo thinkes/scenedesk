@@ -33,6 +33,9 @@ def tokens(text):
     """Words and numbers, and CJK characters one by one, normalised for comparing."""
     t = unicodedata.normalize("NFKC", text).lower()
     t = re.sub(r"(?<=\d)[,，](?=\d{3})", "", t)
+    # what a transcript writes as signs, said as words: 97% is "ninety-seven percent", $5.83 "five dollars eighty-three"
+    t = re.sub(r"(?<=\d)\s*%", " percent", t)
+    t = re.sub(r"\$\s*(\d+)(?:\.(\d\d))?", lambda m: f"{m.group(1)} dollars" + (f" {int(m.group(2))}" if m.group(2) and int(m.group(2)) else ""), t)
     return TOKEN.findall(t)
 
 
@@ -42,7 +45,9 @@ SCALES = {"hundred": 100, "thousand": 1000, "million": 1000000}
 
 
 def en_numbers(words):
-    """Runs of number words as one number, as a transcript writes them: "two thousand" -> "2000"."""
+    """Runs of number words as one number, as a transcript writes them: "two thousand" -> "2000", "twenty-one" -> "21".
+    Words that do not add up are said digit group by digit group, and are written together: a year in pairs
+    ("nineteen fifty-six" -> "1956", "nineteen oh five" -> "1905") and a number read out ("four oh nine" -> "409")."""
     out = []
     i = 0
     while i < len(words):
@@ -52,22 +57,44 @@ def en_numbers(words):
             out.append(words[i])
             i += 1
             continue
-        total = 0
-        current = lead
-        i += lead
-        while i < len(words) and (words[i] in UNITS or words[i] in TENS or (words[i] in SCALES and (current or total))):
-            w = words[i]
-            if w in UNITS:
-                current += UNITS[w]
-            elif w in TENS:
-                current += TENS[w]
-            elif SCALES[w] == 100:
-                current *= 100
+        run = []
+        j = i + lead
+        while j < len(words):
+            w = words[j]
+            # "oh" is a zero only between number words: "four oh nine", never "oh, four"
+            oh = w == "oh" and run and j + 1 < len(words) and (words[j + 1] in UNITS or words[j + 1] == "oh")
+            if w in UNITS or w in TENS or oh or (w in SCALES and (run or lead)):
+                run.append("zero" if oh else w)
+                j += 1
             else:
-                total += current * SCALES[w]
-                current = 0
-            i += 1
-        out.append(str(total + current))
+                break
+        if lead or any(w in SCALES for w in run):
+            # a number with a scale adds up: "two thousand three hundred", "a hundred"
+            total, current = 0, lead
+            for w in run:
+                if w in UNITS:
+                    current += UNITS[w]
+                elif w in TENS:
+                    current += TENS[w]
+                elif SCALES[w] == 100:
+                    current *= 100
+                else:
+                    total += current * SCALES[w]
+                    current = 0
+            out.append(str(total + current))
+        else:
+            # groups that add up on their own (a ten and its unit, "fifty six"), one after another
+            groups = []
+            k = 0
+            while k < len(run):
+                if run[k] in TENS and k + 1 < len(run) and run[k + 1] in UNITS and 0 < UNITS[run[k + 1]] < 10:
+                    groups.append(TENS[run[k]] + UNITS[run[k + 1]])
+                    k += 2
+                else:
+                    groups.append(TENS.get(run[k], UNITS.get(run[k])))
+                    k += 1
+            out.append("".join(str(g) for g in groups))
+        i = j
     return out
 
 

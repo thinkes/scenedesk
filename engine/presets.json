@@ -16,7 +16,7 @@
   },
   "subtitles": {
     "maxLines": { "zh": 1, "ja": 1, "ko": 1, "en": 2 },
-    "minCue": 0.8,
+    "minCue": 1.0,
     "minGapFrames": 2
   }
 }

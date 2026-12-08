@@ -42,6 +42,9 @@
   "styles": [
     "coloured-pencil"
   ],
+  "genres": [
+    "any"
+  ],
   "licence": "MIT",
   "author": "scenedesk contributors"
 }

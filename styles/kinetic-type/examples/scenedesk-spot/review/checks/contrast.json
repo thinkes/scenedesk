@@ -1,0 +1,421 @@
+{
+  "name": "contrast",
+  "status": "pass",
+  "summary": "46 text(s), each with enough contrast",
+  "items": [
+    {
+      "id": "s1-0:t",
+      "text": "DON'T",
+      "role": "flash",
+      "t": 0.19,
+      "ratio": 13.78,
+      "need": 3,
+      "status": "pass"
+    },
+    {
+      "id": "s1-1:t",
+      "text": "BLINK.",
+      "role": "flash",
+      "t": 0.69,
+      "ratio": 13.86,
+      "need": 3,
+      "status": "pass"
+    },
+    {
+      "id": "s1-2:t",
+      "text": "ONE",
+      "role": "flash",
+      "t": 1.19,
+      "ratio": 15.67,
+      "need": 3,
+      "status": "pass"
+    },
+    {
+      "id": "s1-3:t",
+      "text": "SENTENCE.",
+      "role": "flash",
+      "t": 1.69,
+      "ratio": 15.45,
+      "need": 3,
+      "status": "pass"
+    },
+    {
+      "id": "s1-4:t",
+      "text": "SEVEN",
+      "role": "flash",
+      "t": 2.15,
+      "ratio": 5.7,
+      "need": 3,
+      "status": "pass"
+    },
+    {
+      "id": "s1-5:t",
+      "text": "WORLDS.",
+      "role": "flash",
+      "t": 2.6,
+      "ratio": 5.64,
+      "need": 3,
+      "status": "pass"
+    },
+    {
+      "id": "s1-6:t",
+      "text": "ZERO",
+      "role": "flash",
+      "t": 3.1,
+      "ratio": 13.81,
+      "need": 3,
+      "status": "pass"
+    },
+    {
+      "id": "s1-7:t",
+      "text": "SLIDES.",
+      "role": "flash",
+      "t": 3.6,
+      "ratio": 13.87,
+      "need": 3,
+      "status": "pass"
+    },
+    {
+      "id": "s2-0:t",
+      "text": "NO",
+      "role": "flash",
+      "t": 4.15,
+      "ratio": 13.69,
+      "need": 3,
+      "status": "pass"
+    },
+    {
+      "id": "s2-1:t",
+      "text": "TIMELINE",
+      "role": "flash",
+      "t": 4.5,
+      "ratio": 13.99,
+      "need": 3,
+      "status": "pass"
+    },
+    {
+      "id": "s2-2:t",
+      "text": "DRAGGING.",
+      "role": "flash",
+      "t": 5.25,
+      "ratio": 15.48,
+      "need": 3,
+      "status": "pass"
+    },
+    {
+      "id": "s2-3:t",
+      "text": "NO",
+      "role": "flash",
+      "t": 5.96,
+      "ratio": 13.68,
+      "need": 3,
+      "status": "pass"
+    },
+    {
+      "id": "s2-4:t",
+      "text": "KEYFRAME",
+      "role": "flash",
+      "t": 6.4,
+      "ratio": 14.1,
+      "need": 3,
+      "status": "pass"
+    },
+    {
+      "id": "s2-5:t",
+      "text": "GUESSING.",
+      "role": "flash",
+      "t": 7.15,
+      "ratio": 5.73,
+      "need": 3,
+      "status": "pass"
+    },
+    {
+      "id": "s3-c1:num",
+      "text": "2 STYLES",
+      "role": "title",
+      "t": 7.7,
+      "ratio": 5.04,
+      "need": 3,
+      "status": "pass"
+    },
+    {
+      "id": "s3-c1:label",
+      "text": "EXPLAINER · COMMERCIAL · ONE ENGINE",
+      "role": "label",
+      "t": 8.75,
+      "ratio": 15.08,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "s3-c1:num",
+      "text": "3 STYLES",
+      "role": "title",
+      "t": 7.8,
+      "ratio": 4.98,
+      "need": 3,
+      "status": "pass"
+    },
+    {
+      "id": "s3-c1:num",
+      "text": "4 STYLES",
+      "role": "title",
+      "t": 7.9,
+      "ratio": 4.98,
+      "need": 3,
+      "status": "pass"
+    },
+    {
+      "id": "s3-c1:num",
+      "text": "5 STYLES",
+      "role": "title",
+      "t": 8,
+      "ratio": 4.98,
+      "need": 3,
+      "status": "pass"
+    },
+    {
+      "id": "s3-c1:num",
+      "text": "6 STYLES",
+      "role": "title",
+      "t": 8.21,
+      "ratio": 4.99,
+      "need": 3,
+      "status": "pass"
+    },
+    {
+      "id": "s3-c1:num",
+      "text": "7 STYLES",
+      "role": "title",
+      "t": 8.96,
+      "ratio": 4.98,
+      "need": 3,
+      "status": "pass"
+    },
+    {
+      "id": "s3-c2:num",
+      "text": "35",
+      "role": "title",
+      "t": 9.6,
+      "ratio": 14.21,
+      "need": 3,
+      "status": "pass"
+    },
+    {
+      "id": "s3-c2:label",
+      "text": "PRESETS · CAMERAS · SOUNDS · RECIPES",
+      "role": "label",
+      "t": 10.5,
+      "ratio": 10.04,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "s3-sub",
+      "text": "EVERY FRAME DETERMINISTIC",
+      "role": "label",
+      "t": 10.5,
+      "ratio": 5.84,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "s3-c2:num",
+      "text": "52",
+      "role": "title",
+      "t": 9.7,
+      "ratio": 14.71,
+      "need": 3,
+      "status": "pass"
+    },
+    {
+      "id": "s3-c2:num",
+      "text": "70",
+      "role": "title",
+      "t": 9.8,
+      "ratio": 15.17,
+      "need": 3,
+      "status": "pass"
+    },
+    {
+      "id": "s3-c2:num",
+      "text": "85",
+      "role": "title",
+      "t": 9.9,
+      "ratio": 14.58,
+      "need": 3,
+      "status": "pass"
+    },
+    {
+      "id": "s3-c2:num",
+      "text": "97",
+      "role": "title",
+      "t": 10,
+      "ratio": 14.62,
+      "need": 3,
+      "status": "pass"
+    },
+    {
+      "id": "s3-c2:num",
+      "text": "106",
+      "role": "title",
+      "t": 10.1,
+      "ratio": 14.57,
+      "need": 3,
+      "status": "pass"
+    },
+    {
+      "id": "s3-c2:num",
+      "text": "112",
+      "role": "title",
+      "t": 10.2,
+      "ratio": 14.7,
+      "need": 3,
+      "status": "pass"
+    },
+    {
+      "id": "s3-c2:num",
+      "text": "117",
+      "role": "title",
+      "t": 10.3,
+      "ratio": 13.98,
+      "need": 3,
+      "status": "pass"
+    },
+    {
+      "id": "s3-c2:num",
+      "text": "120",
+      "role": "title",
+      "t": 10.4,
+      "ratio": 15.65,
+      "need": 3,
+      "status": "pass"
+    },
+    {
+      "id": "s3-c2:num",
+      "text": "122",
+      "role": "title",
+      "t": 10.5,
+      "ratio": 14.73,
+      "need": 3,
+      "status": "pass"
+    },
+    {
+      "id": "s3-c2:num",
+      "text": "123",
+      "role": "title",
+      "t": 11,
+      "ratio": 14.48,
+      "need": 3,
+      "status": "pass"
+    },
+    {
+      "id": "s4-q",
+      "text": "Wait. Can code really feel like cinema?",
+      "role": "title",
+      "t": 12.83,
+      "ratio": 13.83,
+      "need": 3,
+      "status": "pass"
+    },
+    {
+      "id": "s5-0:t",
+      "text": "WATCH.",
+      "role": "flash",
+      "t": 14.5,
+      "ratio": 5.68,
+      "need": 3,
+      "status": "pass"
+    },
+    {
+      "id": "s5-1:t",
+      "text": "INK.",
+      "role": "flash",
+      "t": 15,
+      "ratio": 13.7,
+      "need": 3,
+      "status": "pass"
+    },
+    {
+      "id": "s5-2:t",
+      "text": "SKETCH.",
+      "role": "flash",
+      "t": 15.5,
+      "ratio": 13.96,
+      "need": 3,
+      "status": "pass"
+    },
+    {
+      "id": "s5-3:t",
+      "text": "TYPE.",
+      "role": "flash",
+      "t": 15.96,
+      "ratio": 16.35,
+      "need": 3,
+      "status": "pass"
+    },
+    {
+      "id": "s5-4:t",
+      "text": "FRAME.",
+      "role": "flash",
+      "t": 16.4,
+      "ratio": 16.35,
+      "need": 3,
+      "status": "pass"
+    },
+    {
+      "id": "s5-5:t",
+      "text": "CUT.",
+      "role": "flash",
+      "t": 16.9,
+      "ratio": 13.69,
+      "need": 3,
+      "status": "pass"
+    },
+    {
+      "id": "s5-6:t",
+      "text": "MIX.",
+      "role": "flash",
+      "t": 17.4,
+      "ratio": 13.69,
+      "need": 3,
+      "status": "pass"
+    },
+    {
+      "id": "s5-7:t",
+      "text": "MASTER.",
+      "role": "flash",
+      "t": 17.9,
+      "ratio": 5.84,
+      "need": 3,
+      "status": "pass"
+    },
+    {
+      "id": "s6-h:text",
+      "text": "SCENEDESK",
+      "role": "title",
+      "t": 20.6,
+      "ratio": 15.29,
+      "need": 3,
+      "status": "pass"
+    },
+    {
+      "id": "s6-p:text",
+      "text": "DIRECT IN CODE",
+      "role": "label",
+      "t": 20.6,
+      "ratio": 4.98,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "s6-url",
+      "text": "7 FILM WORLDS · ONE CLI",
+      "role": "label",
+      "t": 20.6,
+      "ratio": 10.02,
+      "need": 4.5,
+      "status": "pass"
+    }
+  ]
+}

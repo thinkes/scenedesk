@@ -3,7 +3,7 @@
   "kind": "transition",
   "title": "Cut",
   "purpose": "The plain cut: the default between shots of one scene, and the right cut whenever no other meaning is wanted.",
-  "avoid": "Between two shots of one scene at the same size and angle (a jump cut: change the size by at least 1.4×).",
+  "avoid": "Between two shots of one scene at the same size and angle: it reads as a jump (change the size by at least the genre's minimum, 1.25× to 1.4×).",
   "moods": [],
   "means": [
     "place",
@@ -16,23 +16,36 @@
     "cut",
     "default"
   ],
-  "params": {},
+  "params": {
+    "means": {
+      "type": "enum",
+      "default": "",
+      "options": [
+        "",
+        "place",
+        "time",
+        "link",
+        "contrast"
+      ],
+      "help": "what this cut means, when it means more than a change of shot (empty: the plain cut)"
+    },
+    "why": {
+      "type": "string",
+      "default": "",
+      "help": "why the cut means it (needed with a meaning)"
+    }
+  },
   "styles": [
     "archive",
-    "cinematic-postcard",
     "coloured-pencil",
     "cutaway",
-    "diorama",
-    "documentary",
-    "editorial-lookbook",
-    "film-noir",
     "ink-wash",
     "kinetic-type",
-    "neon-hk",
-    "product-demo",
     "sketchnote",
-    "stick-figure",
-    "vox-collage"
+    "stick-figure"
+  ],
+  "genres": [
+    "any"
   ],
   "licence": "MIT",
   "author": "scenedesk contributors"

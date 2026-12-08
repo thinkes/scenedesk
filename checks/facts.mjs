@@ -16,7 +16,8 @@ export async function collectFacts(page, { textHz = 10 } = {}) {
       const s = f.inspect(t);
       frames.push({
         t, shot: s.shot, scene: s.scene, size: s.size, angle: s.angle, camera: s.camera, transition: s.transition,
-        assets: s.assets.map((a) => ({ name: a.name, h: a.box.h, w: a.box.w, z: a.z })),
+        // a picture drawn raw (kit.image) is logged without a box: on screen, but not measured
+        assets: s.assets.map((a) => (a.box ? { name: a.name, x: a.box.x, y: a.box.y, h: a.box.h, w: a.box.w, z: a.z } : { name: a.name, z: a.z })),
       });
     }
     return { fps: f.fps, duration, size: f.size, shots: f.shots, events: f.events(), texts, frames, textHz: hz };

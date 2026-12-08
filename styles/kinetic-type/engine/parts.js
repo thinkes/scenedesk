@@ -48,7 +48,7 @@ export function counter(kit, o = {}) {
   if (label) {
     kit.text(`${key}:label`, label, {
       x, y: y + size * 0.68, size: Math.max(26, size * 0.24), role: 'label', align: o.align ?? 'center', z,
-      color: kit.tokens.ink, alpha: clamp01(p * 1.6),
+      color: tint(kit.tokens, o.labelColor, o.color ? tint(kit.tokens, o.color, kit.tokens.ink) : kit.tokens.ink), alpha: clamp01(p * 1.6),
     });
   }
 }
@@ -157,6 +157,55 @@ export function cta(kit, o = {}) {
     kit.text(`${key}:url`, url, {
       x, y: y + kit.size.h * 0.31, size: Math.max(24, kit.size.h * 0.032), role: 'label', align: 'center', z,
       color: kit.tokens.ink2, alpha: clamp01((p - 0.45) / 0.55),
+    });
+  }
+}
+
+/**
+ * Apple "Don't Blink" stomp-cut flash frame: full-bleed polarity background ('dark' | 'light' | 'accent')
+ * with a giant center-anchored word slamming into place on a single percussive beat (`role: 'flash'`).
+ */
+export function stomp(kit, o = {}) {
+  const { key, text = '', sub = '', theme = 'dark', kicker = '', x = kit.size.w / 2, y = kit.size.h * 0.5, p = 1, z = 1 } = o;
+  if (!key) throw new Error('kit.stomp needs a key');
+  const { w, h } = kit.size;
+  const e = 1 - (1 - clamp01(p)) ** 4;
+  const bg = theme === 'light' ? '#f5f2eb' : theme === 'accent' ? kit.tokens.accent : '#090a0d';
+  const fg = theme === 'light' ? '#090a0d' : theme === 'accent' ? '#090a0d' : '#f5f7fa';
+  const subCol = theme === 'light' ? '#3a3f4a' : theme === 'accent' ? '#1c1917' : '#a8b0be';
+  const barCol = theme === 'accent' ? '#090a0d' : kit.tokens.accent;
+  if (o.p !== undefined) kit.cue('tap', p, `${key}:hit`);
+  kit.raw((ctx) => {
+    if (theme === 'dark') {
+      // Rich lit studio obsidian-graphite stage (reads as deep Apple dark while staying clear of dead-black frames)
+      const g = ctx.createRadialGradient(w * 0.5, h * 0.45, 0, w * 0.5, h * 0.5, Math.hypot(w, h) * 0.65);
+      g.addColorStop(0, '#232938');
+      g.addColorStop(1, '#121620');
+      ctx.fillStyle = g;
+    } else {
+      ctx.fillStyle = bg;
+    }
+    ctx.fillRect(-w * 0.15, -h * 0.15, w * 1.3, h * 1.3);
+    if (o.accentBar) {
+      const bw = w * 0.18 * e;
+      ctx.fillStyle = barCol;
+      ctx.fillRect(x - bw / 2, y + (o.size ?? h * 0.18) * 0.62, bw, Math.max(6, h * 0.01));
+    }
+  }, { z: z + 0.05 });
+  const baseSize = o.size ?? Math.min(h * 0.22, (kit.safe.w * 0.92) / Math.max(3, [...text].length * 0.52));
+  // Subtle punch-in snap scale: starts slightly oversized and locks dead-center
+  const punchSize = baseSize * (1.12 - 0.12 * e);
+  if (kicker) {
+    kit.text(`${key}:k`, kicker.toUpperCase(), {
+      x, y: y - baseSize * 0.72, size: Math.max(24, h * 0.03), role: o.role ?? 'flash', align: 'center', z, weight: 700, color: barCol, alpha: e,
+    });
+  }
+  kit.text(`${key}:t`, text, {
+    x, y, size: punchSize, role: o.role ?? 'flash', align: 'center', z, weight: 700, color: fg, maxWidth: kit.safe.w * 0.94,
+  });
+  if (sub) {
+    kit.text(`${key}:s`, sub, {
+      x, y: y + baseSize * 0.78, size: Math.max(26, h * 0.042), role: o.subRole ?? 'label', align: 'center', z, weight: 600, color: subCol, maxWidth: kit.safe.w * 0.82,
     });
   }
 }

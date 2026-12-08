@@ -1,0 +1,45 @@
+{
+  "id": "proof-number",
+  "kind": "recipe",
+  "title": "Proof in one number",
+  "purpose": "One number, large and alone on a quiet frame, counted up to its value, with its basis in small type under it: the claim's proof, in a form the viewer can keep.",
+  "avoid": "For a number whose source the treatment cannot name, a comparison that is not like for like, or two numbers at once: the second hides the first.",
+  "moods": [],
+  "uses": [
+    "hold-breathe",
+    "focus-pool"
+  ],
+  "tags": [
+    "proof",
+    "number",
+    "metric",
+    "claim",
+    "statistic"
+  ],
+  "params": {
+    "value": {
+      "type": "string",
+      "default": "3×",
+      "help": "the number, as shown"
+    },
+    "basis": {
+      "type": "string",
+      "default": "",
+      "help": "where it comes from (a test, a source, a date), shown under it"
+    }
+  },
+  "styles": [
+    "kinetic-type",
+    "archive",
+    "coloured-pencil",
+    "cutaway",
+    "ink-wash",
+    "sketchnote",
+    "stick-figure"
+  ],
+  "genres": [
+    "commercial"
+  ],
+  "licence": "MIT",
+  "author": "scenedesk contributors"
+}

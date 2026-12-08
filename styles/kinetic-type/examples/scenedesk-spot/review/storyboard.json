@@ -1,0 +1,306 @@
+{
+ "rows": [
+  {
+   "n": 1,
+   "id": "s01",
+   "start": 0,
+   "end": 3.81,
+   "duration": 3.81,
+   "chapter": null,
+   "scene": "hook",
+   "size": "close",
+   "angle": "eye",
+   "narration": [],
+   "screen": [],
+   "camera": {
+    "move": "pushes in 3%",
+    "why": [
+     {
+      "t": 0,
+      "why": "hold on the picture while it is spoken about"
+     },
+     {
+      "t": 3.81,
+      "why": "a breath of movement so the picture is alive"
+     }
+    ]
+   },
+   "light": {
+    "changes": "steady",
+    "why": []
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": null,
+   "cut": null,
+   "sound": {
+    "tap": 8
+   },
+   "music": [
+    "score"
+   ]
+  },
+  {
+   "n": 2,
+   "id": "s02",
+   "start": 3.81,
+   "end": 7.62,
+   "duration": 3.81,
+   "chapter": null,
+   "scene": "pain",
+   "size": "close",
+   "angle": "eye",
+   "narration": [],
+   "screen": [],
+   "camera": {
+    "move": "pushes in 3%",
+    "why": [
+     {
+      "t": 3.81,
+      "why": "hold on the picture while it is spoken about"
+     },
+     {
+      "t": 7.62,
+      "why": "a breath of movement so the picture is alive"
+     }
+    ]
+   },
+   "light": {
+    "changes": "steady",
+    "why": []
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": {
+    "kind": "snap-wipe",
+    "dur": 0.28,
+    "means": "contrast",
+    "why": "accent wipe snaps from the hook into what you never have to drag again"
+   },
+   "cut": null,
+   "sound": {
+    "tap": 6,
+    "transition:snap-wipe": 1
+   },
+   "music": [
+    "score"
+   ]
+  },
+  {
+   "n": 3,
+   "id": "s03",
+   "start": 7.62,
+   "end": 11.43,
+   "duration": 3.81,
+   "chapter": null,
+   "scene": "proof",
+   "size": "medium",
+   "angle": "eye",
+   "narration": [],
+   "screen": [],
+   "camera": {
+    "move": "pushes in 4%",
+    "why": [
+     {
+      "t": 7.62,
+      "why": "the whole place first, so the viewer knows where we are"
+     },
+     {
+      "t": 11.43,
+      "why": "then in, toward what the story is about"
+     }
+    ]
+   },
+   "light": {
+    "changes": "steady",
+    "why": []
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": {
+    "kind": "band-split",
+    "dur": 0.34,
+    "means": "chapter",
+    "why": "split the board open to reveal live capability counters"
+   },
+   "cut": null,
+   "sound": {
+    "brush": 1,
+    "tap": 2,
+    "transition:band-split": 1
+   },
+   "music": [
+    "score"
+   ]
+  },
+  {
+   "n": 4,
+   "id": "s04",
+   "start": 11.43,
+   "end": 14.29,
+   "duration": 2.86,
+   "chapter": null,
+   "scene": "pause",
+   "size": "wide",
+   "angle": "eye",
+   "narration": [],
+   "screen": [],
+   "camera": {
+    "move": "pushes in 1%",
+    "why": [
+     {
+      "t": 11.43,
+      "why": "hold on the picture while it is spoken about"
+     },
+     {
+      "t": 14.29,
+      "why": "a breath of movement so the picture is alive"
+     }
+    ]
+   },
+   "light": {
+    "changes": "steady",
+    "why": []
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": null,
+   "cut": null,
+   "sound": {},
+   "music": [
+    "score"
+   ]
+  },
+  {
+   "n": 5,
+   "id": "s05",
+   "start": 14.29,
+   "end": 18.1,
+   "duration": 3.81,
+   "chapter": null,
+   "scene": "montage",
+   "size": "close",
+   "angle": "eye",
+   "narration": [],
+   "screen": [],
+   "camera": {
+    "move": "pushes in 8%",
+    "why": [
+     {
+      "t": 14.29,
+      "why": "hold dead-center before the snap"
+     },
+     {
+      "t": 14.61,
+      "why": "punch straight in as the bass drops back into rapid genre hits"
+     }
+    ]
+   },
+   "light": {
+    "changes": "steady",
+    "why": []
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": null,
+   "cut": null,
+   "sound": {
+    "tap": 8
+   },
+   "music": [
+    "score"
+   ]
+  },
+  {
+   "n": 6,
+   "id": "s06",
+   "start": 18.1,
+   "end": 22.86,
+   "duration": 4.77,
+   "chapter": null,
+   "scene": "lockup",
+   "size": "medium",
+   "angle": "eye",
+   "narration": [],
+   "screen": [],
+   "camera": {
+    "move": "pushes in 2%",
+    "why": [
+     {
+      "t": 18.1,
+      "why": "hold on the picture while it is spoken about"
+     },
+     {
+      "t": 22.86,
+      "why": "a breath of movement so the picture is alive"
+     }
+    ]
+   },
+   "light": {
+    "changes": "steady",
+    "why": []
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": {
+    "kind": "snap-wipe",
+    "dur": 0.32,
+    "means": "chapter",
+    "why": "clean decisive wipe into the hero brand lockup"
+   },
+   "cut": null,
+   "sound": {
+    "tap": 1,
+    "transition:snap-wipe": 1,
+    "write": 1
+   },
+   "music": [
+    "score"
+   ]
+  }
+ ],
+ "summary": {
+  "shots": 6,
+  "duration": 22.86,
+  "meanShot": 3.81,
+  "shortest": 2.86,
+  "longest": 4.77,
+  "sizes": {
+   "close": 3,
+   "medium": 2,
+   "wide": 1
+  },
+  "angles": {
+   "eye": 6
+  },
+  "transitions": 3,
+  "transitionsPerMinute": 7.87,
+  "unnarrated": [
+   "s01",
+   "s02",
+   "s03",
+   "s04",
+   "s05",
+   "s06"
+  ],
+  "unreasoned": []
+ }
+}

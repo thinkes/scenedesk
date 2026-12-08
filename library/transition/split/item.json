@@ -41,6 +41,9 @@
   "styles": [
     "cutaway"
   ],
+  "genres": [
+    "any"
+  ],
   "licence": "MIT",
   "author": "scenedesk contributors"
 }

@@ -40,8 +40,10 @@
     }
   },
   "styles": [
-    "sketchnote",
-    "vox-collage"
+    "sketchnote"
+  ],
+  "genres": [
+    "any"
   ],
   "licence": "MIT",
   "author": "scenedesk contributors"

@@ -21,6 +21,9 @@
   "styles": [
     "coloured-pencil"
   ],
+  "genres": [
+    "explainer"
+  ],
   "licence": "MIT",
   "author": "scenedesk contributors"
 }

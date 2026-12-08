@@ -1,0 +1,43 @@
+{
+  "id": "crossing",
+  "kind": "recipe",
+  "title": "Two people crossing",
+  "purpose": "Two people pass through one place without meeting, each keeping their own side of the screen and their own direction: the viewer sees what the two of them do not.",
+  "avoid": "When the two will meet in this scene, or when their sides are swapped between shots: they then seem to walk toward each other.",
+  "moods": [],
+  "uses": [
+    "follow",
+    "hold-breathe",
+    "cut"
+  ],
+  "tags": [
+    "crossing",
+    "missed",
+    "strangers",
+    "pass",
+    "two people"
+  ],
+  "params": {
+    "seconds": {
+      "type": "number",
+      "default": 2.5,
+      "min": 1.5,
+      "max": 5,
+      "help": "each of the two, before they pass"
+    }
+  },
+  "styles": [
+    "archive",
+    "coloured-pencil",
+    "cutaway",
+    "ink-wash",
+    "kinetic-type",
+    "sketchnote",
+    "stick-figure"
+  ],
+  "genres": [
+    "cinema"
+  ],
+  "licence": "MIT",
+  "author": "scenedesk contributors"
+}

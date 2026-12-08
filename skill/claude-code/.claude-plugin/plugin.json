@@ -1,12 +1,12 @@
 {
   "name": "scenedesk",
   "version": "0.1.0",
-  "description": "Make short explainer films in code: from a topic to a finished MP4 with narration, pictures, camera moves, transitions, sound, music, subtitles and a cover.",
+  "description": "Make short films in code (explainers, commercials, cinema and documentaries): from a topic or a brief to a finished MP4 with narration, pictures or video clips, camera moves, transitions, sound, music, subtitles and a cover.",
   "author": {
     "name": "scenedesk contributors"
   },
   "homepage": "https://github.com/thinkes/scenedesk",
   "repository": "https://github.com/thinkes/scenedesk",
   "license": "MIT",
-  "keywords": ["video", "film", "explainer", "animation", "ink-wash", "stick-figure", "sketchnote", "archive", "coloured-pencil", "cutaway"]
+  "keywords": ["video", "film", "explainer", "commercial", "animation", "ink-wash", "stick-figure", "sketchnote", "archive", "coloured-pencil", "cutaway", "kinetic-type"]
 }

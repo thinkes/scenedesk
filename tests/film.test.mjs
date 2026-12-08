@@ -11,7 +11,7 @@ import { loadFilm, newFilm } from '../lib/film.mjs';
 import { libRoot } from '../lib/home.mjs';
 import { gate } from '../lib/gates.mjs';
 import { loadProfile, PROFILE_KEYS } from '../lib/profile.mjs';
-import { DEFAULTS, resolveSettings } from '../lib/settings.mjs';
+import { DEFAULTS, GENRE_CHECKS, GENRE_GAPS, resolveSettings } from '../lib/settings.mjs';
 import { copyDir, read, readJson, setEnv, tmpDir, tmpHome, write, writeJson } from './helpers/index.mjs';
 
 const REPO = fileURLToPath(new URL('..', import.meta.url));
@@ -362,13 +362,14 @@ test('a profile may be named in any language', async () => {
   assert.equal(loadFilm(d).profile.dir, join(h.profiles, '灯火时刻'));
 });
 
-test('a film with no profile has none, loads with the defaults, and gets 16:9 unless told otherwise', async () => {
+test('a film with no profile has none, loads with the defaults and the explainer genre, and gets 16:9 unless told otherwise', async () => {
   tmpHome();
   const d = tmpDir('plain');
   await newFilm(d, { style: 'ink-wash' });
   const f = loadFilm(d);
   assert.deepEqual([f.json.profile, f.profile, f.json.preset], [null, null, '16:9']);
-  assert.deepEqual(f.settings.gaps, DEFAULTS.gaps);
+  assert.equal(f.settings.genre, 'explainer');
+  assert.deepEqual(f.settings.gaps, GENRE_GAPS.explainer); // the defaults' pauses, held 2 s at the end
   assert.deepEqual(f.settings.budget, DEFAULTS.budget);
 });
 
@@ -434,12 +435,19 @@ test('a new film starts from the templates: the treatment headings, an empty scr
   const d = tmpDir('templates');
   await newFilm(d, { style: 'ink-wash', lang: 'zh' });
   assert.deepEqual(read(d, 'TREATMENT.md').match(/^## .*$/gm), [
+    '## Topic cards or brief',
+    '## Logline',
     '## Audience: understand / feel',
     '## Candidate structures (three)',
     '## Chosen structure and why',
+    '## Beat sheet and time budget',
+    '## First image, last image',
+    '## Voice',
     '## References: learn / do not take',
     '## Style and techniques',
+    '## Film language',
     '## Music plan',
+    '## Facts and sources',
     '## Risks',
     "## How this film differs from the style's example",
   ]);
@@ -538,7 +546,8 @@ test('in a loaded film the layers stack as the plan says: defaults < style < pro
   assert.deepEqual(settings.gaps, { lead: 0.9, line: 0.5, chapter: 0.8, tail: 1.2 });
   assert.deepEqual(settings.loudness, { integrated: -14, truePeak: -3 });
   assert.equal(settings.music.policy, 'the profile');
-  assert.deepEqual(settings.checks, { image: { paletteP90: 18 }, hook: { maxSeconds: 9 } });
+  // the genre (an explainer: no layer names one) sits under the style
+  assert.deepEqual(settings.checks, { ...GENRE_CHECKS.explainer, image: { paletteP90: 18 }, hook: { maxSeconds: 9, warn: true } });
   assert.deepEqual(settings.topics, ['x']);
   assert.deepEqual(settings.subtitles, { burnIn: false });
 });

@@ -41,6 +41,30 @@ test('validation names what is wrong', () => {
   assert.match(wrongMeaning, /does not let ink-bloom mean 'scale'/);
 });
 
+test('every repository item names the genres it is made for, and a wrong genre is named', () => {
+  for (const { item } of allEntries([repoRoot])) assert.ok(Array.isArray(item.genres) && item.genres.length > 0, `${item.id} names its genres`);
+  const item = { id: 'x', kind: 'camera', title: 't', purpose: 'p', avoid: 'a', styles: ['ink-wash'], moods: [], params: {}, licence: 'MIT', author: 'x' };
+  assert.deepEqual(validateItem({ item, folder: 'x' }), [], 'an item without genres is for any genre');
+  assert.match(validateItem({ item: { ...item, genres: ['opera'] }, folder: 'x' }).join('\n'), /no genre called 'opera'/);
+  assert.match(validateItem({ item: { ...item, genres: ['any', 'cinema'] }, folder: 'x' }).join('\n'), /'any' stands alone/);
+  assert.match(validateItem({ item: { ...item, genres: [] }, folder: 'x' }).join('\n'), /genres must list/);
+});
+
+test('search filters by genre, and puts the genre\'s own items first', () => {
+  const idx = buildIndex([repoRoot]);
+  const ending = search(idx, 'ending', { genre: 'commercial' });
+  assert.equal(ending[0].id, 'end-lockup', 'the lockup ends a commercial');
+  assert.ok(!ending.some((r) => r.id === 'close-pull-back'), 'a pull back is not how a commercial ends');
+  assert.ok(ending.every((r) => r.genres.includes('commercial') || r.genres.includes('any')));
+  assert.ok(search(idx, 'interview', { genre: 'documentary' }).some((r) => r.id === 'interview-over-pictures'));
+  assert.ok(!search(idx, 'interview', { genre: 'commercial' }).some((r) => r.id === 'interview-over-pictures'));
+  const own = search(idx, '', { genre: 'cinema', kind: 'recipe' });
+  const firstAny = own.findIndex((r) => r.genres.includes('any'));
+  assert.ok(firstAny > 0 && own.slice(firstAny).every((r) => !r.genres.includes('cinema')), 'with no words, the cinema recipes come first');
+  // the index names every row's genres
+  for (const r of idx) assert.ok(Array.isArray(r.genres) && r.genres.length > 0, r.id);
+});
+
 test('search ranks by name and purpose, and filters by kind, style and meaning', () => {
   const idx = buildIndex([repoRoot]);
   assert.equal(search(idx, 'reveal', { style: 'ink-wash' })[0].id, 'reveal');

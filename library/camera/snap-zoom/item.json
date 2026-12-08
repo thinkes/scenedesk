@@ -1,0 +1,50 @@
+{
+  "id": "snap-zoom",
+  "kind": "camera",
+  "title": "Snap zoom",
+  "styles": [
+    "kinetic-type"
+  ],
+  "genres": [
+    "cinema",
+    "commercial"
+  ],
+  "moods": [
+    "bright",
+    "wonder"
+  ],
+  "licence": "MIT",
+  "author": "scenedesk",
+  "purpose": "punch rapidly straight into a symmetrical subject or prop for deadpan Wes Anderson comedy or kinetic emphasis",
+  "avoid": "avoid in contemplative documentary or melancholic romance where sudden zoom breaks the spell",
+  "params": {
+    "push": {
+      "type": "number",
+      "default": 0.1,
+      "min": 0.04,
+      "max": 0.12,
+      "description": "push depth at the end of the snap"
+    },
+    "at": {
+      "type": "number",
+      "default": 1.2,
+      "min": 0.1,
+      "max": 10,
+      "unit": "s",
+      "description": "seconds into the shot when the snap lands"
+    },
+    "snapDur": {
+      "type": "number",
+      "default": 0.28,
+      "min": 0.14,
+      "max": 0.6,
+      "unit": "s",
+      "description": "duration of the quick snap"
+    },
+    "why": {
+      "type": "string",
+      "default": "",
+      "description": "what prop or detail the snap isolates"
+    }
+  }
+}

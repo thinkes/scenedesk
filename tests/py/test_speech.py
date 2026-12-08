@@ -20,6 +20,15 @@ class SpeechCompare(unittest.TestCase):
         self.assertEqual(diff_tokens("His neighbours came; two thousand years later, nine in ten", "His neighbors came, 2000 years later, 9 in 10", "en"), [])
         self.assertEqual(diff_tokens("the centre of the colour grey", "the center of the color gray", "en"), [])
         self.assertEqual(diff_tokens("twenty-one horses and a hundred men", "21 horses and 100 men", "en"), [])
+        # a year said in pairs, and a number read out digit by digit, as a transcript writes them
+        self.assertEqual(diff_tokens("In nineteen fifty-six, Case Four-Oh-Nine", "In 1956, case 409", "en"), [])
+        self.assertEqual(diff_tokens("nineteen oh five and twenty twenty-four", "1905 and 2024", "en"), [])
+        self.assertEqual(diff_tokens("five dollars eighty-three a ton", "5 dollars 83 a ton", "en"), [])
+        # signs a transcript writes for words said
+        self.assertEqual(diff_tokens("cut costs by ninety-seven percent", "cut costs by 97%", "en"), [])
+        self.assertEqual(diff_tokens("for five dollars eighty-three a ton, or fifteen dollars", "for $5.83 a ton, or $15", "en"), [])
+        # "oh" is a word unless it sits between numbers
+        self.assertEqual(diff_tokens("oh, four horses", "Oh, 4 horses", "en"), [])
         # a real difference survives the normalising
         self.assertEqual(diff_tokens("nine in ten died", "nine and ten died", "en"), [{"expected": "in", "heard": "and"}])
 

@@ -82,8 +82,19 @@ test('the film-language contract in the page', async (t) => {
   await t.test('ready rejects a shot without an angle, naming it', async () =>
     assert.match(await openFilm(copyFixture('language'), { query: '?variant=no-angle', expectError: true }), /s04.*angle/));
 
+  await t.test('ready rejects a cut whose meaning is not one of the meanings, naming the shot', async () =>
+    assert.match(await openFilm(copyFixture('language'), { query: '?variant=bad-cut', expectError: true }), /s04.*cut.*means/));
+
   const film = await openFilm(copyFixture('language'));
   t.after(() => film.close());
+
+  await t.test('a hard cut keeps what it means for the checks, and draws nothing', async () => {
+    const shots = await film.page.evaluate(() => film.shots.map((s) => ({ id: s.id, transition: s.transition, cut: s.cut })));
+    const s04 = shots.find((s) => s.id === 's04');
+    assert.equal(s04.transition, null);
+    assert.deepEqual(s04.cut, { means: 'contrast', why: 'the empty road close up, against the wide one' });
+    assert.equal(shots.find((s) => s.id === 's02').cut, null);
+  });
 
   await t.test('inspect records asset boxes and depth', async () => {
     const info = await film.page.evaluate(() => film.inspect(1.0));

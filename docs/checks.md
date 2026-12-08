@@ -21,34 +21,38 @@ Use `f.rand(...)` for randomness, load assets through the manifest, and give tex
 
 ## Words
 
-**hook.** When the line marked `hook` finishes. Reported only, unless the profile sets `checks.hook.maxSeconds`.
-*Fix:* shorten the lines before the hook, or move the hook earlier ([directing.md](directing.md#opening-hooks)).
+**hook.** When the line marked `hook` finishes. An explainer warns after 8 s; a commercial fails after 3.5 s and a
+documentary after 6 s ([genres.md](genres.md#at-a-glance)); any limit set in the profile or film.json (`checks.hook.maxSeconds`)
+fails when exceeded. *Fix:* shorten the lines before the hook, or move the hook earlier ([directing.md](directing.md#opening-hooks)).
 
 **subtitles.** No overlapping or empty cues, no line over the format's limit, and, when subtitles are burned in,
 the text on screen is the cue at each cue's middle. *Fix:* split long lines in the script, or adjust the profile's
 subtitle settings.
 
 **reading.** Every text on screen (subtitles aside) stays long enough to read: characters ÷ 6 + 0.5 s for Chinese
-and Japanese, words ÷ 3 + 0.5 s for alphabetic text. A profile may change it (`checks.reading`). *Fix:* hold the
-text longer, say less on screen, or let the voice say it instead.
+and Japanese, words ÷ 3 + 0.5 s for alphabetic text. A number counting in place (a counter, a clock) is one text, read
+at the value it stops on. A profile may change it (`checks.reading`). *Fix:* hold the text longer, say less on
+screen, or let the voice say it instead.
 
 **contrast.** At the moment each text is meant to be read (the middle of its longest stretch written in full with no
 transition passing over it), the frame is drawn with the text and without it; the text's own pixels must reach
-4.5:1 against what is behind them, 3:1 for titles (WCAG 1.4.3). *Fix:* move the text onto quieter paper, darken the
+4.5:1 against what is behind them, 3:1 for large text: titles, and any text half as large again as the subtitles
+(WCAG 1.4.3). *Fix:* move the text onto quieter paper, darken the
 ink, or ease off the light change behind it. A text that is whole only under a transition is measured there: give
 it time on screen before the cut.
 
 **speech.** Each line is cut from the master, transcribed offline and compared with the script; a difference is a
 warning for a person to listen to: a misread name or number, a word the music covers. Numbers count the same written
-in words, in Chinese numerals or in digits, and Chinese is compared by sound, so a homophone the recogniser chose
+in words, in Chinese numerals or in digits (a year said in pairs and a number read digit by digit too: "nineteen
+fifty-six" is 1956, "four oh nine" 409; "97%" and "$5.83" are the words said), and Chinese is compared by sound, so a homophone the recogniser chose
 (another character with the same syllable) is not a difference; without pypinyin in the Python environment, Chinese
 is compared by characters and the check says so (`scenedesk setup`). The script is never edited to match what was heard. *Fix:* add the name to the profile's
 lexicon, write the number as it should be said, or lower the music there.
 
-**credits.** No tool or vendor name appears on screen as if it were part of the film (subtitles aside), and
-`out/CREDITS.md` names every font, music file, image provider and model, found or imported picture, voice provider
-and model, and every sound that is not CC0. *Fix:* take the name off screen; run `scenedesk deliver`, which writes the
-credits.
+**credits.** No tool or vendor name appears on screen as if it were part of the film (subtitles aside; a film about a
+tool, such as its commercial, names it in film.json's `checks.credits.allow`), and `out/CREDITS.md` names every
+font, music file, image provider and model, found or imported picture, voice provider and model, and every sound that
+is not CC0. *Fix:* take the name off screen; run `scenedesk deliver`, which writes the credits.
 
 **cover.** In every format, each text on the cover lies inside the safe area, a centred text is centred within 1 %
 of the width, and no two texts overlap. *Fix:* lay the cover out from `kit.size` and `kit.safe` (the frame and its safe area in the format being drawn),
@@ -60,17 +64,29 @@ not from fixed numbers.
 screen are drawn by code), a clean edge on cut-outs, colours near the palette. *Fix:* regenerate with the failure in
 the prompt's avoid list, or replace the picture.
 
-**framing.** Between two shots of one scene joined by a hard cut, the subject changes size by at least 1.4×, or the
-cut reads as a jump. A match cut (`means: 'link'`) is exempt. With no picture on screen to measure, the shots'
-declared sizes are compared, as a warning. *Fix:* change one shot's size, or join them with a meaningful
-transition.
+**reconstruction.** In a documentary or a film marked `"factual": true`, every generated or staged picture or video
+clip must have a visible reconstruction label on screen for as long as it is shown. Generated means made by a picture
+provider or the agent's image tool, or a clip made with `media fulfill`; a staged photograph you import is marked
+with `art import --role staged`. *Fix:* keep a plain label ("Reconstruction", "Illustration"; `情景再现`, `示意`) on
+screen over the whole span, or replace the picture with archival material.
 
-**camera.** The subject plane pans at most a seventh of the frame width a second (at 24 fps), so the picture never
-judders; inside a key marked `follow`, a faster pan is a warning. The result lists every move with its reason, for
-the animatic gate. *Fix:* give the move more time, a smaller distance, or a `sine` ease.
+**framing.** Between two shots of one scene joined by a hard cut, the subject changes size by at least the genre's ratio
+(1.4× in an explainer, 1.25× in a commercial), or the cut reads as a jump. A match cut (`means: 'link'`) is exempt. With
+no picture on screen to measure, the shots' declared sizes are compared, as a warning. *Fix:* change one shot's size, or
+join them with a meaningful transition.
 
-**transitions.** At most two non-cut transitions a minute (rounded up; a profile may change it), and none over the
-hook or a key phrase. *Fix:* cut the transition that means least, or move it off the phrase.
+**eye-trace.** Warns when, across a hard cut that does not mean `contrast`, the main subject jumps more than 55% of
+the frame diagonal. *Fix:* place the arriving subject near where the eye left the previous shot, or, when the jump
+is the point, give the cut its meaning: `transition: { kind: 'cut', means: 'contrast', why }`.
+
+**camera.** The subject plane pans at most the genre's share of the frame width a second (a seventh in an explainer,
+about a third in a commercial; at 24 fps), so the picture never judders; inside a key marked `follow`, a faster pan is a
+warning. The result lists every move with its reason, for the animatic gate. *Fix:* give the move more time, a smaller
+distance, or a `sine` ease.
+
+**transitions.** At most the genre's number of non-cut transitions a minute (two in an explainer, six in a commercial;
+rounded up; a profile may change it), and none over the hook or a key phrase. *Fix:* cut the transition that means
+least, or move it off the phrase.
 
 **flashes.** Nothing flashes more than three times in any second, general or red (WCAG 2.3.1), looked at in nine
 overlapping windows of the frame. *Fix:* fewer lightning flashes, slower flicker.
@@ -114,6 +130,8 @@ No check knows whether the film is good. At the gates, or when watching with `ou
 
 - whether the hook makes them want the next sentence, and whether the ending lands;
 - whether the story is true to its sources, and fair;
+- whether anything in a factual film could be taken for a record it is not: a reconstruction without its label, a
+  quotation out of its context;
 - whether the pictures are beautiful, consistent with each other, and drawn the way the shot needs;
 - whether each camera move, transition and light change means what the treatment says;
 - whether the voice sounds natural, and names are said right (the speech check only points at candidates);

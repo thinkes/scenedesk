@@ -2,8 +2,8 @@
   "id": "foreground-pass",
   "kind": "transition",
   "title": "Foreground pass",
-  "purpose": "A bank of mist close to the camera crosses the frame and the cut hides behind it: a journey to another place, or time moving on, without a visible seam.",
-  "avoid": "When the shots on either side already have a lot of mist, or in a close shot (nothing passes that close).",
+  "purpose": "Something close to the camera crosses the whole frame (a bank of mist, a band of the sheet) and the cut hides behind it: a journey to another place, or time moving on, without a visible seam.",
+  "avoid": "When the shots on either side are already veiled (mist, haze), or in a close shot: nothing passes that close.",
   "moods": [],
   "means": [
     "place",
@@ -44,6 +44,9 @@
     "sketchnote",
     "archive",
     "coloured-pencil"
+  ],
+  "genres": [
+    "any"
   ],
   "licence": "MIT",
   "author": "scenedesk contributors"

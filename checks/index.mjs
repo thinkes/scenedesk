@@ -10,9 +10,10 @@ import { libRoot } from '../lib/home.mjs';
 import { subtitlesCheck } from './subtitles.mjs';
 import { collectFacts } from './facts.mjs';
 
-export const FILM_CHECKS = ['render', 'hook', 'subtitles', 'loudness', 'speech', 'reading', 'black', 'colour', 'credits', 'images', 'framing', 'camera', 'transitions', 'sound', 'contrast', 'flashes', 'cover'];
+export const FILM_CHECKS = ['render', 'hook', 'subtitles', 'loudness', 'speech', 'reading', 'black', 'colour', 'credits', 'images', 'reconstruction', 'framing', 'eye-trace', 'camera', 'transitions', 'sound', 'contrast', 'flashes', 'cover'];
 export const REPO_CHECKS = ['size', 'private', 'library', 'licence'];
-const ON_PAGE = new Set(['reading', 'credits', 'framing', 'camera', 'transitions', 'contrast', 'subtitles']);
+const ON_PAGE = new Set(['reading', 'credits', 'reconstruction', 'framing', 'eye-trace', 'camera', 'transitions', 'contrast', 'subtitles']);
+const BESIDE = 'speech';
 
 const load = async (name) => {
   const file = join(libRoot(), 'checks', `${name}.mjs`);
@@ -34,6 +35,9 @@ export async function runChecks(film, names = FILM_CHECKS, { write = true, onRes
     if (write) await writeCheck(film.dir, r);
     onResult?.(r);
   };
+  // The speech check transcribes the mix in its own Python process, and is the slowest by far: it runs beside the
+  // others, which share nothing with it. Its outcome is kept, never left as a rejection no one is waiting for.
+  const aside = names.includes(BESIDE) ? load(BESIDE).then((m) => m?.run(film, {})).then((r) => ({ r }), (err) => ({ err })) : null;
   const onPage = names.filter((n) => ON_PAGE.has(n));
   if (onPage.length && film.timeline && existsSync(join(film.dir, 'film.js'))) {
     await withFilmPage(film.dir, async (page) => {
@@ -44,10 +48,15 @@ export async function runChecks(film, names = FILM_CHECKS, { write = true, onRes
       }
     });
   } else for (const name of onPage) await done({ name, status: 'info', summary: 'the film has no page yet (film.js and a timeline)', items: [] });
-  for (const name of names.filter((n) => !ON_PAGE.has(n))) {
+  for (const name of names.filter((n) => !ON_PAGE.has(n) && n !== BESIDE)) {
     const mod = await load(name);
     if (!mod) continue;
     await done(await mod.run(film, {}));
+  }
+  if (aside) {
+    const { r, err } = await aside;
+    if (err) throw err;
+    if (r) await done(r);
   }
   const order = (r) => names.indexOf(r.name);
   return results.sort((a, b) => order(a) - order(b));

@@ -1,7 +1,7 @@
 | name | status | summary |
 |---|---|---|
-| hook | info | hook ends at 7.0 s |
-| subtitles | pass | 34 cues; no overlaps, none empty, every line within the limit |
+| hook | pass | hook ends at 7.0 s (within the 8 s suggested for this genre) |
+| subtitles | pass | 20 cues; no overlaps, none empty, every line within the limit |
 | speech | warn | listen to 1 line(s): l06 expected "hot", heard "hard" (a key phrase) |
 | contrast | pass | 40 text(s), each with enough contrast |
 | reading | pass | 40 text(s), each on screen long enough to read |
@@ -17,3 +17,5 @@
 | images | info | no pictures in art/manifest.json |
 | sound | warn | 11 sounds in the 10 s from 55.8 s: crowded |
 | flashes | pass | no more than three flashes in any second |
+| reconstruction | pass | not a factual film |
+| eye-trace | pass | 4 hard cut(s) checked, eye trace holds |

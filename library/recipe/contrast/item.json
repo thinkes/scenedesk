@@ -2,7 +2,7 @@
   "id": "contrast",
   "kind": "recipe",
   "title": "Contrast and verdict",
-  "purpose": "Two views side by side, then a hard cut to the verdict, signed with a seal: the comparison, then its answer.",
+  "purpose": "Two views side by side, then a hard cut to the verdict, stamped with the style's seal mark: the comparison, then its answer.",
   "avoid": "When there is no verdict, or the two sides are not comparable.",
   "moods": [],
   "uses": [
@@ -17,20 +17,15 @@
   "params": {},
   "styles": [
     "archive",
-    "cinematic-postcard",
     "coloured-pencil",
     "cutaway",
-    "diorama",
-    "documentary",
-    "editorial-lookbook",
-    "film-noir",
     "ink-wash",
     "kinetic-type",
-    "neon-hk",
-    "product-demo",
     "sketchnote",
-    "stick-figure",
-    "vox-collage"
+    "stick-figure"
+  ],
+  "genres": [
+    "any"
   ],
   "licence": "MIT",
   "author": "scenedesk contributors"

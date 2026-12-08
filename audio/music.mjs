@@ -8,9 +8,10 @@ import { existsSync, readFileSync } from 'node:fs';
 import { copyFile, mkdir, writeFile } from 'node:fs/promises';
 import { basename, extname, join } from 'node:path';
 import { resolveAnchor } from '../engine/runtime/anchors.js';
+import { canonicalJson, sha256 } from '../lib/hash.mjs';
 import { resolveUserAudioPath, userAudioDir } from '../lib/home.mjs';
 import { decodeAudio, writeWav } from '../lib/wav.mjs';
-import { MOODS, compose } from './compose.mjs';
+import { MOODS, WORLDS, compose } from './compose.mjs';
 import { SR } from './dsp.mjs';
 import { duckGain } from './ducking.mjs';
 
@@ -43,8 +44,15 @@ export async function renderMusic(film, cues, timeline) {
   const n = Math.round(timeline.duration * SR);
   const L = new Float32Array(n);
   const R = new Float32Array(n);
-  const duck = duckGain(timeline);
+  const defaultDuck = typeof film?.settings?.sound?.music?.duck === 'number' ? film.settings.sound.music.duck : -12;
+  const duckers = new Map();
+  const duckerFor = (depth) => {
+    const key = Number(depth);
+    if (!duckers.has(key)) duckers.set(key, key === 0 ? () => 0 : duckGain(timeline, { depth: key }));
+    return duckers.get(key);
+  };
   for (const cue of cues) {
+    const duck = duckerFor(typeof cue.duck === 'number' ? cue.duck : defaultDuck);
     const { channels } = await decodeAudio(join(film.dir, cue.file), { channels: 2 });
     const [cl, cr] = [channels[0], channels[1] ?? channels[0]];
     const start = at(cue.at ?? cue.from ?? 0, timeline);
@@ -82,25 +90,47 @@ async function saveCue(film, cue, licence) {
 }
 
 /**
+ * What a composed score was made to: the timeline's length, lines, chapters and beat grid, with the mood and the
+ * seed. A build composes the score again when this changes (a line said again moves what follows it).
+ */
+export function scoreBasis(timeline, mood, seed, world = 'pentatonic') {
+  return sha256(canonicalJson({
+    duration: timeline.duration,
+    lines: (timeline.lines ?? []).map((l) => [l.id, l.start, l.end, l.chapter ?? null]),
+    chapters: (timeline.chapters ?? []).map((c) => [c.id, c.start, c.end]),
+    grid: [timeline.bpm ?? null, timeline.beatsPerBar ?? null, timeline.beats ?? null],
+    marks: (timeline.marks ?? []).filter((m) => m.kind === 'pause').map((m) => [m.start, m.end]),
+    mood,
+    world,
+    seed,
+  }));
+}
+
+/**
  * Compose the film's score in code, to its timeline, and spot it: music/score.wav, a cue covering the film,
  * and its licence (the film's own, CC0).
  * @param {object} film from loadFilm(), with a timeline
- * @param {{ mood?: string, seed?: number, gainDb?: number }} [options] the mood defaults to the film's
- *   sound.music.mood, then the style's
+ * @param {{ mood?: string, world?: string, seed?: number, gainDb?: number }} [options] the mood & world default
+ *   to the film's sound.music, then the style's
  */
-export async function composeScore(film, { mood, seed, gainDb = -5 } = {}) {
+export async function composeScore(film, { mood, world, seed, gainDb } = {}) {
   if (!film.timeline) throw new Error('the film has no timeline yet: run `scenedesk timeline` (or `--estimate` for a draft)');
   const chosen = mood ?? film.settings.sound?.music?.mood ?? 'calm';
+  const chosenWorld = world ?? film.settings.sound?.music?.world ?? 'pentatonic';
   if (!MOODS[chosen]) throw new Error(`no mood called '${chosen}'; there are ${Object.keys(MOODS).join(', ')}`);
+  if (!WORLDS[chosenWorld]) throw new Error(`no sound world called '${chosenWorld}'; there are ${Object.keys(WORLDS).join(', ')}`);
   const s = seed ?? film.json.seed ?? 1;
-  const score = compose(film.timeline, { mood: chosen, seed: s });
+  const score = compose(film.timeline, { mood: chosen, world: chosenWorld, seed: s });
   await mkdir(join(film.dir, 'music'), { recursive: true });
   writeWav(join(film.dir, 'music', 'score.wav'), [score.left, score.right]);
+  // composed again (a new mood, or a fresh build): the span, the fades and the level a film gave its cue stay
+  const prev = readMusicCues(film).find((c) => c.id === 'score' && c.file === 'music/score.wav');
   const cue = {
-    id: 'score', file: 'music/score.wav', at: 0, from: 0, to: 'film.end', fadeIn: 0, fadeOut: 0, gainDb,
-    why: `a score written to this film's timeline (${score.plan.length} sections), quiet under every line`,
-    meaning: `${chosen}: ${MOODS[chosen].note}`,
-    composed: { mood: chosen, seed: s, plan: score.plan },
+    id: 'score', file: 'music/score.wav', at: prev?.at ?? 0, from: prev?.from ?? 0, to: prev?.to ?? 'film.end',
+    fadeIn: prev?.fadeIn ?? 0, fadeOut: prev?.fadeOut ?? 0, gainDb: gainDb ?? prev?.gainDb ?? -5,
+    why: `a ${chosenWorld} score written to this film's timeline (${score.plan.length} sections), shaped to its pacing`,
+    meaning: `${chosen} (${chosenWorld}): ${WORLDS[chosenWorld]}`,
+    composed: { mood: chosen, world: chosenWorld, seed: s, plan: score.plan, basis: scoreBasis(film.timeline, chosen, s, chosenWorld) },
   };
   await saveCue(film, cue, {
     title: `${film.json.title} (score)`,
@@ -136,7 +166,9 @@ export async function addMusic(film, source, o) {
   const num = (v) => (v === undefined ? undefined : Number.isFinite(Number(v)) ? Number(v) : v);
   const cue = {
     id, file, at: num(o.at ?? o.from ?? 0), from: num(o.from ?? 0), to: num(o.to ?? 'film.end'),
-    fadeIn: o.fadeIn ?? 1, fadeOut: o.fadeOut ?? 2, gainDb: o.gainDb ?? -8, why: o.why, meaning: o.meaning,
+    fadeIn: o.fadeIn ?? 1, fadeOut: o.fadeOut ?? 2, gainDb: o.gainDb ?? -8,
+    ...(typeof o.duck === 'number' ? { duck: o.duck } : {}),
+    why: o.why, meaning: o.meaning,
   };
   await saveCue(film, cue, { title: o.title, author: o.author, licence: o.licence, url: o.url ?? '', attribution: o.attribution ?? '' });
   return { file: join(film.dir, file), cue };

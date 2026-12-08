@@ -1,7 +1,7 @@
 {
   "name": "scenedesk",
   "version": "0.1.0",
-  "description": "Make short explainer films in code, driven by an AI agent.",
+  "description": "Make short films in code (explainers, commercials, cinema and documentaries), driven by an AI agent.",
   "type": "module",
   "private": true,
   "license": "MIT",

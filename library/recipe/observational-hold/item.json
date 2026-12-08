@@ -1,0 +1,42 @@
+{
+  "id": "observational-hold",
+  "kind": "recipe",
+  "title": "Observational hold",
+  "purpose": "A held frame that watches something happen, without narration or music and longer than is comfortable: the viewer finds the meaning themselves, and believes it.",
+  "avoid": "When nothing happens in the frame, or the moment needs explaining; an action staged for the camera is not observation and is not passed off as one.",
+  "moods": [],
+  "uses": [
+    "hold-breathe"
+  ],
+  "tags": [
+    "observation",
+    "observational",
+    "watch",
+    "hold",
+    "real time"
+  ],
+  "params": {
+    "seconds": {
+      "type": "number",
+      "default": 6,
+      "min": 3,
+      "max": 20,
+      "help": "how long the frame watches"
+    }
+  },
+  "styles": [
+    "archive",
+    "coloured-pencil",
+    "cutaway",
+    "ink-wash",
+    "kinetic-type",
+    "sketchnote",
+    "stick-figure"
+  ],
+  "genres": [
+    "documentary",
+    "cinema"
+  ],
+  "licence": "MIT",
+  "author": "scenedesk contributors"
+}

@@ -1,12 +1,12 @@
 | name | status | summary |
 |---|---|---|
-| hook | info | hook ends at 6.5 s |
+| hook | pass | hook ends at 6.5 s (within the 8 s suggested for this genre) |
 | contrast | pass | 42 text(s), each with enough contrast |
 | reading | pass | 42 text(s), each on screen long enough to read |
 | camera | pass | 8 move(s), all within 274 px/s |
 | framing | pass | 0 cut(s) within a scene, none a jump |
 | transitions | pass | 2 transition(s), at most 3 allowed, none over the hook or a key phrase |
-| subtitles | pass | 27 cues; no overlaps, none empty, every line within the limit |
+| subtitles | pass | 20 cues; no overlaps, none empty, every line within the limit |
 | credits | pass | nothing on screen names a tool, and the credits name everything used |
 | render | pass | all 10 pre-render checks pass (gpu) |
 | loudness | pass | -14.2 LUFS (target -14), true peak -2.2 dBTP (ceiling -1), range 2.5 LU |
@@ -17,3 +17,5 @@
 | sound | warn | 10 sounds in the 10 s from 0.4 s: crowded |
 | flashes | pass | no more than three flashes in any second |
 | cover | pass | the cover is inside the safe area in 16:9 |
+| reconstruction | pass | not a factual film |
+| eye-trace | pass | 5 hard cut(s) checked, eye trace holds |

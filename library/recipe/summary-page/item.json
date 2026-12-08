@@ -18,6 +18,9 @@
   "styles": [
     "sketchnote"
   ],
+  "genres": [
+    "explainer"
+  ],
   "licence": "MIT",
   "author": "scenedesk contributors"
 }

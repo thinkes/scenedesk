@@ -1,0 +1,40 @@
+[
+  {
+    "id": "score",
+    "file": "music/score.wav",
+    "at": 0,
+    "from": 0,
+    "to": "film.end",
+    "fadeIn": 0,
+    "fadeOut": 0,
+    "gainDb": -5,
+    "why": "a stomp score written to this film's timeline (3 sections), shaped to its pacing",
+    "meaning": "bright (stomp): percussive kinetic stomp: punchy kick, crisp handclap, 16th hi-hat, sub-bass and silence drops",
+    "composed": {
+      "mood": "bright",
+      "world": "stomp",
+      "seed": 265293338,
+      "plan": [
+        {
+          "section": "open",
+          "from": 0,
+          "to": 1.9047619047619047,
+          "lead": "stomp-kick"
+        },
+        {
+          "section": "chapter",
+          "from": 1.9047619047619047,
+          "to": 20.002857142857142,
+          "lead": "stomp-groove"
+        },
+        {
+          "section": "close",
+          "from": 20.002857142857142,
+          "to": 22.86,
+          "lead": "impact-drop"
+        }
+      ],
+      "basis": "2a83b23dd678326406a527c1c48f52b4b1a3b5a8488f3f6bb66851dcb9886b95"
+    }
+  }
+]

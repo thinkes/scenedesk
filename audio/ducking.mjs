@@ -1,5 +1,6 @@
-// Ducking: music and beds step aside while a line is spoken. Music drops 12 dB, beds 6 dB, from 0.15 s before
-// a line to 0.35 s after it, with 0.25 s raised-cosine ramps, so the voice is always on top.
+// Ducking: music and beds step aside while a line is spoken. Music drops by the genre's depth (sound.music.duck:
+// 12 dB by default, a cue's own `duck` over it), beds 6 dB, from 0.15 s before a line to 0.35 s after it, with
+// 0.25 s raised-cosine ramps, so the voice is always on top.
 const rc = (x) => 0.5 - 0.5 * Math.cos(Math.PI * Math.min(1, Math.max(0, x)));
 
 /**

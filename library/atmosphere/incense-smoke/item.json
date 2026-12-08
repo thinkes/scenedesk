@@ -33,9 +33,10 @@
     }
   },
   "styles": [
-    "film-noir",
-    "ink-wash",
-    "neon-hk"
+    "ink-wash"
+  ],
+  "genres": [
+    "any"
   ],
   "licence": "MIT",
   "author": "scenedesk contributors"

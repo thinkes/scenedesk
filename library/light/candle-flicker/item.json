@@ -26,6 +26,9 @@
     "ink-wash",
     "stick-figure"
   ],
+  "genres": [
+    "any"
+  ],
   "licence": "MIT",
   "author": "scenedesk contributors"
 }

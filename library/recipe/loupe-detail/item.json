@@ -20,6 +20,10 @@
   "styles": [
     "archive"
   ],
+  "genres": [
+    "explainer",
+    "documentary"
+  ],
   "licence": "MIT",
   "author": "scenedesk contributors"
 }

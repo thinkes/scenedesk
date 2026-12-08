@@ -3,7 +3,7 @@
   "kind": "recipe",
   "title": "Open: establish the world",
   "purpose": "The first shot: a wide view of the place pushes slowly in while the room tone fades up, so the viewer arrives before anything happens.",
-  "avoid": "When the film opens on its hook; establish after it, not before.",
+  "avoid": "When the film opens on its hook, as every commercial does: establish after the hook, not before.",
   "moods": [],
   "uses": [
     "establish-push",
@@ -22,20 +22,17 @@
   },
   "styles": [
     "archive",
-    "cinematic-postcard",
     "coloured-pencil",
     "cutaway",
-    "diorama",
-    "documentary",
-    "editorial-lookbook",
-    "film-noir",
     "ink-wash",
     "kinetic-type",
-    "neon-hk",
-    "product-demo",
     "sketchnote",
-    "stick-figure",
-    "vox-collage"
+    "stick-figure"
+  ],
+  "genres": [
+    "explainer",
+    "cinema",
+    "documentary"
   ],
   "licence": "MIT",
   "author": "scenedesk contributors"

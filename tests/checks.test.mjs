@@ -1,12 +1,12 @@
 // Task 26: the remaining checks and the check runner.
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
-import { mkdirSync, writeFileSync } from 'node:fs';
+import { mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { test } from 'node:test';
-import { repoCheck } from '../checks/index.mjs';
+import { FILM_CHECKS, repoCheck } from '../checks/index.mjs';
 import { cameraCheck } from '../checks/camera.mjs';
-import { contrastCheck, readingMoment } from '../checks/contrast.mjs';
+import { contrastCheck, largeTextSize, readingMoment } from '../checks/contrast.mjs';
 import { creditsCheck, deniedOnScreen } from '../checks/credits.mjs';
 import { collectFacts, textSpans } from '../checks/facts.mjs';
 import { flashFindings } from '../checks/flashes.mjs';
@@ -44,6 +44,21 @@ test('a label shown 0.6 s for 9 Chinese characters fails reading', () => {
   assert.equal(readingCheck(film(), textFacts([{ id: 'sub', text: 'a very long subtitle that comes and goes', role: 'subtitle', from: 1, to: 1.2 }])).status, 'pass', 'subtitles are left out');
 });
 
+test('a number counting in place is read as one text, the value it stops on', () => {
+  const counting = [0, 3, 7, 11, 15].map((n, i) => ({ id: 'num', text: String(n), from: 1 + i * 0.1, to: 1.1 + i * 0.1 }));
+  const counter = [...counting.slice(0, -1), { id: 'num', text: '15', from: 1.4, to: 2.5 }];
+  assert.equal(readingCheck(film(), textFacts(counter)).status, 'pass');
+  // a price counting in its currency is still one text
+  const price = [{ id: 'p', text: '$0.8M a year', from: 1, to: 1.1 }, { id: 'p', text: '$1.2M a year', from: 1.1, to: 3 }];
+  assert.equal(readingCheck(film(), textFacts(price)).status, 'pass');
+  // two different words in one place are two texts: the first must still be read
+  const replaced = [{ id: 'cap', text: 'The horse ran away', from: 1, to: 1.4 }, { id: 'cap', text: 'The horse came back', from: 1.4, to: 4 }];
+  assert.equal(readingCheck(film(), textFacts(replaced)).status, 'fail');
+  // and a number that leaves and comes back much later is two texts
+  const twice = [{ id: 'n', text: '4', from: 1, to: 1.2 }, { id: 'n', text: '5', from: 3, to: 4.5 }];
+  assert.equal(readingCheck(film(), textFacts(twice)).status, 'fail');
+});
+
 test('a vendor name on screen fails credits; a word that only contains it does not', async () => {
   const spans = textSpans(textFacts([{ id: 'end', text: 'Made with Codex', from: 0, to: 2 }, { id: 'x', text: 'Lemons', from: 2, to: 3 }]));
   assert.deepEqual(deniedOnScreen(spans).map((d) => d.name), ['Codex']);
@@ -55,6 +70,9 @@ test('a vendor name on screen fails credits; a word that only contains it does n
   await writeCredits(f);
   assert.equal(creditsCheck(f, textFacts([])).status, 'pass');
   assert.equal(creditsCheck(f, textFacts([{ id: 'end', text: 'Made with Codex', from: 0, to: 2 }])).status, 'fail');
+  // a film about a tool may name it: film.json's checks.credits.allow
+  assert.deepEqual(deniedOnScreen(spans, { allow: ['codex'] }), []);
+  assert.equal(creditsCheck({ ...f, settings: { ...f.settings, checks: { credits: { allow: ['Codex'] } } } }, textFacts([{ id: 'end', text: 'Made with Codex', from: 0, to: 2 }])).status, 'pass');
 });
 
 test('private terms block the repo check', () => {
@@ -139,6 +157,11 @@ test('a label in deep shadow (exposure −1.6) fails contrast; on bare paper it 
   }
 });
 
+test('large text, needing 3:1, is half as large again as the subtitles (WCAG 18 pt against a 12 pt body)', () => {
+  assert.equal(largeTextSize({ w: 1920, h: 1080 }), 75); // subtitles 50 px
+  assert.equal(largeTextSize({ w: 1080, h: 1920 }), 75); // the short side, in a vertical frame too
+});
+
 test('contrast is measured where a text is whole and no transition passes over it', () => {
   const frames = [];
   for (let k = 0; k <= 240; k++) frames.push({ t: k / 24, transition: k >= 144 && k < 192 ? { kind: 'ink-bloom', p: 0 } : null });
@@ -215,4 +238,14 @@ test('the repository passes its size and library checks', async () => {
   assert.equal((await repoCheck('size')).status, 'pass');
   assert.equal((await repoCheck('library')).status, 'pass');
   assert.equal((await repoCheck('licence')).status, 'pass');
+});
+
+test("the kinetic-type example's numbers are the repository's own: styles and library items", () => {
+  const spot = 'styles/kinetic-type/examples/scenedesk-spot/shots';
+  const proof = readFileSync(join(spot, 's03.js'), 'utf8');
+  const styles = readdirSync('styles', { withFileTypes: true }).filter((d) => d.isDirectory() && readdirSync(join('styles', d.name)).includes('style.json'));
+  const libIndex = JSON.parse(readFileSync('library/index.json', 'utf8'));
+  const counter = (key) => Number(proof.match(new RegExp(`key: '${key}', from: \\d+, to: (\\d+)`))[1]);
+  assert.equal(counter('s3-c1'), styles.length);
+  assert.equal(counter('s3-c2'), libIndex.length);
 });

@@ -2,8 +2,8 @@
   "id": "close-pull-back",
   "kind": "recipe",
   "title": "Close: pull back",
-  "purpose": "The ending: a pull back to the whole scroll at dusk, the voice gone, only the bed left.",
-  "avoid": "When the film ends on a question it should leave open in close-up.",
+  "purpose": "An ending: the camera pulls back from the subject to the whole place in late light, the voice gone, only the bed left; the story is set back in its world.",
+  "avoid": "When the film ends on a question it should leave open in close-up; in a commercial, which ends on its lockup (end-lockup).",
   "moods": [],
   "uses": [
     "scale-out",
@@ -17,20 +17,17 @@
   "params": {},
   "styles": [
     "archive",
-    "cinematic-postcard",
     "coloured-pencil",
     "cutaway",
-    "diorama",
-    "documentary",
-    "editorial-lookbook",
-    "film-noir",
     "ink-wash",
     "kinetic-type",
-    "neon-hk",
-    "product-demo",
     "sketchnote",
-    "stick-figure",
-    "vox-collage"
+    "stick-figure"
+  ],
+  "genres": [
+    "explainer",
+    "cinema",
+    "documentary"
   ],
   "licence": "MIT",
   "author": "scenedesk contributors"

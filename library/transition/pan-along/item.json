@@ -53,6 +53,9 @@
   "styles": [
     "sketchnote"
   ],
+  "genres": [
+    "any"
+  ],
   "licence": "MIT",
   "author": "scenedesk contributors"
 }

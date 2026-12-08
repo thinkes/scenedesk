@@ -8,7 +8,7 @@
       "text": "They said",
       "role": "label",
       "t": 10.4,
-      "ratio": 9.01,
+      "ratio": 8.99,
       "need": 4.5,
       "status": "pass"
     },
@@ -17,7 +17,7 @@
       "text": "Bad luck",
       "role": "title",
       "t": 11.08,
-      "ratio": 10.43,
+      "ratio": 10.41,
       "need": 3,
       "status": "pass"
     },
@@ -26,7 +26,7 @@
       "text": "He said",
       "role": "label",
       "t": 10.73,
-      "ratio": 9.89,
+      "ratio": 9.88,
       "need": 4.5,
       "status": "pass"
     },
@@ -35,7 +35,7 @@
       "text": "Good luck?",
       "role": "title",
       "t": 12.79,
-      "ratio": 9.97,
+      "ratio": 9.95,
       "need": 3,
       "status": "pass"
     },
@@ -44,7 +44,7 @@
       "text": "They said",
       "role": "label",
       "t": 37.88,
-      "ratio": 7.95,
+      "ratio": 7.92,
       "need": 4.5,
       "status": "pass"
     },
@@ -53,7 +53,7 @@
       "text": "Terrible luck",
       "role": "title",
       "t": 38.83,
-      "ratio": 8.34,
+      "ratio": 8.32,
       "need": 3,
       "status": "pass"
     },
@@ -62,7 +62,7 @@
       "text": "He said",
       "role": "label",
       "t": 38.33,
-      "ratio": 8.42,
+      "ratio": 8.41,
       "need": 4.5,
       "status": "pass"
     },
@@ -125,7 +125,7 @@
       "text": "The Old Man Lost His Horse",
       "role": "title",
       "t": 79.96,
-      "ratio": 10.7,
+      "ratio": 10.73,
       "need": 3,
       "status": "pass"
     }

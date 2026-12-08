@@ -42,6 +42,7 @@ export const run = command('voice', USAGE, {
     }
     stdout.write(`voice: ${plan.voice.provider} ${plan.voice.voice ?? ''}${plan.voice.chosen ? ' (chosen for you; set film.json "voice" to change it)' : ''}\n`);
     if (plan.voice.provider === 'system' && process.platform === 'darwin') stdout.write(SAY_NOTICE);
+    if (plan.ignoredDelivery?.length) stdout.write(`note: this voice ignores line delivery, so these lines are said as written: ${plan.ignoredDelivery.join(', ')}\n`);
     if (plan.missing?.length) stdout.write(`recordings missing for: ${plan.missing.join(', ')}\n`);
     for (const item of plan.items) stdout.write(`  ${item.line.padEnd(8)} ${String(item.chars).padStart(5)} chars  ${money(item.estimate)}\n`);
     stdout.write(`${plan.items.length} line(s) to synthesise, ${plan.cached} already cached. Estimate ${money(plan.total)}; the voice budget has ${money(plan.left)} left.\n`);

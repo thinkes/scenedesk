@@ -1,15 +1,28 @@
-// Music composed in code: an original score for a film, written to its timeline. Everything here is our own,
-// so the score is the film's to use (CC0), and the same film, mood and seed always give the same music.
-//
-// A score is a drone, a plucked string (Karplus-Strong, between a guqin and a pipa), a breathy end-blown flute,
-// and, by mood, bells, a frame drum or a wood block, in a Chinese pentatonic mode, through one room. It is
-// shaped by the timeline: an opening before the first line, one section per chapter (the drone moves and the
-// lead changes hands), sparse phrases that answer the narration in its gaps and lie low under it, and a
-// cadence at the end.
+// Music composed in code: original scores written to a film's timeline (CC0).
+// Supports eight distinct musical worlds so each genre & aesthetic has its own unmistakable sonic identity:
+//   pentatonic     Chinese pentatonic guqin/pipa pluck, xiao flute, bell, frame drum (explainers, ink-wash)
+//   stomp          Apple/Nike high-energy percussion: 808 kick, layered clap, 16th hi-hat, sub-bass, silence drop
+//   groove         Modern editorial Vox/product demo: woody marimba, Rhodes chords, fingered bass, rimshot
+//   cinematic      Widescreen landscape/lookbook/anthem: felt piano, warm Lydian pads, horizon sub-swell, taiko
+//   waltz-noir     Wong Kar-wai midnight HK: 3/4 melancholic minor string waltz, cello pulse, expressive viola
+//   chamber-whimsy Wes Anderson diorama: dry staccato pizzicato, glockenspiel, harpsichord, crisp snare march
+//   jazz-noir      1940s Film Noir: walking upright double bass, smoky tremolo vibraphone, swung brushed ride
+//   doc-pulse      Investigative documentary: understated pulsing muted piano ostinato & solemn cello pedal
 import { rngSeeded } from '../engine/runtime/random.js';
 import { SR, addInto, biquad, filter, noise, normalizePeak, pan, reverb } from './dsp.mjs';
 
 export const MODES = { gong: [0, 2, 4, 7, 9], shang: [0, 2, 5, 7, 10], jue: [0, 3, 5, 8, 10], zhi: [0, 2, 5, 7, 9], yu: [0, 3, 5, 7, 10] };
+
+export const WORLDS = Object.freeze({
+  pentatonic: 'Chinese pentatonic guqin, bamboo flute, bronze bell and frame drum',
+  stomp: 'percussive kinetic stomp: punchy kick, crisp handclap, 16th hi-hat, sub-bass and silence drops',
+  groove: 'modern editorial groove: woody marimba, warm Rhodes chords, bass pocket and crisp rimshot',
+  cinematic: 'widescreen atmospheric cinema: intimate felt piano, warm Lydian pad swells and sweeping taiko',
+  'waltz-noir': '3/4 melancholic midnight waltz: bowed minor strings, plucked cello pulse and wet night reverb',
+  'chamber-whimsy': 'dry symmetrical chamber score: staccato pizzicato strings, glockenspiel, harpsichord and toy snare',
+  'jazz-noir': '1940s smoky midnight jazz: walking upright bass, tremolo vibraphone minor-9th chords and brushed ride',
+  'doc-pulse': 'understated documentary bed: pulsing muted piano ostinato and solemn sustained cello',
+});
 
 export const MOODS = {
   calm: { mode: 'gong', root: 50, bpm: 63, lead: 'pluck', second: 'flute', drone: 0.12, perc: null, bells: 0.15, density: 0.5, note: 'quiet, open, unhurried: stories, philosophy, landscapes' },
@@ -22,21 +35,18 @@ export const MOODS = {
 
 const hz = (midi) => 440 * 2 ** ((midi - 69) / 12);
 
-// ------------------------------------------------------------------------------------------- instruments
+// ------------------------------------------------------------------------------------------- pentatonic instruments
 
 /** A plucked string: Karplus-Strong with a tuned fractional delay, a soft excitation and a wooden body. */
 function pluck(f, seconds, velocity, seed, { brightness = 0.55, t60 = 4.5 } = {}) {
   const n = Math.round(seconds * SR);
   const out = new Float32Array(n);
-  // the loop is the delay line, a two-point average (half a sample) and an all-pass for the fraction left over
   const D = SR / f;
   const Di = Math.max(2, Math.floor(D - 1));
   const fr = D - Di - 0.5;
   const c = (1 - fr) / (1 + fr);
   const buf = new Float32Array(Di);
   const exc = noise(Di, seed, 'pluck', f);
-  // a softer pluck at lower velocity: the excitation is low-passed; plucking near the end of the string
-  // takes out the harmonics that have a node there
   const smooth = 1 - brightness * (0.5 + 0.5 * velocity);
   const soft = new Float32Array(Di);
   let lp = 0;
@@ -67,7 +77,6 @@ function pluck(f, seconds, velocity, seed, { brightness = 0.55, t60 = 4.5 } = {}
     idx = (idx + 1) % Di;
     out[i] = cur;
   }
-  // the body: a little warmth low, a little wood in the middle
   let x = filter(out, biquad('peaking', 220, 1.1, 3));
   x = filter(x, biquad('peaking', 1300, 1.4, 2));
   x = filter(x, biquad('highpass', 70));
@@ -122,7 +131,6 @@ function drone(f, seconds, level) {
   return [filter(L, biquad('lowpass', 900)), filter(R, biquad('lowpass', 900))];
 }
 
-/** A small bell: inharmonic partials, each fading at its own rate. */
 function bell(f, seconds, velocity) {
   const n = Math.round(seconds * SR);
   const out = new Float32Array(n);
@@ -136,7 +144,6 @@ function bell(f, seconds, velocity) {
   return out;
 }
 
-/** A frame drum: a low thump that drops in pitch, with skin noise. */
 function drum(seconds, velocity, seed) {
   const n = Math.round(seconds * SR);
   const out = new Float32Array(n);
@@ -148,7 +155,6 @@ function drum(seconds, velocity, seed) {
   return out;
 }
 
-/** A wood block: a short, hollow click. */
 function block(velocity, seed) {
   const n = Math.round(0.12 * SR);
   const x = filter(noise(n, seed, 'block'), biquad('bandpass', 1250, 6));
@@ -156,12 +162,253 @@ function block(velocity, seed) {
   return x;
 }
 
-// ------------------------------------------------------------------------------------------- the score
+// ------------------------------------------------------------------------------------------- modern / cinematic instruments
 
-/**
- * The sections of a film: an opening, one per chapter, and a close.
- * @returns {{ from: number, to: number, kind: 'open' | 'chapter' | 'close', index: number }[]}
- */
+/** Punchy modern kick drum with crisp click transient and tight pitch-swept sub tail. */
+function kick808(velocity, seed, { decay = 0.26, sub = 46 } = {}) {
+  const n = Math.round(Math.max(0.35, decay * 2.5) * SR);
+  const out = new Float32Array(n);
+  const click = filter(noise(Math.round(0.015 * SR), seed, 'kick'), biquad('bandpass', 2400, 1.5));
+  let ph = 0;
+  for (let i = 0; i < n; i++) {
+    const t = i / SR;
+    const freq = sub + 135 * Math.exp(-t / 0.022);
+    ph += (2 * Math.PI * freq) / SR;
+    const body = Math.tanh(Math.sin(ph) * 1.55) * Math.exp(-t / decay);
+    const atk = i < click.length ? click[i] * Math.exp(-t / 0.004) * 0.65 : 0;
+    out[i] = (body * 0.92 + atk) * velocity;
+  }
+  return out;
+}
+
+/** Layered crisp commercial handclap / finger snap (triple micro-flam burst). */
+function clap(velocity, seed) {
+  const n = Math.round(0.22 * SR);
+  const raw = filter(noise(n, seed, 'clap'), biquad('bandpass', 1750, 1.3));
+  const out = new Float32Array(n);
+  for (const offset of [0, 0.009, 0.019]) {
+    const s = Math.round(offset * SR);
+    for (let i = s; i < n; i++) {
+      const t = (i - s) / SR;
+      const d = offset === 0.019 ? 0.055 : 0.014;
+      out[i] += raw[i] * Math.exp(-t / d) * (offset === 0.019 ? 1.15 : 0.75);
+    }
+  }
+  for (let i = 0; i < n; i++) out[i] = Math.tanh(out[i] * 1.4) * velocity * 0.75;
+  return out;
+}
+
+/** Tight metallic hi-hat tick (closed or short open). */
+function hihat(velocity, seed, { open = false } = {}) {
+  const dur = open ? 0.28 : 0.07;
+  const n = Math.round(dur * SR);
+  const hiss = filter(noise(n, seed, 'hh'), biquad('highpass', 7200));
+  const out = new Float32Array(n);
+  const d = open ? 0.085 : 0.016;
+  for (let i = 0; i < n; i++) {
+    const t = i / SR;
+    const ring = (Math.sin(2 * Math.PI * 5240 * t) + Math.sin(2 * Math.PI * 7820 * t)) * 0.14;
+    out[i] = (hiss[i] * 0.85 + ring) * Math.exp(-t / d) * velocity * 0.45;
+  }
+  return out;
+}
+
+/** Tight wooden/snare rimshot for editorial groove and chamber march. */
+function rimshot(velocity, seed) {
+  const n = Math.round(0.11 * SR);
+  const snap = filter(noise(n, seed, 'rim'), biquad('bandpass', 2200, 2.5));
+  const out = new Float32Array(n);
+  for (let i = 0; i < n; i++) {
+    const t = i / SR;
+    const body = Math.sin(2 * Math.PI * 390 * t) * Math.exp(-t / 0.014) + Math.sin(2 * Math.PI * 820 * t) * Math.exp(-t / 0.008) * 0.6;
+    out[i] = (body * 0.5 + snap[i] * Math.exp(-t / 0.022) * 1.8) * velocity * 0.65;
+  }
+  return out;
+}
+
+/** Warm deep sub-bass / analog synth bass note. */
+function synthBass(f, seconds, velocity) {
+  const n = Math.round(seconds * SR);
+  const out = new Float32Array(n);
+  for (let i = 0; i < n; i++) {
+    const t = i / SR;
+    const env = Math.min(1, t / 0.008) * Math.min(1, (seconds - t) / 0.06) * Math.exp(-t / Math.max(0.25, seconds * 0.9));
+    const wave = Math.sin(2 * Math.PI * f * t) * 0.72 + Math.sin(2 * Math.PI * f * 2 * t) * 0.28 + Math.sin(2 * Math.PI * f * 3 * t) * 0.09;
+    out[i] = Math.tanh(wave * 1.3) * env * velocity * 0.75;
+  }
+  return filter(out, biquad('lowpass', Math.max(260, f * 4.2)));
+}
+
+/** Woody modern marimba / kalimba pluck (editorial Vox & SaaS product demo). */
+function marimba(f, seconds, velocity, seed) {
+  const n = Math.round(Math.min(1.6, seconds) * SR);
+  const out = new Float32Array(n);
+  const tap = filter(noise(Math.round(0.008 * SR), seed, 'mar'), biquad('bandpass', f * 3.5, 2));
+  for (let i = 0; i < n; i++) {
+    const t = i / SR;
+    const v = Math.sin(2 * Math.PI * f * t) * Math.exp(-t / 0.28)
+      + 0.22 * Math.sin(2 * Math.PI * f * 3.98 * t) * Math.exp(-t / 0.045)
+      + (i < tap.length ? tap[i] * 0.25 : 0);
+    out[i] = v * Math.min(1, t / 0.003) * velocity * 0.68;
+  }
+  return out;
+}
+
+/** Intimate felt piano (cinematic travel, lookbook, documentary ostinato). */
+function feltPiano(f, seconds, velocity, seed, { muted = false } = {}) {
+  const n = Math.round(seconds * SR);
+  const out = new Float32Array(n);
+  const thump = filter(noise(Math.round(0.018 * SR), seed, 'fp'), biquad('lowpass', 650));
+  const decay = muted ? 0.42 : Math.max(1.2, seconds * 0.72);
+  for (let i = 0; i < n; i++) {
+    const t = i / SR;
+    const env = Math.min(1, t / 0.012) * Math.min(1, (seconds - t) / 0.08);
+    const tone = Math.sin(2 * Math.PI * f * t) * Math.exp(-t / decay)
+      + 0.32 * Math.sin(2 * Math.PI * f * 2 * t) * Math.exp(-t / (decay * 0.55))
+      + 0.1 * Math.sin(2 * Math.PI * f * 3 * t) * Math.exp(-t / (decay * 0.3));
+    const fel = i < thump.length ? thump[i] * Math.exp(-t / 0.006) * 0.35 : 0;
+    out[i] = (tone * 0.55 + fel) * env * velocity;
+  }
+  return filter(out, biquad('lowpass', muted ? 1400 : 2800));
+}
+
+/** Warm stereo cinematic analog pad chord (Lydian / Major-7th horizon swells). */
+function warmPad(midis, seconds, velocity) {
+  const n = Math.round(seconds * SR);
+  const L = new Float32Array(n);
+  const R = new Float32Array(n);
+  const atk = Math.min(1.4, seconds * 0.35);
+  const rel = Math.min(1.6, seconds * 0.35);
+  const freqs = midis.map(hz);
+  for (let i = 0; i < n; i++) {
+    const t = i / SR;
+    const env = Math.min(1, t / atk) * Math.min(1, (seconds - t) / rel) * velocity;
+    let l = 0;
+    let r = 0;
+    for (let k = 0; k < freqs.length; k++) {
+      const f = freqs[k];
+      const det = 0.0028 * (k % 2 === 0 ? 1 : -1);
+      l += Math.sin(2 * Math.PI * f * (1 - det) * t) + 0.25 * Math.sin(2 * Math.PI * f * 2 * (1 - det) * t);
+      r += Math.sin(2 * Math.PI * f * (1 + det) * t + 0.5) + 0.25 * Math.sin(2 * Math.PI * f * 2 * (1 + det) * t + 0.5);
+    }
+    L[i] = (l / freqs.length) * env * 0.42;
+    R[i] = (r / freqs.length) * env * 0.42;
+  }
+  return [filter(L, biquad('lowpass', 1450)), filter(R, biquad('lowpass', 1450))];
+}
+
+/** Expressive bowed cello/viola (Wong Kar-wai 3/4 waltz & documentary pedal). */
+function bowedString(f, seconds, velocity, seed) {
+  const n = Math.round(seconds * SR);
+  const out = new Float32Array(n);
+  const rosin = filter(noise(n, seed, 'bow', f), biquad('bandpass', Math.min(3500, f * 3), 2));
+  let ph = 0;
+  const atk = Math.min(0.28, seconds * 0.28);
+  const rel = Math.min(0.35, seconds * 0.3);
+  for (let i = 0; i < n; i++) {
+    const t = i / SR;
+    const vib = 1 + 0.0055 * Math.min(1, Math.max(0, (t - 0.22) / 0.45)) * Math.sin(2 * Math.PI * 5.2 * t);
+    ph += (2 * Math.PI * f * vib) / SR;
+    // Rich odd+even saw-like bowed harmonic spectrum
+    const tone = Math.sin(ph) + 0.52 * Math.sin(2 * ph) + 0.28 * Math.sin(3 * ph) + 0.14 * Math.sin(4 * ph) + 0.07 * Math.sin(5 * ph);
+    const env = Math.min(1, t / atk) * Math.min(1, (seconds - t) / rel);
+    out[i] = (tone * 0.36 + rosin[i] * 0.06) * env * velocity;
+  }
+  return filter(out, biquad('lowpass', Math.min(3400, f * 5.2)));
+}
+
+/** Dry staccato classical pizzicato string (Wes Anderson diorama). */
+function pizzicato(f, seconds, velocity, seed) {
+  const n = Math.round(Math.min(0.65, seconds) * SR);
+  const out = new Float32Array(n);
+  const snap = filter(noise(Math.round(0.008 * SR), seed, 'pizz'), biquad('bandpass', f * 2.5, 1.5));
+  for (let i = 0; i < n; i++) {
+    const t = i / SR;
+    const v = Math.sin(2 * Math.PI * f * t) * Math.exp(-t / 0.14)
+      + 0.45 * Math.sin(2 * Math.PI * f * 2 * t) * Math.exp(-t / 0.085)
+      + 0.22 * Math.sin(2 * Math.PI * f * 3 * t) * Math.exp(-t / 0.045)
+      + (i < snap.length ? snap[i] * 0.22 : 0);
+    out[i] = v * Math.min(1, t / 0.003) * velocity * 0.55;
+  }
+  return out;
+}
+
+/** Sparkling glockenspiel / celesta chime (Wes Anderson diorama). */
+function glockenspiel(f, seconds, velocity) {
+  const n = Math.round(Math.min(1.8, seconds) * SR);
+  const out = new Float32Array(n);
+  for (let i = 0; i < n; i++) {
+    const t = i / SR;
+    const v = Math.sin(2 * Math.PI * f * t) * Math.exp(-t / 0.55)
+      + 0.32 * Math.sin(2 * Math.PI * f * 2.756 * t) * Math.exp(-t / 0.12)
+      + 0.12 * Math.sin(2 * Math.PI * f * 5.404 * t) * Math.exp(-t / 0.04);
+    out[i] = v * Math.min(1, t / 0.002) * velocity * 0.38;
+  }
+  return out;
+}
+
+/** Woody upright walking double bass (1940s Film Noir jazz). */
+function uprightBass(f, seconds, velocity, seed) {
+  const n = Math.round(seconds * SR);
+  const out = new Float32Array(n);
+  const finger = filter(noise(Math.round(0.014 * SR), seed, 'ub'), biquad('bandpass', 420, 1.2));
+  for (let i = 0; i < n; i++) {
+    const t = i / SR;
+    const env = Math.min(1, t / 0.008) * Math.min(1, (seconds - t) / 0.06);
+    const v = Math.sin(2 * Math.PI * f * t) * Math.exp(-t / 0.42)
+      + 0.48 * Math.sin(2 * Math.PI * f * 2 * t) * Math.exp(-t / 0.22)
+      + 0.16 * Math.sin(2 * Math.PI * f * 3 * t) * Math.exp(-t / 0.12)
+      + (i < finger.length ? finger[i] * 0.3 : 0);
+    out[i] = v * env * velocity * 0.72;
+  }
+  return filter(out, biquad('lowpass', 820));
+}
+
+/** Smoky 1940s jazz vibraphone with signature slow motor tremolo (5.2 Hz AM). */
+function vibraphone(f, seconds, velocity) {
+  const n = Math.round(seconds * SR);
+  const out = new Float32Array(n);
+  for (let i = 0; i < n; i++) {
+    const t = i / SR;
+    const motor = 0.72 + 0.28 * Math.sin(2 * Math.PI * 5.2 * t);
+    const v = (Math.sin(2 * Math.PI * f * t) * Math.exp(-t / 1.45)
+      + 0.18 * Math.sin(2 * Math.PI * f * 4 * t) * Math.exp(-t / 0.14)) * motor;
+    out[i] = v * Math.min(1, t / 0.006) * Math.min(1, (seconds - t) / 0.1) * velocity * 0.42;
+  }
+  return out;
+}
+
+/** Swung jazz brushed ride cymbal (1940s Film Noir). */
+function brushRide(velocity, seed, { accent = false } = {}) {
+  const n = Math.round(0.26 * SR);
+  const sizzle = filter(noise(n, seed, 'ride'), biquad('bandpass', 6200, 1.1));
+  const out = new Float32Array(n);
+  const d = accent ? 0.095 : 0.055;
+  for (let i = 0; i < n; i++) {
+    const t = i / SR;
+    const ping = Math.sin(2 * Math.PI * 3120 * t) * Math.exp(-t / 0.025) * (accent ? 0.18 : 0.08);
+    out[i] = (sizzle[i] * Math.exp(-t / d) * 0.55 + ping) * velocity * 0.36;
+  }
+  return out;
+}
+
+/** Deep cinematic taiko boom (landscape / brand anthem climax). */
+function taiko(velocity, seed) {
+  const n = Math.round(0.95 * SR);
+  const skin = filter(noise(n, seed, 'taiko'), biquad('lowpass', 620));
+  const out = new Float32Array(n);
+  let ph = 0;
+  for (let i = 0; i < n; i++) {
+    const t = i / SR;
+    const freq = 52 + 48 * Math.exp(-t / 0.045);
+    ph += (2 * Math.PI * freq) / SR;
+    out[i] = (Math.tanh(Math.sin(ph) * 1.4) * Math.exp(-t / 0.34) + skin[i] * 0.35 * Math.exp(-t / 0.04)) * velocity * 0.9;
+  }
+  return out;
+}
+
+// ------------------------------------------------------------------------------------------- sections & helpers
+
 export function sectionsOf(timeline) {
   const duration = timeline.duration;
   const lines = timeline.lines ?? [];
@@ -177,21 +424,487 @@ export function sectionsOf(timeline) {
   return out.filter((s) => s.to - s.from > 0.05);
 }
 
+export function gridSections(timeline) {
+  const bar = (60 / timeline.bpm) * (timeline.beatsPerBar ?? 4);
+  const start = timeline.beats[0] ?? 0;
+  const duration = timeline.duration;
+  const close = Math.max(start + bar, start + Math.floor((duration - start - 2 * bar) / bar + 1e-6) * bar);
+  return [
+    { from: 0, to: start + bar, kind: 'open', index: 0 },
+    { from: start + bar, to: close, kind: 'chapter', index: 0 },
+    { from: close, to: duration, kind: 'close', index: 0 },
+  ].filter((s) => s.to - s.from > 0.05);
+}
+
+const gridOf = (timeline) => (Array.isArray(timeline.beats) && timeline.beats.length > 1 && Number(timeline.bpm) > 0 ? timeline : null);
+
+function finishScore(L, R, duration, { room = 0.72, damp = 0.4, wet = 0.26, fadeIn = 0.8, fadeOut = 2.0 } = {}) {
+  const [wl, wr] = reverb(L, R, { room, damp, wet, dry: 0.94, width: 1, tail: 0.5 });
+  const total = Math.round(duration * SR);
+  const left = wl.slice(0, total);
+  const right = wr.slice(0, total);
+  for (let i = 0; i < total; i++) {
+    const t = i / SR;
+    const g = Math.min(1, t / Math.max(0.01, fadeIn)) * Math.min(1, (duration - t) / Math.max(0.01, fadeOut));
+    left[i] *= g;
+    right[i] *= g;
+  }
+  let p = 0;
+  for (let i = 0; i < total; i++) p = Math.max(p, Math.abs(left[i]), Math.abs(right[i]));
+  if (p > 0) {
+    const g = 10 ** (-3 / 20) / p;
+    for (let i = 0; i < total; i++) {
+      left[i] *= g;
+      right[i] *= g;
+    }
+  }
+  return { left, right };
+}
+
+// ------------------------------------------------------------------------------------------- world composers
+
+function composeStomp(timeline, { mood, seed }) {
+  const duration = timeline.duration;
+  const n = Math.round((duration + 0.5) * SR);
+  const L = new Float32Array(n);
+  const R = new Float32Array(n);
+  const grid = gridOf(timeline);
+  const bpm = grid ? grid.bpm : 126;
+  const beat = 60 / bpm;
+  const bpb = grid?.beatsPerBar ?? 4;
+  const bar = beat * bpb;
+  const t0 = grid?.beats[0] ?? 0;
+  const place = (mono, at, panTo, g = 1) => {
+    if (at < -0.01 || at >= duration) return;
+    const [l, rr] = pan(mono, panTo);
+    const s = Math.max(0, Math.round(at * SR));
+    addInto(L, l, s, g);
+    addInto(R, rr, s, g);
+  };
+  // Optional comedic / dramatic silence window (timeline.silence: [[from, to]] or marks with kind 'pause')
+  const silences = (timeline.marks ?? []).filter((m) => m.kind === 'pause').map((m) => [m.start, m.end]);
+  const isSilent = (t) => silences.some(([a, b]) => t >= a - 0.02 && t < b - 0.02);
+  const bassSeq = [45, 45, 48, 50, 45, 45, 52, 50]; // A minor driving stomp riff
+  const totalBeats = Math.floor((duration - t0) / beat);
+  const closeAt = Math.max(t0 + bar, duration - bar * 1.5);
+  for (let b = 0; b <= totalBeats; b++) {
+    const at = t0 + b * beat;
+    if (at >= duration - 0.1) break;
+    if (isSilent(at)) continue;
+    const pos = b % bpb;
+    if (at >= closeAt) {
+      // Hero impact lockup hit on the first beat of the close, then clean ring-out
+      if (pos === 0 && at - closeAt < beat * 1.1) {
+        place(kick808(1.0, seed + 901, { decay: 0.55, sub: 42 }), at, 0, 1.0);
+        place(clap(0.85, seed + 902), at, 0, 0.7);
+        place(synthBass(hz(33), Math.min(2.2, duration - at), 0.85), at, 0, 0.85);
+        const [pl, pr] = warmPad([57, 64, 69, 72], Math.min(2.4, duration - at), 0.42);
+        addInto(L, pl, Math.round(at * SR));
+        addInto(R, pr, Math.round(at * SR));
+      }
+      continue;
+    }
+    // Kick on 1 & 3 + energetic syncopation on the "and" of 3
+    if (pos === 0 || pos === 2) place(kick808(pos === 0 ? 0.95 : 0.82, seed + b * 3), at, 0, 0.95);
+    if (pos === 2 && b >= bpb) place(kick808(0.62, seed + b * 3 + 1, { decay: 0.16 }), at + beat * 0.5, 0, 0.85);
+    // Crisp layered handclap / snap on 2 & 4
+    if (pos === 1 || pos === 3) place(clap(0.85, seed + b * 5), at, pos === 1 ? -0.15 : 0.15, 0.85);
+    // Crisp 8th / 16th hi-hat pocket (intensifies after opening bar)
+    place(hihat(pos === 0 ? 0.6 : 0.42, seed + b * 7), at, 0.25, 0.55);
+    if (!isSilent(at + beat * 0.5)) {
+      place(hihat(0.35, seed + b * 7 + 1, { open: pos === 3 }), at + beat * 0.5, 0.28, 0.52);
+    }
+    if (b >= bpb * 2 && !isSilent(at + beat * 0.25)) {
+      place(hihat(0.24, seed + b * 7 + 2), at + beat * 0.25, 0.2, 0.42);
+      place(hihat(0.26, seed + b * 7 + 3), at + beat * 0.75, 0.3, 0.45);
+    }
+    // Tight minor sub-bass stabs locked to kicks
+    if (pos === 0 || pos === 2) {
+      const note = bassSeq[Math.floor(b / 2) % bassSeq.length];
+      place(synthBass(hz(note), beat * 0.85, pos === 0 ? 0.72 : 0.58), at, 0, 0.75);
+    }
+    // Accent rim click on off-beat for kinetic typography snap
+    if (pos === 3 && b >= bpb) place(rimshot(0.5, seed + b * 11), at + beat * 0.5, -0.3, 0.5);
+  }
+  const plan = [
+    { section: 'open', from: 0, to: Math.min(duration, t0 + bar), lead: 'stomp-kick' },
+    { section: 'chapter', from: Math.min(duration, t0 + bar), to: closeAt, lead: 'stomp-groove' },
+    { section: 'close', from: closeAt, to: duration, lead: 'impact-drop' },
+  ];
+  const { left, right } = finishScore(L, R, duration, { room: 0.32, damp: 0.55, wet: 0.12, fadeIn: 0.02, fadeOut: 0.6 });
+  return { left, right, mood, world: 'stomp', plan };
+}
+
+function composeGroove(timeline, { mood, seed }) {
+  const duration = timeline.duration;
+  const n = Math.round((duration + 0.5) * SR);
+  const L = new Float32Array(n);
+  const R = new Float32Array(n);
+  const grid = gridOf(timeline);
+  const bpm = grid ? grid.bpm : 114;
+  const beat = 60 / bpm;
+  const bpb = grid?.beatsPerBar ?? 4;
+  const lines = timeline.lines ?? [];
+  const speaking = (t) => lines.some((l) => t >= l.start - 0.1 && t < l.end + 0.2);
+  const place = (mono, at, panTo, g = 1) => {
+    if (at < 0 || at >= duration) return;
+    const [l, rr] = pan(mono, panTo);
+    addInto(L, l, Math.round(at * SR), g);
+    addInto(R, rr, Math.round(at * SR), g);
+  };
+  // Modern editorial Dorian chord cycle: Dm9 -> G13 -> Am7 -> Cmaj9
+  const chords = [
+    { bass: 38, notes: [62, 65, 69, 72, 76] },
+    { bass: 43, notes: [62, 65, 67, 71, 76] },
+    { bass: 45, notes: [64, 67, 69, 72, 76] },
+    { bass: 48, notes: [64, 67, 71, 74, 79] },
+  ];
+  const r = rngSeeded(seed, 'groove');
+  const totalBeats = Math.floor(duration / beat);
+  for (let b = 0; b <= totalBeats; b++) {
+    const at = b * beat;
+    if (at >= duration - 0.35) break;
+    const barIdx = Math.floor(b / bpb);
+    const pos = b % bpb;
+    const ch = chords[barIdx % chords.length];
+    const quiet = speaking(at);
+    const q = quiet ? 0.62 : 1;
+    // Kick + rimshot crisp editorial beat
+    if (pos === 0) place(kick808(0.65 * q, seed + b * 2, { decay: 0.18, sub: 50 }), at, 0, 0.72);
+    if (pos === 2) place(kick808(0.42 * q, seed + b * 2 + 1, { decay: 0.14, sub: 52 }), at + beat * 0.5, 0, 0.55);
+    if (pos === 1 || pos === 3) place(rimshot(0.55 * q, seed + b * 3), at, pos === 1 ? -0.2 : 0.2, 0.52);
+    place(hihat(0.28 * q, seed + b * 5), at + beat * 0.5, 0.3, 0.42);
+    // Warm fingered bass on beats 1 and syncopated 3.5
+    if (pos === 0) place(synthBass(hz(ch.bass), beat * 1.7, 0.6 * q), at, -0.05, 0.65);
+    if (pos === 2) place(synthBass(hz(ch.bass + 7), beat * 0.85, 0.45 * q), at + beat * 0.5, -0.05, 0.55);
+    // Woody marimba syncopated editorial motif
+    const mNote = ch.notes[(b + Math.floor(r.next() * 2)) % ch.notes.length];
+    place(marimba(hz(mNote), beat * 1.1, 0.55 * q, seed + b * 7), at, pos % 2 === 0 ? -0.35 : 0.35, 0.62);
+    if (!quiet && (pos === 0 || pos === 2)) {
+      const m2 = ch.notes[(b + 2) % ch.notes.length];
+      place(marimba(hz(m2), beat * 0.75, 0.42, seed + b * 7 + 1), at + beat * 0.5, 0.25, 0.52);
+    }
+    // Soft Rhodes / felt chord cushion on bar start
+    if (pos === 0) {
+      for (const midi of ch.notes.slice(0, 3)) {
+        place(feltPiano(hz(midi), beat * 3.4, 0.22 * q, seed + midi + barIdx), at, 0.1, 0.45);
+      }
+    }
+  }
+  const { left, right } = finishScore(L, R, duration, { room: 0.45, damp: 0.5, wet: 0.16, fadeIn: 0.08, fadeOut: 1.2 });
+  return { left, right, mood, world: 'groove', plan: [{ section: 'groove', from: 0, to: duration, lead: 'marimba' }] };
+}
+
+function composeCinematic(timeline, { mood, seed }) {
+  const duration = timeline.duration;
+  const n = Math.round((duration + 0.5) * SR);
+  const L = new Float32Array(n);
+  const R = new Float32Array(n);
+  const grid = gridOf(timeline);
+  const bpm = grid ? grid.bpm : 84;
+  const beat = 60 / bpm;
+  const bpb = grid?.beatsPerBar ?? 4;
+  const bar = beat * bpb;
+  const silences = (timeline.marks ?? []).filter((m) => m.kind === 'pause').map((m) => [m.start, m.end]);
+  const isSilent = (t) => silences.some(([a, b]) => t >= a - 0.02 && t < b - 0.02);
+  const place = (mono, at, panTo, g = 1) => {
+    if (at < 0 || at >= duration) return;
+    const [l, rr] = pan(mono, panTo);
+    addInto(L, l, Math.round(at * SR), g);
+    addInto(R, rr, Math.round(at * SR), g);
+  };
+  // Soaring Lydian / Major-7th widescreen progression: Fmaj7 -> G6 -> Am9 -> Cmaj9
+  const prog = [
+    { bass: 41, pad: [53, 57, 60, 64], arp: [65, 69, 72, 76, 72, 69] },
+    { bass: 43, pad: [55, 59, 62, 64], arp: [67, 71, 74, 76, 74, 71] },
+    { bass: 45, pad: [57, 60, 64, 67], arp: [69, 72, 76, 79, 76, 72] },
+    { bass: 48, pad: [60, 64, 67, 71], arp: [72, 76, 79, 83, 79, 76] },
+  ];
+  const bars = Math.ceil(duration / bar);
+  for (let bi = 0; bi < bars; bi++) {
+    const tBar = bi * bar;
+    if (tBar >= duration - 0.2) break;
+    const ch = prog[bi % prog.length];
+    const progress = tBar / Math.max(1, duration);
+    const climax = progress >= 0.32 && progress < 0.72;
+    const finale = progress >= 0.72;
+    if (!isSilent(tBar)) {
+      const padLen = Math.min(bar * 1.15, duration - tBar);
+      const [pl, pr] = warmPad(ch.pad, padLen, climax ? 0.56 : finale ? 0.62 : 0.36);
+      addInto(L, pl, Math.round(tBar * SR));
+      addInto(R, pr, Math.round(tBar * SR));
+      // Deep horizon sub-bass bloom
+      place(synthBass(hz(ch.bass - 12), Math.min(bar * 0.95, duration - tBar), climax ? 0.58 : 0.42), tBar, 0, 0.65);
+    }
+    // Intimate felt piano arpeggios & resonant chord strikes
+    for (let k = 0; k < bpb * 2; k++) {
+      const at = tBar + k * (beat * 0.5);
+      if (at >= duration - 0.3 || isSilent(at)) continue;
+      if (k % 2 === 0 || climax) {
+        const midi = ch.arp[k % ch.arp.length];
+        place(feltPiano(hz(midi), beat * 2.2, (k === 0 ? 0.62 : 0.42) * (finale ? 0.85 : 1), seed + bi * 19 + k), at, (k % 2 === 0 ? -0.25 : 0.25), 0.7);
+      }
+    }
+    // Cinematic taiko momentum during the escalating montage act + hero reveal hit
+    if (climax) {
+      for (let k = 0; k < bpb; k++) {
+        const at = tBar + k * beat;
+        if (at >= duration - 0.3 || isSilent(at)) continue;
+        if (k === 0 || k === 2) place(taiko(k === 0 ? 0.85 : 0.58, seed + bi * 11 + k), at, 0, 0.78);
+        if (k === 3) place(taiko(0.42, seed + bi * 11 + 9), at + beat * 0.5, 0.15, 0.62);
+      }
+    } else if (finale && bi === Math.floor(bars * 0.72) && !isSilent(tBar)) {
+      place(taiko(0.95, seed + 888), tBar, 0, 0.92);
+    }
+  }
+  const { left, right } = finishScore(L, R, duration, { room: 0.88, damp: 0.32, wet: 0.38, fadeIn: 0.5, fadeOut: 2.2 });
+  return { left, right, mood, world: 'cinematic', plan: [{ section: 'cinematic', from: 0, to: duration, lead: 'felt-piano & pad' }] };
+}
+
+function composeWaltzNoir(timeline, { mood, seed }) {
+  const duration = timeline.duration;
+  const n = Math.round((duration + 0.5) * SR);
+  const L = new Float32Array(n);
+  const R = new Float32Array(n);
+  const beat = 60 / 92; // Classic 3/4 melancholic waltz pulse
+  const bar = beat * 3;
+  const lines = timeline.lines ?? [];
+  const speaking = (t) => lines.some((l) => t >= l.start - 0.1 && t < l.end + 0.2);
+  const place = (mono, at, panTo, g = 1) => {
+    if (at < 0 || at >= duration) return;
+    const [l, rr] = pan(mono, panTo);
+    addInto(L, l, Math.round(at * SR), g);
+    addInto(R, rr, Math.round(at * SR), g);
+  };
+  // D harmonic minor nostalgic 3/4 waltz progression (oom-pah-pah)
+  const prog = [
+    { bass: 38, chord: [57, 62, 65], mel: [69, 68, 69] }, // Dm
+    { bass: 43, chord: [58, 62, 67], mel: [70, 69, 67] }, // Gm
+    { bass: 45, chord: [57, 61, 64], mel: [69, 67, 64] }, // A7
+    { bass: 38, chord: [57, 62, 65], mel: [65, 64, 62] }, // Dm
+    { bass: 46, chord: [58, 62, 65], mel: [70, 74, 72] }, // Bbmaj7
+    { bass: 45, chord: [57, 61, 67], mel: [69, 67, 65] }, // A7
+  ];
+  const bars = Math.ceil(duration / bar);
+  for (let bi = 0; bi < bars; bi++) {
+    const tBar = bi * bar;
+    if (tBar >= duration - 0.4) break;
+    const ch = prog[bi % prog.length];
+    const quiet = speaking(tBar);
+    const q = quiet ? 0.68 : 1;
+    // Beat 1: deep plucked + bowed cello bass ("oom")
+    place(uprightBass(hz(ch.bass), beat * 1.4, 0.72 * q, seed + bi * 5), tBar, -0.1, 0.78);
+    // Beats 2 & 3: yearning minor string chord ("pah - pah")
+    for (const k of [1, 2]) {
+      const at = tBar + k * beat;
+      if (at >= duration - 0.3) continue;
+      for (const m of ch.chord) {
+        place(bowedString(hz(m), beat * 0.92, (k === 1 ? 0.34 : 0.28) * q, seed + bi * 13 + m), at, 0.15, 0.58);
+      }
+    }
+    // Expressive high viola/violin lamenting phrase (lingers gently across bars)
+    if (!quiet || bi % 2 === 0) {
+      const melNote = ch.mel[0];
+      const nextNote = ch.mel[2];
+      place(bowedString(hz(melNote + 12), beat * 1.9, 0.48 * q, seed + bi * 23), tBar + beat * 0.04, -0.25, 0.65);
+      if (tBar + beat * 2 < duration - 0.5) {
+        place(bowedString(hz(nextNote + 12), beat * 1.05, 0.4 * q, seed + bi * 29), tBar + beat * 2, -0.2, 0.58);
+      }
+    }
+  }
+  const { left, right } = finishScore(L, R, duration, { room: 0.9, damp: 0.35, wet: 0.42, fadeIn: 0.8, fadeOut: 2.5 });
+  return { left, right, mood, world: 'waltz-noir', plan: [{ section: 'waltz', from: 0, to: duration, lead: '3/4 minor strings' }] };
+}
+
+function composeChamberWhimsy(timeline, { mood, seed }) {
+  const duration = timeline.duration;
+  const n = Math.round((duration + 0.5) * SR);
+  const L = new Float32Array(n);
+  const R = new Float32Array(n);
+  const beat = 60 / 116; // Crisp jaunty Wes Anderson storybook march
+  const bpb = 4;
+  const lines = timeline.lines ?? [];
+  const speaking = (t) => lines.some((l) => t >= l.start - 0.1 && t < l.end + 0.2);
+  const place = (mono, at, panTo, g = 1) => {
+    if (at < 0 || at >= duration) return;
+    const [l, rr] = pan(mono, panTo);
+    addInto(L, l, Math.round(at * SR), g);
+    addInto(R, rr, Math.round(at * SR), g);
+  };
+  // Baroque whimsical storybook cycle in G major: G -> D/F# -> Em -> B7 -> C -> G -> D7 -> G
+  const prog = [
+    { bass: 43, tri: [59, 62, 67], bell: [79, 83, 86, 83] },
+    { bass: 42, tri: [57, 62, 66], bell: [81, 86, 81, 78] },
+    { bass: 40, tri: [59, 64, 67], bell: [79, 83, 88, 83] },
+    { bass: 47, tri: [59, 63, 66], bell: [83, 87, 90, 87] },
+    { bass: 48, tri: [60, 64, 67], bell: [84, 88, 91, 88] },
+    { bass: 43, tri: [59, 62, 67], bell: [83, 79, 86, 83] },
+    { bass: 50, tri: [57, 60, 66], bell: [81, 84, 86, 81] },
+    { bass: 43, tri: [59, 62, 67], bell: [79, 83, 86, 91] },
+  ];
+  const totalBeats = Math.floor(duration / beat);
+  for (let b = 0; b <= totalBeats; b++) {
+    const at = b * beat;
+    if (at >= duration - 0.25) break;
+    const barIdx = Math.floor(b / bpb);
+    const pos = b % bpb;
+    const ch = prog[barIdx % prog.length];
+    const quiet = speaking(at);
+    const q = quiet ? 0.65 : 1;
+    // Crisp dry staccato pizzicato bass on 1 & 3, triad chord pluck on 2 & 4
+    if (pos === 0 || pos === 2) {
+      place(pizzicato(hz(pos === 0 ? ch.bass : ch.bass + 7), beat * 0.7, 0.8 * q, seed + b * 3), at, -0.15, 0.82);
+    } else {
+      for (const m of ch.tri) place(pizzicato(hz(m), beat * 0.55, 0.52 * q, seed + b * 5 + m), at, 0.2, 0.62);
+    }
+    // Toy snare march tap on beats 2 & 4 (+ crisp 8th pickup)
+    if (pos === 1 || pos === 3) place(rimshot(0.45 * q, seed + b * 7), at, -0.3, 0.45);
+    if (pos === 3) place(rimshot(0.32 * q, seed + b * 7 + 1), at + beat * 0.5, -0.25, 0.35);
+    // Sparkling glockenspiel storybook melody
+    const gMidi = ch.bell[pos % ch.bell.length];
+    if (!quiet || pos % 2 === 0) {
+      place(glockenspiel(hz(gMidi), beat * 1.1, 0.48 * q), at, 0.32, 0.62);
+    }
+  }
+  // Very dry theatrical stage room
+  const { left, right } = finishScore(L, R, duration, { room: 0.28, damp: 0.65, wet: 0.12, fadeIn: 0.06, fadeOut: 0.9 });
+  return { left, right, mood, world: 'chamber-whimsy', plan: [{ section: 'chamber', from: 0, to: duration, lead: 'pizzicato & glockenspiel' }] };
+}
+
+function composeJazzNoir(timeline, { mood, seed }) {
+  const duration = timeline.duration;
+  const n = Math.round((duration + 0.5) * SR);
+  const L = new Float32Array(n);
+  const R = new Float32Array(n);
+  const beat = 60 / 74; // Smoky slow midnight noir jazz
+  const bpb = 4;
+  const lines = timeline.lines ?? [];
+  const speaking = (t) => lines.some((l) => t >= l.start - 0.1 && t < l.end + 0.2);
+  const place = (mono, at, panTo, g = 1) => {
+    if (at < 0 || at >= duration) return;
+    const [l, rr] = pan(mono, panTo);
+    addInto(L, l, Math.round(at * SR), g);
+    addInto(R, rr, Math.round(at * SR), g);
+  };
+  // C minor noir walking bass + smoky vibraphone minor-9th voicings
+  const walk = [
+    [36, 39, 41, 42], // Cm9 walk up to F
+    [41, 44, 43, 41], // Fm9 walk
+    [38, 41, 44, 43], // Dm7b5 -> G7
+    [43, 41, 39, 38], // G7alt back to C
+  ];
+  const vibs = [
+    [60, 63, 67, 70, 74], // Cm9
+    [60, 63, 65, 68, 72], // Fm9
+    [60, 62, 65, 68],     // Dm7b5
+    [59, 63, 65, 68],     // G7b9
+  ];
+  const totalBeats = Math.floor(duration / beat);
+  for (let b = 0; b <= totalBeats; b++) {
+    const at = b * beat;
+    if (at >= duration - 0.4) break;
+    const barIdx = Math.floor(b / bpb);
+    const pos = b % bpb;
+    const quiet = speaking(at);
+    const q = quiet ? 0.7 : 1;
+    // Walking upright double bass on every quarter beat
+    const bMidi = walk[barIdx % walk.length][pos];
+    place(uprightBass(hz(bMidi), beat * 1.15, (pos === 0 ? 0.85 : 0.72) * q, seed + b * 5), at, -0.18, 0.85);
+    // Swung brushed ride cymbal ("spang-a-lang", triplet swing at 0.66 beat)
+    place(brushRide(0.55 * q, seed + b * 7, { accent: pos === 1 || pos === 3 }), at, 0.35, 0.55);
+    if (pos === 1 || pos === 3) {
+      place(brushRide(0.42 * q, seed + b * 7 + 1), at + beat * 0.66, 0.35, 0.48);
+    }
+    // Smoky tremolo vibraphone minor-9th chord rolled gently on beat 1 (and sparse accent on beat 3.66)
+    if (pos === 0) {
+      const chord = vibs[barIdx % vibs.length];
+      chord.forEach((m, idx) => {
+        place(vibraphone(hz(m), beat * 3.2, 0.34 * q), at + idx * 0.035, 0.12 + idx * 0.05, 0.58);
+      });
+    } else if (pos === 2 && !quiet) {
+      const top = vibs[barIdx % vibs.length].at(-1);
+      place(vibraphone(hz(top), beat * 1.8, 0.36), at + beat * 0.66, 0.25, 0.52);
+    }
+  }
+  const { left, right } = finishScore(L, R, duration, { room: 0.74, damp: 0.42, wet: 0.32, fadeIn: 0.7, fadeOut: 2.2 });
+  return { left, right, mood, world: 'jazz-noir', plan: [{ section: 'noir-jazz', from: 0, to: duration, lead: 'upright bass & vibraphone' }] };
+}
+
+function composeDocPulse(timeline, { mood, seed }) {
+  const duration = timeline.duration;
+  const n = Math.round((duration + 0.5) * SR);
+  const L = new Float32Array(n);
+  const R = new Float32Array(n);
+  const beat = 60 / 98;
+  const bpb = 4;
+  const lines = timeline.lines ?? [];
+  const speaking = (t) => lines.some((l) => t >= l.start - 0.1 && t < l.end + 0.2);
+  const place = (mono, at, panTo, g = 1) => {
+    if (at < 0 || at >= duration) return;
+    const [l, rr] = pan(mono, panTo);
+    addInto(L, l, Math.round(at * SR), g);
+    addInto(R, rr, Math.round(at * SR), g);
+  };
+  const prog = [
+    { bass: 40, ost: [52, 59, 64, 59] }, // Em
+    { bass: 36, ost: [48, 55, 64, 55] }, // Cmaj7
+    { bass: 45, ost: [52, 57, 64, 57] }, // Am
+    { bass: 47, ost: [54, 59, 64, 59] }, // Bsus4
+  ];
+  const totalHalf = Math.floor(duration / (beat * 0.5));
+  for (let h = 0; h <= totalHalf; h++) {
+    const at = h * (beat * 0.5);
+    if (at >= duration - 0.5) break;
+    const barIdx = Math.floor(h / (bpb * 2));
+    const step = h % (bpb * 2);
+    const ch = prog[barIdx % prog.length];
+    const quiet = speaking(at);
+    const q = quiet ? 0.6 : 1;
+    // Steady muted piano eighth-note investigative pulse
+    const pMidi = ch.ost[step % ch.ost.length];
+    place(feltPiano(hz(pMidi), beat * 0.9, (step % 2 === 0 ? 0.44 : 0.3) * q, seed + h * 3, { muted: true }), at, step % 2 === 0 ? -0.2 : 0.2, 0.58);
+    // Solemn sustained cello pedal at each bar start
+    if (step === 0) {
+      place(bowedString(hz(ch.bass), Math.min(beat * 4.2, duration - at), 0.46 * q, seed + barIdx * 11), at, 0, 0.65);
+    }
+  }
+  const { left, right } = finishScore(L, R, duration, { room: 0.78, damp: 0.44, wet: 0.28, fadeIn: 0.9, fadeOut: 2.2 });
+  return { left, right, mood, world: 'doc-pulse', plan: [{ section: 'doc-pulse', from: 0, to: duration, lead: 'muted piano & cello' }] };
+}
+
+// ------------------------------------------------------------------------------------------- main entrypoint
+
 /**
- * Compose a score for a timeline.
+ * Compose a score for a timeline. Pass `world` to select a genre-authentic sound world
+ * (`pentatonic`, `stomp`, `groove`, `cinematic`, `waltz-noir`, `chamber-whimsy`, `jazz-noir`, `doc-pulse`).
+ * Defaults to `pentatonic` for full compatibility with classic explainer styles.
  * @param {object} timeline
- * @param {{ mood?: string, seed?: number }} [options]
- * @returns {{ left: Float32Array, right: Float32Array, mood: string, plan: object[] }}
+ * @param {{ mood?: string, world?: string, seed?: number }} [options]
+ * @returns {{ left: Float32Array, right: Float32Array, mood: string, world: string, plan: object[] }}
  */
-export function compose(timeline, { mood = 'calm', seed = 1 } = {}) {
+export function compose(timeline, { mood = 'calm', world = 'pentatonic', seed = 1 } = {}) {
   const m = MOODS[mood];
   if (!m) throw new Error(`no mood called '${mood}'; there are ${Object.keys(MOODS).join(', ')}`);
+  if (!WORLDS[world]) throw new Error(`no sound world called '${world}'; there are ${Object.keys(WORLDS).join(', ')}`);
+
+  if (world === 'stomp') return composeStomp(timeline, { mood, seed });
+  if (world === 'groove') return composeGroove(timeline, { mood, seed });
+  if (world === 'cinematic') return composeCinematic(timeline, { mood, seed });
+  if (world === 'waltz-noir') return composeWaltzNoir(timeline, { mood, seed });
+  if (world === 'chamber-whimsy') return composeChamberWhimsy(timeline, { mood, seed });
+  if (world === 'jazz-noir') return composeJazzNoir(timeline, { mood, seed });
+  if (world === 'doc-pulse') return composeDocPulse(timeline, { mood, seed });
+
+  // Classic Chinese pentatonic composer (ink-wash & hand-drawn explainers)
   const r = rngSeeded(seed, 'score', mood);
   const duration = timeline.duration;
   const n = Math.round((duration + 0.5) * SR);
   const L = new Float32Array(n);
   const R = new Float32Array(n);
-  const beat = 60 / m.bpm;
+  const grid = gridOf(timeline);
+  const beat = 60 / (grid ? grid.bpm : m.bpm);
+  const bar = beat * (grid?.beatsPerBar ?? 4);
+  const onBar = (t) => (grid ? grid.beats[0] + Math.ceil((t - grid.beats[0]) / bar - 1e-6) * bar : t);
   const scale = MODES[m.mode];
   const degree = (d, root) => root + scale[((d % 5) + 5) % 5] + 12 * Math.floor(d / 5);
   const lines = timeline.lines ?? [];
@@ -204,10 +917,9 @@ export function compose(timeline, { mood = 'calm', seed = 1 } = {}) {
     addInto(R, rr, s, g);
   };
 
-  const sections = sectionsOf(timeline);
-  // the drone moves with the chapters: tonic, then the fifth or the fourth degree, home at the end
+  const sections = grid && !lines.length ? gridSections(grid) : sectionsOf(timeline);
   const droneDegrees = [0, 3, 2, 3, 0];
-  sections.forEach((sec, si) => {
+  sections.forEach((sec) => {
     const root = m.root;
     const lead = sec.kind === 'chapter' && sec.index % 2 === 1 && m.second ? m.second : m.lead;
     const answer = lead === m.lead ? m.second : m.lead;
@@ -221,14 +933,21 @@ export function compose(timeline, { mood = 'calm', seed = 1 } = {}) {
     }
     plan.push({ section: sec.kind, from: sec.from, to: sec.to, lead, drone: droneDeg });
     if (sec.kind === 'close') {
-      // the cadence: the tonic, its fifth and its octave, unhurried, then a bell
-      const t0 = sec.from + 0.2;
+      const t0 = grid ? onBar(sec.from) : sec.from + 0.2;
+      if (grid) place(drum(1.6, 0.85, seed + 977), t0, 0, 0.9);
       [0, 3, 5].forEach((d, i) => place(pluck(hz(degree(d, root + 12)), 5, 0.75 - i * 0.1, seed + 900 + i), t0 + i * beat * 0.5, -0.2 + i * 0.2, 0.9));
       if (m.bells > 0) place(bell(hz(degree(0, root + 36)), 4, 0.7), t0 + beat * 2, 0.45, 0.8);
       return;
     }
-    // phrases of two bars, then a bar of rest, so the narration has room
-    let t = sec.from + (sec.kind === 'open' ? 0.3 : 0.1);
+    let t = grid ? onBar(sec.from) : sec.from + (sec.kind === 'open' ? 0.3 : 0.1);
+    if (grid) {
+      for (const at of grid.beats) {
+        if (at < sec.from - 1e-6 || at >= sec.to - 1e-6) continue;
+        const down = Math.abs((at - grid.beats[0]) / bar - Math.round((at - grid.beats[0]) / bar)) < 1e-3;
+        place(block(down ? 0.8 : 0.5, seed + Math.round(at * 100)), at, 0.3, 0.6);
+        if (down) place(drum(0.9, 0.7, seed + Math.round(at * 100) + 1), at, 0, 0.75);
+      }
+    }
     let d = 5 + Math.floor(r.next() * 3);
     const PATTERNS = [[2, 2], [1, 1, 2], [3, 1], [1.5, 0.5, 2], [4], [2, 1, 1], [1, 1, 1, 1], [0.5, 0.5, 1, 2]];
     let phrase = 0;
@@ -247,7 +966,6 @@ export function compose(timeline, { mood = 'calm', seed = 1 } = {}) {
           beats += len;
         }
       }
-      // the phrase comes home to a steady degree: the tonic or the fifth
       if (notes.length) {
         const lastNote = notes[notes.length - 1];
         const homes = [0, 3, 5, 8, 10];
@@ -260,14 +978,12 @@ export function compose(timeline, { mood = 'calm', seed = 1 } = {}) {
         const midi = degree(note.d, m.root + (lead === 'flute' ? 12 : 0));
         const vel = (0.55 + 0.3 * r.next()) * (note.at === 0 ? 1.1 : 1) * (quiet ? 0.75 : 1);
         if (lead === 'pluck') {
-          // a grace note a step below, now and then
           if (r.next() < 0.18) place(pluck(hz(degree(note.d - 1, m.root)), 1.2, vel * 0.5, seed + phrase * 31 + note.at * 7 + 3), at - 0.07, -0.25, 0.8);
           place(pluck(hz(midi), Math.max(2.5, note.len * beat + 2), vel, seed + phrase * 31 + note.at * 7), at, -0.25);
         } else {
           place(flute(hz(midi), Math.max(0.6, note.len * beat * 0.95), vel * 0.7, seed + phrase * 29 + note.at), at, 0.25, 0.75);
         }
       }
-      // the other voice answers in the rest bar, sometimes
       const restAt = t + 8 * beat;
       if (answer && restAt < sec.to - beat && r.next() < 0.55) {
         const ad = d + [-2, 0, 2][Math.floor(r.next() * 3)];
@@ -276,13 +992,13 @@ export function compose(timeline, { mood = 'calm', seed = 1 } = {}) {
         else place(pluck(hz(midi), 3.5, 0.5, seed + phrase * 13), restAt, -0.3, 0.85);
       }
       if (m.bells > 0 && r.next() < m.bells) place(bell(hz(degree(Math.floor(r.next() * 5), m.root + 36)), 3.5, 0.5), t + beat * 4 * Math.floor(r.next() * 2), 0.45, 0.6);
-      if (m.perc === 'drum') {
+      if (!grid && m.perc === 'drum') {
         for (let b = 0; b < 12; b += 2) {
           const at = t + b * beat;
           if (at < sec.to) place(drum(1.2, (b % 4 === 0 ? 0.8 : 0.45) * (quiet ? 0.7 : 1), seed + b), at, 0, 0.8);
         }
       }
-      if (m.perc === 'block') {
+      if (!grid && m.perc === 'block') {
         for (let b = 0; b < 8; b++) {
           const at = t + b * beat;
           if (at < sec.to && r.next() < 0.6) place(block(b % 2 === 0 ? 0.6 : 0.35, seed + b), at, 0.35, 0.5);
@@ -293,28 +1009,9 @@ export function compose(timeline, { mood = 'calm', seed = 1 } = {}) {
     }
   });
 
-  // one room for everything, then a level the mix can rely on
-  const [wl, wr] = reverb(L, R, { room: 0.84, damp: 0.38, wet: 0.34, dry: 0.92, width: 1, tail: 0.5 });
-  const total = Math.round(duration * SR);
-  const left = wl.slice(0, total);
-  const right = wr.slice(0, total);
-  // fade in over the opening second and out over the last three
-  for (let i = 0; i < total; i++) {
-    const t = i / SR;
-    const g = Math.min(1, t / 1.2) * Math.min(1, (duration - t) / 3);
-    left[i] *= g;
-    right[i] *= g;
-  }
-  let p = 0;
-  for (let i = 0; i < total; i++) p = Math.max(p, Math.abs(left[i]), Math.abs(right[i]));
-  if (p > 0) {
-    const g = 10 ** (-3 / 20) / p;
-    for (let i = 0; i < total; i++) {
-      left[i] *= g;
-      right[i] *= g;
-    }
-  }
-  return { left, right, mood, plan };
+  const [fadeIn, fadeOut] = grid ? [0.05, 1] : [1.2, 3];
+  const { left, right } = finishScore(L, R, duration, { room: 0.84, damp: 0.38, wet: 0.34, fadeIn, fadeOut });
+  return { left, right, mood, world: 'pentatonic', plan };
 }
 
 export { normalizePeak };

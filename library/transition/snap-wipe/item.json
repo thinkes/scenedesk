@@ -14,6 +14,7 @@
     "why": { "type": "string", "default": "", "help": "why the cut means it, for the treatment" }
   },
   "styles": ["kinetic-type"],
+  "genres": ["any"],
   "licence": "MIT",
   "author": "scenedesk contributors"
 }

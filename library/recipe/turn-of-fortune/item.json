@@ -2,7 +2,7 @@
   "id": "turn-of-fortune",
   "kind": "recipe",
   "title": "Turn of fortune",
-  "purpose": "Warm light turns cool (or back), the picture holds, then a single stroke is drawn slowly: the moment luck changes.",
+  "purpose": "Warm light turns cool (or back), the picture holds, and time slows on the one thing that changes: the moment luck turns.",
   "avoid": "More than once or twice a film; it is the hinge of the story.",
   "moods": [],
   "uses": [
@@ -28,20 +28,16 @@
   },
   "styles": [
     "archive",
-    "cinematic-postcard",
     "coloured-pencil",
     "cutaway",
-    "diorama",
-    "documentary",
-    "editorial-lookbook",
-    "film-noir",
     "ink-wash",
     "kinetic-type",
-    "neon-hk",
-    "product-demo",
     "sketchnote",
-    "stick-figure",
-    "vox-collage"
+    "stick-figure"
+  ],
+  "genres": [
+    "explainer",
+    "cinema"
   ],
   "licence": "MIT",
   "author": "scenedesk contributors"

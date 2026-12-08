@@ -1,0 +1,43 @@
+{
+  "id": "interview-over-pictures",
+  "kind": "recipe",
+  "title": "Interview over the pictures",
+  "purpose": "A person's own words begin on their face, named by a lower third, then run on over the pictures they speak of; we come back to them for the point that is theirs alone.",
+  "avoid": "Over pictures that repeat each word literally, or that contradict it without the film saying so; a cut inside a person's sentence must never change what they meant.",
+  "moods": [],
+  "uses": [
+    "hold-breathe",
+    "settle-on",
+    "cut"
+  ],
+  "tags": [
+    "interview",
+    "testimony",
+    "witness",
+    "voice",
+    "lower third"
+  ],
+  "params": {
+    "seconds": {
+      "type": "number",
+      "default": 2.5,
+      "min": 1.5,
+      "max": 6,
+      "help": "on the face, before the words run on over the pictures"
+    }
+  },
+  "styles": [
+    "archive",
+    "coloured-pencil",
+    "cutaway",
+    "ink-wash",
+    "kinetic-type",
+    "sketchnote",
+    "stick-figure"
+  ],
+  "genres": [
+    "documentary"
+  ],
+  "licence": "MIT",
+  "author": "scenedesk contributors"
+}

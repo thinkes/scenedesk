@@ -1,0 +1,21 @@
+{
+  "name": "sound",
+  "status": "warn",
+  "summary": "19 sounds in the 10 s from 0.0 s: crowded",
+  "items": [
+    {
+      "kind": "density",
+      "status": "warn",
+      "from": 0.0383712145588435,
+      "count": 19,
+      "message": "19 sounds in the 10 s from 0.0 s: crowded"
+    },
+    {
+      "kind": "stings",
+      "status": "pass",
+      "count": 0,
+      "allowed": 4,
+      "message": "0 sting(s), at most 4"
+    }
+  ]
+}

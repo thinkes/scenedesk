@@ -2,25 +2,16 @@
 
 scenedesk lets an agent make short explainer, commercial, cinema and documentary films in code, from a topic to a
 delivered MP4 with narration, pictures or video clips, camera moves, transitions, sound, music, subtitles and a cover.
-This file is the rulebook's front door: read it whole, then only the documents the router sends you to. In commands
-below, `scenedesk` means `node "$SCENEDESK/cli/scenedesk.mjs"`, where `$SCENEDESK` is this folder.
-
-## Working on scenedesk itself
-
-- Node 22 or later, ES modules only. `npm test` (and `npm run test:py`) must pass.
-- Check the machine with `scenedesk doctor`. Never install system software; report what is missing.
-- No private data in the repository: no channel names, voices, local paths, links, metrics or email addresses
-  (`scenedesk check --repo` looks for the terms in `<user data>/private-terms.txt`).
-- Secrets come from the environment or from `<user data>/credentials.json`. Never log, echo or write them.
-- All code and text here are our own. Do not copy code or text from other projects.
-- The skill entries that lead agent hosts here live in `skill/` (Agent Skills and Claude Code); `scenedesk skill
-  install --refresh` copies an edited entry to the hosts. See [skill/README.md](skill/README.md).
+This file is the rulebook's front door: read it whole, then only the documents the router sends you to (its last
+section is for work on scenedesk itself). In commands below, `scenedesk` means `node "$SCENEDESK/cli/scenedesk.mjs"`,
+where `$SCENEDESK` is this folder.
 
 ## Router
 
 | The request is about | Read |
 |---|---|
-| making a film (any request for a video, short, explainer, story film) | this file's workflow, then [docs/directing.md](docs/directing.md) |
+| making a film (any request for a video, short, explainer, ad, story film, documentary) | this file's workflow, then [docs/directing.md](docs/directing.md) and the genre's section of [docs/genres.md](docs/genres.md) |
+| the genre: a commercial's brief, a fiction's premise, a documentary's sources and ethics; each genre's hook, ending and rhythm | [docs/genres.md](docs/genres.md) |
 | finding a topic ("find something to make a video about") | [docs/directing.md § Topic cards](docs/directing.md#topic-cards) |
 | the camera, angles, cuts, transitions, slow motion, freezes, sound effects, light or weather | [docs/film-language.md](docs/film-language.md) |
 | presets, recipes, sounds, sharing them, recording sounds | [docs/library.md](docs/library.md) |
@@ -39,12 +30,12 @@ four gates for a person's decision.
 | # | Stage | Commands | Gate |
 |---|---|---|---|
 | 0 | Machine | `scenedesk doctor`; `scenedesk setup --yes` only for what doctor reports missing | |
-| 1 | Topic and brief | find a topic if none is given (topic cards); one round of questions, then defaults | |
-| 2 | Film folder | `scenedesk new films/<slug> --style <style> --lang <code> [--genre explainer|commercial|cinema|documentary] [--profile <name>]` (15 built-in styles in `styles/*/style.json` plus private forks via `scenedesk style fork` — Explainers: `ink-wash`, `stick-figure`, `sketchnote`, `archive`, `coloured-pencil`, `cutaway`; Commercial & Promos: `kinetic-type`, `editorial-lookbook`, `cinematic-postcard`, `product-demo`, `vox-collage`; Cinema & Documentary: `neon-hk`, `diorama`, `film-noir`, `documentary`) | |
+| 1 | Topic and brief | find a topic if none is given (topic cards; a commercial starts from its brief, cinema from a premise, a documentary from its sources); one round of questions, then defaults | |
+| 2 | Film folder | `scenedesk new films/<slug> --style <style> --lang <code> [--genre explainer|commercial|cinema|documentary] [--profile <name>]` (7 built-in styles in `styles/*/style.json` plus private forks via `scenedesk style fork` — Explainers: `ink-wash`, `stick-figure`, `sketchnote`, `archive`, `coloured-pencil`, `cutaway`; Commercial: `kinetic-type`) | |
 | 3 | Treatment and script | write `TREATMENT.md`, then `script.json`; `scenedesk script <film> check`, then `print` | 1: read |
 | 4 | Voice and timeline | `scenedesk voice plan <film>`; `voice synth`; `scenedesk timeline <film>` (or `--bpm <n> --duration <s>` for voiceless beat-cut spots) | |
 | 5 | Pictures & clips | code-drawn scenery first; `scenedesk art find` / `take` / `import`; `scenedesk media import` / `sync` for video clips; `scenedesk art providers` (`--provider agent` + `art fulfill` for built-in agent tools, or `art plan` / `generate` via `google`, `openai`, `antigravity` CLI, `codex` CLI or `comfyui`) | 2: look |
-| 6 | Animatic | shots in `film.js` and `shots/*.js` with presets; `scenedesk still`; `scenedesk storyboard <film> [--stills]` (the shot list, `review/storyboard.md`); `scenedesk music compose`; `scenedesk mix <film> --animatic`; `scenedesk preview` | 3: watch and listen |
+| 6 | Animatic | shots in `film.js` and `shots/*.js` with presets; `scenedesk still`; `scenedesk storyboard <film> [--stills] [--contact <s>]` (the shot list, `review/storyboard.md`; a contact sheet); `scenedesk music compose`; `scenedesk mix <film> --animatic`; `scenedesk preview` | 3: watch and listen |
 | 7 | Production | finish every shot; techniques; `scenedesk check <film>` along the way | |
 | 8 | Final | `scenedesk render` (incremental segment cache in `out/.segments/`, `--no-cache` to rebuild all), `mix`, `master`, `subs`, `cover` | 4: on a phone |
 | 9 | Delivery | `scenedesk deliver <film>` (every check; out/ package; `build.sh`) | |
@@ -66,7 +57,8 @@ museum pictures, music composed in code, sounds made in code.
 **One sentence to a film.** When the user gives a single sentence ("make a 60-second ink-wash film about the old man
 who lost his horse"), do not stop to ask more than the brief needs: take the profile's or the defaults, choose the
 structure and the devices from the library, and run stages 1–9. Look at your own frames with `scenedesk still`
-before rendering, and fix what looks wrong. At delivery, say plainly that no person has watched or listened to
+before rendering, write director's notes ([docs/directing.md](docs/directing.md#looking-at-your-own-work)), and fix
+what they find. At delivery, say plainly that no person has watched or listened to
 the film, and point to `out/LISTENING.md`.
 
 **Gated mode.** At each gate, show the person what the gate is for (the script; the pictures; the animatic in the
@@ -77,7 +69,7 @@ its before and after, and mark one as recommended. Never stop at a diagnosis.
 ## Library first
 
 Before inventing a transition, camera move, light, weather, shot recipe or sound, search the library:
-`scenedesk library search <words> [--kind …] [--style …]`; `scenedesk library gallery` shows each one at work. Use presets
+`scenedesk library search <words> [--kind …] [--style …] [--genre …]`; `scenedesk library gallery` shows each one at work. Use presets
 in `film.js` with `usePreset()`. After a film, offer to promote the new devices worth keeping (`scenedesk library
 promote`), each with what it is for and when not to use it. See [docs/library.md](docs/library.md).
 
@@ -104,4 +96,20 @@ profile, the style, the genre, the defaults.
 - Read a style's example films only after the treatment is written, then compare structure, opening, signature
   shot, camera route, music and ending, so the new film does not repeat the example.
 - Facts in a film are checked against sources, and pictures keep their provenance; a found picture is credited.
+- A generated or staged picture that could be taken for a photograph, footage or a document of a real event is
+  labelled on screen as a reconstruction for as long as it is shown, and never passes as archive. No real person's
+  voice, or photographic likeness, is generated.
+- A style that answers a film-maker's work borrows a grammar and what it means, never a film's scenes, characters,
+  lines, posters or music.
 - No private data in a film's public files; channel specifics live in the user's private profile.
+
+## Working on scenedesk itself
+
+- Node 22 or later, ES modules only. `npm test` (and `npm run test:py`) must pass.
+- Check the machine with `scenedesk doctor`. Never install system software; report what is missing.
+- No private data in the repository: no channel names, voices, local paths, links, metrics or email addresses
+  (`scenedesk check --repo` looks for the terms in `<user data>/private-terms.txt`).
+- Secrets come from the environment or from `<user data>/credentials.json`. Never log, echo or write them.
+- All code and text here are our own. Do not copy code or text from other projects.
+- The skill entries that lead agent hosts here live in `skill/` (Agent Skills and Claude Code); `scenedesk skill
+  install --refresh` copies an edited entry to the hosts. See [skill/README.md](skill/README.md).

@@ -1,0 +1,43 @@
+{
+  "id": "then-and-now",
+  "kind": "recipe",
+  "title": "Then and now",
+  "purpose": "An archive picture and today's view of the same place, framed alike and joined by a match cut: what changed, and what did not.",
+  "avoid": "When the two cannot be framed alike, or the archive's date and source are unknown; both are credited on screen.",
+  "moods": [],
+  "uses": [
+    "hold-breathe",
+    "match-cut"
+  ],
+  "tags": [
+    "archive",
+    "then",
+    "now",
+    "rephotography",
+    "change"
+  ],
+  "params": {
+    "seconds": {
+      "type": "number",
+      "default": 2.5,
+      "min": 1.5,
+      "max": 5,
+      "help": "each picture"
+    }
+  },
+  "styles": [
+    "archive",
+    "coloured-pencil",
+    "cutaway",
+    "ink-wash",
+    "kinetic-type",
+    "sketchnote",
+    "stick-figure"
+  ],
+  "genres": [
+    "documentary",
+    "explainer"
+  ],
+  "licence": "MIT",
+  "author": "scenedesk contributors"
+}

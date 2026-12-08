@@ -1,13 +1,14 @@
 {
   "name": "hook",
-  "status": "info",
-  "summary": "hook ends at 6.9 s",
+  "status": "pass",
+  "summary": "hook ends at 6.9 s (within the 8 s suggested for this genre)",
   "items": [
     {
       "line": "l01",
       "phrase": "Almost no sunlight reaches its needles",
       "ends": 6.9,
-      "maxSeconds": null
+      "maxSeconds": 8,
+      "warnOnly": true
     }
   ]
 }

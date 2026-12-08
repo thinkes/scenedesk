@@ -16,7 +16,7 @@ const DEFAULT_PRESETS = {
   '16:9': { maxChars: { zh: 20, ja: 20, ko: 20, en: 42 } },
   '9:16': { maxChars: { zh: 14, ja: 14, ko: 14, en: 32 } },
   '1:1': { maxChars: { zh: 16, ja: 16, ko: 16, en: 36 } },
-  subtitles: { maxLines: { zh: 1, ja: 1, ko: 1, en: 2 }, minCue: 0.8, minGapFrames: 2 },
+  subtitles: { maxLines: { zh: 1, ja: 1, ko: 1, en: 2 }, minCue: 1.0, minGapFrames: 2 },
 };
 
 const base = (lang) => String(lang ?? 'en').split('-')[0].toLowerCase();
@@ -103,7 +103,7 @@ export function buildCues(timeline, { lang = 'en', preset = '16:9', fps = 24, ov
   const maxLines = maxLinesFor(lang, presets);
   const limit = maxChars * maxLines;
   const cjkLang = CJK_LANGS.has(base(lang));
-  const minCue = presets.subtitles?.minCue ?? 0.8;
+  const minCue = presets.subtitles?.minCue ?? 1.0;
   const minGap = (presets.subtitles?.minGapFrames ?? 2) / fps;
   const cues = [];
 
@@ -128,31 +128,69 @@ export function buildCues(timeline, { lang = 'en', preset = '16:9', fps = 24, ov
     if (current.length > 0) clauses.push(current);
 
     const span = (group) => text.slice(group[0].tokens[0].start, group.at(-1).tokens.at(-1).end);
-    const flush = (group) => {
-      const spokenTokens = group.flatMap((u) => u.tokens).filter((t) => t.kind !== 'punct');
+    const cleanClause = (group) => {
+      let s = span(group).trim();
+      if (cjkLang || hasCjk(s)) s = s.replace(ZH_DROP, '');
+      return s;
+    };
+    const emitText = (parts, tokensList) => {
+      const spokenTokens = tokensList.filter((t) => t.kind !== 'punct');
       if (spokenTokens.length === 0) {
-        // punctuation alone belongs to the cue before it
-        if (cues.length > 0 && cues.at(-1).line === line.id) cues.at(-1).text += span(group).trim();
+        if (cues.length > 0 && cues.at(-1).line === line.id) cues.at(-1).text += parts.join(' ').trim();
         return;
       }
-      let cueText = span(group).trim();
-      if (cjkLang || hasCjk(cueText)) cueText = cueText.replace(ZH_DROP, '');
+      let cueText = parts.join(' ').trim();
       if (maxLines > 1) cueText = balance(cueText, maxChars);
       cues.push({ t0: spokenTokens[0].t0, t1: spokenTokens.at(-1).t1, text: cueText, line: line.id });
     };
 
+    // Join short adjacent clauses within a line when they fit the cue limit (with a space between CJK clauses).
+    let pendingParts = [];
+    let pendingTokens = [];
+    const flushPending = () => {
+      if (pendingParts.length === 0) return;
+      emitText(pendingParts, pendingTokens);
+      pendingParts = [];
+      pendingTokens = [];
+    };
+
     for (const clause of clauses) {
+      const clauseText = cleanClause(clause);
+      const clauseTokens = clause.flatMap((u) => u.tokens);
+      const clauseSpoken = clauseTokens.filter((t) => t.kind !== 'punct');
+      if (clauseSpoken.length === 0) {
+        if (pendingParts.length > 0) pendingParts[pendingParts.length - 1] += span(clause).trim();
+        else if (cues.length > 0 && cues.at(-1).line === line.id) cues.at(-1).text += span(clause).trim();
+        continue;
+      }
+      if (length(clauseText) <= limit) {
+        const joined = pendingParts.length ? `${pendingParts.join(' ')} ${clauseText}` : clauseText;
+        const fitsJoined = maxLines > 1
+          ? length(joined) <= limit && balance(joined, maxChars).split('\n').every((l) => length(l) <= maxChars)
+          : length(joined) <= limit;
+        if (pendingParts.length > 0 && fitsJoined) {
+          pendingParts.push(clauseText);
+          pendingTokens.push(...clauseTokens);
+        } else {
+          flushPending();
+          pendingParts = [clauseText];
+          pendingTokens = [...clauseTokens];
+        }
+        continue;
+      }
+      flushPending();
       let group = [];
       for (const unit of clause) {
         const trial = [...group, unit];
-        const fits = length(span(trial).replace(cjkLang ? ZH_DROP : /$^/, '')) <= limit;
+        const fits = length(cleanClause(trial)) <= limit;
         if (group.length > 0 && !fits) {
-          flush(group);
+          emitText([cleanClause(group)], group.flatMap((u) => u.tokens));
           group = [unit];
         } else group = trial;
       }
-      if (group.length > 0) flush(group);
+      if (group.length > 0) emitText([cleanClause(group)], group.flatMap((u) => u.tokens));
     }
+    flushPending();
   }
 
   cues.sort((a, b) => a.t0 - b.t0);

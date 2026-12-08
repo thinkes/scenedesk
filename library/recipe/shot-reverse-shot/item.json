@@ -1,0 +1,48 @@
+{
+  "id": "shot-reverse-shot",
+  "kind": "recipe",
+  "title": "Shot, reverse shot",
+  "purpose": "Two people face each other, each in their own frame and on their own side of the screen, their eyelines meeting across the cut: a conversation, a confrontation, a silence between two people.",
+  "avoid": "When the two are not in one place at one time (cross-cut), or when their eyelines do not meet: a person who faces the wrong way seems to look at someone else.",
+  "moods": [],
+  "uses": [
+    "hold-breathe",
+    "cut"
+  ],
+  "tags": [
+    "dialogue",
+    "conversation",
+    "reverse",
+    "eyeline",
+    "two people"
+  ],
+  "params": {
+    "pairs": {
+      "type": "number",
+      "default": 2,
+      "min": 1,
+      "max": 4
+    },
+    "seconds": {
+      "type": "number",
+      "default": 2.5,
+      "min": 1.5,
+      "max": 5,
+      "help": "per shot"
+    }
+  },
+  "styles": [
+    "archive",
+    "coloured-pencil",
+    "cutaway",
+    "ink-wash",
+    "kinetic-type",
+    "sketchnote",
+    "stick-figure"
+  ],
+  "genres": [
+    "cinema"
+  ],
+  "licence": "MIT",
+  "author": "scenedesk contributors"
+}

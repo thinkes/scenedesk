@@ -1,14 +1,15 @@
 {
   "id": "scroll-stations",
   "kind": "camera",
-  "title": "Along the scroll, station by station",
-  "purpose": "The camera travels along the scroll and rests at each station: a journey, a sequence of places, steps of a story laid side by side.",
+  "title": "Along the view, station by station",
+  "purpose": "The camera travels along a wide view and rests at each station: a journey, a sequence of places, the steps of a story or a process laid side by side.",
   "avoid": "For a single place; or with more stations than the time allows (each move needs about three seconds).",
   "moods": [],
   "tags": [
-    "scroll",
+    "stations",
     "pan",
-    "journey"
+    "journey",
+    "scroll"
   ],
   "params": {
     "stations": {
@@ -29,20 +30,15 @@
   },
   "styles": [
     "archive",
-    "cinematic-postcard",
     "coloured-pencil",
     "cutaway",
-    "diorama",
-    "documentary",
-    "editorial-lookbook",
-    "film-noir",
     "ink-wash",
     "kinetic-type",
-    "neon-hk",
-    "product-demo",
     "sketchnote",
-    "stick-figure",
-    "vox-collage"
+    "stick-figure"
+  ],
+  "genres": [
+    "any"
   ],
   "licence": "MIT",
   "author": "scenedesk contributors"

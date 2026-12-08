@@ -2,7 +2,7 @@
 // recipe asks to be written, marked, counted or compared during it, drawn with whatever the style's kit has.
 //   ?scene=scroll | a | b      the long view; the place a transition leaves; the place it arrives at
 //   &size=wide | medium | close   how near the subject is (recipes)
-//   &marks=circle,arrow,label  marks on the subject; &mark=seal a seal on the answer
+//   &marks=circle,arrow,label,underline  marks on the subject; &mark=seal a seal on the answer
 //   &title=<text>              a title written in; &technique=counting | side-by-side (&n, &highlight)
 //   &side=left | right         which side the subject stands on (cross-cutting)
 //   &part=<name>               the recipe's part this shot plays (a style may draw it its own way)
@@ -51,6 +51,7 @@ export function annotate(f, k, r, head, fh, { seal = 'OK' } = {}) {
   if (r.marks.includes('circle')) k.mark('circle', { key: 'circle', x: head.x, y: head.y, r: fh * 0.62, p: at(0.15, 0.4), color: k.tokens.accent });
   if (r.marks.includes('arrow')) k.mark('arrow', { key: 'arrow', x: head.x - fh * 1.9, y: head.y - fh * 0.9, x2: head.x - fh * 0.75, y2: head.y - fh * 0.2, p: at(0.35, 0.55) });
   if (r.marks.includes('label')) k.text('label', 'the detail', { x: head.x - fh * 2.3, y: head.y - fh * 1.15, size: Math.round(h * 0.06), role: 'label', align: 'center', reveal: 'write', p: at(0.5, 0.75) });
+  if (r.marks.includes('underline')) k.mark('underline', { key: 'underline', x: head.x - fh * 1.2, y: head.y + fh * 0.85, x2: head.x + fh * 1.2, y2: head.y + fh * 0.85, p: at(0.2, 0.75) });
   const title = r.q.get('title');
   if (title) k.text('title', title, { x: w / 2, y: h * 0.28, size: Math.round(h * 0.11), role: 'title', align: 'center', reveal: 'write', p: at(0.1, 0.5) });
   if (r.q.get('mark') === 'seal') k.mark('seal', { key: 'seal', x: w * 0.82, y: h * 0.26, size: Math.round(h * 0.12), text: seal, p: at(0.3, 0.6) });

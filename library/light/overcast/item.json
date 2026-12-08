@@ -2,7 +2,7 @@
   "id": "overcast",
   "kind": "light",
   "title": "Overcast",
-  "purpose": "Flat, cool light from a grey sky: quiet, plain, a little sad; the paper loses its relief.",
+  "purpose": "Flat, cool light from a grey sky: quiet, plain, a little sad; shapes lose their shadows.",
   "avoid": "For a scene that needs warmth or a clear shape.",
   "moods": [
     "sorrow"
@@ -15,20 +15,15 @@
   "params": {},
   "styles": [
     "archive",
-    "cinematic-postcard",
     "coloured-pencil",
     "cutaway",
-    "diorama",
-    "documentary",
-    "editorial-lookbook",
-    "film-noir",
     "ink-wash",
     "kinetic-type",
-    "neon-hk",
-    "product-demo",
     "sketchnote",
-    "stick-figure",
-    "vox-collage"
+    "stick-figure"
+  ],
+  "genres": [
+    "any"
   ],
   "licence": "MIT",
   "author": "scenedesk contributors"

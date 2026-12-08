@@ -40,6 +40,9 @@
   "styles": [
     "archive"
   ],
+  "genres": [
+    "any"
+  ],
   "licence": "MIT",
   "author": "scenedesk contributors"
 }

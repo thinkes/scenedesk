@@ -2,7 +2,7 @@
   "id": "dusk",
   "kind": "light",
   "title": "Dusk",
-  "purpose": "Warm, low light from the west, the paper glowing and the edges darkening: an ending, memory, a day that is over.",
+  "purpose": "Warm, low light from the west, everything glowing and the edges darkening: an ending, memory, a day that is over.",
   "avoid": "For a beginning, or a cheerful moment.",
   "moods": [
     "sorrow",
@@ -16,20 +16,15 @@
   "params": {},
   "styles": [
     "archive",
-    "cinematic-postcard",
     "coloured-pencil",
     "cutaway",
-    "diorama",
-    "documentary",
-    "editorial-lookbook",
-    "film-noir",
     "ink-wash",
     "kinetic-type",
-    "neon-hk",
-    "product-demo",
     "sketchnote",
-    "stick-figure",
-    "vox-collage"
+    "stick-figure"
+  ],
+  "genres": [
+    "any"
   ],
   "licence": "MIT",
   "author": "scenedesk contributors"

@@ -1,0 +1,41 @@
+{
+  "id": "insert",
+  "kind": "recipe",
+  "title": "Insert",
+  "purpose": "A cut to a detail (a letter, a hand, a clock, a ring) held for a breath, then back to the person: the viewer sees what the character sees, or what they will not say.",
+  "avoid": "For a detail the story does not need, or one already plain in the wider shot; two inserts in a row are a montage.",
+  "moods": [],
+  "uses": [
+    "hold-breathe",
+    "cut"
+  ],
+  "tags": [
+    "insert",
+    "detail",
+    "close",
+    "object"
+  ],
+  "params": {
+    "seconds": {
+      "type": "number",
+      "default": 1.8,
+      "min": 1,
+      "max": 4,
+      "help": "the detail's length"
+    }
+  },
+  "styles": [
+    "archive",
+    "coloured-pencil",
+    "cutaway",
+    "ink-wash",
+    "kinetic-type",
+    "sketchnote",
+    "stick-figure"
+  ],
+  "genres": [
+    "cinema"
+  ],
+  "licence": "MIT",
+  "author": "scenedesk contributors"
+}

@@ -1,6 +1,6 @@
 ---
 name: scenedesk
-description: Make a short film in code from a topic to a finished MP4 with narration or beat grid, code art, photos or video clips, camera moves, transitions, grading, sound, music, subtitles and a cover; in 15 styles across explainers (ink-wash, stick-figure, sketchnote, archive, coloured-pencil, cutaway), commercials/promos (kinetic-type, editorial-lookbook, cinematic-postcard, product-demo, vox-collage), and cinema/documentary (neon-hk, diorama, film-noir, documentary). Use when the user asks for a video, short film, explainer, ad, promo, demo, or cinema/doc piece (视频、短片、科普动画、广告、宣传片、产品演示、王家卫风、纪录片、水墨动画), or to check, rebuild or deliver a scenedesk film.
+description: Make a short film in code from a topic to a finished MP4 with narration or beat grid, code art, photos or video clips, camera moves, transitions, grading, sound, music, subtitles and a cover; in 7 built-in styles across explainers (ink-wash, stick-figure, sketchnote, archive, coloured-pencil, cutaway) and commercials (kinetic-type), plus forked custom styles. Use when the user asks for a video, short film, explainer, ad or promo (视频、短片、科普动画、广告、宣传片、水墨动画), or to check, rebuild or deliver a scenedesk film.
 ---
 
 # scenedesk (Claude Code)

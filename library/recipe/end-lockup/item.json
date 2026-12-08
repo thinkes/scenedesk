@@ -1,0 +1,58 @@
+{
+  "id": "end-lockup",
+  "kind": "recipe",
+  "title": "End lockup",
+  "purpose": "The ending of a commercial: the brand, its line and the action on a quiet frame, held two seconds or more while the music lands its last note; nothing new happens after it.",
+  "avoid": "Anywhere but the end; with more than one action, or with more words than the viewer can read twice while it is held.",
+  "moods": [],
+  "uses": [
+    "hold-breathe"
+  ],
+  "tags": [
+    "end",
+    "ending",
+    "lockup",
+    "brand",
+    "logo",
+    "action",
+    "close"
+  ],
+  "params": {
+    "brand": {
+      "type": "string",
+      "default": "Brand",
+      "help": "the brand, set by code (or its logo, imported)"
+    },
+    "line": {
+      "type": "string",
+      "default": "",
+      "help": "its line"
+    },
+    "action": {
+      "type": "string",
+      "default": "",
+      "help": "what to do next, and where"
+    },
+    "hold": {
+      "type": "number",
+      "default": 2.5,
+      "min": 2,
+      "max": 6,
+      "help": "seconds held once it is all on screen"
+    }
+  },
+  "styles": [
+    "kinetic-type",
+    "archive",
+    "coloured-pencil",
+    "cutaway",
+    "ink-wash",
+    "sketchnote",
+    "stick-figure"
+  ],
+  "genres": [
+    "commercial"
+  ],
+  "licence": "MIT",
+  "author": "scenedesk contributors"
+}

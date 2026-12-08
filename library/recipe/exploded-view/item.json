@@ -21,6 +21,10 @@
   "styles": [
     "cutaway"
   ],
+  "genres": [
+    "explainer",
+    "commercial"
+  ],
   "licence": "MIT",
   "author": "scenedesk contributors"
 }

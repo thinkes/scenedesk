@@ -1,0 +1,28 @@
+{
+  "name": "transitions",
+  "status": "pass",
+  "summary": "3 transition(s), at most 6 allowed, none over the hook or a key phrase",
+  "items": [
+    {
+      "kind": "transition",
+      "shot": "s02",
+      "transition": "snap-wipe",
+      "means": "contrast",
+      "why": "accent wipe snaps from the hook into what you never have to drag again"
+    },
+    {
+      "kind": "transition",
+      "shot": "s03",
+      "transition": "band-split",
+      "means": "chapter",
+      "why": "split the board open to reveal live capability counters"
+    },
+    {
+      "kind": "transition",
+      "shot": "s06",
+      "transition": "snap-wipe",
+      "means": "chapter",
+      "why": "clean decisive wipe into the hero brand lockup"
+    }
+  ]
+}

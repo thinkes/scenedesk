@@ -2,7 +2,7 @@
 // dark obsidian grid (or any brand palette override).
 import { sheetStyle } from '../../../engine/runtime/sheet.js';
 import { composeTransition, drawBoard, makeBoard, paintMark, paintStroke, transitionState } from './compose.js';
-import { bar, card, counter, cta, headline, pill, rule } from './parts.js';
+import { bar, card, counter, cta, headline, pill, rule, stomp } from './parts.js';
 
 /** @param {{ palette?: object }} [options] */
 export function kineticType(options = {}) {
@@ -24,6 +24,7 @@ export function kineticType(options = {}) {
         kit.bar = (o) => bar(kit, o);
         kit.rule = (o) => rule(kit, o);
         kit.cta = (o) => cta(kit, o);
+        kit.stomp = (o) => stomp(kit, o);
       },
     },
     options,

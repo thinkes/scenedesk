@@ -17,7 +17,7 @@
 //   defineFilm({
 //     style: inkWash({ … }),
 //     shots: [{ id, from, to?, module: './shots/s01.js', scene, size, angle, camera?, light?, time?,
-//               atmosphere?, transition?: { kind, dur, means, why } }],
+//               atmosphere?, transition?: { kind, dur, means, why } }],   (a hard cut: { kind: 'cut', means?, why? })
 //     subtitles?: 'auto' | [{ t0, t1, text }],
 //     timeline?: object,        else ./timeline.json
 //   })
@@ -116,9 +116,17 @@ function checkShot(shot, styleMeta, timeline) {
   }
 
   const tr = shot.transition;
-  if (tr === undefined || tr === null || tr === 'cut' || tr.kind === 'cut') return;
+  if (tr === undefined || tr === null || tr === 'cut') return;
   if (typeof tr !== 'object' || typeof tr.kind !== 'string') {
     throw new Error(`shot ${id}: transition must be { kind, dur, means, why }`);
+  }
+  if (tr.kind === 'cut') {
+    // A hard cut may say what it means ({ kind: 'cut', means: 'contrast', why }): the eye-trace and framing checks
+    // read it. Without a meaning it is the plain cut.
+    if (tr.means === undefined) return;
+    if (!MEANINGS.includes(tr.means)) throw new Error(`shot ${id}: a cut's means must be one of ${MEANINGS.join(', ')}`);
+    if (typeof tr.why !== 'string' || tr.why.trim() === '') throw new Error(`shot ${id}: a cut that means ${tr.means} needs a why: what it tells the viewer`);
+    return;
   }
   const allowed = styleMeta?.transitions?.[tr.kind]?.means ?? SHARED_TRANSITIONS[tr.kind];
   if (!allowed) {
@@ -409,7 +417,11 @@ export function defineFilm(def) {
       ids.add(shot.id);
       checkShot(shot, meta, timeline);
       if (shot.transition === 'cut') shot.transition = null;
-      if (shot.transition && shot.transition.kind === 'cut') shot.transition = null;
+      if (shot.transition && shot.transition.kind === 'cut') {
+        const { means, why } = shot.transition;
+        shot.cut = means ? { means, why } : null; // a hard cut draws nothing; what it means is kept for the checks
+        shot.transition = null;
+      }
     }
     if (shots[0].transition) throw new Error(`shot ${shots[0].id}: the first shot has nothing to transition from`);
     for (const shot of shots) {
@@ -431,9 +443,10 @@ export function defineFilm(def) {
       shot.clockAt = (t) => shotClock(shot.time, shot, t, timeline);
     }
 
-    film.shots = shots.map(({ id, start, end, modulePath, scene, size, angle, transition, atmosphere }) => ({
+    film.shots = shots.map(({ id, start, end, modulePath, scene, size, angle, transition, cut, atmosphere }) => ({
       id, start, end, module: modulePath ?? `shots/${id}.js`, scene, size, angle, air: (atmosphere ?? []).map((a) => a.kind),
       transition: transition ? { kind: transition.kind, dur: transition.dur, means: transition.means, why: transition.why } : null,
+      cut: cut ?? null,
     }));
 
     // a shot's keys as written, each with its time in the film: what `scenedesk library promote` keeps

@@ -8,36 +8,36 @@
       "text": "DEATH REGISTER · 1854",
       "role": "label",
       "t": 4.33,
-      "ratio": null,
+      "ratio": 6.2,
       "need": 4.5,
-      "status": "n/a"
+      "status": "pass"
     },
     {
       "id": "s1-led:t0",
       "text": "SOHO, ST JAMES",
       "role": "label",
       "t": 5.58,
-      "ratio": null,
+      "ratio": 6.02,
       "need": 4.5,
-      "status": "n/a"
+      "status": "pass"
     },
     {
       "id": "s1-led:t1",
       "text": "10 DAYS: 500+ FATAL",
       "role": "label",
       "t": 5.75,
-      "ratio": null,
+      "ratio": 6.01,
       "need": 4.5,
-      "status": "n/a"
+      "status": "pass"
     },
     {
       "id": "s1-led:t2",
       "text": "BROAD STREET AREA",
       "role": "label",
       "t": 6.19,
-      "ratio": null,
+      "ratio": 6.02,
       "need": 4.5,
-      "status": "n/a"
+      "status": "pass"
     },
     {
       "id": "s1-tag:ref",
@@ -53,7 +53,7 @@
       "text": "Miasma (Bad Air)",
       "role": "label",
       "t": 12.65,
-      "ratio": 7.81,
+      "ratio": 7.77,
       "need": 4.5,
       "status": "pass"
     },
@@ -62,34 +62,34 @@
       "text": "ORTHODOX VIEW",
       "role": "label",
       "t": 11.83,
-      "ratio": null,
+      "ratio": 6.36,
       "need": 4.5,
-      "status": "n/a"
+      "status": "pass"
     },
     {
       "id": "s2-l:t0",
       "text": "Blamed night air",
       "role": "label",
       "t": 11.83,
-      "ratio": null,
+      "ratio": 6.12,
       "need": 4.5,
-      "status": "n/a"
+      "status": "pass"
     },
     {
       "id": "s2-l:t1",
       "text": "No clear map pattern",
       "role": "label",
       "t": 11.83,
-      "ratio": null,
+      "ratio": 6.34,
       "need": 4.5,
-      "status": "n/a"
+      "status": "pass"
     },
     {
       "id": "side-by-side:right:title",
       "text": "Waterborne",
       "role": "label",
       "t": 13.08,
-      "ratio": 7.42,
+      "ratio": 7.41,
       "need": 4.5,
       "status": "pass"
     },
@@ -98,36 +98,36 @@
       "text": "JOHN SNOW, M.D.",
       "role": "label",
       "t": 12.94,
-      "ratio": null,
+      "ratio": 6.16,
       "need": 4.5,
-      "status": "n/a"
+      "status": "pass"
     },
     {
       "id": "s2-r:t0",
       "text": "Suspected drinking water",
       "role": "label",
       "t": 12.94,
-      "ratio": null,
+      "ratio": 6.52,
       "need": 4.5,
-      "status": "n/a"
+      "status": "pass"
     },
     {
       "id": "s2-r:t1",
       "text": "Traced every fatal home",
       "role": "label",
       "t": 12.94,
-      "ratio": null,
+      "ratio": 6.5,
       "need": 4.5,
-      "status": "n/a"
+      "status": "pass"
     },
     {
       "id": "s3-map:title",
       "text": "SOHO · LONDON · 1854",
       "role": "label",
       "t": 18.17,
-      "ratio": null,
+      "ratio": 6.62,
       "need": 4.5,
-      "status": "n/a"
+      "status": "pass"
     },
     {
       "id": "s3-lbl:words",
@@ -152,7 +152,7 @@
       "text": "BROAD STREET · SOHO",
       "role": "label",
       "t": 25.27,
-      "ratio": 6.75,
+      "ratio": 6.74,
       "need": 4.5,
       "status": "pass"
     },
@@ -170,43 +170,43 @@
       "text": "LION BREWERY",
       "role": "label",
       "t": 36.06,
-      "ratio": null,
+      "ratio": 7.11,
       "need": 4.5,
-      "status": "n/a"
+      "status": "pass"
     },
     {
       "id": "s5-card:t0",
       "text": "Over 70 workers",
       "role": "label",
       "t": 37.5,
-      "ratio": null,
+      "ratio": 7.19,
       "need": 4.5,
-      "status": "n/a"
+      "status": "pass"
     },
     {
       "id": "s5-card:t1",
       "text": "Daily malt beer ration",
       "role": "label",
       "t": 37.71,
-      "ratio": null,
+      "ratio": 6.88,
       "need": 4.5,
-      "status": "n/a"
+      "status": "pass"
     },
     {
       "id": "s5-card:t2",
       "text": "Never used the pump",
       "role": "label",
       "t": 38.46,
-      "ratio": null,
+      "ratio": 6.76,
       "need": 4.5,
-      "status": "n/a"
+      "status": "pass"
     },
     {
       "id": "count:label",
       "text": "70+ workers · 0 deaths",
       "role": "label",
       "t": 40.1,
-      "ratio": 7.56,
+      "ratio": 7.83,
       "need": 4.5,
       "status": "pass"
     },
@@ -224,54 +224,54 @@
       "text": "BROAD ST. PUMP",
       "role": "label",
       "t": 48.77,
-      "ratio": null,
+      "ratio": 6.27,
       "need": 4.5,
-      "status": "n/a"
+      "status": "pass"
     },
     {
       "id": "s6-rec:title",
       "text": "HAMPSTEAD · 2 SEP 1854",
       "role": "label",
       "t": 48.77,
-      "ratio": null,
+      "ratio": 6,
       "need": 4.5,
-      "status": "n/a"
+      "status": "pass"
     },
     {
       "id": "s6-rec:t0",
       "text": "Susannah Eley (widow)",
       "role": "label",
       "t": 50.31,
-      "ratio": null,
+      "ratio": 5.91,
       "need": 4.5,
-      "status": "n/a"
+      "status": "pass"
     },
     {
       "id": "s6-rec:t1",
       "text": "Miles from Soho",
       "role": "label",
       "t": 50.52,
-      "ratio": null,
+      "ratio": 5.85,
       "need": 4.5,
-      "status": "n/a"
+      "status": "pass"
     },
     {
       "id": "s6-rec:t2",
       "text": "Daily water cart from",
       "role": "label",
       "t": 50.71,
-      "ratio": null,
+      "ratio": 6,
       "need": 4.5,
-      "status": "n/a"
+      "status": "pass"
     },
     {
       "id": "s6-rec:t3",
       "text": "Broad Street pump",
       "role": "label",
       "t": 51.38,
-      "ratio": null,
+      "ratio": 5.94,
       "need": 4.5,
-      "status": "n/a"
+      "status": "pass"
     },
     {
       "id": "s6-tag:ref",
@@ -287,45 +287,45 @@
       "text": "ST JAMES PARISH BOARD",
       "role": "label",
       "t": 61.42,
-      "ratio": null,
+      "ratio": 6.8,
       "need": 4.5,
-      "status": "n/a"
+      "status": "pass"
     },
     {
       "id": "s7-ord:t0",
       "text": "7 Sep 1854: Evidence heard",
       "role": "label",
       "t": 62.5,
-      "ratio": null,
+      "ratio": 6.59,
       "need": 4.5,
-      "status": "n/a"
+      "status": "pass"
     },
     {
       "id": "s7-ord:t1",
       "text": "8 Sep 1854: Order carried out",
       "role": "label",
       "t": 62.75,
-      "ratio": null,
+      "ratio": 6.91,
       "need": 4.5,
-      "status": "n/a"
+      "status": "pass"
     },
     {
       "id": "s7-ord:t2",
       "text": "Broad Street pump handle",
       "role": "label",
       "t": 63,
-      "ratio": null,
+      "ratio": 6.6,
       "need": 4.5,
-      "status": "n/a"
+      "status": "pass"
     },
     {
       "id": "s7-ord:t3",
       "text": "unscrewed and removed",
       "role": "label",
       "t": 63.83,
-      "ratio": null,
+      "ratio": 6.69,
       "need": 4.5,
-      "status": "n/a"
+      "status": "pass"
     },
     {
       "id": "s7-lbl:words",
@@ -350,34 +350,34 @@
       "text": "REGISTER",
       "role": "label",
       "t": 72.75,
-      "ratio": null,
+      "ratio": 6.08,
       "need": 4.5,
-      "status": "n/a"
+      "status": "pass"
     },
     {
       "id": "s8-map:title",
       "text": "SOHO · 1854",
       "role": "label",
       "t": 72.75,
-      "ratio": null,
+      "ratio": 6.06,
       "need": 4.5,
-      "status": "n/a"
+      "status": "pass"
     },
     {
       "id": "s8-card:title",
       "text": "RECORDS",
       "role": "label",
       "t": 72.75,
-      "ratio": null,
+      "ratio": 6.48,
       "need": 4.5,
-      "status": "n/a"
+      "status": "pass"
     },
     {
       "id": "s8-lbl:words",
       "text": "John Snow · 1855",
       "role": "label",
       "t": 75,
-      "ratio": 8.06,
+      "ratio": 8.01,
       "need": 4.5,
       "status": "pass"
     }

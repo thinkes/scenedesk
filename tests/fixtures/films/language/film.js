@@ -1,6 +1,7 @@
 // The film-language test film: a tiny style whose transitions carry declared meanings, shots with sizes,
-// angles, camera, light and time keys, and code-drawn art at two depths. ?variant=bad-means gives s05 a meaning
-// its transition may not carry; ?variant=no-angle leaves s04 without an angle.
+// angles, camera, light and time keys, and code-drawn art at two depths. s04 comes in on a hard cut that means
+// contrast. ?variant=bad-means gives s05 a meaning its transition may not carry; ?variant=no-angle leaves s04
+// without an angle; ?variant=bad-cut gives s04's cut a meaning there is no such thing as.
 import { defineArt } from '/@scenedesk/engine/runtime/art.js';
 import { defineFilm } from '/@scenedesk/engine/runtime/film.js';
 import { plainStyle } from '/@scenedesk/engine/runtime/plain.js';
@@ -31,7 +32,10 @@ style.meta = {
   },
 };
 
-const s04 = { id: 's04', from: 'l02@away', module: './shots/plain.js', scene: 'road', size: 'close', angle: 'low' };
+const s04 = {
+  id: 's04', from: 'l02@away', module: './shots/plain.js', scene: 'road', size: 'close', angle: 'low',
+  transition: { kind: 'cut', means: variant === 'bad-cut' ? 'surprise' : 'contrast', why: 'the empty road close up, against the wide one' },
+};
 if (variant === 'no-angle') delete s04.angle;
 
 defineFilm({

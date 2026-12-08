@@ -26,7 +26,7 @@
       "text": "邻人说",
       "role": "label",
       "t": 21.56,
-      "ratio": 9.75,
+      "ratio": 9.71,
       "need": 4.5,
       "status": "pass"
     },
@@ -35,7 +35,7 @@
       "text": "是祸",
       "role": "title",
       "t": 22.13,
-      "ratio": 11.17,
+      "ratio": 11.16,
       "need": 3,
       "status": "pass"
     },
@@ -53,7 +53,7 @@
       "text": "焉知非福",
       "role": "title",
       "t": 23.46,
-      "ratio": 10.87,
+      "ratio": 10.86,
       "need": 3,
       "status": "pass"
     },
@@ -62,7 +62,7 @@
       "text": "邻人说",
       "role": "label",
       "t": 46.21,
-      "ratio": 8.39,
+      "ratio": 8.36,
       "need": 4.5,
       "status": "pass"
     },
@@ -71,7 +71,7 @@
       "text": "大祸",
       "role": "title",
       "t": 46.71,
-      "ratio": 9.44,
+      "ratio": 9.43,
       "need": 3,
       "status": "pass"
     },
@@ -89,7 +89,7 @@
       "text": "焉知非福",
       "role": "title",
       "t": 48.21,
-      "ratio": 9.25,
+      "ratio": 9.24,
       "need": 3,
       "status": "pass"
     },
@@ -143,45 +143,45 @@
       "text": "福\n之\n为\n祸",
       "role": "title",
       "t": 79.31,
-      "ratio": null,
+      "ratio": 10.39,
       "need": 3,
-      "status": "n/a"
+      "status": "pass"
     },
     {
       "id": "huainanzi-1",
       "text": "祸\n之\n为\n福",
       "role": "title",
       "t": 79.96,
-      "ratio": null,
+      "ratio": 10.59,
       "need": 3,
-      "status": "n/a"
+      "status": "pass"
     },
     {
       "id": "huainanzi-2",
       "text": "化\n不\n可\n极",
       "role": "title",
       "t": 80.65,
-      "ratio": null,
+      "ratio": 10.68,
       "need": 3,
-      "status": "n/a"
+      "status": "pass"
     },
     {
       "id": "huainanzi-3",
       "text": "深\n不\n可\n测",
       "role": "title",
       "t": 81.25,
-      "ratio": null,
+      "ratio": 10.68,
       "need": 3,
-      "status": "n/a"
+      "status": "pass"
     },
     {
       "id": "huainanzi-4",
       "text": "录\n淮\n南\n子\n语",
       "role": "label",
       "t": 81.46,
-      "ratio": null,
+      "ratio": 8.6,
       "need": 4.5,
-      "status": "n/a"
+      "status": "pass"
     }
   ]
 }

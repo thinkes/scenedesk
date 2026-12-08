@@ -1,0 +1,60 @@
+{
+  "id": "rack-focus",
+  "kind": "camera",
+  "title": "Rack focus",
+  "purpose": "Shift sharpness from one depth plane to another without moving the frame, guiding the eye from foreground to background (or back) to reveal a second presence or detail.",
+  "avoid": "When everything in the shot lives on a single depth plane (z = 1) or when moving the camera would explain the space better.",
+  "moods": [],
+  "tags": [
+    "focus",
+    "depth",
+    "rack",
+    "reveal",
+    "cinema"
+  ],
+  "params": {
+    "fromFocus": {
+      "type": "number",
+      "default": 1,
+      "min": 0.4,
+      "max": 4,
+      "help": "starting depth plane z in sharp focus"
+    },
+    "toFocus": {
+      "type": "number",
+      "default": 2,
+      "min": 0.4,
+      "max": 4,
+      "help": "ending depth plane z in sharp focus"
+    },
+    "hold": {
+      "type": "number",
+      "default": 0.8,
+      "min": 0,
+      "max": 4,
+      "help": "seconds held on the starting plane before racking"
+    },
+    "why": {
+      "type": "string",
+      "default": "",
+      "help": "what the shift in focus tells the viewer"
+    }
+  },
+  "styles": [
+    "archive",
+    "coloured-pencil",
+    "cutaway",
+    "ink-wash",
+    "kinetic-type",
+    "sketchnote",
+    "stick-figure"
+  ],
+  "genres": [
+    "cinema",
+    "documentary",
+    "commercial",
+    "explainer"
+  ],
+  "licence": "MIT",
+  "author": "scenedesk contributors"
+}

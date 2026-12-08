@@ -4,7 +4,7 @@
 // are compared instead, as a warning.
 import { pageFactsFor } from './page.mjs';
 
-const tallest = (frame) => Math.max(0, ...(frame?.assets ?? []).map((a) => a.h));
+const tallest = (frame) => Math.max(0, ...(frame?.assets ?? []).map((a) => a.h ?? 0));
 
 export function framingCheck(film, facts) {
   const minRatio = film?.settings?.checks?.framing?.minRatio ?? 1.4;
@@ -17,7 +17,7 @@ export function framingCheck(film, facts) {
     const tr = b.transition;
     if (tr && tr.kind !== 'cut' && tr.kind !== 'match-cut') continue;
     const cut = `${a.id} → ${b.id}`;
-    if (tr?.kind === 'match-cut' || tr?.means === 'link') {
+    if (tr?.kind === 'match-cut' || (b.cut ?? tr)?.means === 'link') {
       items.push({ cut, status: 'pass', message: `${cut}: a link` });
       continue;
     }

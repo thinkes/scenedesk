@@ -20,17 +20,17 @@ const SIZE = { w: 1920, h: 1080 };
 const ctx = (dur = 6) => presetContext({ from: 0, to: dur, dur, size: SIZE, subject: { x: 1300, y: 640 } });
 const timeline = { duration: 30, lines: [] };
 
-test('the phase-1 set is there: 11 transitions, 12 camera moves, 11 lights, 6 atmospheres, 12 recipes', () => {
-  assert.deepEqual(['transition', 'camera', 'light', 'atmosphere', 'recipe'].map((k) => of(k).length), [11, 12, 11, 6, 12]);
+test('the ink-wash set: 11 transitions, 13 camera moves, 11 lights, 6 atmospheres, 25 recipes (12 of them for every genre)', () => {
+  assert.deepEqual(['transition', 'camera', 'light', 'atmosphere', 'recipe'].map((k) => of(k).length), [11, 13, 11, 6, 25]);
   for (const e of entries) assert.ok(e.item.purpose.length > 20 && e.item.avoid.length > 10, `${e.item.id} says what it is for and when not to use it`);
 });
 
-test('the stick-figure set: 7 transitions, 12 camera moves, 9 lights, 4 atmospheres, 10 recipes, each shared item valid in it', () => {
-  assert.deepEqual(['transition', 'camera', 'light', 'atmosphere', 'recipe'].map((k) => of(k, 'stick-figure').length), [7, 12, 9, 4, 10]);
+test('the stick-figure set: 7 transitions, 13 camera moves, 9 lights, 4 atmospheres, 23 recipes, each shared item valid in it', () => {
+  assert.deepEqual(['transition', 'camera', 'light', 'atmosphere', 'recipe'].map((k) => of(k, 'stick-figure').length), [7, 13, 9, 4, 23]);
 });
 
-test('the sketchnote set: 7 transitions, 13 camera moves, 7 lights, no weather, 10 recipes, each shared item valid in it', () => {
-  assert.deepEqual(['transition', 'camera', 'light', 'atmosphere', 'recipe'].map((k) => of(k, 'sketchnote').length), [7, 13, 7, 0, 10]);
+test('the sketchnote set: 7 transitions, 14 camera moves, 7 lights, no weather, 23 recipes, each shared item valid in it', () => {
+  assert.deepEqual(['transition', 'camera', 'light', 'atmosphere', 'recipe'].map((k) => of(k, 'sketchnote').length), [7, 14, 7, 0, 23]);
 });
 
 test('every sketchnote preset’s default renders pass the pre-render checks', async () => {
@@ -38,8 +38,8 @@ test('every sketchnote preset’s default renders pass the pre-render checks', a
   assert.equal(result.status, 'pass', JSON.stringify(result.items?.filter((i) => i.status === 'fail'), null, 1));
 });
 
-test('the archive set: 7 transitions, 12 camera moves, 7 lights, 1 atmosphere, 10 recipes, each shared item valid in it', () => {
-  assert.deepEqual(['transition', 'camera', 'light', 'atmosphere', 'recipe'].map((k) => of(k, 'archive').length), [7, 12, 7, 1, 10]);
+test('the archive set: 7 transitions, 13 camera moves, 7 lights, 1 atmosphere, 23 recipes, each shared item valid in it', () => {
+  assert.deepEqual(['transition', 'camera', 'light', 'atmosphere', 'recipe'].map((k) => of(k, 'archive').length), [7, 13, 7, 1, 23]);
 });
 
 test('every archive preset’s default renders pass the pre-render checks', async () => {
@@ -47,8 +47,8 @@ test('every archive preset’s default renders pass the pre-render checks', asyn
   assert.equal(result.status, 'pass', JSON.stringify(result.items?.filter((i) => i.status === 'fail'), null, 1));
 });
 
-test('the coloured-pencil set: 7 transitions, 12 camera moves, 7 lights, 5 atmospheres, 11 recipes, each shared item valid in it', () => {
-  assert.deepEqual(['transition', 'camera', 'light', 'atmosphere', 'recipe'].map((k) => of(k, 'coloured-pencil').length), [7, 12, 7, 5, 11]);
+test('the coloured-pencil set: 7 transitions, 13 camera moves, 7 lights, 5 atmospheres, 24 recipes, each shared item valid in it', () => {
+  assert.deepEqual(['transition', 'camera', 'light', 'atmosphere', 'recipe'].map((k) => of(k, 'coloured-pencil').length), [7, 13, 7, 5, 24]);
 });
 
 test('every coloured-pencil preset’s default renders pass the pre-render checks', async () => {
@@ -56,8 +56,8 @@ test('every coloured-pencil preset’s default renders pass the pre-render check
   assert.equal(result.status, 'pass', JSON.stringify(result.items?.filter((i) => i.status === 'fail'), null, 1));
 });
 
-test('the cutaway set: 6 transitions, 12 camera moves, 7 lights, 1 atmosphere, 10 recipes, each shared item valid in it', () => {
-  assert.deepEqual(['transition', 'camera', 'light', 'atmosphere', 'recipe'].map((k) => of(k, 'cutaway').length), [6, 12, 7, 1, 10]);
+test('the cutaway set: 6 transitions, 13 camera moves, 7 lights, 1 atmosphere, 23 recipes, each shared item valid in it', () => {
+  assert.deepEqual(['transition', 'camera', 'light', 'atmosphere', 'recipe'].map((k) => of(k, 'cutaway').length), [6, 13, 7, 1, 23]);
 });
 
 test('every cutaway preset’s default renders pass the pre-render checks', async () => {

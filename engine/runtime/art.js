@@ -41,7 +41,11 @@ export async function loadArt(base = './art/', { hasManifest = true } = {}) {
       } catch {
         throw new Error(`art '${name}' (${entry.file}) did not load`);
       }
-      art.set(name, img);
+      const w = img.naturalWidth || img.width;
+      const h = img.naturalHeight || img.height;
+      const { canvas, ctx } = makeCanvas(w, h);
+      ctx.drawImage(img, 0, 0);
+      art.set(name, canvas);
     }),
   );
   for (const [name, { w, h, draw }] of codeArt) {

@@ -1,5 +1,5 @@
 // `scenedesk library`: the presets, recipes and sounds films reuse (§6.15).
-//   search <words> [--kind k] [--style s] [--mood m] [--means m] [--film dir]   find items and sounds
+//   search <words> [--kind k] [--style s] [--genre g] [--mood m] [--means m] [--film dir]   find items and sounds
 //   show <id> [--film dir]                         an item, its parameters, what it shadows
 //   validate [--film dir]                          check every item in reach
 //   use <film> <id>                                copy an item into the film's own library/ (so it travels with it)
@@ -20,10 +20,11 @@ import { withFilmPage } from '../../engine/render/open.mjs';
 import { home, saveUserAudioDir, userAudioDir, userSettings } from '../../lib/home.mjs';
 import { loadFilm } from '../../lib/film.mjs';
 import { gallery, GALLERY_KINDS, previewItem } from '../../lib/gallery.mjs';
-import { allEntries, buildIndex, externalAudioRows, installPack, libraryRoots, packItems, promotePart, promoteSound, resolveItem, search, validateItem } from '../../lib/library.mjs';
+import { allEntries, buildIndex, externalAudioRows, genresOf, installPack, libraryRoots, packItems, promotePart, promoteSound, resolveItem, search, validateItem } from '../../lib/library.mjs';
+import { GENRES } from '../../lib/settings.mjs';
 import { command, UsageError } from '../command.mjs';
 
-const USAGE = `usage: scenedesk library search <words> [--kind transition|camera|light|atmosphere|recipe|sound|music] [--style s] [--mood m] [--means m] [--film dir]
+const USAGE = `usage: scenedesk library search <words> [--kind transition|camera|light|atmosphere|recipe|sound|music] [--style s] [--genre explainer|commercial|cinema|documentary] [--mood m] [--means m] [--film dir]
        scenedesk library show <id> [--film dir]
        scenedesk library validate [--film dir]
        scenedesk library use <film> <id>
@@ -37,7 +38,7 @@ const USAGE = `usage: scenedesk library search <words> [--kind transition|camera
        scenedesk library gallery [--style s] [--kind k[,k…]] [--film dir]`;
 
 const options = {
-  kind: { type: 'string' }, style: { type: 'string' }, mood: { type: 'string' }, means: { type: 'string' }, film: { type: 'string' },
+  kind: { type: 'string' }, style: { type: 'string' }, genre: { type: 'string' }, mood: { type: 'string' }, means: { type: 'string' }, film: { type: 'string' },
   id: { type: 'string' }, title: { type: 'string' }, purpose: { type: 'string' }, avoid: { type: 'string' }, sound: { type: 'string' },
   layer: { type: 'string' }, licence: { type: 'string' }, attribution: { type: 'string' }, out: { type: 'string' }, limit: { type: 'string' },
   synth: { type: 'boolean' }, list: { type: 'string' }, name: { type: 'string' }, clear: { type: 'boolean' },
@@ -48,7 +49,8 @@ export const run = command('library', USAGE, { positionals: [1, Infinity], optio
   const roots = libraryRoots(values.film ? resolve(values.film) : undefined);
   if (sub === 'search') {
     const includeAudio = !values.kind || values.kind === 'sound' || values.kind === 'music';
-    const rows = search(buildIndex(roots, { externalAudio: includeAudio }), rest.join(' '), { kind: values.kind, style: values.style, mood: values.mood, means: values.means });
+    if (values.genre && !GENRES.includes(values.genre)) throw new UsageError(`there is no genre called '${values.genre}'; use ${GENRES.join(', ')}`);
+    const rows = search(buildIndex(roots, { externalAudio: includeAudio }), rest.join(' '), { kind: values.kind, style: values.style, genre: values.genre, mood: values.mood, means: values.means });
     const limit = Number(values.limit ?? 20);
     // a sound or local music track is shown by the name a cue or `music add` uses: pack:<id> or user:<id>
     const label = (r) => (r.kind === 'sound' || r.kind === 'music' ? `${r.root === 'user' || r.root === 'audio-dir' ? 'user' : 'pack'}:${r.id}` : r.id);
@@ -62,7 +64,7 @@ export const run = command('library', USAGE, { positionals: [1, Infinity], optio
     if (!rest[0]) throw new UsageError('say which item');
     const e = resolveItem(rest[0], roots, values.kind);
     const i = e.item;
-    stdout.write(`${i.kind} ${i.id}: ${i.title}\n  for: ${i.purpose}\n  not for: ${i.avoid}\n  styles: ${i.styles.join(', ')}${i.moods?.length ? `\n  moods: ${i.moods.join(', ')}` : ''}${i.means ? `\n  means: ${i.means.join(', ')}` : ''}${i.bed ? `\n  bed: ${i.bed}` : ''}${i.uses ? `\n  uses: ${i.uses.join(', ')}` : ''}\n`);
+    stdout.write(`${i.kind} ${i.id}: ${i.title}\n  for: ${i.purpose}\n  not for: ${i.avoid}\n  styles: ${i.styles.join(', ')}\n  genres: ${genresOf(i).join(', ')}${i.moods?.length ? `\n  moods: ${i.moods.join(', ')}` : ''}${i.means ? `\n  means: ${i.means.join(', ')}` : ''}${i.bed ? `\n  bed: ${i.bed}` : ''}${i.uses ? `\n  uses: ${i.uses.join(', ')}` : ''}\n`);
     for (const [name, p] of Object.entries(i.params ?? {})) stdout.write(`  --${name} ${p.type} = ${JSON.stringify(p.default)}${p.min !== undefined ? ` (${p.min}…${p.max})` : ''}${p.options ? ` (${p.options.join('|')})` : ''}${p.help ? `  ${p.help}` : ''}\n`);
     stdout.write(`  ${e.root}: ${e.dir}\n  in film.js: await usePreset('${i.kind}', '${i.id}', { … }, presetContext({ from, to, size }))\n`);
     for (const s of e.shadows) stdout.write(`  shadows ${s}\n`);

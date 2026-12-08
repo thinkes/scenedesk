@@ -8,18 +8,18 @@
 //   scenedesk music list <film>                 the film's cues and their licences
 import { existsSync, readFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
-import { MOODS } from '../../audio/compose.mjs';
+import { MOODS, WORLDS } from '../../audio/compose.mjs';
 import { addMusic, composeScore } from '../../audio/music.mjs';
 import { loadFilm } from '../../lib/film.mjs';
 import { command, UsageError } from '../command.mjs';
 
 const USAGE = `usage: scenedesk music moods
-       scenedesk music compose <film> [--mood calm|wonder|sorrow|tension|bright|epic] [--seed N] [--gain dB]
+       scenedesk music compose <film> [--mood calm|wonder|sorrow|tension|bright|epic] [--world pentatonic|stomp|groove|cinematic|waltz-noir|chamber-whimsy|jazz-noir|doc-pulse] [--seed N] [--gain dB]
        scenedesk music add <film> <file> --title T --author A --licence L --why W --meaning M [--url U] [--attribution A] [--from a] [--to a] [--at a] [--gain dB] [--id name]
        scenedesk music list <film>`;
 
 const options = {
-  mood: { type: 'string' }, seed: { type: 'string' }, gain: { type: 'string' }, title: { type: 'string' }, author: { type: 'string' },
+  mood: { type: 'string' }, world: { type: 'string' }, seed: { type: 'string' }, gain: { type: 'string' }, title: { type: 'string' }, author: { type: 'string' },
   licence: { type: 'string' }, url: { type: 'string' }, attribution: { type: 'string' }, from: { type: 'string' }, to: { type: 'string' },
   at: { type: 'string' }, id: { type: 'string' }, why: { type: 'string' }, meaning: { type: 'string' },
 };
@@ -35,13 +35,15 @@ export const run = command('music', USAGE, { positionals: [1, 3], options }, asy
   const [sub, filmDir, file] = positionals;
   if (sub === 'moods') {
     for (const [name, m] of Object.entries(MOODS)) stdout.write(`${name.padEnd(8)} ${m.note}\n`);
+    stdout.write('\nSound worlds (--world):\n');
+    for (const [name, note] of Object.entries(WORLDS)) stdout.write(`${name.padEnd(16)} ${note}\n`);
     return 0;
   }
   if (!filmDir) throw new UsageError('say which film');
   const film = loadFilm(filmDir);
   if (sub === 'compose') {
-    const { file: out, cue } = await composeScore(film, { mood: values.mood, seed: numberOf(values.seed, 'seed'), gainDb: numberOf(values.gain, 'gain') });
-    stdout.write(`composed ${cue.composed.mood} score: ${out}\n`);
+    const { file: out, cue } = await composeScore(film, { mood: values.mood, world: values.world, seed: numberOf(values.seed, 'seed'), gainDb: numberOf(values.gain, 'gain') });
+    stdout.write(`composed ${cue.composed.mood} (${cue.composed.world}) score: ${out}\n`);
     for (const p of cue.composed.plan) stdout.write(`  ${p.section.padEnd(8)} ${p.from.toFixed(1)}–${p.to.toFixed(1)} s  lead ${p.lead}\n`);
     stdout.write('licence: CC0 (composed in code for this film)\n');
     return 0;

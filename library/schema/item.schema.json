@@ -11,6 +11,7 @@
     "purpose": { "type": "string", "minLength": 1, "description": "what it is for: what the viewer understands or feels" },
     "avoid": { "type": "string", "minLength": 1, "description": "when not to use it" },
     "styles": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+    "genres": { "type": "array", "items": { "enum": ["explainer", "commercial", "cinema", "documentary", "any"] }, "minItems": 1, "description": "the genres it is made for; [\"any\"] (the default) for all. 'any' stands alone" },
     "moods": { "type": "array", "items": { "type": "string" } },
     "means": { "type": "array", "items": { "enum": ["time", "place", "chapter", "scale", "link", "contrast"] }, "description": "transitions: what the cut means" },
     "engine": { "type": "string", "description": "transitions: the style's transition kind, when it differs from the id" },

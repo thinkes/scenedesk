@@ -1,0 +1,42 @@
+{
+  "id": "held-reaction",
+  "kind": "recipe",
+  "title": "Held reaction",
+  "purpose": "After a line lands, the camera stays on the face of the one who hears it, the push so slight it is felt and the music out: the meaning is in how it is taken.",
+  "avoid": "When nothing changes on the face, or after every line; never cut away the moment it begins.",
+  "moods": [],
+  "uses": [
+    "hold-breathe"
+  ],
+  "tags": [
+    "reaction",
+    "face",
+    "silence",
+    "hold",
+    "close"
+  ],
+  "params": {
+    "seconds": {
+      "type": "number",
+      "default": 3,
+      "min": 2,
+      "max": 8,
+      "help": "how long the reaction is held"
+    }
+  },
+  "styles": [
+    "archive",
+    "coloured-pencil",
+    "cutaway",
+    "ink-wash",
+    "kinetic-type",
+    "sketchnote",
+    "stick-figure"
+  ],
+  "genres": [
+    "cinema",
+    "documentary"
+  ],
+  "licence": "MIT",
+  "author": "scenedesk contributors"
+}

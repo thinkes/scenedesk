@@ -2,7 +2,7 @@
   "id": "mist-drift",
   "kind": "atmosphere",
   "title": "Mist drift",
-  "purpose": "Banks of mist drifting between the far layers: distance, mystery, mountains, morning.",
+  "purpose": "Banks of mist drifting between the far layers: distance, mystery, a morning, a memory half seen.",
   "avoid": "In a close shot, or over the subject itself.",
   "moods": [],
   "bed": "synth:wind",
@@ -26,13 +26,12 @@
     }
   },
   "styles": [
-    "cinematic-postcard",
     "coloured-pencil",
-    "documentary",
-    "film-noir",
     "ink-wash",
-    "neon-hk",
     "stick-figure"
+  ],
+  "genres": [
+    "any"
   ],
   "licence": "MIT",
   "author": "scenedesk contributors"

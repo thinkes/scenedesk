@@ -2,7 +2,7 @@
   "id": "follow",
   "kind": "camera",
   "title": "Follow",
-  "purpose": "The camera keeps pace with something that moves (a rider, a boat, a bird), so it stays where the eye expects it.",
+  "purpose": "The camera keeps pace with something that moves (a rider, a walker, a car, a bird), so it stays where the eye expects it.",
   "avoid": "When nothing moves; a follow without a subject is a drift.",
   "moods": [],
   "tags": [
@@ -27,20 +27,15 @@
   },
   "styles": [
     "archive",
-    "cinematic-postcard",
     "coloured-pencil",
     "cutaway",
-    "diorama",
-    "documentary",
-    "editorial-lookbook",
-    "film-noir",
     "ink-wash",
     "kinetic-type",
-    "neon-hk",
-    "product-demo",
     "sketchnote",
-    "stick-figure",
-    "vox-collage"
+    "stick-figure"
+  ],
+  "genres": [
+    "any"
   ],
   "licence": "MIT",
   "author": "scenedesk contributors"

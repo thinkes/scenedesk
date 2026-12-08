@@ -68,7 +68,10 @@ export async function resolveVoice(film) {
   const set = film.settings.voice;
   if (set && set.provider) {
     if (set.provider !== 'recording' && !PROVIDERS[set.provider]) throw new Error(`unknown voice provider '${set.provider}'; use ${Object.keys(PROVIDERS).join(', ')} or recording`);
-    return { provider: set.provider, voice: set.voice ?? null, settings: set.settings ?? {} };
+    // the computer's voice with none named is the one it would choose, named here, so the cache keys on the voice
+    // that is heard: a machine whose best voice is another one makes its lines again, in one voice
+    const voice = set.voice ?? (set.provider === 'system' ? await system.bestVoice(film.json.language) : null);
+    return { provider: set.provider, voice, settings: set.settings ?? {} };
   }
   if (film.settings.mode === 'gated') {
     throw new Error(`choose a voice for ${film.json.language}: set "voice": { "provider", "voice" } in film.json`);
@@ -110,32 +113,86 @@ function spokenLines(film) {
 }
 
 /**
+ * Resolve the effective voice + per-line delivery settings for one script line.
+ * `delivery` maps to OpenAI's `instructions` and Volcano Engine's `context`; the computer's voice and Volcano Engine's 1.0
+ * voices ignore it, reported as `ignoredDelivery`.
+ */
+export function resolveLineVoice(film, line, defaultVoice) {
+  let base = defaultVoice;
+  if (line.speaker) {
+    const named = film.settings.voices?.[line.speaker];
+    if (!named || !named.provider) {
+      throw new Error(`line ${line.id} names speaker '${line.speaker}', which has no voice in film.json "voices"`);
+    }
+    if (named.provider !== 'recording' && !PROVIDERS[named.provider]) {
+      throw new Error(`speaker '${line.speaker}': unknown voice provider '${named.provider}'; use ${Object.keys(PROVIDERS).join(', ')} or recording`);
+    }
+    base = { provider: named.provider, voice: named.voice ?? null, settings: named.settings ?? {} };
+  }
+  const settings = { ...(base.settings ?? {}) };
+  let ignoredDelivery = false;
+  if (line.delivery) {
+    if (base.provider === 'openai') {
+      settings.instructions = settings.instructions ? `${settings.instructions} ${line.delivery}` : line.delivery;
+    } else if (base.provider === 'volcengine' && /-1\.0/.test(settings.resource ?? '')) {
+      ignoredDelivery = true; // the 1.0 voices take no context (audio/voice/volcengine.mjs): said as written
+    } else if (base.provider === 'volcengine') {
+      settings.context = settings.context ? `${settings.context} ${line.delivery}` : line.delivery;
+    } else if (base.provider === 'system') {
+      ignoredDelivery = true;
+    }
+  }
+  return { voice: { provider: base.provider, voice: base.voice ?? null, settings }, ignoredDelivery };
+}
+
+/**
  * The lines that still need synthesising, with their characters and estimates.
- * @returns {Promise<{ voice, items: { line, chars, estimate, key }[], total, left, cached: number, planHash }>}
+ * @returns {Promise<{ voice, items: { line, chars, estimate, key, speaker?, delivery? }[], total, left, cached: number, ignoredDelivery?: string[], missing?: string[], planHash }>}
  */
 export async function voicePlan(film) {
   const voice = await resolveVoice(film);
-  if (voice.provider === 'recording') {
-    const missing = spokenLines(film).filter(({ line }) => !existsSync(join(film.dir, 'voice', `${line.id}.wav`))).map(({ line }) => line.id);
+  const spokenList = spokenLines(film);
+  if (voice.provider === 'recording' && spokenList.every(({ line }) => !line.speaker)) {
+    const missing = spokenList.filter(({ line }) => !existsSync(join(film.dir, 'voice', `${line.id}.wav`))).map(({ line }) => line.id);
     return { voice, items: [], total: 0, left: budgetLeft(film, 'voice'), cached: 0, missing, planHash: sha256(canonicalJson([])) };
   }
-  const perChar = pricePerChar(voice);
   const items = [];
+  const missing = [];
+  const ignoredDelivery = [];
   let cached = 0;
-  for (const { line, say } of spokenLines(film)) {
-    const key = voiceKey({ ...voice, text: say });
+  for (const { line, say } of spokenList) {
+    const { voice: lineVoice, ignoredDelivery: ignored } = resolveLineVoice(film, line, voice);
+    if (ignored) ignoredDelivery.push(line.id);
+    if (lineVoice.provider === 'recording') {
+      if (!existsSync(join(film.dir, 'voice', `${line.id}.wav`))) missing.push(line.id);
+      continue;
+    }
+    const key = voiceKey({ ...lineVoice, text: say });
     if (isCached(key) || filmHas(film, line.id, key)) {
       cached++;
       continue;
     }
+    const perChar = pricePerChar(lineVoice);
     const chars = [...say].length;
-    items.push({ line: line.id, chars, estimate: Math.round(chars * perChar * 1e6) / 1e6, key });
+    items.push({
+      line: line.id,
+      chars,
+      estimate: Math.round(chars * perChar * 1e6) / 1e6,
+      key,
+      ...(line.speaker ? { speaker: line.speaker } : {}),
+      ...(line.delivery ? { delivery: line.delivery } : {}),
+    });
   }
   const total = Math.round(items.reduce((n, i) => n + i.estimate, 0) * 1e6) / 1e6;
   const planHash = sha256(canonicalJson({ voice: { provider: voice.provider, voice: voice.voice, settings: voice.settings }, items }));
-  const plan = { voice, items, total, left: budgetLeft(film, 'voice'), cached, planHash };
+  const plan = { voice, items, total, left: budgetLeft(film, 'voice'), cached, ...(ignoredDelivery.length ? { ignoredDelivery } : {}), ...(missing.length ? { missing } : {}), planHash };
   await mkdir(join(film.dir, 'voice'), { recursive: true });
-  await writeFile(join(film.dir, 'voice', 'plan.json'), `${JSON.stringify({ ...plan, made: new Date().toISOString() }, null, 2)}\n`);
+  // written again only when the plan changed, so rebuilding a film leaves its folder as it was
+  const file = join(film.dir, 'voice', 'plan.json');
+  const { made: _made, ...before } = existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : {};
+  if (canonicalJson(before) !== canonicalJson(JSON.parse(JSON.stringify(plan)))) {
+    await writeFile(file, `${JSON.stringify({ ...plan, made: new Date().toISOString() }, null, 2)}\n`);
+  }
   return plan;
 }
 
@@ -167,8 +224,9 @@ export async function materialize(film, voice) {
   const index = existsSync(indexFile) ? JSON.parse(await readFile(indexFile, 'utf8')) : {};
   const missing = [];
   for (const { line, say } of spokenLines(film)) {
-    if (v.provider === 'recording') continue;
-    const key = voiceKey({ ...v, text: say });
+    const { voice: lineVoice } = resolveLineVoice(film, line, v);
+    if (lineVoice.provider === 'recording') continue;
+    const key = voiceKey({ ...lineVoice, text: say });
     if (!isCached(key)) {
       if (filmHas(film, line.id, key)) {
         await restoreWav(film, line.id);
@@ -182,7 +240,7 @@ export async function materialize(film, voice) {
     if (index[line.id]?.key !== key || !existsSync(join(film.dir, 'voice', `${line.id}.wav`))) {
       await copyFile(wav, join(film.dir, 'voice', `${line.id}.wav`));
     }
-    index[line.id] = { key, provider: v.provider, model: meta.model, voice: v.voice, words: meta.words, sampleRate: 48000, duration: meta.duration, text: say };
+    index[line.id] = { key, provider: lineVoice.provider, model: meta.model, voice: lineVoice.voice, words: meta.words, sampleRate: 48000, duration: meta.duration, text: say };
   }
   await writeFile(indexFile, `${JSON.stringify(index, null, 2)}\n`);
   return missing;
@@ -202,8 +260,7 @@ export async function voiceSynth(film, approveHash, { only, approvedBy = 'user',
   const items = only ? plan.items.filter((i) => only.includes(i.line)) : plan.items;
   const total = items.reduce((n, i) => n + i.estimate, 0);
   assertBudget(film, 'voice', total);
-  const provider = PROVIDERS[plan.voice.provider];
-  const lines = new Map(spokenLines(film).map(({ line, say }) => [line.id, say]));
+  const spokenMap = new Map(spokenLines(film).map(({ line, say }) => [line.id, { line, say }]));
   const queue = [...items];
   let made = 0;
   let paid = 0;
@@ -211,10 +268,13 @@ export async function voiceSynth(film, approveHash, { only, approvedBy = 'user',
     for (;;) {
       const item = queue.shift();
       if (!item) return;
-      const result = await provider.synthesize({ text: lines.get(item.line), voice: plan.voice.voice, language: film.json.language, settings: plan.voice.settings });
-      await saveToCache(item.key, result, { provider: plan.voice.provider, voice: plan.voice.voice, settings: plan.voice.settings, text: lines.get(item.line) });
-      const actual = typeof result.billed === 'number' && plan.voice.provider !== 'system' ? Math.round(result.billed * pricePerChar(plan.voice) * 1e6) / 1e6 : plan.voice.provider === 'system' ? 0 : null;
-      await addCost(film, { kind: 'voice', provider: plan.voice.provider, model: result.model, units: result.units, estimate: item.estimate, actual, key: item.key, line: item.line, approvedBy });
+      const { line, say } = spokenMap.get(item.line);
+      const { voice: lineVoice } = resolveLineVoice(film, line, plan.voice);
+      const provider = PROVIDERS[lineVoice.provider];
+      const result = await provider.synthesize({ text: say, voice: lineVoice.voice, language: film.json.language, settings: lineVoice.settings });
+      await saveToCache(item.key, result, { provider: lineVoice.provider, voice: lineVoice.voice, settings: lineVoice.settings, text: say });
+      const actual = typeof result.billed === 'number' && lineVoice.provider !== 'system' ? Math.round(result.billed * pricePerChar(lineVoice) * 1e6) / 1e6 : lineVoice.provider === 'system' ? 0 : null;
+      await addCost(film, { kind: 'voice', provider: lineVoice.provider, model: result.model, units: result.units, estimate: item.estimate, actual, key: item.key, line: item.line, approvedBy });
       made++;
       paid += actual ?? item.estimate;
     }

@@ -99,17 +99,17 @@ A shot's `f` holds `t` (film time), `lt` (the shot's clock), `p` (0→1 through 
 ## The kit
 
 Shots and techniques draw only through the style's kit, so the style decides how everything looks. `kit.size` and
-`kit.safe` are the frame and its safe area (lay text out from them, so it holds in every format); `kit.tokens` holds
-the style's colours. Then `stroke(points, o)`, `text(id, str, o)`, `asset(name, o)` (a picture from `art/manifest.json`), `mark(kind, o)` (arrow,
-circle, underline, seal, cross, bracket, dot), `wash(o)`, `path(points, o)`, `raw(fn, o)`, `cue(type, value)`, plus the
-style's helpers (ink wash: `mountains`, `tree`, `rocks`, `house`, `bridge`, `wall`, `water`, `boat`, `clouds`, `moon`,
-`sun`, `birds`, `grass`, `figure`, `horse`; every other style lists its own in section 5 of its `STYLE.md`; each needs
-a `key`). Every call takes a depth `z` (1 the subject plane;
-farther is paler and softer in ink wash) and, while it is being drawn, a progress `p` or `progress`; a call that starts
-being drawn reports a sound event (`brush`, `write`, `ink`, `paper`, `seal`, `tap`). Words and numbers are always
-`kit.text`; `vertical: true` writes a column of Chinese or Japanese, one character under the next, and its `write`
-reveal runs down the column. Lay several columns out right to left, one call each, so each column can be written as
-its words are spoken.
+`kit.safe` are the frame and its safe area (lay text out from them, so it holds in every format); `kit.tokens` holds the
+style's colours. Then `stroke(points, o)`, `text(id, str, o)`, `asset(name, o)` (a picture from `art/manifest.json`),
+`mark(kind, o)` (arrow, circle, underline, seal, cross, bracket, dot), `wash(o)`, `path(points, o)`, `raw(fn, o)`,
+`cue(type, value)`, plus the style's helpers (ink wash: `mountains`, `tree`, `rocks`, `house`, `bridge`, `wall`,
+`water`, `boat`, `clouds`, `moon`, `sun`, `birds`, `grass`, `figure`, `horse`; every other style lists its own in its
+`STYLE.md`; each needs a `key`). Every call takes a depth `z` (1 the subject plane; farther is paler and softer in ink
+wash) and, while it is being drawn, a progress `p` or `progress`; a call that starts being drawn reports a sound event
+(`brush`, `write`, `ink`, `paper`, `seal`, `tap`, or its own `sound`; an event no cue maps makes no sound). Words and
+numbers are always `kit.text`; `vertical: true` writes a column of Chinese or Japanese, one character under the next,
+and its `write` reveal runs down the column. Lay several columns out right to left, one call each, so each column can be
+written as its words are spoken.
 
 Techniques: `sideBySide`, `countGrid`, `relationMap` in `techniques/` (see each `NOTE.md`).
 
@@ -151,7 +151,8 @@ light, assets), `keys(id)` and `subtitles`. The virtual clock makes every frame 
 Sounds are named `synth:<kind>` (made in code), `pack:<id>` (the sound pack) or `user:<id>` (your own). The style's
 `sound.cues` maps events to sounds; beds come from the style's room tone and each shot's weather (or
 `sound/beds.json`); music from `music/cues.json` with `music/licenses.json`. `scenedesk music compose <film> --mood calm`
-writes an original score; `scenedesk mix <film>` writes the stems (voice, beds, foley, music) and `mix/premaster.wav`
+writes an original score (`scenedesk build` composes it again, in its mood and seed, whenever the timeline has moved
+under it); `scenedesk mix <film>` writes the stems (voice, beds, foley, music) and `mix/premaster.wav`
 (`--animatic` leaves out the foley, for gate 3); `scenedesk master <film>` brings it to −14 LUFS with a true peak at or
 under −1 dBTP and muxes `out/film.mp4`.
 
@@ -183,3 +184,9 @@ under −1 dBTP and muxes `out/film.mp4`.
 - **Incremental segment rendering:** `scenedesk render` hashes global film settings, style code, assets, and each
   segment's contributing shot modules (including upstream transition overlaps) into `out/.segments/`. Unchanged shots
   reuse their encoded `.mp4` segments bit-for-bit; pass `--no-cache` to render every segment fresh.
+- **Voice direction, focus, contact sheets and vertical defaults:** script lines accept optional `delivery` (sent as
+  OpenAI `instructions` or Volcano Engine `context`, keyed in the voice cache) and `speaker` (resolved in film.json
+  `voices`). Camera keys accept `focus` (the sharp depth `z`, paired with the `rack-focus` preset). Music cues accept
+  per-cue `duck` (dB). `scenedesk storyboard <film> --contact <seconds>` renders a contact sheet across even steps and
+  cut boundaries. Vertical `9:16` films burn subtitles in by default (unless overridden) and stack `sideBySide` halves
+  vertically.

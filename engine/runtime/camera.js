@@ -29,14 +29,20 @@ export function project(z, cam = REST) {
  * @param {number} x
  * @param {number} y
  * @param {number} z
- * @param {{ x: number, y: number, push: number }} cam
+ * @param {{ x: number, y: number, push: number, rotate?: number }} cam
  * @param {{ w: number, h: number }} size the frame
  */
 export function toScreen(x, y, z, cam, size) {
   const { scale, dx, dy } = project(z, cam);
   const cx = size.w / 2;
   const cy = size.h / 2;
-  return { x: cx + (x - cx) * scale + dx, y: cy + (y - cy) * scale + dy, scale };
+  const r = cam?.rotate ?? 0;
+  const px = (x - cx) * scale;
+  const py = (y - cy) * scale;
+  if (Math.abs(r) < 1e-6) return { x: cx + px + dx, y: cy + py + dy, scale };
+  const c = Math.cos(r);
+  const s = Math.sin(r);
+  return { x: cx + dx + px * c - py * s, y: cy + dy + px * s + py * c, scale };
 }
 
 /**
@@ -46,7 +52,11 @@ export function layerTransform(z, cam, size) {
   const { scale, dx, dy } = project(z, cam);
   const cx = size.w / 2;
   const cy = size.h / 2;
-  return [scale, 0, 0, scale, cx - cx * scale + dx, cy - cy * scale + dy];
+  const r = cam?.rotate ?? 0;
+  if (Math.abs(r) < 1e-6) return [scale, 0, 0, scale, cx - cx * scale + dx, cy - cy * scale + dy];
+  const a = Math.cos(r) * scale;
+  const b = Math.sin(r) * scale;
+  return [a, b, -b, a, cx + dx - cx * a + cy * b, cy + dy - cx * b - cy * a];
 }
 
 // A slow, bounded wander: two sines with keyed phases, weighted so the sum never exceeds the amplitude.
@@ -59,18 +69,38 @@ function wander(t, amp, period, keys) {
   return { x: w('x'), y: w('y') * 0.6 };
 }
 
+// Organic handheld micro-shake: multi-harmonic breathing jitter + tiny rotational sway, deterministic by shot seed.
+function handheldShake(t, amp, freq, keys) {
+  const h = (axis) => {
+    const p1 = rand('shake', ...keys, axis, 1) * Math.PI * 2;
+    const p2 = rand('shake', ...keys, axis, 2) * Math.PI * 2;
+    const p3 = rand('shake', ...keys, axis, 3) * Math.PI * 2;
+    return amp * (0.5 * Math.sin(2 * Math.PI * freq * t + p1) + 0.32 * Math.sin(2 * Math.PI * freq * 1.73 * t + p2) + 0.18 * Math.sin(2 * Math.PI * freq * 2.91 * t + p3));
+  };
+  return { x: h('x'), y: h('y') * 0.75, rotate: h('r') * 0.00045 };
+}
+
+/** Depth-of-field blur (px) for layer `z` when the camera sets a `focus` depth; 0 when no focus is keyed. */
+export function focusBlur(z, cam) {
+  if (typeof cam?.focus !== 'number') return 0;
+  const dist = Math.abs(z - cam.focus);
+  return dist > 0.12 ? Math.min(8, (dist - 0.12) * 3.5) : 0;
+}
+
 /**
  * The camera of a shot at film time t, from its keys. A key may carry `drift: { amp, period }`: a faint keyed
- * wander while the camera holds still, eased in and out over half a second so it never jumps.
+ * wander while the camera holds still, eased in and out over half a second so it never jumps, and `focus`: the
+ * depth z that stays sharp while farther or nearer layers blur softly.
  * @param {object[] | undefined} keys
  * @param {number} t
  * @param {object} timeline
  * @param {string} shotId
- * @returns {{ x: number, y: number, push: number, moving: boolean, why: string | null, follow: boolean }}
+ * @returns {{ x: number, y: number, push: number, focus?: number, moving: boolean, why: string | null, follow: boolean }}
  */
 export function cameraAt(keys, t, timeline, shotId) {
   const v = evalKeys(keys, t, timeline, REST);
-  const cam = { x: v.x ?? 0, y: v.y ?? 0, push: v.push ?? 0 };
+  const cam = { x: v.x ?? 0, y: v.y ?? 0, push: v.push ?? 0, rotate: v.rotate ?? 0 };
+  if (typeof v.focus === 'number') cam.focus = v.focus;
   const drift = v.drift;
   if (drift && !v._moving && drift.amp > 0) {
     const period = drift.period ?? 9;
@@ -79,7 +109,19 @@ export function cameraAt(keys, t, timeline, shotId) {
     cam.x += d.x * ramp;
     cam.y += d.y * ramp;
   }
-  return { ...cam, moving: v._moving, why: v._key?.why ?? null, follow: Boolean(v._key?.follow) };
+  const shake = v.shake;
+  if (shake && shake.amp > 0) {
+    const s = handheldShake(t, shake.amp, shake.freq ?? 0.55, [shotId]);
+    cam.x += s.x;
+    cam.y += s.y;
+    cam.rotate += s.rotate;
+  }
+  return {
+    ...cam,
+    moving: v._moving,
+    why: v._key?.why ?? null,
+    follow: Boolean(v._key?.follow || v._key?.snap || v._key?.whip),
+  };
 }
 
 // 0 → 1 over the first half second of a hold, and back to 0 over the last half second before a move.

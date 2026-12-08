@@ -1,9 +1,10 @@
 // Task 6: text drawing, per-film font subsets, the glyph coverage check.
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { test } from 'node:test';
 import { fontFile, glyphCheck, subsetFonts } from '../lib/fonts.mjs';
-import { loadFilm } from '../lib/film.mjs';
+import { loadFilm, newFilm } from '../lib/film.mjs';
 import { runPython } from '../lib/py.mjs';
 import { tmpDir } from './helpers/index.mjs';
 import { copyFixture, openFilm, REPO } from './helpers/page.mjs';
@@ -25,9 +26,19 @@ test('subsetFonts writes a subset per family from the film text, and reuses it',
   const film = loadFilm(d);
   const first = await subsetFonts(film);
   assert.ok(first['EB Garamond'].codepoints > 90);
-  assert.deepEqual(first['EB Garamond'].missing.sort(), ['🐎', '龘'].sort());
+  // 印 comes from the ink-wash engine (a seal's default character, drawn in the seal hand, not in EB Garamond)
+  assert.deepEqual(first['EB Garamond'].missing.sort(), ['🐎', '印', '龘'].sort());
   const again = await subsetFonts(film);
   assert.deepEqual(again, first);
+});
+
+test('a subset holds what the style\'s helpers draw on their own, such as a seal\'s default character', async () => {
+  const dir = join(tmpDir('helpers'), 'seal');
+  await newFilm(dir, { style: 'ink-wash', lang: 'en' });
+  await subsetFonts(loadFilm(dir));
+  const manifest = JSON.parse(readFileSync(join(dir, 'fonts', 'manifest.json'), 'utf8'));
+  const { codepoints } = await runPython(FONTINFO, { op: 'cmap', font: join(dir, 'fonts', manifest['Ma Shan Zheng'].file) });
+  assert.ok(codepoints.includes('印'.codePointAt(0)), 'seal.js uses 印 as the default seal character');
 });
 
 test('the glyph check names the characters a font lacks', async () => {

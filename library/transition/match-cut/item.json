@@ -2,7 +2,7 @@
   "id": "match-cut",
   "kind": "transition",
   "title": "Match cut",
-  "purpose": "A shape that is in both shots is held in the same place across the cut (a moon becomes a seal, a wheel a sun): the two things are linked.",
+  "purpose": "A shape that is in both shots is held in the same place across the cut (a full moon becomes a clock face, a coin the sun): the two things are linked.",
   "avoid": "When the shapes do not truly align in size and place: a near miss reads as a mistake.",
   "moods": [],
   "means": [
@@ -38,20 +38,15 @@
   },
   "styles": [
     "archive",
-    "cinematic-postcard",
     "coloured-pencil",
     "cutaway",
-    "diorama",
-    "documentary",
-    "editorial-lookbook",
-    "film-noir",
     "ink-wash",
     "kinetic-type",
-    "neon-hk",
-    "product-demo",
     "sketchnote",
-    "stick-figure",
-    "vox-collage"
+    "stick-figure"
+  ],
+  "genres": [
+    "any"
   ],
   "licence": "MIT",
   "author": "scenedesk contributors"

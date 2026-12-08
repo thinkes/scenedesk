@@ -98,11 +98,13 @@ test('camera, framing, transitions and hook checks honour genre thresholds', () 
   assert.equal(transitionsCheck({ settings: genreLayer('explainer'), timeline: { marks: [] } }, trFacts).status, 'fail');
   assert.equal(transitionsCheck({ settings: genreLayer('commercial'), timeline: { marks: [] } }, trFacts).status, 'pass');
 
-  // Hook at 4.2s: commercial fails (> 3.5s), documentary passes (<= 6s), explainer reports info
+  // Hook at 4.2s: commercial fails (> 3.5s), documentary passes (<= 6s), explainer passes (<= 8s) and warns over 8s
   const timeline = { marks: [{ kind: 'hook', line: 'l01', phrase: 'hook', start: 0.5, end: 4.2 }] };
   assert.equal(hookCheck({ settings: genreLayer('commercial'), timeline }).status, 'fail');
   assert.equal(hookCheck({ settings: genreLayer('documentary'), timeline }).status, 'pass');
-  assert.equal(hookCheck({ settings: genreLayer('explainer'), timeline }).status, 'info');
+  assert.equal(hookCheck({ settings: genreLayer('explainer'), timeline }).status, 'pass');
+  const lateTimeline = { marks: [{ kind: 'hook', line: 'l01', phrase: 'hook', start: 0.5, end: 9.2 }] };
+  assert.equal(hookCheck({ settings: genreLayer('explainer'), timeline: lateTimeline }).status, 'warn');
 });
 
 test('scenedesk profile init, list, show create and inspect private profiles cleanly', async () => {

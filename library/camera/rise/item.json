@@ -2,8 +2,8 @@
   "id": "rise",
   "kind": "camera",
   "title": "Rise",
-  "purpose": "The camera rises: from the ground to the peaks, from the people to the sky; a lift of feeling, or the scale of the land.",
-  "avoid": "In a close shot, or when the top of the picture is empty paper.",
+  "purpose": "The camera rises: from the ground to the sky, from the people to the city or the peaks; a lift of feeling, or the scale of the place.",
+  "avoid": "In a close shot, or when the top of the picture is empty.",
   "moods": [],
   "tags": [
     "rise",
@@ -21,20 +21,15 @@
   },
   "styles": [
     "archive",
-    "cinematic-postcard",
     "coloured-pencil",
     "cutaway",
-    "diorama",
-    "documentary",
-    "editorial-lookbook",
-    "film-noir",
     "ink-wash",
     "kinetic-type",
-    "neon-hk",
-    "product-demo",
     "sketchnote",
-    "stick-figure",
-    "vox-collage"
+    "stick-figure"
+  ],
+  "genres": [
+    "any"
   ],
   "licence": "MIT",
   "author": "scenedesk contributors"

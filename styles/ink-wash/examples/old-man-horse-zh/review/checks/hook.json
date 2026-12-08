@@ -1,13 +1,14 @@
 {
   "name": "hook",
-  "status": "info",
-  "summary": "hook ends at 8.7 s",
+  "status": "warn",
+  "summary": "hook ends at 8.7 s (over the 8 s suggested for this genre)",
   "items": [
     {
       "line": "z02",
       "phrase": "很少有人讲完",
       "ends": 8.7,
-      "maxSeconds": null
+      "maxSeconds": 8,
+      "warnOnly": true
     }
   ]
 }

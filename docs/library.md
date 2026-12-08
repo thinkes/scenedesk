@@ -24,7 +24,7 @@ used and what it shadows.
 { "id": "ink-bloom-slow", "kind": "transition", "title": "Ink bloom, slow",
   "purpose": "A blot of ink spreads and the next scene is found inside it: a long passage of time, with weight.",
   "avoid": "Between shots of one scene, in a fast run of shots, or more than about twice a minute.",
-  "styles": ["ink-wash"], "moods": [], "means": ["time", "place", "chapter"], "engine": "ink-bloom",
+  "styles": ["ink-wash"], "genres": ["any"], "moods": [], "means": ["time", "place", "chapter"], "engine": "ink-bloom",
   "params": { "dur": { "type": "number", "default": 1.8, "min": 1.2, "max": 2.4, "help": "seconds" } },
   "tags": ["bloom", "slow"], "licence": "MIT", "author": "scenedesk contributors" }
 ```
@@ -33,6 +33,9 @@ used and what it shadows.
 - `purpose` says what the device tells the viewer; `avoid` says when not to use it. Both are required: an item
   without a reason not to use it gets overused.
 - `styles` lists the styles it suits (`any` for all); `means` (transitions) lists the meanings it may carry.
+- `genres` lists the genres it is made for (`explainer`, `commercial`, `cinema`, `documentary`), or `any`, the default
+  when it is left out. The style decides how an item looks; the genre, what it is for: an end lockup is for
+  commercials in every style.
 - `params` are typed (`number`, `string`, `boolean`, `enum`, `json`) with a default; numbers may have `min` and
   `max`. A recipe lists the items it `uses`; an atmosphere may name its `bed`.
 - `index.js` exports `apply(params, ctx)`, a pure function returning keys, a transition, or a recipe's shots.
@@ -42,12 +45,13 @@ used and what it shadows.
 
 ```sh
 scenedesk library search "time passing" --kind transition --style ink-wash
+scenedesk library search ending --genre commercial
 scenedesk library search rain --kind sound
 scenedesk library show ink-bloom-slow
 ```
 
-Search ranks by the title, the id, the tags and the purpose, and filters by `--kind`, `--style`, `--mood` and
-`--means`. Agents read the compact index (`library/index.json`, made by `npm run gen:index`), never every item
+Search ranks by the title, the id, the tags and the purpose, and filters by `--kind`, `--style`, `--genre`, `--mood`
+and `--means`; with `--genre`, an item made for that genre comes before one made for any. Agents read the compact index (`library/index.json`, made by `npm run gen:index`), never every item
 folder. Sounds are listed by the name a cue uses (`pack:rain-bed`, `user:bowl-strike`).
 
 ## Previews and the gallery
@@ -102,9 +106,12 @@ can list it; change the `why` when the film gives the move a more exact reason.
 ## Using recipes
 
 A recipe is a short sequence of shots with their camera, light, weather and sound: an establishing opening, a pillow
-shot, a reveal, a montage, a cross-cut, a freeze to annotate, a turn of fortune, a new chapter. `apply` returns its
-shots as a plan (sizes, angles, seconds, the presets it uses, the sound), which you write into `film.js` with the
-film's own drawings:
+shot, a reveal, a montage, a cross-cut, a freeze to annotate, a turn of fortune, a new chapter. Each genre has its
+own ([genres.md](genres.md)): for a commercial, a hero reveal, problem then solution, a proof in one number, a montage
+on the beat and the end lockup; for cinema, shot and reverse shot, an insert, a held reaction and two people
+crossing; for a documentary, an interview over the pictures, then and now, a document read and an observational
+hold. `apply` returns its shots as a plan (sizes, angles, seconds, the presets it uses, the sound), which you write
+into `film.js` with the film's own drawings:
 
 ```sh
 scenedesk library show pillow-shot

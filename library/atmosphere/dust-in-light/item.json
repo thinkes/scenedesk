@@ -21,17 +21,13 @@
   },
   "styles": [
     "archive",
-    "cinematic-postcard",
     "coloured-pencil",
     "cutaway",
-    "diorama",
-    "documentary",
-    "editorial-lookbook",
     "ink-wash",
-    "kinetic-type",
-    "neon-hk",
-    "product-demo",
-    "vox-collage"
+    "kinetic-type"
+  ],
+  "genres": [
+    "any"
   ],
   "licence": "MIT",
   "author": "scenedesk contributors"

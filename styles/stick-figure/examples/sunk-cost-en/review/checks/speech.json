@@ -1,22 +1,7 @@
 {
   "name": "speech",
-  "status": "warn",
-  "summary": "listen to 2 line(s): l01 expected \"dollars\", heard \"\"; l10 expected \"dollars\", heard \"\"",
+  "status": "pass",
+  "summary": "12 line(s) heard as written",
   "compared": "words",
-  "items": [
-    {
-      "line": "l01",
-      "expected": "dollars",
-      "small": "",
-      "medium": "",
-      "inKeyPhrase": false
-    },
-    {
-      "line": "l10",
-      "expected": "dollars",
-      "small": "",
-      "medium": "",
-      "inKeyPhrase": false
-    }
-  ]
+  "items": []
 }

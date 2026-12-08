@@ -1,0 +1,44 @@
+{
+  "id": "document-read",
+  "kind": "recipe",
+  "title": "A document read",
+  "purpose": "The camera settles on a document, then on the line being read, underlined as it is spoken, its source on screen: the viewer reads it with us and can check it.",
+  "avoid": "For more than the viewer can read in the time (show the line, not the page), or a quotation that is not word for word.",
+  "moods": [],
+  "uses": [
+    "settle-on",
+    "hold-breathe"
+  ],
+  "tags": [
+    "document",
+    "letter",
+    "quote",
+    "source",
+    "read",
+    "evidence"
+  ],
+  "params": {
+    "seconds": {
+      "type": "number",
+      "default": 3,
+      "min": 2,
+      "max": 8,
+      "help": "the line, while it is read"
+    }
+  },
+  "styles": [
+    "archive",
+    "coloured-pencil",
+    "cutaway",
+    "ink-wash",
+    "kinetic-type",
+    "sketchnote",
+    "stick-figure"
+  ],
+  "genres": [
+    "documentary",
+    "explainer"
+  ],
+  "licence": "MIT",
+  "author": "scenedesk contributors"
+}

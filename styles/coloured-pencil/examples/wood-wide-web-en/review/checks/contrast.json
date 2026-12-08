@@ -8,7 +8,7 @@
       "text": "shaded sapling",
       "role": "label",
       "t": 8.69,
-      "ratio": 4.89,
+      "ratio": 5.38,
       "need": 4.5,
       "status": "pass"
     },
@@ -17,45 +17,45 @@
       "text": "leaf litter",
       "role": "label",
       "t": 20.69,
-      "ratio": null,
+      "ratio": 4.93,
       "need": 4.5,
-      "status": "n/a"
+      "status": "pass"
     },
     {
       "id": "s2-st:label1:text",
       "text": "topsoil",
       "role": "label",
       "t": 20.85,
-      "ratio": null,
+      "ratio": 5.05,
       "need": 4.5,
-      "status": "n/a"
+      "status": "pass"
     },
     {
       "id": "s2-st:label2:text",
       "text": "subsoil",
       "role": "label",
       "t": 21.1,
-      "ratio": null,
+      "ratio": 5.32,
       "need": 4.5,
-      "status": "n/a"
+      "status": "pass"
     },
     {
       "id": "s2-st:label3:text",
       "text": "bedrock",
       "role": "label",
       "t": 21.9,
-      "ratio": null,
+      "ratio": 5.34,
       "need": 4.5,
-      "status": "n/a"
+      "status": "pass"
     },
     {
       "id": "s2-fn:text",
       "text": "mycorrhizal fungi",
       "role": "label",
       "t": 23.1,
-      "ratio": null,
+      "ratio": 5.15,
       "need": 4.5,
-      "status": "n/a"
+      "status": "pass"
     },
     {
       "id": "count:label",
@@ -71,7 +71,7 @@
       "text": "Carbon sugars down",
       "role": "label",
       "t": 37.6,
-      "ratio": 5.3,
+      "ratio": 5.35,
       "need": 4.5,
       "status": "pass"
     },
@@ -80,7 +80,7 @@
       "text": "Water & phosphorus up",
       "role": "label",
       "t": 38.71,
-      "ratio": 5.17,
+      "ratio": 5.22,
       "need": 4.5,
       "status": "pass"
     },
@@ -116,7 +116,7 @@
       "text": "chloroplast",
       "role": "label",
       "t": 57.25,
-      "ratio": 5.14,
+      "ratio": 5.17,
       "need": 4.5,
       "status": "pass"
     },
@@ -134,7 +134,7 @@
       "text": "water vacuole",
       "role": "label",
       "t": 58.04,
-      "ratio": 5.26,
+      "ratio": 5.25,
       "need": 4.5,
       "status": "pass"
     }

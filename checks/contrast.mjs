@@ -2,7 +2,8 @@
 // frame is drawn with the text and without it. That moment is the middle of the longest stretch in which the text
 // is whole (a text being written is measured once it is written) and no transition is passing over it; failing
 // that, the middle of its time whole, then of its time on screen. The pixels the text changes most are its own; their contrast
-// with what is behind them must reach 4.5:1, or 3:1 for titles (large text).
+// with what is behind them must reach 4.5:1, or 3:1 for large text: a title, or any text at least half as large again
+// as the subtitles (WCAG's 18 pt against a 12 pt body).
 import { withFilmPage } from '../engine/render/open.mjs';
 import { collectFacts, textSpans } from './facts.mjs';
 
@@ -86,11 +87,15 @@ export function readingMoment(span, frames = []) {
   return (a + b) / 2;
 }
 
+/** The size from which a text is large (WCAG 1.4.3): 1.5× the subtitles, which are 4.6% of the frame's short side. */
+export const largeTextSize = (frame) => 1.5 * Math.round(Math.min(frame?.w ?? 1920, frame?.h ?? 1080) * 0.046);
+
 export async function contrastCheck(film, page, facts) {
-  const spans = textSpans(facts).map(({ id, text, role, from, to, box, whole }) => ({ id, text, role, from, to, box, t: readingMoment({ from, to, whole }, facts.frames) }));
+  const spans = textSpans(facts).map(({ id, text, role, size, from, to, box, whole }) => ({ id, text, role, size, from, to, box, t: readingMoment({ from, to, whole }, facts.frames) }));
   const measured = await page.evaluate(MEASURE, { spans });
+  const large = largeTextSize(facts.size);
   const items = measured.map((m) => {
-    const need = m.role === 'title' ? 3 : 4.5;
+    const need = m.role === 'title' || m.role === 'flash' || (m.size ?? 0) >= large ? 3 : 4.5;
     const ratio = m.ratio === null ? null : Math.round(m.ratio * 100) / 100;
     return { id: m.id, text: m.text, role: m.role, t: Math.round(m.t * 100) / 100, ratio, need, status: ratio === null ? 'n/a' : ratio >= need ? 'pass' : 'fail' };
   });

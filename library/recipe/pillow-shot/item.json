@@ -2,7 +2,7 @@
   "id": "pillow-shot",
   "kind": "recipe",
   "title": "Pillow shot",
-  "purpose": "After a weighty point, an empty landscape held for a breath with only the bed: time to feel what was said.",
+  "purpose": "After a weighty point, an empty place (a landscape, a street, a room) held for a breath with only its bed: time to feel what was said.",
   "avoid": "Twice in a row, or after a light point; it then reads as padding.",
   "moods": [],
   "uses": [
@@ -23,18 +23,15 @@
     }
   },
   "styles": [
-    "cinematic-postcard",
     "coloured-pencil",
-    "diorama",
-    "documentary",
-    "editorial-lookbook",
-    "film-noir",
     "ink-wash",
     "kinetic-type",
-    "neon-hk",
-    "product-demo",
-    "stick-figure",
-    "vox-collage"
+    "stick-figure"
+  ],
+  "genres": [
+    "explainer",
+    "cinema",
+    "documentary"
   ],
   "licence": "MIT",
   "author": "scenedesk contributors"

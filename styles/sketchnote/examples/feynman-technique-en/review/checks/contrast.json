@@ -17,7 +17,7 @@
       "text": "English",
       "role": "label",
       "t": 4.06,
-      "ratio": 6.17,
+      "ratio": 6.27,
       "need": 4.5,
       "status": "pass"
     },
@@ -26,7 +26,7 @@
       "text": "Latin",
       "role": "label",
       "t": 4.35,
-      "ratio": 6.52,
+      "ratio": 6.45,
       "need": 4.5,
       "status": "pass"
     },
@@ -35,7 +35,7 @@
       "text": "Japanese",
       "role": "label",
       "t": 4.6,
-      "ratio": 6.31,
+      "ratio": 6.28,
       "need": 4.5,
       "status": "pass"
     },
@@ -44,7 +44,7 @@
       "text": "Name ≠ Knowing",
       "role": "label",
       "t": 5.15,
-      "ratio": 8.01,
+      "ratio": 8.05,
       "need": 4.5,
       "status": "pass"
     },
@@ -53,7 +53,7 @@
       "text": "Knowing the name",
       "role": "label",
       "t": 10.15,
-      "ratio": 9.16,
+      "ratio": 9.14,
       "need": 4.5,
       "status": "pass"
     },
@@ -62,7 +62,7 @@
       "text": "Familiar words",
       "role": "label",
       "t": 10.5,
-      "ratio": 7.23,
+      "ratio": 7.21,
       "need": 4.5,
       "status": "pass"
     },
@@ -71,7 +71,7 @@
       "text": "Knowing the thing",
       "role": "label",
       "t": 10.65,
-      "ratio": 9.12,
+      "ratio": 9.1,
       "need": 4.5,
       "status": "pass"
     },
@@ -80,7 +80,7 @@
       "text": "How it works",
       "role": "label",
       "t": 11.54,
-      "ratio": 7.63,
+      "ratio": 7.61,
       "need": 4.5,
       "status": "pass"
     },
@@ -89,7 +89,7 @@
       "text": "Highlighted notes",
       "role": "label",
       "t": 17.17,
-      "ratio": 7.45,
+      "ratio": 7.46,
       "need": 4.5,
       "status": "pass"
     },
@@ -98,7 +98,7 @@
       "text": "Complex jargon",
       "role": "label",
       "t": 17.67,
-      "ratio": 6.86,
+      "ratio": 6.79,
       "need": 4.5,
       "status": "pass"
     },
@@ -107,7 +107,7 @@
       "text": "Familiar definitions",
       "role": "label",
       "t": 17.98,
-      "ratio": 7.78,
+      "ratio": 7.79,
       "need": 4.5,
       "status": "pass"
     },
@@ -116,7 +116,7 @@
       "text": "Explain it?",
       "role": "label",
       "t": 18.77,
-      "ratio": 8.13,
+      "ratio": 8.01,
       "need": 4.5,
       "status": "pass"
     },
@@ -134,7 +134,7 @@
       "text": "Write in plain words",
       "role": "label",
       "t": 29.21,
-      "ratio": 7.68,
+      "ratio": 7.65,
       "need": 4.5,
       "status": "pass"
     },
@@ -179,7 +179,7 @@
       "text": "Spot the real gaps",
       "role": "title",
       "t": 37.54,
-      "ratio": 8.78,
+      "ratio": 8.73,
       "need": 3,
       "status": "pass"
     },
@@ -188,7 +188,7 @@
       "text": "The exact spots you stalled",
       "role": "label",
       "t": 39,
-      "ratio": 8.29,
+      "ratio": 8.22,
       "need": 4.5,
       "status": "pass"
     },
@@ -197,16 +197,16 @@
       "text": "2",
       "role": "label",
       "t": 37.1,
-      "ratio": null,
+      "ratio": 5.04,
       "need": 4.5,
-      "status": "n/a"
+      "status": "pass"
     },
     {
       "id": "s6-hd",
       "text": "Go back only for the gaps",
       "role": "title",
       "t": 45.04,
-      "ratio": 8.24,
+      "ratio": 8.22,
       "need": 3,
       "status": "pass"
     },
@@ -224,7 +224,7 @@
       "text": "Explain",
       "role": "label",
       "t": 44.9,
-      "ratio": 7.42,
+      "ratio": 7.45,
       "need": 4.5,
       "status": "pass"
     },
@@ -242,7 +242,7 @@
       "text": "Source",
       "role": "label",
       "t": 45.75,
-      "ratio": 7.32,
+      "ratio": 7.31,
       "need": 4.5,
       "status": "pass"
     },
@@ -260,7 +260,7 @@
       "text": "Strip down to one page",
       "role": "title",
       "t": 52.67,
-      "ratio": 8.67,
+      "ratio": 8.7,
       "need": 3,
       "status": "pass"
     },
@@ -269,7 +269,7 @@
       "text": "Long rough draft",
       "role": "label",
       "t": 52.92,
-      "ratio": 6.75,
+      "ratio": 6.71,
       "need": 4.5,
       "status": "pass"
     },
@@ -278,7 +278,7 @@
       "text": "One clear page",
       "role": "label",
       "t": 53.73,
-      "ratio": 7.2,
+      "ratio": 7.23,
       "need": 4.5,
       "status": "pass"
     },
@@ -287,7 +287,7 @@
       "text": "4",
       "role": "label",
       "t": 52.23,
-      "ratio": 5.49,
+      "ratio": 7.89,
       "need": 4.5,
       "status": "pass"
     },
@@ -296,7 +296,7 @@
       "text": "Plain words",
       "role": "label",
       "t": 54.02,
-      "ratio": 7.38,
+      "ratio": 7.33,
       "need": 4.5,
       "status": "pass"
     },
@@ -305,7 +305,7 @@
       "text": "One real example",
       "role": "label",
       "t": 54.48,
-      "ratio": 7.28,
+      "ratio": 7.25,
       "need": 4.5,
       "status": "pass"
     },
@@ -314,16 +314,16 @@
       "text": "TEST WHAT YOU KNOW",
       "role": "title",
       "t": 65.46,
-      "ratio": null,
+      "ratio": 4.93,
       "need": 3,
-      "status": "n/a"
+      "status": "pass"
     },
     {
       "id": "s8-b1:title",
       "text": "1. Plain Words",
       "role": "label",
       "t": 65.92,
-      "ratio": 6,
+      "ratio": 6.62,
       "need": 4.5,
       "status": "pass"
     },
@@ -332,7 +332,7 @@
       "text": "2. Spot Gaps",
       "role": "label",
       "t": 66.31,
-      "ratio": 6.23,
+      "ratio": 6.22,
       "need": 4.5,
       "status": "pass"
     },
@@ -341,18 +341,18 @@
       "text": "3. Re-read Source",
       "role": "label",
       "t": 66.71,
-      "ratio": null,
+      "ratio": 6.78,
       "need": 4.5,
-      "status": "n/a"
+      "status": "pass"
     },
     {
       "id": "s8-b4:title",
       "text": "4. One Page",
       "role": "label",
       "t": 67.1,
-      "ratio": null,
+      "ratio": 6.08,
       "need": 4.5,
-      "status": "n/a"
+      "status": "pass"
     }
   ]
 }
