@@ -1,0 +1,14 @@
+{
+  "name": "transitions",
+  "status": "pass",
+  "summary": "1 transition(s), at most 6 allowed, none over the hook or a key phrase",
+  "items": [
+    {
+      "kind": "transition",
+      "shot": "s30",
+      "transition": "light-bloom",
+      "means": "chapter",
+      "why": "release double-time four-season crescendo into serene Himalayan sunrise above clouds"
+    }
+  ]
+}

@@ -41,10 +41,10 @@
     },
     {
       "id": "s1-4:t",
-      "text": "SEVEN",
+      "text": "EIGHT",
       "role": "flash",
       "t": 2.15,
-      "ratio": 5.7,
+      "ratio": 5.65,
       "need": 3,
       "status": "pass"
     },
@@ -131,10 +131,10 @@
     },
     {
       "id": "s3-c1:num",
-      "text": "2 STYLES",
+      "text": "3 STYLES",
       "role": "title",
       "t": 7.7,
-      "ratio": 5.04,
+      "ratio": 5.03,
       "need": 3,
       "status": "pass"
     },
@@ -149,7 +149,7 @@
     },
     {
       "id": "s3-c1:num",
-      "text": "3 STYLES",
+      "text": "4 STYLES",
       "role": "title",
       "t": 7.8,
       "ratio": 4.98,
@@ -158,7 +158,7 @@
     },
     {
       "id": "s3-c1:num",
-      "text": "4 STYLES",
+      "text": "5 STYLES",
       "role": "title",
       "t": 7.9,
       "ratio": 4.98,
@@ -167,18 +167,9 @@
     },
     {
       "id": "s3-c1:num",
-      "text": "5 STYLES",
-      "role": "title",
-      "t": 8,
-      "ratio": 4.98,
-      "need": 3,
-      "status": "pass"
-    },
-    {
-      "id": "s3-c1:num",
       "text": "6 STYLES",
       "role": "title",
-      "t": 8.21,
+      "t": 8.04,
       "ratio": 4.99,
       "need": 3,
       "status": "pass"
@@ -187,6 +178,15 @@
       "id": "s3-c1:num",
       "text": "7 STYLES",
       "role": "title",
+      "t": 8.25,
+      "ratio": 4.98,
+      "need": 3,
+      "status": "pass"
+    },
+    {
+      "id": "s3-c1:num",
+      "text": "8 STYLES",
+      "role": "title",
       "t": 8.96,
       "ratio": 4.98,
       "need": 3,
@@ -194,10 +194,10 @@
     },
     {
       "id": "s3-c2:num",
-      "text": "35",
+      "text": "37",
       "role": "title",
       "t": 9.6,
-      "ratio": 14.21,
+      "ratio": 14.69,
       "need": 3,
       "status": "pass"
     },
@@ -221,73 +221,46 @@
     },
     {
       "id": "s3-c2:num",
-      "text": "52",
+      "text": "55",
       "role": "title",
       "t": 9.7,
-      "ratio": 14.71,
+      "ratio": 14.35,
       "need": 3,
       "status": "pass"
     },
     {
       "id": "s3-c2:num",
-      "text": "70",
+      "text": "75",
       "role": "title",
       "t": 9.8,
-      "ratio": 15.17,
+      "ratio": 14.94,
       "need": 3,
       "status": "pass"
     },
     {
       "id": "s3-c2:num",
-      "text": "85",
+      "text": "92",
       "role": "title",
       "t": 9.9,
-      "ratio": 14.58,
+      "ratio": 15.14,
       "need": 3,
       "status": "pass"
     },
     {
       "id": "s3-c2:num",
-      "text": "97",
+      "text": "104",
       "role": "title",
       "t": 10,
-      "ratio": 14.62,
+      "ratio": 14.47,
       "need": 3,
       "status": "pass"
     },
     {
       "id": "s3-c2:num",
-      "text": "106",
+      "text": "114",
       "role": "title",
       "t": 10.1,
-      "ratio": 14.57,
-      "need": 3,
-      "status": "pass"
-    },
-    {
-      "id": "s3-c2:num",
-      "text": "112",
-      "role": "title",
-      "t": 10.2,
-      "ratio": 14.7,
-      "need": 3,
-      "status": "pass"
-    },
-    {
-      "id": "s3-c2:num",
-      "text": "117",
-      "role": "title",
-      "t": 10.3,
-      "ratio": 13.98,
-      "need": 3,
-      "status": "pass"
-    },
-    {
-      "id": "s3-c2:num",
-      "text": "120",
-      "role": "title",
-      "t": 10.4,
-      "ratio": 15.65,
+      "ratio": 14.49,
       "need": 3,
       "status": "pass"
     },
@@ -295,17 +268,44 @@
       "id": "s3-c2:num",
       "text": "122",
       "role": "title",
-      "t": 10.5,
-      "ratio": 14.73,
+      "t": 10.2,
+      "ratio": 15.07,
       "need": 3,
       "status": "pass"
     },
     {
       "id": "s3-c2:num",
-      "text": "123",
+      "text": "127",
+      "role": "title",
+      "t": 10.3,
+      "ratio": 14.43,
+      "need": 3,
+      "status": "pass"
+    },
+    {
+      "id": "s3-c2:num",
+      "text": "130",
+      "role": "title",
+      "t": 10.4,
+      "ratio": 15.58,
+      "need": 3,
+      "status": "pass"
+    },
+    {
+      "id": "s3-c2:num",
+      "text": "132",
+      "role": "title",
+      "t": 10.5,
+      "ratio": 14.74,
+      "need": 3,
+      "status": "pass"
+    },
+    {
+      "id": "s3-c2:num",
+      "text": "133",
       "role": "title",
       "t": 11,
-      "ratio": 14.48,
+      "ratio": 14.31,
       "need": 3,
       "status": "pass"
     },
@@ -410,10 +410,10 @@
     },
     {
       "id": "s6-url",
-      "text": "7 FILM WORLDS · ONE CLI",
+      "text": "8 FILM WORLDS · ONE CLI",
       "role": "label",
       "t": 20.6,
-      "ratio": 10.02,
+      "ratio": 10.01,
       "need": 4.5,
       "status": "pass"
     }

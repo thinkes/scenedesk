@@ -1,0 +1,13 @@
+{
+  "name": "loudness",
+  "status": "pass",
+  "summary": "-14.3 LUFS (target -14), true peak -2.3 dBTP (ceiling -1), range 6.9 LU",
+  "items": [
+    {
+      "file": "out/film.mp4",
+      "integrated": -14.3,
+      "range": 6.9,
+      "truePeak": -2.3
+    }
+  ]
+}

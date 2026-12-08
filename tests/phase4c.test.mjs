@@ -5,7 +5,10 @@ import assert from 'node:assert/strict';
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { test } from 'node:test';
+import { planBeds } from '../audio/beds.mjs';
 import { WORLDS, compose } from '../audio/compose.mjs';
+import { bundledFx, bundledSamples, sampleChord, sampleFx, sampleHit, sampleNote } from '../audio/sampler.mjs';
+import { resolveSound } from '../audio/sounds.mjs';
 import { rms, SR } from '../audio/dsp.mjs';
 import { renderMusic } from '../audio/music.mjs';
 import { resolveLineVoice, voiceKey, voicePlan } from '../audio/voice/index.mjs';
@@ -290,6 +293,44 @@ test('all eight musical sound worlds compose finite, distinct, deterministic aud
     sigs.add(Math.round(rms(a.left, 0, 2 * SR) * 1e6));
   }
   assert.ok(sigs.size >= 6, 'distinct sound worlds produce distinct sonic signatures');
+});
+
+test('bundled CC0 acoustic samples and cinema FX pack decode cleanly and resolve via pack:<id>', async () => {
+  const manifest = bundledSamples();
+  assert.ok(manifest && manifest.licence === 'CC0-1.0');
+  assert.ok(Object.keys(manifest.samples).length >= 15);
+  const hitA = sampleHit('bassdrum-1', { velocity: 0.9, maxSeconds: 0.5 });
+  const hitB = sampleHit('bassdrum-1', { velocity: 0.9, maxSeconds: 0.5 });
+  assert.ok(hitA && hitA[0].length > 1000);
+  assert.deepEqual(hitA[0], hitB[0]);
+  assert.ok(rms(hitA[0], 0, hitA[0].length) > 0.01);
+  const note = sampleNote('cello', 38, 0.8, 0.7);
+  assert.ok(note && rms(note[0], 0, note[0].length) > 0.005);
+  const chord = sampleChord('piano', [62, 69, 74], 0.8, 0.6);
+  assert.ok(chord && rms(chord[0], 0, chord[0].length) > 0.005);
+
+  const fxManifest = bundledFx();
+  assert.ok(fxManifest && fxManifest.licence === 'CC0-1.0');
+  assert.equal(fxManifest.sounds.length, 8);
+  const riser = sampleFx('cine-riser-4s', { velocity: 0.8 });
+  assert.ok(riser && riser[0].length > 3 * SR && rms(riser[0], 0, riser[0].length) > 0.01);
+  const subDrop = sampleFx('cine-sub-drop', { velocity: 0.8 });
+  assert.ok(subDrop && rms(subDrop[0], 0, subDrop[0].length) > 0.01);
+
+  const whoosh = await resolveSound('pack:cine-whoosh-deep');
+  assert.equal(whoosh.layer, 'transition');
+  assert.equal(whoosh.loop, false);
+  assert.ok(whoosh.takes.length === 1 && rms(whoosh.takes[0].pcm) > 0.01);
+  const wind = await resolveSound('pack:cine-wind-dawn');
+  assert.equal(wind.layer, 'bed');
+  assert.equal(wind.loop, true);
+  assert.ok(rms(wind.takes[0].pcm) > 0.01);
+
+  // Guard against +12 dB room-tone gain boosting normalized pack:/user: beds into roaring background noise
+  const synthBed = planBeds({ settings: { sound: { bed: 'synth:room' } }, style: { json: {} } }, []);
+  assert.equal(synthBed[0].gainDb, 12);
+  const packBed = planBeds({ settings: { sound: { bed: 'pack:cine-wind-dawn' } }, style: { json: {} } }, []);
+  assert.ok(packBed[0].gainDb <= -18, `normalized pack bed must sit quietly under music, got ${packBed[0].gainDb} dB`);
 });
 
 test('camera rotate/shake transform cleanly and role=flash permits 0.35 s kinetic stomp words', () => {

@@ -1,0 +1,263 @@
+{
+  "name": "scenedesk-cinema-v1",
+  "licence": "CC0-1.0",
+  "author": "scenedesk contributors (mastered from VSCO-2-CE CC0 samples & DSP)",
+  "sounds": [
+    {
+      "id": "cine-whoosh-fast",
+      "title": "Cinema fast whoosh",
+      "purpose": "Brisk stereo air swipe for rapid match-cuts and kinetic turns",
+      "category": "cinema",
+      "layer": "transition",
+      "duration": 0.55,
+      "styles": [
+        "any"
+      ],
+      "moods": [
+        "wonder",
+        "tense",
+        "solemn",
+        "lively"
+      ],
+      "tags": [
+        "whoosh",
+        "transition",
+        "fast",
+        "swish"
+      ],
+      "licence": "CC0-1.0",
+      "author": "scenedesk contributors (mastered from VSCO-2-CE CC0 samples & DSP)",
+      "takes": [
+        {
+          "file": "cine-whoosh-fast.opus",
+          "bytes": 5580
+        }
+      ]
+    },
+    {
+      "id": "cine-whoosh-deep",
+      "title": "Cinema deep bloom whoosh",
+      "purpose": "Wide resonant 35mm air swell for light-bloom and horizon dissolves",
+      "category": "cinema",
+      "layer": "transition",
+      "duration": 1.25,
+      "styles": [
+        "any"
+      ],
+      "moods": [
+        "wonder",
+        "tense",
+        "solemn",
+        "lively"
+      ],
+      "tags": [
+        "whoosh",
+        "transition",
+        "deep",
+        "bloom",
+        "cinema"
+      ],
+      "licence": "CC0-1.0",
+      "author": "scenedesk contributors (mastered from VSCO-2-CE CC0 samples & DSP)",
+      "takes": [
+        {
+          "file": "cine-whoosh-deep.opus",
+          "bytes": 11271
+        }
+      ]
+    },
+    {
+      "id": "cine-sub-drop",
+      "title": "Cinema sub drop",
+      "purpose": "Deep low-end theatre sub-drop paired with concert bass drum",
+      "category": "cinema",
+      "layer": "sting",
+      "duration": 2.8,
+      "styles": [
+        "any"
+      ],
+      "moods": [
+        "wonder",
+        "tense",
+        "solemn",
+        "lively"
+      ],
+      "tags": [
+        "sub",
+        "drop",
+        "boom",
+        "impact",
+        "bass",
+        "cinema"
+      ],
+      "licence": "CC0-1.0",
+      "author": "scenedesk contributors (mastered from VSCO-2-CE CC0 samples & DSP)",
+      "takes": [
+        {
+          "file": "cine-sub-drop.opus",
+          "bytes": 22215
+        }
+      ]
+    },
+    {
+      "id": "cine-riser-4s",
+      "title": "Cinema 4s tension riser",
+      "purpose": "Four-second ascending air and reversed gong swell leading into a release",
+      "category": "cinema",
+      "layer": "transition",
+      "duration": 4,
+      "styles": [
+        "any"
+      ],
+      "moods": [
+        "wonder",
+        "tense",
+        "solemn",
+        "lively"
+      ],
+      "tags": [
+        "riser",
+        "build",
+        "tension",
+        "climax",
+        "swell"
+      ],
+      "licence": "CC0-1.0",
+      "author": "scenedesk contributors (mastered from VSCO-2-CE CC0 samples & DSP)",
+      "takes": [
+        {
+          "file": "cine-riser-4s.opus",
+          "bytes": 36160
+        }
+      ]
+    },
+    {
+      "id": "cine-impact-hit",
+      "title": "Cinema impact hit",
+      "purpose": "Tight orchestral bass-drum and snare trailer punctuation hit",
+      "category": "cinema",
+      "layer": "accent",
+      "duration": 1.8,
+      "styles": [
+        "any"
+      ],
+      "moods": [
+        "wonder",
+        "tense",
+        "solemn",
+        "lively"
+      ],
+      "tags": [
+        "impact",
+        "hit",
+        "drum",
+        "trailer",
+        "stomp"
+      ],
+      "licence": "CC0-1.0",
+      "author": "scenedesk contributors (mastered from VSCO-2-CE CC0 samples & DSP)",
+      "takes": [
+        {
+          "file": "cine-impact-hit.opus",
+          "bytes": 12354
+        }
+      ]
+    },
+    {
+      "id": "cine-gong-swell",
+      "title": "Cinema gong swell",
+      "purpose": "Resonant concert tam-tam gong bloom with delicate harmonic tail",
+      "category": "cinema",
+      "layer": "sting",
+      "duration": 4.5,
+      "styles": [
+        "any"
+      ],
+      "moods": [
+        "wonder",
+        "tense",
+        "solemn",
+        "lively"
+      ],
+      "tags": [
+        "gong",
+        "release",
+        "ending",
+        "chime",
+        "cinema"
+      ],
+      "licence": "CC0-1.0",
+      "author": "scenedesk contributors (mastered from VSCO-2-CE CC0 samples & DSP)",
+      "takes": [
+        {
+          "file": "cine-gong-swell.opus",
+          "bytes": 44518
+        }
+      ]
+    },
+    {
+      "id": "cine-chime-shimmer",
+      "title": "Cinema chime shimmer",
+      "purpose": "Crystalline glockenspiel and harp harmonic reveal",
+      "category": "cinema",
+      "layer": "accent",
+      "duration": 2.8,
+      "styles": [
+        "any"
+      ],
+      "moods": [
+        "wonder",
+        "tense",
+        "solemn",
+        "lively"
+      ],
+      "tags": [
+        "chime",
+        "bell",
+        "sparkle",
+        "reveal"
+      ],
+      "licence": "CC0-1.0",
+      "author": "scenedesk contributors (mastered from VSCO-2-CE CC0 samples & DSP)",
+      "takes": [
+        {
+          "file": "cine-chime-shimmer.opus",
+          "bytes": 37604
+        }
+      ]
+    },
+    {
+      "id": "cine-wind-dawn",
+      "title": "Cinema dawn wind bed",
+      "purpose": "Seamless stereo open-sky dawn air ambience loop",
+      "category": "cinema",
+      "layer": "bed",
+      "loop": true,
+      "duration": 6,
+      "styles": [
+        "any"
+      ],
+      "moods": [
+        "wonder",
+        "tense",
+        "solemn",
+        "lively"
+      ],
+      "tags": [
+        "wind",
+        "dawn",
+        "air",
+        "ambience",
+        "landscape"
+      ],
+      "licence": "CC0-1.0",
+      "author": "scenedesk contributors (mastered from VSCO-2-CE CC0 samples & DSP)",
+      "takes": [
+        {
+          "file": "cine-wind-dawn.opus",
+          "bytes": 44790
+        }
+      ]
+    }
+  ]
+}

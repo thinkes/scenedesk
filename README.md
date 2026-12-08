@@ -4,8 +4,8 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Docs: CC BY 4.0](https://img.shields.io/badge/Docs-CC%20BY%204.0-lightgrey.svg)](LICENSE-DOCS)
 [![Node >= 22](https://img.shields.io/badge/node-%3E%3D22-339933?logo=node.js&logoColor=white)](#requirements)
-[![Styles: 7](https://img.shields.io/badge/styles-7-0f766e)](#styles)
-[![Library: 123 items](https://img.shields.io/badge/library-123%20items-2563eb)](#the-library)
+[![Styles: 8](https://img.shields.io/badge/styles-8-0f766e)](#styles)
+[![Library: 133 items](https://img.shields.io/badge/library-133%20items-2563eb)](#the-library)
 [![Agent Skill](https://img.shields.io/badge/agent%20skill-Claude%20Code%20%7C%20Codex%20%7C%20Antigravity-6d28d9)](skill/README.md)
 [![GitHub Stars](https://img.shields.io/github/stars/thinkes/scenedesk?style=flat&logo=github)](https://github.com/thinkes/scenedesk/stargazers)
 [![Last Commit](https://img.shields.io/github/last-commit/thinkes/scenedesk)](https://github.com/thinkes/scenedesk/commits/main)
@@ -19,9 +19,9 @@ subtitles, a cover and credits.
 > **Work in progress.** scenedesk is under active development, and nothing in it is stable yet.
 
 A film is a folder: a treatment, a script, a timeline measured from the voice (or a `--bpm` beat grid for voiceless
-promos), and one JavaScript module per shot, drawn in one of **7 built-in styles** — **Explainers & Stories**
-(`ink-wash`, `stick-figure`, `sketchnote`, `archive`, `coloured-pencil`, `cutaway`) and **Commercials** (`kinetic-type`)
-— or your own brand-forked style via
+promos), and one JavaScript module per shot, drawn in one of **8 built-in styles** — **Explainers & Stories**
+(`ink-wash`, `stick-figure`, `sketchnote`, `archive`, `coloured-pencil`, `cutaway`) and **Commercials & Anthems**
+(`kinetic-type`, `cinematic-postcard`) — or your own brand-forked style via
 `scenedesk style fork` (see [Styles](#styles) below). One command, `scenedesk`, drives the whole chain: voice, pictures,
 deterministic video clips (`scenedesk media`), animation, incremental segment rendering, sound effects, music, mixing
 and mastering, subtitles, covers, checks and delivery. Every frame is a pure function of time, so a film rebuilds the
@@ -73,8 +73,9 @@ per-film budget you set (it asks once), and it tells you plainly that no person 
 it with `out/LISTENING.md` before you publish it.
 
 With no paid service set up, everything still works locally: the computer's own voice (for personal drafts on macOS;
-see Licence below), pictures drawn in code and found in museums' open collections, music composed in code, and sounds
-made in code.
+see Licence below), pictures drawn in code and open-access/CC0 collections, music composed to the beat with bundled
+CC0 concert-hall acoustic samples (`library/audio/samples/`), and bundled CC0 sounds & cinema FX (`pack:cine-*`, plus
+optional private `scenedesk library audio-dir` mounting).
 
 For the agent, the rulebook starts at [AGENTS.md](AGENTS.md). For people, the documents are:
 
@@ -95,6 +96,7 @@ For the agent, the rulebook starts at [AGENTS.md](AGENTS.md). For people, the do
 | style | name | topics | techniques |
 |---|---|---|---|
 | `archive` | Archive light table | history told from its records, evidence and how we know, events and their dates, inventions and discoveries, letters, maps and photographs, a person traced through documents | side-by-side, counting, relation-map |
+| `cinematic-postcard` | Cinematic postcard | destination and travel anthems, cultural and craft brand films, architectural and landscape reels, visual match-cut teasers without narration, launch spots built on full-bleed photography | side-by-side |
 | `coloured-pencil` | Coloured pencil | nature and how it works, animals and plants, the human body, the Earth, its layers and its water, weather and the seasons, life too small to see | side-by-side, counting, relation-map |
 | `cutaway` | Line-art cutaway | how machines and devices work, engines, motors, pumps and turbines, buildings, bridges and structures, inside everyday objects, how energy, fluids and signals flow, inventions and how they work | side-by-side, counting, relation-map |
 | `ink-wash` | Ink wash | Eastern stories, fables, people of the past, poetry, philosophy, history before photographs | side-by-side, counting, relation-map |
@@ -108,12 +110,12 @@ For the agent, the rulebook starts at [AGENTS.md](AGENTS.md). For people, the do
 <!-- library:start -->
 | kind | items | by genre | by style |
 |---|---|---|---|
-| atmosphere | 6 | any 6 | archive 1, coloured-pencil 5, cutaway 1, ink-wash 6, kinetic-type 1, stick-figure 4 |
-| camera | 16 | any 12, explainer 2, commercial 3, cinema 3, documentary 1 | archive 13, coloured-pencil 13, cutaway 13, ink-wash 13, kinetic-type 15, sketchnote 14, stick-figure 13 |
-| light | 11 | any 11 | archive 7, coloured-pencil 7, cutaway 7, ink-wash 11, kinetic-type 7, sketchnote 7, stick-figure 9 |
-| recipe | 29 | any 8, explainer 10, commercial 6, cinema 9, documentary 9 | archive 23, coloured-pencil 24, cutaway 23, ink-wash 25, kinetic-type 23, sketchnote 23, stick-figure 23 |
-| sound | 33 | any 33 | any 33, ink-wash 1 |
-| transition | 28 | any 28 | archive 7, coloured-pencil 7, cutaway 6, ink-wash 11, kinetic-type 5, sketchnote 7, stick-figure 7 |
+| atmosphere | 6 | any 6 | archive 1, cinematic-postcard 2, coloured-pencil 5, cutaway 1, ink-wash 6, kinetic-type 1, stick-figure 4 |
+| camera | 16 | any 12, explainer 2, commercial 3, cinema 3, documentary 1 | archive 13, cinematic-postcard 15, coloured-pencil 13, cutaway 13, ink-wash 13, kinetic-type 15, sketchnote 14, stick-figure 13 |
+| light | 11 | any 11 | archive 7, cinematic-postcard 7, coloured-pencil 7, cutaway 7, ink-wash 11, kinetic-type 7, sketchnote 7, stick-figure 9 |
+| recipe | 29 | any 8, explainer 10, commercial 6, cinema 9, documentary 9 | archive 23, cinematic-postcard 8, coloured-pencil 24, cutaway 23, ink-wash 25, kinetic-type 23, sketchnote 23, stick-figure 23 |
+| sound | 41 | any 41 | any 41, ink-wash 1 |
+| transition | 30 | any 28, commercial 2, cinema 2, documentary 1 | archive 7, cinematic-postcard 4, coloured-pencil 7, cutaway 6, ink-wash 11, kinetic-type 5, sketchnote 7, stick-figure 7 |
 <!-- library:end -->
 
 `npm run gen:index` regenerates `library/index.json` and these tables. `scenedesk library gallery` makes a short

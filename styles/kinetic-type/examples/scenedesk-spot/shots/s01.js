@@ -5,7 +5,7 @@ const CARDS = [
   { t0: 1, t1: 2, text: 'BLINK.', theme: 'dark', accentBar: true },
   { t0: 2, t1: 3, text: 'ONE', theme: 'light' },
   { t0: 3, t1: 4, text: 'SENTENCE.', theme: 'light', accentBar: true },
-  { t0: 4, t1: 5, text: 'SEVEN', theme: 'accent' },
+  { t0: 4, t1: 5, text: 'EIGHT', theme: 'accent' },
   { t0: 5, t1: 6, text: 'WORLDS.', theme: 'accent' },
   { t0: 6, t1: 7, text: 'ZERO', theme: 'dark' },
   { t0: 7, t1: 8.5, text: 'SLIDES.', theme: 'dark', accentBar: true },

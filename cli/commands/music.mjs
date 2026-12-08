@@ -14,7 +14,7 @@ import { loadFilm } from '../../lib/film.mjs';
 import { command, UsageError } from '../command.mjs';
 
 const USAGE = `usage: scenedesk music moods
-       scenedesk music compose <film> [--mood calm|wonder|sorrow|tension|bright|epic] [--world pentatonic|stomp|groove|cinematic|waltz-noir|chamber-whimsy|jazz-noir|doc-pulse] [--seed N] [--gain dB]
+       scenedesk music compose <film> [--mood calm|wonder|sorrow|tension|bright|epic] [--world pentatonic|stomp|groove|cinematic|anthem|waltz-noir|chamber-whimsy|jazz-noir|doc-pulse] [--seed N] [--gain dB]
        scenedesk music add <film> <file> --title T --author A --licence L --why W --meaning M [--url U] [--attribution A] [--from a] [--to a] [--at a] [--gain dB] [--id name]
        scenedesk music list <film>`;
 

@@ -1,0 +1,52 @@
+{
+  "name": "contrast",
+  "status": "pass",
+  "summary": "5 text(s), each with enough contrast",
+  "items": [
+    {
+      "id": "word-spring",
+      "text": "Spring",
+      "role": "title",
+      "t": 4.75,
+      "ratio": 6.76,
+      "need": 3,
+      "status": "pass"
+    },
+    {
+      "id": "word-summer",
+      "text": "Summer",
+      "role": "title",
+      "t": 8.35,
+      "ratio": 9.96,
+      "need": 3,
+      "status": "pass"
+    },
+    {
+      "id": "word-autumn",
+      "text": "Autumn",
+      "role": "title",
+      "t": 10.75,
+      "ratio": 11.1,
+      "need": 3,
+      "status": "pass"
+    },
+    {
+      "id": "word-winter",
+      "text": "Winter",
+      "role": "title",
+      "t": 13.15,
+      "ratio": 8.22,
+      "need": 3,
+      "status": "pass"
+    },
+    {
+      "id": "word-final",
+      "text": "Four Seasons.",
+      "role": "title",
+      "t": 21.81,
+      "ratio": 6.52,
+      "need": 3,
+      "status": "pass"
+    }
+  ]
+}

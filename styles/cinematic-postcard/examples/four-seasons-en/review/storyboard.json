@@ -1,0 +1,1439 @@
+{
+ "rows": [
+  {
+   "n": 1,
+   "id": "s01",
+   "start": 0,
+   "end": 2.4,
+   "duration": 2.4,
+   "chapter": null,
+   "scene": "p01-dawn-mist",
+   "size": "wide",
+   "angle": "eye",
+   "narration": [],
+   "screen": [],
+   "camera": {
+    "move": "pushes in 3%",
+    "why": [
+     {
+      "t": 0,
+      "why": "hold on the picture while it is spoken about"
+     },
+     {
+      "t": 2.4,
+      "why": "a breath of movement so the picture is alive"
+     }
+    ]
+   },
+   "light": {
+    "changes": "steady",
+    "why": [
+     {
+      "t": 0,
+      "why": "plain daylight: nothing to remark on"
+     }
+    ]
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": null,
+   "cut": null,
+   "sound": {},
+   "music": [
+    "score"
+   ]
+  },
+  {
+   "n": 2,
+   "id": "s02",
+   "start": 2.4,
+   "end": 3.6,
+   "duration": 1.2,
+   "chapter": null,
+   "scene": "p02-cherry-sky",
+   "size": "wide",
+   "angle": "eye",
+   "narration": [],
+   "screen": [],
+   "camera": {
+    "move": "pushes in 1%",
+    "why": [
+     {
+      "t": 2.4,
+      "why": "hold on the picture while it is spoken about"
+     },
+     {
+      "t": 3.6,
+      "why": "a breath of movement so the picture is alive"
+     }
+    ]
+   },
+   "light": {
+    "changes": "steady",
+    "why": [
+     {
+      "t": 2.4,
+      "why": "plain daylight: nothing to remark on"
+     }
+    ]
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": null,
+   "cut": null,
+   "sound": {},
+   "music": [
+    "score"
+   ]
+  },
+  {
+   "n": 3,
+   "id": "s03",
+   "start": 3.6,
+   "end": 4.8,
+   "duration": 1.2,
+   "chapter": null,
+   "scene": "p03-tea-hills",
+   "size": "wide",
+   "angle": "eye",
+   "narration": [],
+   "screen": [],
+   "camera": {
+    "move": "pushes in 1%",
+    "why": [
+     {
+      "t": 3.6,
+      "why": "hold on the picture while it is spoken about"
+     },
+     {
+      "t": 4.8,
+      "why": "a breath of movement so the picture is alive"
+     }
+    ]
+   },
+   "light": {
+    "changes": "steady",
+    "why": [
+     {
+      "t": 3.6,
+      "why": "plain daylight: nothing to remark on"
+     }
+    ]
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": null,
+   "cut": null,
+   "sound": {},
+   "music": [
+    "score"
+   ]
+  },
+  {
+   "n": 4,
+   "id": "s04",
+   "start": 4.8,
+   "end": 6,
+   "duration": 1.2,
+   "chapter": null,
+   "scene": "p04-spring-meadow",
+   "size": "wide",
+   "angle": "eye",
+   "narration": [],
+   "screen": [],
+   "camera": {
+    "move": "pushes in 1%",
+    "why": [
+     {
+      "t": 4.8,
+      "why": "hold on the picture while it is spoken about"
+     },
+     {
+      "t": 6,
+      "why": "a breath of movement so the picture is alive"
+     }
+    ]
+   },
+   "light": {
+    "changes": "steady",
+    "why": [
+     {
+      "t": 4.8,
+      "why": "plain daylight: nothing to remark on"
+     }
+    ]
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": null,
+   "cut": null,
+   "sound": {},
+   "music": [
+    "score"
+   ]
+  },
+  {
+   "n": 5,
+   "id": "s05",
+   "start": 6,
+   "end": 7.2,
+   "duration": 1.2,
+   "chapter": null,
+   "scene": "p05-pink-canopy",
+   "size": "wide",
+   "angle": "eye",
+   "narration": [],
+   "screen": [],
+   "camera": {
+    "move": "pushes in 1%",
+    "why": [
+     {
+      "t": 6,
+      "why": "hold on the picture while it is spoken about"
+     },
+     {
+      "t": 7.2,
+      "why": "a breath of movement so the picture is alive"
+     }
+    ]
+   },
+   "light": {
+    "changes": "steady",
+    "why": [
+     {
+      "t": 6,
+      "why": "plain daylight: nothing to remark on"
+     }
+    ]
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": null,
+   "cut": null,
+   "sound": {},
+   "music": [
+    "score"
+   ]
+  },
+  {
+   "n": 6,
+   "id": "s06",
+   "start": 7.2,
+   "end": 7.8,
+   "duration": 0.6,
+   "chapter": null,
+   "scene": "p06-sunflowers",
+   "size": "wide",
+   "angle": "eye",
+   "narration": [],
+   "screen": [],
+   "camera": {
+    "move": "pushes in 1%",
+    "why": [
+     {
+      "t": 7.2,
+      "why": "hold on the picture while it is spoken about"
+     },
+     {
+      "t": 7.8,
+      "why": "a breath of movement so the picture is alive"
+     }
+    ]
+   },
+   "light": {
+    "changes": "steady",
+    "why": [
+     {
+      "t": 7.2,
+      "why": "plain daylight: nothing to remark on"
+     }
+    ]
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": null,
+   "cut": null,
+   "sound": {},
+   "music": [
+    "score"
+   ]
+  },
+  {
+   "n": 7,
+   "id": "s07",
+   "start": 7.8,
+   "end": 8.4,
+   "duration": 0.6,
+   "chapter": null,
+   "scene": "p07-ocean-wave",
+   "size": "wide",
+   "angle": "eye",
+   "narration": [],
+   "screen": [],
+   "camera": {
+    "move": "pushes in 1%",
+    "why": [
+     {
+      "t": 7.8,
+      "why": "hold on the picture while it is spoken about"
+     },
+     {
+      "t": 8.4,
+      "why": "a breath of movement so the picture is alive"
+     }
+    ]
+   },
+   "light": {
+    "changes": "steady",
+    "why": [
+     {
+      "t": 7.8,
+      "why": "plain daylight: nothing to remark on"
+     }
+    ]
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": null,
+   "cut": null,
+   "sound": {},
+   "music": [
+    "score"
+   ]
+  },
+  {
+   "n": 8,
+   "id": "s08",
+   "start": 8.4,
+   "end": 9,
+   "duration": 0.6,
+   "chapter": null,
+   "scene": "p08-alpine-lake",
+   "size": "wide",
+   "angle": "eye",
+   "narration": [],
+   "screen": [],
+   "camera": {
+    "move": "pushes in 1%",
+    "why": [
+     {
+      "t": 8.4,
+      "why": "hold on the picture while it is spoken about"
+     },
+     {
+      "t": 9,
+      "why": "a breath of movement so the picture is alive"
+     }
+    ]
+   },
+   "light": {
+    "changes": "steady",
+    "why": [
+     {
+      "t": 8.4,
+      "why": "plain daylight: nothing to remark on"
+     }
+    ]
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": null,
+   "cut": null,
+   "sound": {},
+   "music": [
+    "score"
+   ]
+  },
+  {
+   "n": 9,
+   "id": "s09",
+   "start": 9,
+   "end": 9.6,
+   "duration": 0.6,
+   "chapter": null,
+   "scene": "p09-ocean-sunset",
+   "size": "wide",
+   "angle": "eye",
+   "narration": [],
+   "screen": [],
+   "camera": {
+    "move": "pushes in 1%",
+    "why": [
+     {
+      "t": 9,
+      "why": "hold on the picture while it is spoken about"
+     },
+     {
+      "t": 9.6,
+      "why": "a breath of movement so the picture is alive"
+     }
+    ]
+   },
+   "light": {
+    "changes": "steady",
+    "why": [
+     {
+      "t": 9,
+      "why": "plain daylight: nothing to remark on"
+     }
+    ]
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": null,
+   "cut": null,
+   "sound": {},
+   "music": [
+    "score"
+   ]
+  },
+  {
+   "n": 10,
+   "id": "s10",
+   "start": 9.6,
+   "end": 10.2,
+   "duration": 0.6,
+   "chapter": null,
+   "scene": "p10-autumn-aerial",
+   "size": "wide",
+   "angle": "eye",
+   "narration": [],
+   "screen": [],
+   "camera": {
+    "move": "pushes in 1%",
+    "why": [
+     {
+      "t": 9.6,
+      "why": "hold on the picture while it is spoken about"
+     },
+     {
+      "t": 10.2,
+      "why": "a breath of movement so the picture is alive"
+     }
+    ]
+   },
+   "light": {
+    "changes": "steady",
+    "why": [
+     {
+      "t": 9.6,
+      "why": "plain daylight: nothing to remark on"
+     }
+    ]
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": null,
+   "cut": null,
+   "sound": {},
+   "music": [
+    "score"
+   ]
+  },
+  {
+   "n": 11,
+   "id": "s11",
+   "start": 10.2,
+   "end": 10.8,
+   "duration": 0.6,
+   "chapter": null,
+   "scene": "p11-red-maple",
+   "size": "wide",
+   "angle": "eye",
+   "narration": [],
+   "screen": [],
+   "camera": {
+    "move": "pushes in 1%",
+    "why": [
+     {
+      "t": 10.2,
+      "why": "hold on the picture while it is spoken about"
+     },
+     {
+      "t": 10.8,
+      "why": "a breath of movement so the picture is alive"
+     }
+    ]
+   },
+   "light": {
+    "changes": "steady",
+    "why": [
+     {
+      "t": 10.2,
+      "why": "plain daylight: nothing to remark on"
+     }
+    ]
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": null,
+   "cut": null,
+   "sound": {},
+   "music": [
+    "score"
+   ]
+  },
+  {
+   "n": 12,
+   "id": "s12",
+   "start": 10.8,
+   "end": 11.4,
+   "duration": 0.6,
+   "chapter": null,
+   "scene": "p12-autumn-road",
+   "size": "wide",
+   "angle": "eye",
+   "narration": [],
+   "screen": [],
+   "camera": {
+    "move": "pushes in 1%",
+    "why": [
+     {
+      "t": 10.8,
+      "why": "hold on the picture while it is spoken about"
+     },
+     {
+      "t": 11.4,
+      "why": "a breath of movement so the picture is alive"
+     }
+    ]
+   },
+   "light": {
+    "changes": "steady",
+    "why": [
+     {
+      "t": 10.8,
+      "why": "plain daylight: nothing to remark on"
+     }
+    ]
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": null,
+   "cut": null,
+   "sound": {},
+   "music": [
+    "score"
+   ]
+  },
+  {
+   "n": 13,
+   "id": "s13",
+   "start": 11.4,
+   "end": 12,
+   "duration": 0.6,
+   "chapter": null,
+   "scene": "p13-autumn-lake",
+   "size": "wide",
+   "angle": "eye",
+   "narration": [],
+   "screen": [],
+   "camera": {
+    "move": "pushes in 1%",
+    "why": [
+     {
+      "t": 11.4,
+      "why": "hold on the picture while it is spoken about"
+     },
+     {
+      "t": 12,
+      "why": "a breath of movement so the picture is alive"
+     }
+    ]
+   },
+   "light": {
+    "changes": "steady",
+    "why": [
+     {
+      "t": 11.4,
+      "why": "plain daylight: nothing to remark on"
+     }
+    ]
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": null,
+   "cut": null,
+   "sound": {},
+   "music": [
+    "score"
+   ]
+  },
+  {
+   "n": 14,
+   "id": "s14",
+   "start": 12,
+   "end": 12.6,
+   "duration": 0.6,
+   "chapter": null,
+   "scene": "p14-winter-pines",
+   "size": "wide",
+   "angle": "eye",
+   "narration": [],
+   "screen": [],
+   "camera": {
+    "move": "pushes in 1%",
+    "why": [
+     {
+      "t": 12,
+      "why": "hold on the picture while it is spoken about"
+     },
+     {
+      "t": 12.6,
+      "why": "a breath of movement so the picture is alive"
+     }
+    ]
+   },
+   "light": {
+    "changes": "steady",
+    "why": [
+     {
+      "t": 12,
+      "why": "plain daylight: nothing to remark on"
+     }
+    ]
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": null,
+   "cut": null,
+   "sound": {},
+   "music": [
+    "score"
+   ]
+  },
+  {
+   "n": 15,
+   "id": "s15",
+   "start": 12.6,
+   "end": 13.2,
+   "duration": 0.6,
+   "chapter": null,
+   "scene": "p15-alpenglow-peak",
+   "size": "wide",
+   "angle": "eye",
+   "narration": [],
+   "screen": [],
+   "camera": {
+    "move": "pushes in 1%",
+    "why": [
+     {
+      "t": 12.6,
+      "why": "hold on the picture while it is spoken about"
+     },
+     {
+      "t": 13.2,
+      "why": "a breath of movement so the picture is alive"
+     }
+    ]
+   },
+   "light": {
+    "changes": "steady",
+    "why": [
+     {
+      "t": 12.6,
+      "why": "plain daylight: nothing to remark on"
+     }
+    ]
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": null,
+   "cut": null,
+   "sound": {},
+   "music": [
+    "score"
+   ]
+  },
+  {
+   "n": 16,
+   "id": "s16",
+   "start": 13.2,
+   "end": 13.8,
+   "duration": 0.6,
+   "chapter": null,
+   "scene": "p16-winter-tea",
+   "size": "wide",
+   "angle": "eye",
+   "narration": [],
+   "screen": [],
+   "camera": {
+    "move": "pushes in 1%",
+    "why": [
+     {
+      "t": 13.2,
+      "why": "hold on the picture while it is spoken about"
+     },
+     {
+      "t": 13.8,
+      "why": "a breath of movement so the picture is alive"
+     }
+    ]
+   },
+   "light": {
+    "changes": "steady",
+    "why": [
+     {
+      "t": 13.2,
+      "why": "plain daylight: nothing to remark on"
+     }
+    ]
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": null,
+   "cut": null,
+   "sound": {},
+   "music": [
+    "score"
+   ]
+  },
+  {
+   "n": 17,
+   "id": "s17",
+   "start": 13.8,
+   "end": 14.4,
+   "duration": 0.6,
+   "chapter": null,
+   "scene": "p17-mirror-lake",
+   "size": "wide",
+   "angle": "eye",
+   "narration": [],
+   "screen": [],
+   "camera": {
+    "move": "pushes in 1%",
+    "why": [
+     {
+      "t": 13.8,
+      "why": "hold on the picture while it is spoken about"
+     },
+     {
+      "t": 14.4,
+      "why": "a breath of movement so the picture is alive"
+     }
+    ]
+   },
+   "light": {
+    "changes": "steady",
+    "why": [
+     {
+      "t": 13.8,
+      "why": "plain daylight: nothing to remark on"
+     }
+    ]
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": null,
+   "cut": null,
+   "sound": {},
+   "music": [
+    "score"
+   ]
+  },
+  {
+   "n": 18,
+   "id": "s18",
+   "start": 14.4,
+   "end": 15,
+   "duration": 0.6,
+   "chapter": null,
+   "scene": "p18-mist-slope",
+   "size": "wide",
+   "angle": "eye",
+   "narration": [],
+   "screen": [],
+   "camera": {
+    "move": "pushes in 1%",
+    "why": [
+     {
+      "t": 14.4,
+      "why": "hold on the picture while it is spoken about"
+     },
+     {
+      "t": 15,
+      "why": "a breath of movement so the picture is alive"
+     }
+    ]
+   },
+   "light": {
+    "changes": "steady",
+    "why": [
+     {
+      "t": 14.4,
+      "why": "plain daylight: nothing to remark on"
+     }
+    ]
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": null,
+   "cut": null,
+   "sound": {},
+   "music": [
+    "score"
+   ]
+  },
+  {
+   "n": 19,
+   "id": "s19",
+   "start": 15,
+   "end": 15.6,
+   "duration": 0.6,
+   "chapter": null,
+   "scene": "p19-summer-surf",
+   "size": "wide",
+   "angle": "eye",
+   "narration": [],
+   "screen": [],
+   "camera": {
+    "move": "pushes in 1%",
+    "why": [
+     {
+      "t": 15,
+      "why": "hold on the picture while it is spoken about"
+     },
+     {
+      "t": 15.6,
+      "why": "a breath of movement so the picture is alive"
+     }
+    ]
+   },
+   "light": {
+    "changes": "steady",
+    "why": [
+     {
+      "t": 15,
+      "why": "plain daylight: nothing to remark on"
+     }
+    ]
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": null,
+   "cut": null,
+   "sound": {},
+   "music": [
+    "score"
+   ]
+  },
+  {
+   "n": 20,
+   "id": "s20",
+   "start": 15.6,
+   "end": 16.2,
+   "duration": 0.6,
+   "chapter": null,
+   "scene": "p20-autumn-fire",
+   "size": "wide",
+   "angle": "eye",
+   "narration": [],
+   "screen": [],
+   "camera": {
+    "move": "pushes in 1%",
+    "why": [
+     {
+      "t": 15.6,
+      "why": "hold on the picture while it is spoken about"
+     },
+     {
+      "t": 16.2,
+      "why": "a breath of movement so the picture is alive"
+     }
+    ]
+   },
+   "light": {
+    "changes": "steady",
+    "why": [
+     {
+      "t": 15.6,
+      "why": "plain daylight: nothing to remark on"
+     }
+    ]
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": null,
+   "cut": null,
+   "sound": {},
+   "music": [
+    "score"
+   ]
+  },
+  {
+   "n": 21,
+   "id": "s21",
+   "start": 16.2,
+   "end": 16.8,
+   "duration": 0.6,
+   "chapter": null,
+   "scene": "p21-winter-moon",
+   "size": "wide",
+   "angle": "eye",
+   "narration": [],
+   "screen": [],
+   "camera": {
+    "move": "pushes in 1%",
+    "why": [
+     {
+      "t": 16.2,
+      "why": "hold on the picture while it is spoken about"
+     },
+     {
+      "t": 16.8,
+      "why": "a breath of movement so the picture is alive"
+     }
+    ]
+   },
+   "light": {
+    "changes": "steady",
+    "why": [
+     {
+      "t": 16.2,
+      "why": "plain daylight: nothing to remark on"
+     }
+    ]
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": null,
+   "cut": null,
+   "sound": {},
+   "music": [
+    "score"
+   ]
+  },
+  {
+   "n": 22,
+   "id": "s22",
+   "start": 16.8,
+   "end": 17.1,
+   "duration": 0.3,
+   "chapter": null,
+   "scene": "p22-white-blossom",
+   "size": "wide",
+   "angle": "eye",
+   "narration": [],
+   "screen": [],
+   "camera": {
+    "move": "pushes in 1%",
+    "why": [
+     {
+      "t": 16.8,
+      "why": "hold on the picture while it is spoken about"
+     },
+     {
+      "t": 17.1,
+      "why": "a breath of movement so the picture is alive"
+     }
+    ]
+   },
+   "light": {
+    "changes": "steady",
+    "why": [
+     {
+      "t": 16.8,
+      "why": "plain daylight: nothing to remark on"
+     }
+    ]
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": null,
+   "cut": null,
+   "sound": {},
+   "music": [
+    "score"
+   ]
+  },
+  {
+   "n": 23,
+   "id": "s23",
+   "start": 17.1,
+   "end": 17.4,
+   "duration": 0.3,
+   "chapter": null,
+   "scene": "p23-ocean-ripple",
+   "size": "wide",
+   "angle": "eye",
+   "narration": [],
+   "screen": [],
+   "camera": {
+    "move": "pushes in 1%",
+    "why": [
+     {
+      "t": 17.1,
+      "why": "hold on the picture while it is spoken about"
+     },
+     {
+      "t": 17.4,
+      "why": "a breath of movement so the picture is alive"
+     }
+    ]
+   },
+   "light": {
+    "changes": "steady",
+    "why": [
+     {
+      "t": 17.1,
+      "why": "plain daylight: nothing to remark on"
+     }
+    ]
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": null,
+   "cut": null,
+   "sound": {},
+   "music": [
+    "score"
+   ]
+  },
+  {
+   "n": 24,
+   "id": "s24",
+   "start": 17.4,
+   "end": 17.7,
+   "duration": 0.3,
+   "chapter": null,
+   "scene": "p24-gold-canopy",
+   "size": "wide",
+   "angle": "eye",
+   "narration": [],
+   "screen": [],
+   "camera": {
+    "move": "pushes in 1%",
+    "why": [
+     {
+      "t": 17.4,
+      "why": "hold on the picture while it is spoken about"
+     },
+     {
+      "t": 17.7,
+      "why": "a breath of movement so the picture is alive"
+     }
+    ]
+   },
+   "light": {
+    "changes": "steady",
+    "why": [
+     {
+      "t": 17.4,
+      "why": "plain daylight: nothing to remark on"
+     }
+    ]
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": null,
+   "cut": null,
+   "sound": {},
+   "music": [
+    "score"
+   ]
+  },
+  {
+   "n": 25,
+   "id": "s25",
+   "start": 17.7,
+   "end": 18,
+   "duration": 0.3,
+   "chapter": null,
+   "scene": "p25-tirol-peaks",
+   "size": "wide",
+   "angle": "eye",
+   "narration": [],
+   "screen": [],
+   "camera": {
+    "move": "pushes in 1%",
+    "why": [
+     {
+      "t": 17.7,
+      "why": "hold on the picture while it is spoken about"
+     },
+     {
+      "t": 18,
+      "why": "a breath of movement so the picture is alive"
+     }
+    ]
+   },
+   "light": {
+    "changes": "steady",
+    "why": [
+     {
+      "t": 17.7,
+      "why": "plain daylight: nothing to remark on"
+     }
+    ]
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": null,
+   "cut": null,
+   "sound": {},
+   "music": [
+    "score"
+   ]
+  },
+  {
+   "n": 26,
+   "id": "s26",
+   "start": 18,
+   "end": 18.3,
+   "duration": 0.3,
+   "chapter": null,
+   "scene": "p26-meadow-bloom",
+   "size": "wide",
+   "angle": "eye",
+   "narration": [],
+   "screen": [],
+   "camera": {
+    "move": "pushes in 1%",
+    "why": [
+     {
+      "t": 18,
+      "why": "hold on the picture while it is spoken about"
+     },
+     {
+      "t": 18.3,
+      "why": "a breath of movement so the picture is alive"
+     }
+    ]
+   },
+   "light": {
+    "changes": "steady",
+    "why": [
+     {
+      "t": 18,
+      "why": "plain daylight: nothing to remark on"
+     }
+    ]
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": null,
+   "cut": null,
+   "sound": {},
+   "music": [
+    "score"
+   ]
+  },
+  {
+   "n": 27,
+   "id": "s27",
+   "start": 18.3,
+   "end": 18.6,
+   "duration": 0.3,
+   "chapter": null,
+   "scene": "p27-golden-dune",
+   "size": "wide",
+   "angle": "eye",
+   "narration": [],
+   "screen": [],
+   "camera": {
+    "move": "pushes in 1%",
+    "why": [
+     {
+      "t": 18.3,
+      "why": "hold on the picture while it is spoken about"
+     },
+     {
+      "t": 18.6,
+      "why": "a breath of movement so the picture is alive"
+     }
+    ]
+   },
+   "light": {
+    "changes": "steady",
+    "why": [
+     {
+      "t": 18.3,
+      "why": "plain daylight: nothing to remark on"
+     }
+    ]
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": null,
+   "cut": null,
+   "sound": {},
+   "music": [
+    "score"
+   ]
+  },
+  {
+   "n": 28,
+   "id": "s28",
+   "start": 18.6,
+   "end": 18.9,
+   "duration": 0.3,
+   "chapter": null,
+   "scene": "p28-mountain-pass",
+   "size": "wide",
+   "angle": "eye",
+   "narration": [],
+   "screen": [],
+   "camera": {
+    "move": "pushes in 1%",
+    "why": [
+     {
+      "t": 18.6,
+      "why": "hold on the picture while it is spoken about"
+     },
+     {
+      "t": 18.9,
+      "why": "a breath of movement so the picture is alive"
+     }
+    ]
+   },
+   "light": {
+    "changes": "steady",
+    "why": [
+     {
+      "t": 18.6,
+      "why": "plain daylight: nothing to remark on"
+     }
+    ]
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": null,
+   "cut": null,
+   "sound": {},
+   "music": [
+    "score"
+   ]
+  },
+  {
+   "n": 29,
+   "id": "s29",
+   "start": 18.9,
+   "end": 19.2,
+   "duration": 0.3,
+   "chapter": null,
+   "scene": "p29-cloud-valley",
+   "size": "wide",
+   "angle": "eye",
+   "narration": [],
+   "screen": [],
+   "camera": {
+    "move": "pushes in 1%",
+    "why": [
+     {
+      "t": 18.9,
+      "why": "hold on the picture while it is spoken about"
+     },
+     {
+      "t": 19.2,
+      "why": "a breath of movement so the picture is alive"
+     }
+    ]
+   },
+   "light": {
+    "changes": "steady",
+    "why": [
+     {
+      "t": 18.9,
+      "why": "plain daylight: nothing to remark on"
+     }
+    ]
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": null,
+   "cut": null,
+   "sound": {},
+   "music": [
+    "score"
+   ]
+  },
+  {
+   "n": 30,
+   "id": "s30",
+   "start": 19.2,
+   "end": 24,
+   "duration": 4.8,
+   "chapter": null,
+   "scene": "p30-summit-dawn",
+   "size": "wide",
+   "angle": "eye",
+   "narration": [],
+   "screen": [],
+   "camera": {
+    "move": "pushes in 3%",
+    "why": [
+     {
+      "t": 19.2,
+      "why": "hold on the picture while it is spoken about"
+     },
+     {
+      "t": 24,
+      "why": "a breath of movement so the picture is alive"
+     }
+    ]
+   },
+   "light": {
+    "changes": "steady",
+    "why": [
+     {
+      "t": 19.2,
+      "why": "plain daylight: nothing to remark on"
+     }
+    ]
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": {
+    "kind": "light-bloom",
+    "dur": 0.55,
+    "means": "chapter",
+    "why": "release double-time four-season crescendo into serene Himalayan sunrise above clouds"
+   },
+   "cut": null,
+   "sound": {
+    "transition:light-bloom": 1
+   },
+   "music": [
+    "score"
+   ]
+  }
+ ],
+ "summary": {
+  "shots": 30,
+  "duration": 24,
+  "meanShot": 0.8,
+  "shortest": 0.3,
+  "longest": 4.8,
+  "sizes": {
+   "wide": 30
+  },
+  "angles": {
+   "eye": 30
+  },
+  "transitions": 1,
+  "transitionsPerMinute": 2.5,
+  "unnarrated": [
+   "s01",
+   "s02",
+   "s03",
+   "s04",
+   "s05",
+   "s06",
+   "s07",
+   "s08",
+   "s09",
+   "s10",
+   "s11",
+   "s12",
+   "s13",
+   "s14",
+   "s15",
+   "s16",
+   "s17",
+   "s18",
+   "s19",
+   "s20",
+   "s21",
+   "s22",
+   "s23",
+   "s24",
+   "s25",
+   "s26",
+   "s27",
+   "s28",
+   "s29",
+   "s30"
+  ],
+  "unreasoned": []
+ }
+}

@@ -81,3 +81,43 @@ defineFilm({
   assert.deepEqual(hashes[0], hashes[1]);
   assert.equal(new Set(hashes[0]).size, 5);
 });
+
+test('cinematic-postcard renders curved arc typography & optical transitions deterministically and passes pre-render checks', async (t) => {
+  const dir = await scaffold(
+    'cinematic-postcard',
+    `import { defineFilm } from '/@scenedesk/engine/runtime/film.js';
+import { presetContext, usePreset } from '/@scenedesk/engine/runtime/library.js';
+import { cinematicPostcard } from '/@scenedesk/styles/cinematic-postcard/engine/index.js';
+const { size } = await (await fetch('/@settings')).json();
+const c1 = presetContext({ from: 'film.start', to: 'l02', dur: 3, size });
+const c2 = presetContext({ from: 'l02', to: 'l03', dur: 3, size });
+const c3 = presetContext({ from: 'l03', to: 'film.end', dur: 3, size });
+defineFilm({
+  style: cinematicPostcard(),
+  shots: [
+    { id: 's01', from: 'film.start', module: './shots/s01.js', scene: 'dawn', size: 'wide', angle: 'eye', camera: await usePreset('camera', 'hold-breathe', { push: 0.015 }, c1), light: await usePreset('light', 'day', {}, c1) },
+    { id: 's02', from: 'l02', module: './shots/s02.js', scene: 'dune', size: 'medium', angle: 'eye', transition: await usePreset('transition', 'light-bloom', { means: 'chapter' }, c2), camera: await usePreset('camera', 'hold-breathe', { push: 0.015 }, c2), light: await usePreset('light', 'day', {}, c2) },
+    { id: 's03', from: 'l03', module: './shots/s03.js', scene: 'release', size: 'wide', angle: 'eye', transition: await usePreset('transition', 'horizon-dissolve', { means: 'time' }, c3), camera: await usePreset('camera', 'hold-breathe', { push: 0.015 }, c3), light: await usePreset('light', 'day', {}, c3) },
+  ],
+});`,
+    {
+      's01.js': `export function draw(f) { const k = f.kit; k.horizonScene({ mood: 'twilight', p: f.between(0, 3) }); k.arcTitle({ key: 'a1', text: 'Follow', polarity: 'light', p: 1 }); }`,
+      's02.js': `export function draw(f) { const k = f.kit; k.horizonScene({ mood: 'dune', p: f.between(0, 3) }); k.arcTitle({ key: 'a2', text: 'further', polarity: 'dark', p: 1 }); }`,
+      's03.js': `export function draw(f) { const k = f.kit; k.horizonScene({ mood: 'mirror', p: f.between(0, 3) }); k.horizonWord({ key: 'w1', text: 'Beyond.', polarity: 'dark', p: 1 }); }`,
+    },
+  );
+  const res = await prerenderChecks(dir, { raster: 'software' });
+  assert.equal(res.status, 'pass', JSON.stringify(res.items?.filter((i) => i.status === 'fail'), null, 1));
+  const hashes = [];
+  for (let i = 0; i < 2; i++) {
+    const open = await openFilm(dir);
+    t.after(() => open.close());
+    const snap = async (tm) => {
+      await open.page.evaluate((s) => { window.__scenedesk.setTime(s * 1000); window.film.render(s); }, tm);
+      return sha256(await open.page.screenshot({ type: 'png' }));
+    };
+    hashes.push([await snap(1.5), await snap(3.25), await snap(4.5), await snap(6.4), await snap(7.8)]);
+  }
+  assert.deepEqual(hashes[0], hashes[1]);
+  assert.equal(new Set(hashes[0]).size, 5);
+});

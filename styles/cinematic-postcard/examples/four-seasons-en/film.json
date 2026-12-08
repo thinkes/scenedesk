@@ -1,0 +1,23 @@
+{
+  "name": "four-seasons-en",
+  "title": "Four Seasons",
+  "language": "en",
+  "style": "cinematic-postcard",
+  "profile": null,
+  "preset": "16:9",
+  "fps": 24,
+  "seed": 401928374,
+  "raster": "gpu",
+  "voice": null,
+  "images": {
+    "provider": null,
+    "model": null
+  },
+  "budget": {
+    "images": 0,
+    "voice": 0,
+    "currency": "USD"
+  },
+  "checks": {},
+  "genre": "commercial"
+}

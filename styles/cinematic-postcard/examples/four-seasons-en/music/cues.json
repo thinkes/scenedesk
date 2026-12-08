@@ -1,0 +1,52 @@
+[
+  {
+    "id": "score",
+    "file": "music/score.wav",
+    "at": 0,
+    "from": 0,
+    "to": "film.end",
+    "fadeIn": 0,
+    "fadeOut": 0,
+    "gainDb": -3,
+    "why": "a anthem score written to this film's timeline (5 sections), shaped to its pacing",
+    "meaning": "wonder (anthem): accelerating match-cut anthem: airy swell, 2-beat to 1-beat to half-beat taiko & snare build, silent bronze gong release",
+    "composed": {
+      "mood": "wonder",
+      "world": "anthem",
+      "seed": 401928374,
+      "plan": [
+        {
+          "section": "open",
+          "from": 0,
+          "to": 2.4,
+          "lead": "concert cello & harp"
+        },
+        {
+          "section": "awaken",
+          "from": 2.4,
+          "to": 7.2,
+          "lead": "2-beat bass drum, claves & piano"
+        },
+        {
+          "section": "drive",
+          "from": 7.2,
+          "to": 16.8,
+          "lead": "1-beat orchestral strings & percussion"
+        },
+        {
+          "section": "climax",
+          "from": 16.8,
+          "to": 19.2,
+          "lead": "half-beat concert snare, bass drum & riser crescendo"
+        },
+        {
+          "section": "release",
+          "from": 19.2,
+          "to": 24,
+          "lead": "cinema sub-drop, concert gong, crystalline chime & open piano"
+        }
+      ],
+      "basis": "1158e1f5033c0b08e0abdbac075a60e9d4ef68c1959a7b98352e63c4aecd3913"
+    }
+  }
+]

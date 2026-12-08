@@ -31,7 +31,7 @@ four gates for a person's decision.
 |---|---|---|---|
 | 0 | Machine | `scenedesk doctor`; `scenedesk setup --yes` only for what doctor reports missing | |
 | 1 | Topic and brief | find a topic if none is given (topic cards; a commercial starts from its brief, cinema from a premise, a documentary from its sources); one round of questions, then defaults | |
-| 2 | Film folder | `scenedesk new films/<slug> --style <style> --lang <code> [--genre explainer|commercial|cinema|documentary] [--profile <name>]` (7 built-in styles in `styles/*/style.json` plus private forks via `scenedesk style fork` — Explainers: `ink-wash`, `stick-figure`, `sketchnote`, `archive`, `coloured-pencil`, `cutaway`; Commercial: `kinetic-type`) | |
+| 2 | Film folder | `scenedesk new films/<slug> --style <style> --lang <code> [--genre explainer|commercial|cinema|documentary] [--profile <name>]` (8 built-in styles in `styles/*/style.json` plus private forks via `scenedesk style fork` — Explainers: `ink-wash`, `stick-figure`, `sketchnote`, `archive`, `coloured-pencil`, `cutaway`; Commercial: `kinetic-type`, `cinematic-postcard`) | |
 | 3 | Treatment and script | write `TREATMENT.md`, then `script.json`; `scenedesk script <film> check`, then `print` | 1: read |
 | 4 | Voice and timeline | `scenedesk voice plan <film>`; `voice synth`; `scenedesk timeline <film>` (or `--bpm <n> --duration <s>` for voiceless beat-cut spots) | |
 | 5 | Pictures & clips | code-drawn scenery first; `scenedesk art find` / `take` / `import`; `scenedesk media import` / `sync` for video clips; `scenedesk art providers` (`--provider agent` + `art fulfill` for built-in agent tools, or `art plan` / `generate` via `google`, `openai`, `antigravity` CLI, `codex` CLI or `comfyui`) | 2: look |
@@ -52,7 +52,9 @@ the count and the estimate. Then:
   yes.
 
 With no provider set up, everything still works for free: the computer's own voice, pictures drawn in code and
-museum pictures, music composed in code, sounds made in code.
+open-access/CC0 photography, music composed in code with bundled CC0 concert samples (`library/audio/samples/`), and
+bundled CC0 sounds & cinema FX (`pack:cine-*`). When the user mounts a local audio folder (`scenedesk library
+audio-dir`), search it with `library search --kind sound|music` to use `user:<rel>` tracks in private films.
 
 **One sentence to a film.** When the user gives a single sentence ("make a 60-second ink-wash film about the old man
 who lost his horse"), do not stop to ask more than the brief needs: take the profile's or the defaults, choose the

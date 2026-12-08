@@ -1,0 +1,187 @@
+{
+  "name": "images",
+  "status": "pass",
+  "summary": "30 picture(s); 0 checked and passing",
+  "items": [
+    {
+      "name": "p01-dawn-mist",
+      "status": "n/a",
+      "provider": "found",
+      "message": "p01-dawn-mist: no stored checks (found)"
+    },
+    {
+      "name": "p02-cherry-sky",
+      "status": "n/a",
+      "provider": "found",
+      "message": "p02-cherry-sky: no stored checks (found)"
+    },
+    {
+      "name": "p03-tea-hills",
+      "status": "n/a",
+      "provider": "found",
+      "message": "p03-tea-hills: no stored checks (found)"
+    },
+    {
+      "name": "p04-spring-meadow",
+      "status": "n/a",
+      "provider": "found",
+      "message": "p04-spring-meadow: no stored checks (found)"
+    },
+    {
+      "name": "p05-pink-canopy",
+      "status": "n/a",
+      "provider": "found",
+      "message": "p05-pink-canopy: no stored checks (found)"
+    },
+    {
+      "name": "p06-sunflowers",
+      "status": "n/a",
+      "provider": "found",
+      "message": "p06-sunflowers: no stored checks (found)"
+    },
+    {
+      "name": "p07-ocean-wave",
+      "status": "n/a",
+      "provider": "agent",
+      "message": "p07-ocean-wave: no stored checks (agent)"
+    },
+    {
+      "name": "p08-alpine-lake",
+      "status": "n/a",
+      "provider": "found",
+      "message": "p08-alpine-lake: no stored checks (found)"
+    },
+    {
+      "name": "p09-ocean-sunset",
+      "status": "n/a",
+      "provider": "found",
+      "message": "p09-ocean-sunset: no stored checks (found)"
+    },
+    {
+      "name": "p10-autumn-aerial",
+      "status": "n/a",
+      "provider": "found",
+      "message": "p10-autumn-aerial: no stored checks (found)"
+    },
+    {
+      "name": "p11-red-maple",
+      "status": "n/a",
+      "provider": "found",
+      "message": "p11-red-maple: no stored checks (found)"
+    },
+    {
+      "name": "p12-autumn-road",
+      "status": "n/a",
+      "provider": "found",
+      "message": "p12-autumn-road: no stored checks (found)"
+    },
+    {
+      "name": "p13-autumn-lake",
+      "status": "n/a",
+      "provider": "found",
+      "message": "p13-autumn-lake: no stored checks (found)"
+    },
+    {
+      "name": "p14-winter-pines",
+      "status": "n/a",
+      "provider": "found",
+      "message": "p14-winter-pines: no stored checks (found)"
+    },
+    {
+      "name": "p15-alpenglow-peak",
+      "status": "n/a",
+      "provider": "found",
+      "message": "p15-alpenglow-peak: no stored checks (found)"
+    },
+    {
+      "name": "p16-winter-tea",
+      "status": "n/a",
+      "provider": "agent",
+      "message": "p16-winter-tea: no stored checks (agent)"
+    },
+    {
+      "name": "p17-mirror-lake",
+      "status": "n/a",
+      "provider": "found",
+      "message": "p17-mirror-lake: no stored checks (found)"
+    },
+    {
+      "name": "p18-mist-slope",
+      "status": "n/a",
+      "provider": "found",
+      "message": "p18-mist-slope: no stored checks (found)"
+    },
+    {
+      "name": "p19-summer-surf",
+      "status": "n/a",
+      "provider": "found",
+      "message": "p19-summer-surf: no stored checks (found)"
+    },
+    {
+      "name": "p20-autumn-fire",
+      "status": "n/a",
+      "provider": "agent",
+      "message": "p20-autumn-fire: no stored checks (agent)"
+    },
+    {
+      "name": "p21-winter-moon",
+      "status": "n/a",
+      "provider": "agent",
+      "message": "p21-winter-moon: no stored checks (agent)"
+    },
+    {
+      "name": "p22-white-blossom",
+      "status": "n/a",
+      "provider": "found",
+      "message": "p22-white-blossom: no stored checks (found)"
+    },
+    {
+      "name": "p23-ocean-ripple",
+      "status": "n/a",
+      "provider": "found",
+      "message": "p23-ocean-ripple: no stored checks (found)"
+    },
+    {
+      "name": "p24-gold-canopy",
+      "status": "n/a",
+      "provider": "found",
+      "message": "p24-gold-canopy: no stored checks (found)"
+    },
+    {
+      "name": "p25-tirol-peaks",
+      "status": "n/a",
+      "provider": "found",
+      "message": "p25-tirol-peaks: no stored checks (found)"
+    },
+    {
+      "name": "p26-meadow-bloom",
+      "status": "n/a",
+      "provider": "found",
+      "message": "p26-meadow-bloom: no stored checks (found)"
+    },
+    {
+      "name": "p27-golden-dune",
+      "status": "n/a",
+      "provider": "agent",
+      "message": "p27-golden-dune: no stored checks (agent)"
+    },
+    {
+      "name": "p28-mountain-pass",
+      "status": "n/a",
+      "provider": "found",
+      "message": "p28-mountain-pass: no stored checks (found)"
+    },
+    {
+      "name": "p29-cloud-valley",
+      "status": "n/a",
+      "provider": "found",
+      "message": "p29-cloud-valley: no stored checks (found)"
+    },
+    {
+      "name": "p30-summit-dawn",
+      "status": "n/a",
+      "provider": "agent",
+      "message": "p30-summit-dawn: no stored checks (agent)"
+    }
+  ]
+}

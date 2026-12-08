@@ -1,0 +1,20 @@
+{
+  "id": "horizon-dissolve",
+  "kind": "transition",
+  "title": "Horizon dissolve",
+  "purpose": "A luminous slow cross-dissolve between two aligned horizons, easing into or out of stillness.",
+  "avoid": "During percussive beat-locked cuts, where a clean hard cut lands with clearer energy.",
+  "moods": ["calm", "wonder", "sorrow"],
+  "means": ["time", "place", "chapter"],
+  "engine": "horizon-dissolve",
+  "tags": ["dissolve", "horizon", "calm", "commercial", "cinema"],
+  "params": {
+    "dur": { "type": "number", "default": 0.95, "min": 0.4, "max": 2.0, "help": "seconds" },
+    "means": { "type": "enum", "default": "time", "options": ["time", "place", "chapter"], "help": "what this cut means here" },
+    "why": { "type": "string", "default": "", "help": "why the cut means it, for the treatment" }
+  },
+  "styles": ["cinematic-postcard"],
+  "genres": ["commercial", "cinema", "documentary"],
+  "licence": "MIT",
+  "author": "scenedesk contributors"
+}

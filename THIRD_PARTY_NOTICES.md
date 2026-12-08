@@ -1,8 +1,21 @@
 # Third-Party Notices
 
 This repository contains original source code licensed under the **MIT License** (`LICENSE`), documentation and
-example film sources licensed under **CC BY 4.0** (`LICENSE-DOCS`), and code-synthesised sound effects and music
-released under **CC0 1.0**.
+example film sources licensed under **CC BY 4.0** (`LICENSE-DOCS`), code-synthesised sound effects and music
+released under **CC0 1.0**, and a compact curated set of 17 concert-hall acoustic instrument samples
+(`library/audio/samples/*.opus`, ~740 KB total) dedicated to the public domain under **CC0 1.0**:
+
+## Bundled CC0 acoustic samples & cinema FX (`library/audio/samples/`, `library/sounds/scenedesk-cinema-v1/`)
+
+- **Versilian Studios Chamber Orchestra 2: Community Edition (VSCO-2-CE)** — Sam Gossner / Versilian Studios,
+  `CC0 1.0 Universal` (Public Domain Dedication), pinned at commit `440300901dfe9275fd84e0b7763af1f8443ae62e`
+  (`https://github.com/sgossner/VSCO-2-CE`). Includes concert bass drum, concert snare, wooden claves, tambourine,
+  concert gong, glockenspiel, cello section, violin section, concert harp and upright piano samples encoded to Opus
+  (`~740 KB` total).
+- **scenedesk-cinema-v1 (`library/sounds/scenedesk-cinema-v1/*.opus`, `~212 KB` total)** — 8 cinema sound-design
+  effects (`cine-whoosh-fast`, `cine-whoosh-deep`, `cine-sub-drop`, `cine-riser-4s`, `cine-impact-hit`,
+  `cine-gong-swell`, `cine-chime-shimmer`, `cine-wind-dawn`) mastered by scenedesk contributors from VSCO-2-CE CC0
+  samples and deterministic DSP, dedicated under **CC0 1.0**.
 
 Third-party software, fonts, and models are **not** bundled in this repository. They are either installed by the
 user or downloaded at setup (`scenedesk setup --yes`) into gitignored local directories (`node_modules/`, `.venv/`,

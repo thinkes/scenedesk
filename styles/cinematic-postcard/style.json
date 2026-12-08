@@ -1,0 +1,62 @@
+{
+  "slug": "cinematic-postcard",
+  "name": "Cinematic postcard",
+  "genre": "commercial",
+  "topics": [
+    "destination and travel anthems",
+    "cultural and craft brand films",
+    "architectural and landscape reels",
+    "visual match-cut teasers without narration",
+    "launch spots built on full-bleed photography"
+  ],
+  "showing": "Full-bleed 35mm photographic match-cuts locked to one recurring horizon arc, accelerating from quiet dawn to double-time percussion and releasing into mirror stillness, with three to five curved editorial serif words and zero UI chrome",
+  "techniques": ["side-by-side"],
+  "palette": {
+    "paper": "#14181e",
+    "ivory": "#f6f2e8",
+    "ink": "#151412",
+    "ink2": "#4f4b44",
+    "ink3": "#8e887d",
+    "gold": "#d8a956",
+    "terracotta": "#c45a3b",
+    "jade": "#2c6b5f",
+    "indigo": "#1c2d42",
+    "accent": "#d8a956",
+    "white": "#f8f5ee",
+    "black": "#101318"
+  },
+  "fonts": {
+    "en": { "title": "EB Garamond", "label": "EB Garamond", "subtitle": "EB Garamond", "seal": "EB Garamond" },
+    "zh": { "title": "LXGW WenKai", "label": "LXGW WenKai", "subtitle": "LXGW WenKai", "seal": "LXGW WenKai" },
+    "ja": { "title": "LXGW WenKai", "label": "LXGW WenKai", "subtitle": "LXGW WenKai", "seal": "LXGW WenKai" },
+    "default": { "title": "EB Garamond", "label": "EB Garamond", "subtitle": "EB Garamond", "seal": "EB Garamond" }
+  },
+  "transitions": {
+    "light-bloom": { "means": ["chapter", "time", "place"], "dur": 0.55, "sound": "air" },
+    "horizon-dissolve": { "means": ["time", "place", "chapter"], "dur": 0.95, "sound": "air" },
+    "match-cut": { "means": ["link"], "dur": 0.35 }
+  },
+  "depth": { "haze": 0.14, "maxPush": 0.14 },
+  "light": { "warm": "#ffe4bd", "cool": "#bfd4ee", "presets": "library/light" },
+  "atmosphere": {
+    "mist": { "color": "ivory", "bed": "synth:wind" },
+    "dust": { "color": "gold", "bed": "synth:room" }
+  },
+  "sound": {
+    "stings": { "perFilm": 2, "comic": false },
+    "bed": "synth:room",
+    "music": { "mood": "wonder", "world": "anthem" },
+    "cues": {
+      "brush": { "sound": "pack:cine-whoosh-fast", "gainDb": -24, "minSpacing": 0.6 },
+      "write": { "sound": "synth:air", "gainDb": -28, "minSpacing": 0.8 },
+      "transition:light-bloom": { "sound": "pack:cine-whoosh-deep", "gainDb": -16, "minSpacing": 0.6 },
+      "transition:horizon-dissolve": { "sound": "pack:cine-whoosh-deep", "gainDb": -18, "minSpacing": 0.8 }
+    }
+  },
+  "art": {
+    "alpha": "none",
+    "balance": "full-bleed 35mm photographic or filmed plates composed around one recurring convex horizon or dome arc, paired with minimal code-drawn curved serif typography",
+    "costNote": "Photographic plates can be generated once via the built-in agent image tool or imported from licensed shoots and archives; typography, optical finish and accelerating score run in code at no cost."
+  },
+  "checks": { "image": { "cleanBorder": 0, "paletteP90": 90 } }
+}

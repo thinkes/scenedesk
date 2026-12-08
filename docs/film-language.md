@@ -48,6 +48,7 @@ transition: { kind: 'ink-bloom', dur: 1.2, means: 'time', why: 'years pass at th
 | ink wash | ink-bloom | time, place, chapter |
 | sketchnote | page-turn | chapter, time |
 | kinetic type | snap-wipe | chapter, contrast, place |
+| cinematic postcard | light-bloom, horizon-dissolve | chapter, time, place |
 | every style | match-cut | link |
 
 - No transition covers the hook or a key phrase, and there are at most as many a minute as the genre allows (two in
@@ -154,7 +155,7 @@ A film is composed for the format it is shown in (`--preset`), never cropped fro
 
 Glitches, chromatic splits, light leaks, lens flares, god rays, strobing (never exceed 3 flashes/s), 3D flips,
 shatters, and generic interface dings. Real drums, percussion, strings, brass, bells and swells take their place
-within each style's sound world (`pentatonic`, `stomp`, `groove`, `cinematic`, `waltz-noir`, `chamber-whimsy`,
+within each style's sound world (`pentatonic`, `stomp`, `groove`, `cinematic`, `anthem`, `waltz-noir`, `chamber-whimsy`,
 `jazz-noir`, `doc-pulse`).
 
 Genre-specific camera grammar belongs only to the styles that earn it: `kinetic-type`'s center-anchored

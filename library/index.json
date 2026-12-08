@@ -9,7 +9,8 @@
    "coloured-pencil",
    "cutaway",
    "ink-wash",
-   "kinetic-type"
+   "kinetic-type",
+   "cinematic-postcard"
   ],
   "genres": [
    "any"
@@ -71,7 +72,8 @@
   "styles": [
    "coloured-pencil",
    "ink-wash",
-   "stick-figure"
+   "stick-figure",
+   "cinematic-postcard"
   ],
   "genres": [
    "any"
@@ -132,7 +134,8 @@
   "title": "Dutch tilt",
   "purpose": "tilt the horizon off-kilter to create immediate noir suspense, unease, or visual tension",
   "styles": [
-   "kinetic-type"
+   "kinetic-type",
+   "cinematic-postcard"
   ],
   "genres": [
    "cinema",
@@ -157,7 +160,8 @@
    "ink-wash",
    "kinetic-type",
    "sketchnote",
-   "stick-figure"
+   "stick-figure",
+   "cinematic-postcard"
   ],
   "genres": [
    "any"
@@ -182,7 +186,8 @@
    "ink-wash",
    "kinetic-type",
    "sketchnote",
-   "stick-figure"
+   "stick-figure",
+   "cinematic-postcard"
   ],
   "genres": [
    "any"
@@ -207,7 +212,8 @@
    "ink-wash",
    "kinetic-type",
    "sketchnote",
-   "stick-figure"
+   "stick-figure",
+   "cinematic-postcard"
   ],
   "genres": [
    "any"
@@ -232,7 +238,8 @@
    "ink-wash",
    "kinetic-type",
    "sketchnote",
-   "stick-figure"
+   "stick-figure",
+   "cinematic-postcard"
   ],
   "genres": [
    "cinema",
@@ -262,7 +269,8 @@
    "ink-wash",
    "kinetic-type",
    "sketchnote",
-   "stick-figure"
+   "stick-figure",
+   "cinematic-postcard"
   ],
   "genres": [
    "any"
@@ -287,7 +295,8 @@
    "ink-wash",
    "kinetic-type",
    "sketchnote",
-   "stick-figure"
+   "stick-figure",
+   "cinematic-postcard"
   ],
   "genres": [
    "any"
@@ -311,7 +320,8 @@
    "ink-wash",
    "kinetic-type",
    "sketchnote",
-   "stick-figure"
+   "stick-figure",
+   "cinematic-postcard"
   ],
   "genres": [
    "any"
@@ -336,7 +346,8 @@
    "ink-wash",
    "kinetic-type",
    "sketchnote",
-   "stick-figure"
+   "stick-figure",
+   "cinematic-postcard"
   ],
   "genres": [
    "any"
@@ -361,7 +372,8 @@
    "ink-wash",
    "kinetic-type",
    "sketchnote",
-   "stick-figure"
+   "stick-figure",
+   "cinematic-postcard"
   ],
   "genres": [
    "any"
@@ -385,7 +397,8 @@
    "ink-wash",
    "kinetic-type",
    "sketchnote",
-   "stick-figure"
+   "stick-figure",
+   "cinematic-postcard"
   ],
   "genres": [
    "any"
@@ -411,7 +424,8 @@
    "ink-wash",
    "kinetic-type",
    "sketchnote",
-   "stick-figure"
+   "stick-figure",
+   "cinematic-postcard"
   ],
   "genres": [
    "any"
@@ -435,7 +449,8 @@
    "ink-wash",
    "kinetic-type",
    "sketchnote",
-   "stick-figure"
+   "stick-figure",
+   "cinematic-postcard"
   ],
   "genres": [
    "any"
@@ -454,7 +469,8 @@
   "title": "Snap zoom",
   "purpose": "punch rapidly straight into a symmetrical subject or prop for deadpan Wes Anderson comedy or kinetic emphasis",
   "styles": [
-   "kinetic-type"
+   "kinetic-type",
+   "cinematic-postcard"
   ],
   "genres": [
    "cinema",
@@ -499,7 +515,8 @@
    "ink-wash",
    "kinetic-type",
    "sketchnote",
-   "stick-figure"
+   "stick-figure",
+   "cinematic-postcard"
   ],
   "genres": [
    "any"
@@ -588,7 +605,8 @@
    "ink-wash",
    "kinetic-type",
    "sketchnote",
-   "stick-figure"
+   "stick-figure",
+   "cinematic-postcard"
   ],
   "genres": [
    "any"
@@ -616,7 +634,8 @@
    "ink-wash",
    "kinetic-type",
    "sketchnote",
-   "stick-figure"
+   "stick-figure",
+   "cinematic-postcard"
   ],
   "genres": [
    "any"
@@ -642,7 +661,8 @@
    "ink-wash",
    "kinetic-type",
    "sketchnote",
-   "stick-figure"
+   "stick-figure",
+   "cinematic-postcard"
   ],
   "genres": [
    "any"
@@ -670,7 +690,8 @@
    "ink-wash",
    "kinetic-type",
    "sketchnote",
-   "stick-figure"
+   "stick-figure",
+   "cinematic-postcard"
   ],
   "genres": [
    "any"
@@ -720,7 +741,8 @@
    "ink-wash",
    "kinetic-type",
    "sketchnote",
-   "stick-figure"
+   "stick-figure",
+   "cinematic-postcard"
   ],
   "genres": [
    "any"
@@ -748,7 +770,8 @@
    "ink-wash",
    "kinetic-type",
    "sketchnote",
-   "stick-figure"
+   "stick-figure",
+   "cinematic-postcard"
   ],
   "genres": [
    "any"
@@ -775,7 +798,8 @@
    "ink-wash",
    "kinetic-type",
    "sketchnote",
-   "stick-figure"
+   "stick-figure",
+   "cinematic-postcard"
   ],
   "genres": [
    "any"
@@ -799,7 +823,8 @@
    "cutaway",
    "ink-wash",
    "sketchnote",
-   "stick-figure"
+   "stick-figure",
+   "cinematic-postcard"
   ],
   "genres": [
    "commercial"
@@ -853,7 +878,8 @@
    "ink-wash",
    "kinetic-type",
    "sketchnote",
-   "stick-figure"
+   "stick-figure",
+   "cinematic-postcard"
   ],
   "genres": [
    "any"
@@ -984,7 +1010,8 @@
    "cutaway",
    "ink-wash",
    "sketchnote",
-   "stick-figure"
+   "stick-figure",
+   "cinematic-postcard"
   ],
   "genres": [
    "commercial"
@@ -1087,7 +1114,8 @@
    "cutaway",
    "ink-wash",
    "sketchnote",
-   "stick-figure"
+   "stick-figure",
+   "cinematic-postcard"
   ],
   "genres": [
    "commercial"
@@ -1187,7 +1215,8 @@
    "ink-wash",
    "kinetic-type",
    "sketchnote",
-   "stick-figure"
+   "stick-figure",
+   "cinematic-postcard"
   ],
   "genres": [
    "any"
@@ -1259,7 +1288,8 @@
    "ink-wash",
    "kinetic-type",
    "sketchnote",
-   "stick-figure"
+   "stick-figure",
+   "cinematic-postcard"
   ],
   "genres": [
    "explainer",
@@ -1283,7 +1313,8 @@
    "coloured-pencil",
    "ink-wash",
    "kinetic-type",
-   "stick-figure"
+   "stick-figure",
+   "cinematic-postcard"
   ],
   "genres": [
    "explainer",
@@ -1479,7 +1510,8 @@
   "title": "Time passes",
   "purpose": "The same framing as a time-lapse: clouds, mist and shadows run fast while the light sweeps from one wash to the next, then a mist dissolve.",
   "styles": [
-   "ink-wash"
+   "ink-wash",
+   "cinematic-postcard"
   ],
   "genres": [
    "any"
@@ -1709,6 +1741,229 @@
    "lab"
   ],
   "layer": "foley",
+  "licence": "CC0-1.0"
+ },
+ {
+  "id": "cine-chime-shimmer",
+  "kind": "sound",
+  "title": "Cinema chime shimmer",
+  "purpose": "Crystalline glockenspiel and harp harmonic reveal",
+  "styles": [
+   "any"
+  ],
+  "genres": [
+   "any"
+  ],
+  "moods": [
+   "wonder",
+   "tense",
+   "solemn",
+   "lively"
+  ],
+  "means": [],
+  "tags": [
+   "chime",
+   "bell",
+   "sparkle",
+   "reveal"
+  ],
+  "layer": "accent",
+  "licence": "CC0-1.0"
+ },
+ {
+  "id": "cine-gong-swell",
+  "kind": "sound",
+  "title": "Cinema gong swell",
+  "purpose": "Resonant concert tam-tam gong bloom with delicate harmonic tail",
+  "styles": [
+   "any"
+  ],
+  "genres": [
+   "any"
+  ],
+  "moods": [
+   "wonder",
+   "tense",
+   "solemn",
+   "lively"
+  ],
+  "means": [],
+  "tags": [
+   "gong",
+   "release",
+   "ending",
+   "chime",
+   "cinema"
+  ],
+  "layer": "sting",
+  "licence": "CC0-1.0"
+ },
+ {
+  "id": "cine-impact-hit",
+  "kind": "sound",
+  "title": "Cinema impact hit",
+  "purpose": "Tight orchestral bass-drum and snare trailer punctuation hit",
+  "styles": [
+   "any"
+  ],
+  "genres": [
+   "any"
+  ],
+  "moods": [
+   "wonder",
+   "tense",
+   "solemn",
+   "lively"
+  ],
+  "means": [],
+  "tags": [
+   "impact",
+   "hit",
+   "drum",
+   "trailer",
+   "stomp"
+  ],
+  "layer": "accent",
+  "licence": "CC0-1.0"
+ },
+ {
+  "id": "cine-riser-4s",
+  "kind": "sound",
+  "title": "Cinema 4s tension riser",
+  "purpose": "Four-second ascending air and reversed gong swell leading into a release",
+  "styles": [
+   "any"
+  ],
+  "genres": [
+   "any"
+  ],
+  "moods": [
+   "wonder",
+   "tense",
+   "solemn",
+   "lively"
+  ],
+  "means": [],
+  "tags": [
+   "riser",
+   "build",
+   "tension",
+   "climax",
+   "swell"
+  ],
+  "layer": "transition",
+  "licence": "CC0-1.0"
+ },
+ {
+  "id": "cine-sub-drop",
+  "kind": "sound",
+  "title": "Cinema sub drop",
+  "purpose": "Deep low-end theatre sub-drop paired with concert bass drum",
+  "styles": [
+   "any"
+  ],
+  "genres": [
+   "any"
+  ],
+  "moods": [
+   "wonder",
+   "tense",
+   "solemn",
+   "lively"
+  ],
+  "means": [],
+  "tags": [
+   "sub",
+   "drop",
+   "boom",
+   "impact",
+   "bass",
+   "cinema"
+  ],
+  "layer": "sting",
+  "licence": "CC0-1.0"
+ },
+ {
+  "id": "cine-whoosh-deep",
+  "kind": "sound",
+  "title": "Cinema deep bloom whoosh",
+  "purpose": "Wide resonant 35mm air swell for light-bloom and horizon dissolves",
+  "styles": [
+   "any"
+  ],
+  "genres": [
+   "any"
+  ],
+  "moods": [
+   "wonder",
+   "tense",
+   "solemn",
+   "lively"
+  ],
+  "means": [],
+  "tags": [
+   "whoosh",
+   "transition",
+   "deep",
+   "bloom",
+   "cinema"
+  ],
+  "layer": "transition",
+  "licence": "CC0-1.0"
+ },
+ {
+  "id": "cine-whoosh-fast",
+  "kind": "sound",
+  "title": "Cinema fast whoosh",
+  "purpose": "Brisk stereo air swipe for rapid match-cuts and kinetic turns",
+  "styles": [
+   "any"
+  ],
+  "genres": [
+   "any"
+  ],
+  "moods": [
+   "wonder",
+   "tense",
+   "solemn",
+   "lively"
+  ],
+  "means": [],
+  "tags": [
+   "whoosh",
+   "transition",
+   "fast",
+   "swish"
+  ],
+  "layer": "transition",
+  "licence": "CC0-1.0"
+ },
+ {
+  "id": "cine-wind-dawn",
+  "kind": "sound",
+  "title": "Cinema dawn wind bed",
+  "purpose": "Seamless stereo open-sky dawn air ambience loop",
+  "styles": [
+   "any"
+  ],
+  "genres": [
+   "any"
+  ],
+  "moods": [
+   "wonder",
+   "tense",
+   "solemn",
+   "lively"
+  ],
+  "means": [],
+  "tags": [
+   "wind",
+   "dawn",
+   "air",
+   "ambience",
+   "landscape"
+  ],
+  "layer": "bed",
   "licence": "CC0-1.0"
  },
  {
@@ -2312,7 +2567,8 @@
    "ink-wash",
    "kinetic-type",
    "sketchnote",
-   "stick-figure"
+   "stick-figure",
+   "cinematic-postcard"
   ],
   "genres": [
    "any"
@@ -2398,6 +2654,37 @@
    "wipe",
    "contrast",
    "marker"
+  ]
+ },
+ {
+  "id": "horizon-dissolve",
+  "kind": "transition",
+  "title": "Horizon dissolve",
+  "purpose": "A luminous slow cross-dissolve between two aligned horizons, easing into or out of stillness.",
+  "styles": [
+   "cinematic-postcard"
+  ],
+  "genres": [
+   "commercial",
+   "cinema",
+   "documentary"
+  ],
+  "moods": [
+   "calm",
+   "wonder",
+   "sorrow"
+  ],
+  "means": [
+   "time",
+   "place",
+   "chapter"
+  ],
+  "tags": [
+   "dissolve",
+   "horizon",
+   "calm",
+   "commercial",
+   "cinema"
   ]
  },
  {
@@ -2491,6 +2778,36 @@
   ]
  },
  {
+  "id": "light-bloom",
+  "kind": "transition",
+  "title": "Light bloom",
+  "purpose": "A brief warm optical lens flare lifts the outgoing frame smoothly into the arriving horizon.",
+  "styles": [
+   "cinematic-postcard"
+  ],
+  "genres": [
+   "commercial",
+   "cinema"
+  ],
+  "moods": [
+   "wonder",
+   "calm",
+   "bright"
+  ],
+  "means": [
+   "chapter",
+   "time",
+   "place"
+  ],
+  "tags": [
+   "flare",
+   "bloom",
+   "optical",
+   "horizon",
+   "commercial"
+  ]
+ },
+ {
   "id": "light-dim",
   "kind": "transition",
   "title": "Dim the table",
@@ -2547,7 +2864,8 @@
    "ink-wash",
    "kinetic-type",
    "sketchnote",
-   "stick-figure"
+   "stick-figure",
+   "cinematic-postcard"
   ],
   "genres": [
    "any"

@@ -1,0 +1,119 @@
+{
+  "pack": "scenedesk-acoustic-v1",
+  "source": "Versilian Studios Chamber Orchestra 2: Community Edition (VSCO-2-CE)",
+  "url": "https://github.com/sgossner/VSCO-2-CE/tree/440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "licence": "CC0-1.0",
+  "samples": {
+    "bassdrum-1": {
+      "file": "bassdrum-1.opus",
+      "stereo": true,
+      "sourcePath": "Percussion/BDrumNewhit_v7_rr1_Sum.wav",
+      "bytes": 23535
+    },
+    "bassdrum-2": {
+      "file": "bassdrum-2.opus",
+      "stereo": true,
+      "sourcePath": "Percussion/BDrumNewhit_v5_rr2_Sum.wav",
+      "bytes": 19481
+    },
+    "snare-1": {
+      "file": "snare-1.opus",
+      "stereo": true,
+      "sourcePath": "Percussion/Snare2-HitSN_v7_rr1_Sum.wav",
+      "bytes": 8449
+    },
+    "snare-2": {
+      "file": "snare-2.opus",
+      "stereo": true,
+      "sourcePath": "Percussion/Snare2-HitSN_v7_rr2_Sum.wav",
+      "bytes": 8497
+    },
+    "claves-1": {
+      "file": "claves-1.opus",
+      "stereo": false,
+      "sourcePath": "Percussion/Claves1_Hit_v2_rr1_Sum.wav",
+      "bytes": 2748
+    },
+    "claves-2": {
+      "file": "claves-2.opus",
+      "stereo": false,
+      "sourcePath": "Percussion/Claves1_Hit_v2_rr2_Sum.wav",
+      "bytes": 2790
+    },
+    "tambourine": {
+      "file": "tambourine.opus",
+      "stereo": false,
+      "sourcePath": "Percussion/Tamb1-Shake_v1_rr1_Sum.wav",
+      "bytes": 4163
+    },
+    "gong": {
+      "file": "gong.opus",
+      "stereo": true,
+      "sourcePath": "Miscellania Raw/Misc 1/cymb_gong.wav",
+      "bytes": 78158
+    },
+    "glock-c6": {
+      "file": "glock-c6.opus",
+      "midi": 84,
+      "stereo": true,
+      "sourcePath": "Percussion/Glock/glock_medium_C6.wav",
+      "bytes": 42462
+    },
+    "cello-d2": {
+      "file": "cello-d2.opus",
+      "midi": 38,
+      "stereo": true,
+      "sourcePath": "Strings/Cello Section/susvib/susvib_D2_v3_1.wav",
+      "bytes": 72154
+    },
+    "cello-a2": {
+      "file": "cello-a2.opus",
+      "midi": 45,
+      "stereo": true,
+      "sourcePath": "Strings/Cello Section/susvib/susvib_A2_v3_1.wav",
+      "bytes": 72746
+    },
+    "violin-d3": {
+      "file": "violin-d3.opus",
+      "midi": 50,
+      "stereo": true,
+      "sourcePath": "Strings/Violin Section/susVib/VlnEns_susVib_D3_v2.wav",
+      "bytes": 79443
+    },
+    "violin-fs3": {
+      "file": "violin-fs3.opus",
+      "midi": 54,
+      "stereo": true,
+      "sourcePath": "Strings/Violin Section/susVib/VlnEns_susVib_F#3_v2.wav",
+      "bytes": 82609
+    },
+    "violin-a3": {
+      "file": "violin-a3.opus",
+      "midi": 57,
+      "stereo": true,
+      "sourcePath": "Strings/Violin Section/susVib/VlnEns_susVib_A3_v2.wav",
+      "bytes": 79949
+    },
+    "harp-d4": {
+      "file": "harp-d4.opus",
+      "midi": 62,
+      "stereo": true,
+      "sourcePath": "Strings/Harp/KSHarp_D4_mf.wav",
+      "bytes": 54825
+    },
+    "piano-c4": {
+      "file": "piano-c4.opus",
+      "midi": 60,
+      "stereo": true,
+      "sourcePath": "Keys/Upright Nr1/UR1_C4_mf_RR1.wav",
+      "bytes": 65817
+    },
+    "piano-c5": {
+      "file": "piano-c5.opus",
+      "midi": 72,
+      "stereo": true,
+      "sourcePath": "Keys/Upright Nr1/UR1_C5_mf_RR1.wav",
+      "bytes": 59340
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "style": "cinematic-postcard",
+  "aspect": "16:9",
+  "alpha": "none",
+  "promptPrefix": "35mm cinematic anamorphic film still, shot on natural prime lens, tactile real-world photography, rich atmospheric lighting, fine natural grain, ultra-clean uncluttered upper half sky or studio backdrop, a single bold smooth convex curved silhouette or rim spanning cleanly left-to-right across the lower-middle horizon at 62% frame height, zero text, zero watermarks, zero logos, zero frames or borders",
+  "promptSuffix": "museum-grade cinematography, crisp focal apex on the curved horizon crest, balanced exposure, no artificial vignette borders, no text anywhere in frame",
+  "negative": "text, typography, letters, numbers, watermark, logo, signature, border, postcard frame, polaroid frame, split screen, collage, cartoon, illustration, 3d render plastic, cluttered upper sky"
+}

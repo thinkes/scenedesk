@@ -1,0 +1,20 @@
+{
+  "id": "light-bloom",
+  "kind": "transition",
+  "title": "Light bloom",
+  "purpose": "A brief warm optical lens flare lifts the outgoing frame smoothly into the arriving horizon.",
+  "avoid": "Inside rapid half-beat match-cuts, where a straight hard cut carries sharper momentum.",
+  "moods": ["wonder", "calm", "bright"],
+  "means": ["chapter", "time", "place"],
+  "engine": "light-bloom",
+  "tags": ["flare", "bloom", "optical", "horizon", "commercial"],
+  "params": {
+    "dur": { "type": "number", "default": 0.55, "min": 0.25, "max": 1.2, "help": "seconds" },
+    "means": { "type": "enum", "default": "chapter", "options": ["chapter", "time", "place"], "help": "what this cut means here" },
+    "why": { "type": "string", "default": "", "help": "why the cut means it, for the treatment" }
+  },
+  "styles": ["cinematic-postcard"],
+  "genres": ["commercial", "cinema"],
+  "licence": "MIT",
+  "author": "scenedesk contributors"
+}

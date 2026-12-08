@@ -74,6 +74,10 @@ The first five seconds decide whether the film is watched; on a phone, the first
 - **Open on the question or the turn, not on the topic.** "An old man lost his only horse. His neighbours came to
   say sorry. He said: maybe it's good luck." beats "Today we look at an old Chinese fable."
 - **One concrete image** in the first sentence, which the first shot draws.
+- **Commit to one real subject — never empty wallpaper.** Especially in voiceless spots or when the brief is broad,
+  choose a specific, tangible subject with a clear progression (a craft from raw material to finished work, a place
+  across its facets, a real transformation) rather than asking the user to pick from vague options or stitching
+  unrelated pretty shots under a hollow slogan.
 - **No greeting, no channel name, no "in this video".** The title card, if the profile has one, says who made it.
 - **Make a promise the film keeps.** The hook's question is answered by the end, or the film owns that it is not.
 

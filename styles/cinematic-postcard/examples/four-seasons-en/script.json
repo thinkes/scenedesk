@@ -1,0 +1,14 @@
+{
+  "title": "Four Seasons",
+  "language": "en",
+  "chapters": [
+    { "id": "dawn", "title": "Dawn" },
+    { "id": "spring", "title": "Spring" },
+    { "id": "summer", "title": "Summer" },
+    { "id": "autumn", "title": "Autumn" },
+    { "id": "winter", "title": "Winter" },
+    { "id": "climax", "title": "Cycle" },
+    { "id": "release", "title": "Four Seasons" }
+  ],
+  "lines": []
+}

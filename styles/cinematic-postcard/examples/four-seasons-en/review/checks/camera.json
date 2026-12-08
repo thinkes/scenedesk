@@ -1,0 +1,217 @@
+{
+  "name": "camera",
+  "status": "pass",
+  "summary": "30 move(s), all within 864 px/s",
+  "items": [
+    {
+      "kind": "move",
+      "shot": "s01",
+      "from": 0,
+      "to": 2.38,
+      "why": "a breath of movement so the picture is alive"
+    },
+    {
+      "kind": "move",
+      "shot": "s02",
+      "from": 2.38,
+      "to": 3.58,
+      "why": "a breath of movement so the picture is alive"
+    },
+    {
+      "kind": "move",
+      "shot": "s03",
+      "from": 3.58,
+      "to": 4.79,
+      "why": "a breath of movement so the picture is alive"
+    },
+    {
+      "kind": "move",
+      "shot": "s04",
+      "from": 4.79,
+      "to": 5.96,
+      "why": "a breath of movement so the picture is alive"
+    },
+    {
+      "kind": "move",
+      "shot": "s05",
+      "from": 6,
+      "to": 7.17,
+      "why": "a breath of movement so the picture is alive"
+    },
+    {
+      "kind": "move",
+      "shot": "s06",
+      "from": 7.17,
+      "to": 7.79,
+      "why": "a breath of movement so the picture is alive"
+    },
+    {
+      "kind": "move",
+      "shot": "s07",
+      "from": 7.79,
+      "to": 8.38,
+      "why": "a breath of movement so the picture is alive"
+    },
+    {
+      "kind": "move",
+      "shot": "s08",
+      "from": 8.38,
+      "to": 8.96,
+      "why": "a breath of movement so the picture is alive"
+    },
+    {
+      "kind": "move",
+      "shot": "s09",
+      "from": 9,
+      "to": 9.58,
+      "why": "a breath of movement so the picture is alive"
+    },
+    {
+      "kind": "move",
+      "shot": "s10",
+      "from": 9.58,
+      "to": 10.17,
+      "why": "a breath of movement so the picture is alive"
+    },
+    {
+      "kind": "move",
+      "shot": "s11",
+      "from": 10.17,
+      "to": 10.79,
+      "why": "a breath of movement so the picture is alive"
+    },
+    {
+      "kind": "move",
+      "shot": "s12",
+      "from": 10.79,
+      "to": 11.38,
+      "why": "a breath of movement so the picture is alive"
+    },
+    {
+      "kind": "move",
+      "shot": "s13",
+      "from": 11.38,
+      "to": 11.96,
+      "why": "a breath of movement so the picture is alive"
+    },
+    {
+      "kind": "move",
+      "shot": "s14",
+      "from": 12,
+      "to": 12.58,
+      "why": "a breath of movement so the picture is alive"
+    },
+    {
+      "kind": "move",
+      "shot": "s15",
+      "from": 12.58,
+      "to": 13.17,
+      "why": "a breath of movement so the picture is alive"
+    },
+    {
+      "kind": "move",
+      "shot": "s16",
+      "from": 13.17,
+      "to": 13.79,
+      "why": "a breath of movement so the picture is alive"
+    },
+    {
+      "kind": "move",
+      "shot": "s17",
+      "from": 13.79,
+      "to": 14.38,
+      "why": "a breath of movement so the picture is alive"
+    },
+    {
+      "kind": "move",
+      "shot": "s18",
+      "from": 14.38,
+      "to": 14.96,
+      "why": "a breath of movement so the picture is alive"
+    },
+    {
+      "kind": "move",
+      "shot": "s19",
+      "from": 15,
+      "to": 15.58,
+      "why": "a breath of movement so the picture is alive"
+    },
+    {
+      "kind": "move",
+      "shot": "s20",
+      "from": 15.58,
+      "to": 16.17,
+      "why": "a breath of movement so the picture is alive"
+    },
+    {
+      "kind": "move",
+      "shot": "s21",
+      "from": 16.17,
+      "to": 16.79,
+      "why": "a breath of movement so the picture is alive"
+    },
+    {
+      "kind": "move",
+      "shot": "s22",
+      "from": 16.79,
+      "to": 17.08,
+      "why": "a breath of movement so the picture is alive"
+    },
+    {
+      "kind": "move",
+      "shot": "s23",
+      "from": 17.08,
+      "to": 17.38,
+      "why": "a breath of movement so the picture is alive"
+    },
+    {
+      "kind": "move",
+      "shot": "s24",
+      "from": 17.38,
+      "to": 17.67,
+      "why": "a breath of movement so the picture is alive"
+    },
+    {
+      "kind": "move",
+      "shot": "s25",
+      "from": 17.67,
+      "to": 17.96,
+      "why": "a breath of movement so the picture is alive"
+    },
+    {
+      "kind": "move",
+      "shot": "s26",
+      "from": 18,
+      "to": 18.29,
+      "why": "a breath of movement so the picture is alive"
+    },
+    {
+      "kind": "move",
+      "shot": "s27",
+      "from": 18.29,
+      "to": 18.58,
+      "why": "a breath of movement so the picture is alive"
+    },
+    {
+      "kind": "move",
+      "shot": "s28",
+      "from": 18.58,
+      "to": 18.88,
+      "why": "a breath of movement so the picture is alive"
+    },
+    {
+      "kind": "move",
+      "shot": "s29",
+      "from": 18.88,
+      "to": 19.17,
+      "why": "a breath of movement so the picture is alive"
+    },
+    {
+      "kind": "move",
+      "shot": "s30",
+      "from": 19.17,
+      "to": 23.96,
+      "why": "a breath of movement so the picture is alive"
+    }
+  ]
+}

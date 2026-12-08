@@ -20,7 +20,9 @@ export function planBeds(film, shots = []) {
   const style = film.style.json;
   const beds = [];
   const room = film.settings.sound?.bed ?? style.sound?.bed;
-  if (room) beds.push({ id: 'room', sound: room, from: 'film.start', to: 'film.end', fadeIn: 1, fadeOut: 2, gainDb: 12, why: 'the room the story is told in, so silence is never dead air' });
+  // synth:room sits near -60 dBFS so +12 dB brings it to -48 dBFS; pack:/user: beds are levelled near -26 dBFS RMS
+  const roomGain = room === 'synth:room' ? 12 : -22;
+  if (room) beds.push({ id: 'room', sound: room, from: 'film.start', to: 'film.end', fadeIn: 1, fadeOut: 2, gainDb: roomGain, why: 'the room the story is told in, so silence is never dead air' });
   const atmo = style.atmosphere ?? {};
   for (const shot of shots) {
     for (const kind of shot.air ?? []) {

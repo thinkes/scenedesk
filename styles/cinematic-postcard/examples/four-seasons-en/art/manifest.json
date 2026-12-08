@@ -1,0 +1,406 @@
+{
+  "assets": {
+    "p01-dawn-mist": {
+      "file": "p01-dawn-mist.jpg",
+      "size": [
+        1920,
+        1080
+      ],
+      "provider": "found",
+      "source": "Wikimedia Commons (Unsplash CC0)",
+      "title": "Mist over hilly countryside",
+      "licence": "CC0-1.0",
+      "credit": "Ricardo Gomez Angel ripato via Wikimedia Commons (CC0 1.0)",
+      "url": "https://commons.wikimedia.org/wiki/File%3AMist_over_hilly_countryside_(Unsplash).jpg",
+      "description": "Mist drifting across rolling green spring hills at dawn"
+    },
+    "p02-cherry-sky": {
+      "file": "p02-cherry-sky.jpg",
+      "size": [
+        1920,
+        1080
+      ],
+      "provider": "found",
+      "source": "Wikimedia Commons (Unsplash CC0)",
+      "title": "Cherry-blossom-sky",
+      "licence": "CC0-1.0",
+      "credit": "Jongjit Pramchom jongjuak via Wikimedia Commons (CC0 1.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Cherry-blossom-sky_(Unsplash).jpg",
+      "description": "Pink cherry blossoms stretching across a clear spring sky"
+    },
+    "p03-tea-hills": {
+      "file": "p03-tea-hills.jpg",
+      "size": [
+        1920,
+        1080
+      ],
+      "provider": "found",
+      "source": "Wikimedia Commons (Unsplash CC0)",
+      "title": "Amidst the Tea Gardens",
+      "licence": "CC0-1.0",
+      "credit": "Vivek Kumar kumarvivek0811 via Wikimedia Commons (CC0 1.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Amidst_the_Tea_Gardens_(Unsplash).jpg",
+      "description": "Sunlit emerald tea terraces veiled in warm spring mist"
+    },
+    "p04-spring-meadow": {
+      "file": "p04-spring-meadow.jpg",
+      "size": [
+        1920,
+        1080
+      ],
+      "provider": "found",
+      "source": "Wikimedia Commons (Unsplash CC0)",
+      "title": "White flower field",
+      "licence": "CC0-1.0",
+      "credit": "Alexandru Tudorache andurache via Wikimedia Commons (CC0 1.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:White_flower_field_(Unsplash).jpg",
+      "description": "Golden backlit white spring wildflowers across a sunlit valley"
+    },
+    "p05-pink-canopy": {
+      "file": "p05-pink-canopy.jpg",
+      "size": [
+        1920,
+        1080
+      ],
+      "provider": "found",
+      "source": "Wikimedia Commons (Unsplash CC0)",
+      "title": "Cherry BLOSSOM",
+      "licence": "CC0-1.0",
+      "credit": "Débora Rousse debora_rousse via Wikimedia Commons (CC0 1.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Cherry_BLOSSOM_(Unsplash).jpg",
+      "description": "Vibrant pink cherry blossom canopy in full spring bloom"
+    },
+    "p06-sunflowers": {
+      "file": "p06-sunflowers.jpg",
+      "size": [
+        1920,
+        1080
+      ],
+      "provider": "found",
+      "source": "Wikimedia Commons (Unsplash CC0)",
+      "title": "Sunflowers field",
+      "licence": "CC0-1.0",
+      "credit": "Aleksandr Eremin notevilbird via Wikimedia Commons (CC0 1.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Sunflowers_field_(Unsplash).jpg",
+      "description": "Radiant summer sunflowers rising into a bright blue sky"
+    },
+    "p07-ocean-wave": {
+      "file": "p07-ocean-wave.jpg",
+      "size": [
+        1920,
+        1080
+      ],
+      "provider": "agent",
+      "model": "image-generator",
+      "licence": "generated",
+      "description": "Emerald backlit summer ocean wave crest in 35mm light"
+    },
+    "p08-alpine-lake": {
+      "file": "p08-alpine-lake.jpg",
+      "size": [
+        1920,
+        1080
+      ],
+      "provider": "found",
+      "source": "Wikimedia Commons (Unsplash CC0)",
+      "title": "Mountain lake in the summer",
+      "licence": "CC0-1.0",
+      "credit": "Jaser Cervantes jacerv via Wikimedia Commons (CC0 1.0)",
+      "url": "https://commons.wikimedia.org/wiki/File%3AMountain_lake_in_the_summer_(Unsplash).jpg",
+      "description": "Turquoise summer mountain lake winding between sunlit ridges"
+    },
+    "p09-ocean-sunset": {
+      "file": "p09-ocean-sunset.jpg",
+      "size": [
+        1920,
+        1080
+      ],
+      "provider": "found",
+      "source": "Wikimedia Commons (Unsplash CC0)",
+      "title": "New Shoreham sunset.",
+      "licence": "CC0-1.0",
+      "credit": "Sam Wheeler mrsamwheeler via Wikimedia Commons (CC0 1.0)",
+      "url": "https://commons.wikimedia.org/wiki/File%3ANew_Shoreham_sunset._(Unsplash).jpg",
+      "description": "Golden summer sunset reflecting across calm ocean waters"
+    },
+    "p10-autumn-aerial": {
+      "file": "p10-autumn-aerial.jpg",
+      "size": [
+        1920,
+        1080
+      ],
+      "provider": "found",
+      "source": "Wikimedia Commons (Unsplash CC0)",
+      "title": "Aerial view of a forest road",
+      "licence": "CC0-1.0",
+      "credit": "Aaron Burden aaronburden via Wikimedia Commons (CC0 1.0)",
+      "url": "https://commons.wikimedia.org/wiki/File%3AAerial_view_of_a_forest_road_(Unsplash).jpg",
+      "description": "Aerial view of a quiet road slicing through fiery autumn forest"
+    },
+    "p11-red-maple": {
+      "file": "p11-red-maple.jpg",
+      "size": [
+        1920,
+        1080
+      ],
+      "provider": "found",
+      "source": "Wikimedia Commons (Unsplash CC0)",
+      "title": "Kamakura maple leaves",
+      "licence": "CC0-1.0",
+      "credit": "Jérôme Prax jeromeprax via Wikimedia Commons (CC0 1.0)",
+      "url": "https://commons.wikimedia.org/wiki/File%3AKamakura_maple_leaves_(Unsplash).jpg",
+      "description": "Backlit crimson Japanese maple leaves glowing in autumn sunlight"
+    },
+    "p12-autumn-road": {
+      "file": "p12-autumn-road.jpg",
+      "size": [
+        1920,
+        1080
+      ],
+      "provider": "found",
+      "source": "Wikimedia Commons (Unsplash CC0)",
+      "title": "Autumn road",
+      "licence": "CC0-1.0",
+      "credit": "Patrick Tomasso impatrickt via Wikimedia Commons (CC0 1.0)",
+      "url": "https://commons.wikimedia.org/wiki/File%3AAutumn_road_(Unsplash).jpg",
+      "description": "Quiet autumn road vanishing into golden forest mist"
+    },
+    "p13-autumn-lake": {
+      "file": "p13-autumn-lake.jpg",
+      "size": [
+        1920,
+        1080
+      ],
+      "provider": "found",
+      "source": "Wikimedia Commons (Unsplash CC0)",
+      "title": "Secret Spot in Slovenia",
+      "licence": "CC0-1.0",
+      "credit": "Sašo Tušar sasotusar via Wikimedia Commons (CC0 1.0)",
+      "url": "https://commons.wikimedia.org/wiki/File%3ASecret_Spot_in_Slovenia_(Unsplash).jpg",
+      "description": "Amber autumn trees and cabin mirrored in calm emerald water"
+    },
+    "p14-winter-pines": {
+      "file": "p14-winter-pines.jpg",
+      "size": [
+        1920,
+        1080
+      ],
+      "provider": "found",
+      "source": "Wikimedia Commons (Unsplash CC0)",
+      "title": "Pine-lined road in the winter",
+      "licence": "CC0-1.0",
+      "credit": "John Salzarulo johnsalzarulo via Wikimedia Commons (CC0 1.0)",
+      "url": "https://commons.wikimedia.org/wiki/File%3APine-lined_road_in_the_winter_(Unsplash).jpg",
+      "description": "Snow-laden winter pines lining a silent mountain road"
+    },
+    "p15-alpenglow-peak": {
+      "file": "p15-alpenglow-peak.jpg",
+      "size": [
+        1920,
+        1080
+      ],
+      "provider": "found",
+      "source": "Wikimedia Commons (Unsplash CC0)",
+      "title": "Snowy Mountain",
+      "licence": "CC0-1.0",
+      "credit": "Alexandre Godreau alexandre_godreau via Wikimedia Commons (CC0 1.0)",
+      "url": "https://commons.wikimedia.org/wiki/File%3ASnowy_Mountain_(Unsplash).jpg",
+      "description": "Pastel rose alpenglow over distant snowy mountain peaks"
+    },
+    "p16-winter-tea": {
+      "file": "p16-winter-tea.jpg",
+      "size": [
+        1920,
+        1080
+      ],
+      "provider": "agent",
+      "model": "image-generator",
+      "licence": "generated",
+      "description": "Hands warming around a steaming cup of tea by a snowy dawn window"
+    },
+    "p17-mirror-lake": {
+      "file": "p17-mirror-lake.jpg",
+      "size": [
+        1920,
+        1080
+      ],
+      "provider": "found",
+      "source": "Wikimedia Commons (Unsplash CC0)",
+      "title": "The Fight between Fall and Winter",
+      "licence": "CC0-1.0",
+      "credit": "Martin Sattler martinsattler via Wikimedia Commons (CC0 1.0)",
+      "url": "https://commons.wikimedia.org/wiki/File%3AThe_Fight_between_Fall_and_Winter_(Unsplash).jpg",
+      "description": "Snow-dusted peaks reflected across a still alpine winter lake"
+    },
+    "p18-mist-slope": {
+      "file": "p18-mist-slope.jpg",
+      "size": [
+        1920,
+        1080
+      ],
+      "provider": "found",
+      "source": "Wikimedia Commons (Unsplash CC0)",
+      "title": "Into the Mist",
+      "licence": "CC0-1.0",
+      "credit": "Joshua Sortino sortino via Wikimedia Commons (CC0 1.0)",
+      "url": "https://commons.wikimedia.org/wiki/File%3AInto_the_Mist_(Unsplash).jpg",
+      "description": "Lush emerald spring mountain slope rising into luminous clouds"
+    },
+    "p19-summer-surf": {
+      "file": "p19-summer-surf.jpg",
+      "size": [
+        1920,
+        1080
+      ],
+      "provider": "found",
+      "source": "Wikimedia Commons (Unsplash CC0)",
+      "title": "A surfer surfing on the ocean",
+      "licence": "CC0-1.0",
+      "credit": "Ben Warren wazzastudio via Wikimedia Commons (CC0 1.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:A_surfer_surfing_on_the_ocean_(Unsplash).jpg",
+      "description": "Surfer gliding through the barrel of a turquoise summer wave"
+    },
+    "p20-autumn-fire": {
+      "file": "p20-autumn-fire.jpg",
+      "size": [
+        1920,
+        1080
+      ],
+      "provider": "agent",
+      "model": "image-generator",
+      "licence": "generated",
+      "description": "Glowing autumn hearth embers and rising pinewood sparks"
+    },
+    "p21-winter-moon": {
+      "file": "p21-winter-moon.jpg",
+      "size": [
+        1920,
+        1080
+      ],
+      "provider": "agent",
+      "model": "image-generator",
+      "licence": "generated",
+      "description": "Full winter moon poised above a dark snow-dusted mountain ridge"
+    },
+    "p22-white-blossom": {
+      "file": "p22-white-blossom.jpg",
+      "size": [
+        1920,
+        1080
+      ],
+      "provider": "found",
+      "source": "Wikimedia Commons (Unsplash CC0)",
+      "title": "Springtime white blossom",
+      "licence": "CC0-1.0",
+      "credit": "Katherine McCormack kathymacky via Wikimedia Commons (CC0 1.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Springtime_white_blossom_(Unsplash).jpg",
+      "description": "Fresh white spring blossoms framed against deep green leaves"
+    },
+    "p23-ocean-ripple": {
+      "file": "p23-ocean-ripple.jpg",
+      "size": [
+        1920,
+        1080
+      ],
+      "provider": "found",
+      "source": "Wikimedia Commons (Unsplash CC0)",
+      "title": "Ocean waves rippling",
+      "licence": "CC0-1.0",
+      "credit": "Tim Marshall timmarshall via Wikimedia Commons (CC0 1.0)",
+      "url": "https://commons.wikimedia.org/wiki/File%3AOcean_waves_rippling_(Unsplash).jpg",
+      "description": "Deep sapphire-teal rippling summer ocean surface"
+    },
+    "p24-gold-canopy": {
+      "file": "p24-gold-canopy.jpg",
+      "size": [
+        1920,
+        1080
+      ],
+      "provider": "found",
+      "source": "Wikimedia Commons (Unsplash CC0)",
+      "title": "Autumn forest canopy",
+      "licence": "CC0-1.0",
+      "credit": "Andrew Preble apreble via Wikimedia Commons (CC0 1.0)",
+      "url": "https://commons.wikimedia.org/wiki/File%3AAutumn_forest_canopy_(Unsplash).jpg",
+      "description": "Golden autumn forest canopy soaring upward against blue sky"
+    },
+    "p25-tirol-peaks": {
+      "file": "p25-tirol-peaks.jpg",
+      "size": [
+        1920,
+        1080
+      ],
+      "provider": "found",
+      "source": "Wikimedia Commons (Unsplash CC0)",
+      "title": "Snowy mountains in Tirol, Austria",
+      "licence": "CC0-1.0",
+      "credit": "Bart Prins bartprins via Wikimedia Commons (CC0 1.0)",
+      "url": "https://commons.wikimedia.org/wiki/File%3ASnowy_mountains_in_Tirol%2C_Austria_(Unsplash).jpg",
+      "description": "Sunlit snow-capped Tirol peak above a dark winter spruce valley"
+    },
+    "p26-meadow-bloom": {
+      "file": "p26-meadow-bloom.jpg",
+      "size": [
+        1920,
+        1080
+      ],
+      "provider": "found",
+      "source": "Wikimedia Commons (Unsplash CC0)",
+      "title": "Tiny white flowers in the meadow",
+      "licence": "CC0-1.0",
+      "credit": "Ashley Rowe ashelizabethphotos via Wikimedia Commons (CC0 1.0)",
+      "url": "https://commons.wikimedia.org/wiki/File%3ATiny_white_flowers_in_the_meadow_(Unsplash).jpg",
+      "description": "Delicate spring wildflowers glowing in warm evening meadow light"
+    },
+    "p27-golden-dune": {
+      "file": "p27-golden-dune.jpg",
+      "size": [
+        1920,
+        1080
+      ],
+      "provider": "agent",
+      "model": "image-generator",
+      "licence": "generated",
+      "description": "Sunlit golden summer sand dune curving against an azure sky"
+    },
+    "p28-mountain-pass": {
+      "file": "p28-mountain-pass.jpg",
+      "size": [
+        1920,
+        1080
+      ],
+      "provider": "found",
+      "source": "Wikimedia Commons (Unsplash CC0)",
+      "title": "Autumn road into the mountains",
+      "licence": "CC0-1.0",
+      "credit": "Jordan Whitt jwwhitt via Wikimedia Commons (CC0 1.0)",
+      "url": "https://commons.wikimedia.org/wiki/File%3AAutumn_road_into_the_mountains_(Unsplash).jpg",
+      "description": "Winding autumn mountain pass glowing in deep amber dusk"
+    },
+    "p29-cloud-valley": {
+      "file": "p29-cloud-valley.jpg",
+      "size": [
+        1920,
+        1080
+      ],
+      "provider": "found",
+      "source": "Wikimedia Commons (Unsplash CC0)",
+      "title": "Rolling Fog",
+      "licence": "CC0-1.0",
+      "credit": "Medena Rosa daisy66 via Wikimedia Commons (CC0 1.0)",
+      "url": "https://commons.wikimedia.org/wiki/File%3ARolling_Fog_(Unsplash).jpg",
+      "description": "Snowy winter ridges descending into a rolling sea of valley fog"
+    },
+    "p30-summit-dawn": {
+      "file": "p30-summit-dawn.jpg",
+      "size": [
+        1920,
+        1080
+      ],
+      "provider": "agent",
+      "model": "image-generator",
+      "licence": "generated",
+      "description": "Himalayan snow summits rising above an endless golden sea of morning clouds"
+    }
+  }
+}
