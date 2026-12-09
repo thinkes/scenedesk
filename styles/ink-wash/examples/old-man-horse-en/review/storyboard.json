@@ -4,8 +4,8 @@
    "n": 1,
    "id": "s01",
    "start": 0,
-   "end": 6.57,
-   "duration": 6.57,
+   "end": 3.99,
+   "duration": 3.99,
    "chapter": {
     "id": "c1",
     "title": "Lost"
@@ -16,7 +16,7 @@
    "narration": [
     {
      "id": "l01",
-     "text": "Long ago, on China's northern frontier, an old man's horse ran away across the border.",
+     "text": "Long ago in China, an old man lost his horse.",
      "continues": false
     }
    ],
@@ -29,7 +29,7 @@
       "why": "the whole place first, so the viewer knows where we are"
      },
      {
-      "t": 6.57,
+      "t": 3.99,
       "why": "then in, toward what the story is about"
      }
     ]
@@ -54,6 +54,7 @@
     }
    ],
    "transition": null,
+   "cut": null,
    "sound": {},
    "music": [
     "score"
@@ -62,9 +63,9 @@
   {
    "n": 2,
    "id": "s02",
-   "start": 6.57,
-   "end": 13,
-   "duration": 6.43,
+   "start": 3.99,
+   "end": 8.04,
+   "duration": 4.05,
    "chapter": {
     "id": "c1",
     "title": "Lost"
@@ -73,11 +74,6 @@
    "size": "medium",
    "angle": "eye",
    "narration": [
-    {
-     "id": "l02",
-     "text": "His neighbours came to comfort him.",
-     "continues": false
-    },
     {
      "id": "l03",
      "text": "But the old man said: how do you know this isn't good luck?",
@@ -92,11 +88,11 @@
     "move": "pushes in 1%",
     "why": [
      {
-      "t": 6.57,
+      "t": 3.99,
       "why": "hold on the picture while it is spoken about"
      },
      {
-      "t": 13,
+      "t": 8.04,
       "why": "a breath of movement so the picture is alive"
      }
     ]
@@ -105,7 +101,7 @@
     "changes": "steady",
     "why": [
      {
-      "t": 6.57,
+      "t": 3.99,
       "why": "plain daylight: nothing to remark on"
      }
     ]
@@ -116,6 +112,7 @@
    },
    "weather": [],
    "transition": null,
+   "cut": null,
    "sound": {
     "brush": 1,
     "write": 4
@@ -127,8 +124,8 @@
   {
    "n": 3,
    "id": "s03",
-   "start": 13,
-   "end": 18.89,
+   "start": 8.04,
+   "end": 13.93,
    "duration": 5.89,
    "chapter": {
     "id": "c2",
@@ -149,11 +146,11 @@
     "move": "pans left 220 px",
     "why": [
      {
-      "t": 13,
+      "t": 8.04,
       "why": "with the subject as it sets off"
      },
      {
-      "t": 18.89,
+      "t": 13.93,
       "why": "keep pace with the subject"
      }
     ]
@@ -162,11 +159,11 @@
     "changes": "changes",
     "why": [
      {
-      "t": 13,
+      "t": 8.04,
       "why": "dawn: cool and low, the day not begun"
      },
      {
-      "t": 18.89,
+      "t": 13.93,
       "why": "the sun comes up and warms the paper"
      }
     ]
@@ -187,6 +184,7 @@
     "means": "time",
     "why": "months pass: winter goes by off screen"
    },
+   "cut": null,
    "sound": {
     "transition:ink-bloom": 1
    },
@@ -197,8 +195,8 @@
   {
    "n": 4,
    "id": "s04",
-   "start": 18.89,
-   "end": 26.18,
+   "start": 13.93,
+   "end": 21.22,
    "duration": 7.29,
    "chapter": {
     "id": "c2",
@@ -224,11 +222,11 @@
     "move": "pans right 280 px, pushes in 5%",
     "why": [
      {
-      "t": 18.89,
+      "t": 13.93,
       "why": "the neighbours crowd round the new horse"
      },
      {
-      "t": 24.41,
+      "t": 19.45,
       "why": "the eye finds the old man, apart, as he answers"
      }
     ]
@@ -237,7 +235,7 @@
     "changes": "steady",
     "why": [
      {
-      "t": 18.89,
+      "t": 13.93,
       "why": "plain daylight: nothing to remark on"
      }
     ]
@@ -248,6 +246,7 @@
    },
    "weather": [],
    "transition": null,
+   "cut": null,
    "sound": {},
    "music": [
     "score"
@@ -256,8 +255,8 @@
   {
    "n": 5,
    "id": "s05",
-   "start": 26.18,
-   "end": 33.31,
+   "start": 21.22,
+   "end": 28.35,
    "duration": 7.13,
    "chapter": {
     "id": "c3",
@@ -283,15 +282,15 @@
     "move": "pans right 400 px",
     "why": [
      {
-      "t": 26.18,
+      "t": 21.22,
       "why": "with the rider as he sets off"
      },
      {
-      "t": 30.73,
+      "t": 25.77,
       "why": "keep pace with the galloping horse"
      },
      {
-      "t": 31.33,
+      "t": 26.37,
       "why": "the horse stops; so does the camera"
      }
     ]
@@ -300,35 +299,35 @@
     "changes": "changes",
     "why": [
      {
-      "t": 26.18,
+      "t": 21.22,
       "why": "plain daylight: nothing to remark on"
      },
      {
-      "t": 32.05,
+      "t": 27.09,
       "why": "daylight on the ride"
      },
      {
-      "t": 32.35,
+      "t": 27.39,
       "why": "dim the frozen picture while we point"
      },
      {
-      "t": 33.96,
+      "t": 29,
       "why": "back to the day"
      }
     ]
    },
    "time": {
     "notes": [
-     "freeze at 32.35 s",
-     "freeze at 33.56 s"
+     "freeze at 27.39 s",
+     "freeze at 28.6 s"
     ],
     "why": [
      {
-      "t": 32.35,
+      "t": 27.39,
       "why": "freeze on the fall: this is the turn"
      },
      {
-      "t": 33.96,
+      "t": 29,
       "why": "and the story goes on"
      }
     ]
@@ -340,6 +339,7 @@
     }
    ],
    "transition": null,
+   "cut": null,
    "sound": {
     "gallop": 2,
     "fall": 1,
@@ -352,8 +352,8 @@
   {
    "n": 6,
    "id": "s06",
-   "start": 33.31,
-   "end": 40.85,
+   "start": 28.35,
+   "end": 35.89,
    "duration": 7.54,
    "chapter": {
     "id": "c3",
@@ -382,11 +382,11 @@
     "move": "pushes in 1%",
     "why": [
      {
-      "t": 33.31,
+      "t": 28.35,
       "why": "hold on the picture while it is spoken about"
      },
      {
-      "t": 40.85,
+      "t": 35.89,
       "why": "a breath of movement so the picture is alive"
      }
     ]
@@ -395,7 +395,7 @@
     "changes": "steady",
     "why": [
      {
-      "t": 33.31,
+      "t": 28.35,
       "why": "overcast: flat and cool, nothing shines"
      }
     ]
@@ -406,6 +406,7 @@
    },
    "weather": [],
    "transition": null,
+   "cut": null,
    "sound": {
     "brush": 1,
     "write": 4
@@ -417,8 +418,8 @@
   {
    "n": 7,
    "id": "s07",
-   "start": 40.85,
-   "end": 48.8,
+   "start": 35.89,
+   "end": 43.84,
    "duration": 7.95,
    "chapter": {
     "id": "c4",
@@ -444,11 +445,11 @@
     "move": "pans left 520 px",
     "why": [
      {
-      "t": 40.85,
+      "t": 35.89,
       "why": "the first station"
      },
      {
-      "t": 47.2,
+      "t": 42.24,
       "why": "on along the scroll to the next station"
      }
     ]
@@ -457,7 +458,7 @@
     "changes": "steady",
     "why": [
      {
-      "t": 40.85,
+      "t": 35.89,
       "why": "dusk: warm, low, the day ending"
      }
     ]
@@ -473,6 +474,7 @@
     "means": "chapter",
     "why": "war comes: the story stops being about luck"
    },
+   "cut": null,
    "sound": {
     "transition:brush-sweep": 1,
     "war-drums": 1,
@@ -485,8 +487,8 @@
   {
    "n": 8,
    "id": "s08",
-   "start": 48.8,
-   "end": 52.42,
+   "start": 43.84,
+   "end": 47.46,
    "duration": 3.62,
    "chapter": {
     "id": "c4",
@@ -513,7 +515,7 @@
     "changes": "steady",
     "why": [
      {
-      "t": 48.8,
+      "t": 43.84,
       "why": "plain paper: only the count"
      }
     ]
@@ -524,6 +526,7 @@
    },
    "weather": [],
    "transition": null,
+   "cut": null,
    "sound": {
     "tap": 10,
     "write": 1
@@ -535,8 +538,8 @@
   {
    "n": 9,
    "id": "s09",
-   "start": 52.42,
-   "end": 57.08,
+   "start": 47.46,
+   "end": 52.12,
    "duration": 4.66,
    "chapter": {
     "id": "c4",
@@ -557,11 +560,11 @@
     "move": "pans right 80 px, pushes in 5%",
     "why": [
      {
-      "t": 52.42,
+      "t": 47.46,
       "why": "just off the subject"
      },
      {
-      "t": 54.92,
+      "t": 49.96,
       "why": "the eye finds the subject and rests on it"
      }
     ]
@@ -570,7 +573,7 @@
     "changes": "steady",
     "why": [
      {
-      "t": 52.42,
+      "t": 47.46,
       "why": "night: one lamp, and only what it lights matters"
      }
     ]
@@ -586,6 +589,7 @@
     }
    ],
    "transition": null,
+   "cut": null,
    "sound": {},
    "music": [
     "score"
@@ -594,8 +598,8 @@
   {
    "n": 10,
    "id": "s10",
-   "start": 57.08,
-   "end": 59.58,
+   "start": 52.12,
+   "end": 54.62,
    "duration": 2.5,
    "chapter": {
     "id": "c4",
@@ -610,11 +614,11 @@
     "move": "pushes in 1%",
     "why": [
      {
-      "t": 57.08,
+      "t": 52.12,
       "why": "hold on the picture while it is spoken about"
      },
      {
-      "t": 59.58,
+      "t": 54.62,
       "why": "a breath of movement so the picture is alive"
      }
     ]
@@ -623,7 +627,7 @@
     "changes": "steady",
     "why": [
      {
-      "t": 57.08,
+      "t": 52.12,
       "why": "overcast: flat and cool, nothing shines"
      }
     ]
@@ -639,6 +643,7 @@
     }
    ],
    "transition": null,
+   "cut": null,
    "sound": {},
    "music": [
     "score"
@@ -647,8 +652,8 @@
   {
    "n": 11,
    "id": "s11",
-   "start": 59.58,
-   "end": 65.51,
+   "start": 54.62,
+   "end": 60.55,
    "duration": 5.93,
    "chapter": {
     "id": "c5",
@@ -683,7 +688,7 @@
     "changes": "steady",
     "why": [
      {
-      "t": 59.58,
+      "t": 54.62,
       "why": "plain paper: the chain of events"
      }
     ]
@@ -694,6 +699,7 @@
    },
    "weather": [],
    "transition": null,
+   "cut": null,
    "sound": {
     "brush": 7,
     "write": 4
@@ -705,8 +711,8 @@
   {
    "n": 12,
    "id": "s12",
-   "start": 65.51,
-   "end": 81.11,
+   "start": 60.55,
+   "end": 76.15,
    "duration": 15.6,
    "chapter": {
     "id": "c5",
@@ -734,11 +740,11 @@
     "move": "pans left 120 px",
     "why": [
      {
-      "t": 65.51,
+      "t": 60.55,
       "why": "near, not yet at, a view we have seen"
      },
      {
-      "t": 81.11,
+      "t": 76.15,
       "why": "back to that view, which now means something else"
      }
     ]
@@ -747,11 +753,11 @@
     "changes": "changes",
     "why": [
      {
-      "t": 65.51,
+      "t": 60.55,
       "why": "dawn: cool and low, the day not begun"
      },
      {
-      "t": 81.11,
+      "t": 76.15,
       "why": "the sun comes up and warms the paper"
      }
     ]
@@ -772,6 +778,7 @@
     "means": "time",
     "why": "peace returns, and two thousand years go by"
    },
+   "cut": null,
    "sound": {
     "transition:mist-dissolve": 1,
     "write": 1,
@@ -784,8 +791,8 @@
  ],
  "summary": {
   "shots": 12,
-  "duration": 81.11,
-  "meanShot": 6.76,
+  "duration": 76.15,
+  "meanShot": 6.35,
   "shortest": 2.5,
   "longest": 15.6,
   "sizes": {
@@ -799,7 +806,7 @@
    "high": 1
   },
   "transitions": 3,
-  "transitionsPerMinute": 2.22,
+  "transitionsPerMinute": 2.36,
   "unnarrated": [
    "s10"
   ],

@@ -49,7 +49,15 @@ defineFilm({
     },
     {
       id: 's05', from: 'l05', module: './shots/s05.js', scene: 'brewery', size: 'medium', angle: 'top',
-      camera: await use('camera', 'settle-on', { dx: -55, push: 0.04 }, s05),
+      camera: [
+        ...(await use('camera', 'settle-on', { dx: -55, push: 0.04 }, s05)),
+        // then, from where settle-on landed, a breath further in while l06 counts the brewery's workers
+        ...(await use('camera', 'hold-breathe', { push: 0.03 }, part('l06', 'l07'))).map((key) => ({
+          ...key,
+          push: 0.04 + key.push,
+          ...(key.push > 0 ? { why: 'push in a little to read the count while it is spoken' } : {}),
+        })),
+      ],
       light: await use('light', 'day', {}, s05),
     },
     {

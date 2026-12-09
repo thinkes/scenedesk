@@ -7,8 +7,8 @@
       "id": "side-by-side:left:title",
       "text": "They said",
       "role": "label",
-      "t": 10.4,
-      "ratio": 8.99,
+      "t": 6.31,
+      "ratio": 9.13,
       "need": 4.5,
       "status": "pass"
     },
@@ -16,8 +16,8 @@
       "id": "verdict-left",
       "text": "Bad luck",
       "role": "title",
-      "t": 11.08,
-      "ratio": 10.41,
+      "t": 6.6,
+      "ratio": 10.11,
       "need": 3,
       "status": "pass"
     },
@@ -25,8 +25,8 @@
       "id": "side-by-side:right:title",
       "text": "He said",
       "role": "label",
-      "t": 10.73,
-      "ratio": 9.88,
+      "t": 6.46,
+      "ratio": 9.8,
       "need": 4.5,
       "status": "pass"
     },
@@ -34,8 +34,8 @@
       "id": "verdict-right",
       "text": "Good luck?",
       "role": "title",
-      "t": 12.79,
-      "ratio": 9.95,
+      "t": 7.81,
+      "ratio": 10.08,
       "need": 3,
       "status": "pass"
     },
@@ -43,7 +43,7 @@
       "id": "side-by-side:left:title",
       "text": "They said",
       "role": "label",
-      "t": 37.88,
+      "t": 32.9,
       "ratio": 7.92,
       "need": 4.5,
       "status": "pass"
@@ -52,8 +52,8 @@
       "id": "verdict-left-2",
       "text": "Terrible luck",
       "role": "title",
-      "t": 38.83,
-      "ratio": 8.32,
+      "t": 33.85,
+      "ratio": 8.35,
       "need": 3,
       "status": "pass"
     },
@@ -61,8 +61,8 @@
       "id": "side-by-side:right:title",
       "text": "He said",
       "role": "label",
-      "t": 38.33,
-      "ratio": 8.41,
+      "t": 33.4,
+      "ratio": 8.39,
       "need": 4.5,
       "status": "pass"
     },
@@ -70,7 +70,7 @@
       "id": "verdict-right-2",
       "text": "Good luck?",
       "role": "title",
-      "t": 40.67,
+      "t": 35.69,
       "ratio": 8.68,
       "need": 3,
       "status": "pass"
@@ -79,7 +79,7 @@
       "id": "count:label",
       "text": "9 in 10",
       "role": "label",
-      "t": 52.4,
+      "t": 47.4,
       "ratio": 10.27,
       "need": 4.5,
       "status": "pass"
@@ -88,7 +88,7 @@
       "id": "map:loss",
       "text": "a loss",
       "role": "label",
-      "t": 63,
+      "t": 58.08,
       "ratio": 8.53,
       "need": 4.5,
       "status": "pass"
@@ -97,7 +97,7 @@
       "id": "map:gift",
       "text": "a gift",
       "role": "label",
-      "t": 63.42,
+      "t": 58.44,
       "ratio": 9.42,
       "need": 4.5,
       "status": "pass"
@@ -106,7 +106,7 @@
       "id": "map:fall",
       "text": "a fall",
       "role": "label",
-      "t": 64.25,
+      "t": 59.27,
       "ratio": 8.93,
       "need": 4.5,
       "status": "pass"
@@ -115,7 +115,7 @@
       "id": "map:life",
       "text": "a life",
       "role": "label",
-      "t": 65.1,
+      "t": 60.13,
       "ratio": 9.24,
       "need": 4.5,
       "status": "pass"
@@ -124,7 +124,7 @@
       "id": "title",
       "text": "The Old Man Lost His Horse",
       "role": "title",
-      "t": 79.96,
+      "t": 75,
       "ratio": 10.73,
       "need": 3,
       "status": "pass"

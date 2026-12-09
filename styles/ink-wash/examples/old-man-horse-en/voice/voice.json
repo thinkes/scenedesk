@@ -1,13 +1,13 @@
 {
   "l01": {
-    "key": "51cd765b087bbab96f35cd5d3f43c32d06682f71d64e88be323ae10c8b1835e2",
+    "key": "b4d26f1947267fa36bba1c8515f0115d7deb09425ef788775721696715eaeaed",
     "provider": "system",
     "model": "say:Daniel",
     "voice": "Daniel",
     "words": null,
     "sampleRate": 48000,
-    "duration": 6.0040625,
-    "text": "Long ago, on China's northern frontier, an old man's horse ran away across the border.",
+    "duration": 3.4614375,
+    "text": "Long ago in China, an old man lost his horse.",
     "aligned": {
       "model": "small",
       "in": 0,
@@ -16,143 +16,61 @@
           "text": "Long",
           "start": 0,
           "end": 0.2,
-          "prob": 0.91
+          "prob": 0.805
         },
         {
-          "text": "ago,",
+          "text": "ago",
           "start": 0.2,
-          "end": 0.56,
-          "prob": 0.999
+          "end": 0.44,
+          "prob": 0.997
         },
         {
-          "text": "on",
-          "start": 1,
-          "end": 1.12,
-          "prob": 0.991
+          "text": "in",
+          "start": 0.44,
+          "end": 0.68,
+          "prob": 0.978
         },
         {
-          "text": "China's",
-          "start": 1.12,
-          "end": 1.66,
-          "prob": 0.98
-        },
-        {
-          "text": "northern",
-          "start": 1.66,
-          "end": 1.9,
-          "prob": 0.907
-        },
-        {
-          "text": "frontier,",
-          "start": 1.9,
-          "end": 2.62,
-          "prob": 0.996
+          "text": "China,",
+          "start": 0.68,
+          "end": 1.08,
+          "prob": 0.984
         },
         {
           "text": "an",
-          "start": 3,
-          "end": 3.12,
-          "prob": 0.992
+          "start": 1.42,
+          "end": 1.54,
+          "prob": 0.981
         },
         {
           "text": "old",
-          "start": 3.12,
-          "end": 3.3,
-          "prob": 0.995
-        },
-        {
-          "text": "man's",
-          "start": 3.3,
-          "end": 3.76,
-          "prob": 0.991
-        },
-        {
-          "text": "horse",
-          "start": 3.76,
-          "end": 3.96,
-          "prob": 0.998
-        },
-        {
-          "text": "ran",
-          "start": 3.96,
-          "end": 4.32,
+          "start": 1.54,
+          "end": 1.74,
           "prob": 0.997
         },
         {
-          "text": "away",
-          "start": 4.32,
-          "end": 4.64,
-          "prob": 0.983
-        },
-        {
-          "text": "across",
-          "start": 4.64,
-          "end": 5.02,
+          "text": "man",
+          "start": 1.74,
+          "end": 2,
           "prob": 0.998
         },
         {
-          "text": "the",
-          "start": 5.02,
-          "end": 5.3,
-          "prob": 1
+          "text": "lost",
+          "start": 2,
+          "end": 2.34,
+          "prob": 0.998
         },
         {
-          "text": "border.",
-          "start": 5.3,
-          "end": 5.56,
+          "text": "his",
+          "start": 2.34,
+          "end": 2.58,
           "prob": 0.999
-        }
-      ]
-    }
-  },
-  "l02": {
-    "key": "22e92e397b1400ad9db6d082347a38216d499ab4edaff9051a670963dc300f5c",
-    "provider": "system",
-    "model": "say:Daniel",
-    "voice": "Daniel",
-    "words": null,
-    "sampleRate": 48000,
-    "duration": 2.3306458333333335,
-    "text": "His neighbours came to comfort him.",
-    "aligned": {
-      "model": "small",
-      "in": 0,
-      "words": [
-        {
-          "text": "His",
-          "start": 0,
-          "end": 0.12,
-          "prob": 0.706
         },
         {
-          "text": "neighbours",
-          "start": 0.12,
-          "end": 0.56,
-          "prob": 0.261
-        },
-        {
-          "text": "came",
-          "start": 0.56,
-          "end": 0.88,
-          "prob": 0.997
-        },
-        {
-          "text": "to",
-          "start": 0.88,
-          "end": 1.12,
-          "prob": 0
-        },
-        {
-          "text": "comfort",
-          "start": 1.12,
-          "end": 1.46,
-          "prob": 0.997
-        },
-        {
-          "text": "him.",
-          "start": 1.46,
-          "end": 1.88,
-          "prob": 0.996
+          "text": "horse.",
+          "start": 2.58,
+          "end": 2.9,
+          "prob": 0.998
         }
       ]
     }

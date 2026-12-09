@@ -7,7 +7,7 @@
 // A film's voice: voice/<line>.wav (48 kHz float, mono) and voice/voice.json { <line>: { key, provider, model,
 // words, sampleRate, duration } }. The cache: <user data>/cache/voice/<key>.wav and <key>.json.
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
-import { copyFile, mkdir, readFile, rename, writeFile } from 'node:fs/promises';
+import { copyFile, mkdir, readFile, rename, rm, writeFile } from 'node:fs/promises';
 import { extname, join } from 'node:path';
 import { canonicalJson, sha256 } from '../../lib/hash.mjs';
 import { home, readCredential } from '../../lib/home.mjs';
@@ -240,7 +240,19 @@ export async function materialize(film, voice) {
     if (index[line.id]?.key !== key || !existsSync(join(film.dir, 'voice', `${line.id}.wav`))) {
       await copyFile(wav, join(film.dir, 'voice', `${line.id}.wav`));
     }
-    index[line.id] = { key, provider: lineVoice.provider, model: meta.model, voice: lineVoice.voice, words: meta.words, sampleRate: 48000, duration: meta.duration, text: say };
+    // the same audio keeps what was learned about it (the word times speech recognition found, kept so that a
+    // rebuild need not recognise it again); another audio starts afresh
+    const same = index[line.id]?.key === key ? index[line.id] : {};
+    index[line.id] = { ...same, key, provider: lineVoice.provider, model: meta.model, voice: lineVoice.voice, words: meta.words, sampleRate: 48000, duration: meta.duration, text: say };
+  }
+  // A line taken out of the script takes its made voice with it: the entry, and the copies the cache can make again
+  // (otherwise delivery keeps a FLAC of it and the credits and licence checks still count it). A person's own
+  // recording stays, entry and file, in case the line comes back.
+  const ids = new Set(loadScript(join(film.dir, 'script.json')).lines.map((l) => l.id));
+  for (const [id, entry] of Object.entries(index)) {
+    if (ids.has(id) || entry?.provider === 'recording') continue;
+    for (const ext of ['wav', 'flac']) await rm(join(film.dir, 'voice', `${id}.${ext}`), { force: true });
+    delete index[id];
   }
   await writeFile(indexFile, `${JSON.stringify(index, null, 2)}\n`);
   return missing;

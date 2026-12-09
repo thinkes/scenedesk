@@ -10,8 +10,8 @@
     {"id": "c6", "title": "原文"}
   ],
   "lines": [
-    {"id": "z01", "chapter": "c1", "text": "塞翁失马，焉知非福。这句话，你一定听过。", "screen": ["塞翁失马", "焉知非福"]},
-    {"id": "z02", "chapter": "c1", "text": "可这个故事的后半段，很少有人讲完。", "marks": [{"kind": "hook", "phrase": "很少有人讲完"}], "pauseAfter": 0.6},
+    {"id": "z01", "chapter": "c1", "text": "塞翁失马，焉知非福，你一定听过。", "screen": ["塞翁失马", "焉知非福"]},
+    {"id": "z02", "chapter": "c1", "text": "可故事的后半段，很少有人讲完。", "marks": [{"kind": "hook", "phrase": "很少有人讲完"}], "pauseAfter": 0.6},
     {"id": "z03", "chapter": "c2", "text": "两千多年前，边塞上住着一位老人。"},
     {"id": "z04", "chapter": "c2", "text": "一天，他家的马无缘无故跑了，跑到了塞外。"},
     {"id": "z05", "chapter": "c2", "text": "邻居们都来安慰他。", "screen": ["是祸"]},

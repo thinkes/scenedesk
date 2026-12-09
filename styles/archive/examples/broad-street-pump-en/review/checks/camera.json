@@ -1,7 +1,7 @@
 {
   "name": "camera",
   "status": "pass",
-  "summary": "8 move(s), all within 274 px/s",
+  "summary": "9 move(s), all within 274 px/s",
   "items": [
     {
       "kind": "move",
@@ -37,6 +37,13 @@
       "from": 28.04,
       "to": 30.54,
       "why": "the eye finds the subject and rests on it"
+    },
+    {
+      "kind": "move",
+      "shot": "s05",
+      "from": 35.79,
+      "to": 44,
+      "why": "push in a little to read the count while it is spoken"
     },
     {
       "kind": "move",

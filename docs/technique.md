@@ -42,7 +42,9 @@ cost. `voice synth` makes the lines (cached by their text and voice, so an uncha
 local drafts only (Apple's macOS SLA forbids public sharing or redistribution), so `deliver` does not archive them as
 FLAC; replace them with your own recordings or a licensed voice before publishing. `scenedesk timeline <film>` trims each
 line, aligns its words with faster-whisper (or uses the provider's timestamps) and lays the lines out with the gaps;
-`--estimate` drafts a timeline from reading speed before any voice exists.
+`--estimate` drafts a timeline from reading speed before any voice exists. The words it found are kept in
+`voice/voice.json` beside the audio's key, so a rebuild never recognises an unchanged line again; a line cut from the
+script takes its made voice with it, while a recording stays in case the line comes back.
 
 ## Anchors
 

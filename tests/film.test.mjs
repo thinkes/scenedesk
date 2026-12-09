@@ -215,6 +215,10 @@ test('the demo profile\'s cards are shot modules that draw only text, and its le
   for (const entry of entries) assert.deepEqual(Object.keys(entry).sort(), ['say', 'write']);
 });
 
+// an address is name@host.tld; an anchor such as 'l03@said.end' (a word's start or end) is not one
+const ADDRESS = /[\w.+-]+@[\w-]+\.(?!(?:start|end)\b)\w/;
+const PRIVATE = new RegExp(`https?:\\/\\/|${ADDRESS.source}|\\/Users\\/|\\/home\\/|~\\/`);
+
 test('the example profile, the templates and the style hold no link, address or local path', () => {
   const dirs = ['examples/profiles/demo-channel', 'cli/templates/film', 'styles/ink-wash'];
   // the text files that would be kept: git's own list when there is one (an example film's renders, mixes and
@@ -225,7 +229,13 @@ test('the example profile, the templates and the style hold no link, address or 
     : dirs.flatMap((dir) => readdirSync(join(REPO, dir), { recursive: true, withFileTypes: true }).filter((e) => e.isFile()).map((e) => join(e.parentPath, e.name))))
     .filter((f) => !/\.(wav|flac|mp4|png|jpe?g|webp|ttf|otf|woff2?|opus)$/i.test(f));
   assert.ok(files.length > 0);
-  for (const file of files) assert.doesNotMatch(read(file), /https?:\/\/|[\w.+-]+@[\w-]+\.\w|\/Users\/|\/home\/|~\//, file);
+  for (const file of files) assert.doesNotMatch(read(file), PRIVATE, file);
+});
+
+test('that pattern still catches addresses, local paths and links, and lets word anchors through', () => {
+  for (const address of ['someone@example.com', 'a.b+c@mail.example.org', 'x@y.endless.net']) assert.match(address, PRIVATE);
+  for (const path of ['/Users/someone/film', '/home/someone/film', '~/films', 'https://example.com']) assert.match(path, PRIVATE);
+  for (const anchor of ["f.between('l03@said.end', 'l03.end')", "'l06@died.end+0.4'", "'l02@horse.start'"]) assert.doesNotMatch(anchor, PRIVATE);
 });
 
 // ---------------------------------------------------------------- new film

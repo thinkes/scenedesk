@@ -24,8 +24,8 @@ const weather = async (id, params, ctx, why, layers) => {
   return list;
 };
 
-const s01 = part('film.start', 'l02', { x: w * 0.3, y: h * 0.78 });
-const s02 = part('l02', 'l03.end+0.4');
+const s01 = part('film.start', 'l03', { x: w * 0.3, y: h * 0.78 });
+const s02 = part('l03', 'l03.end+0.4');
 const s03 = part('l03.end+0.4', 'l05', { x: w * 0.6, y: h * 0.8 });
 const s04 = part('l05', 'l07');
 const s05 = part('l07', 'l09', { x: w * 0.5, y: h * 0.75 });
@@ -47,7 +47,7 @@ defineFilm({
       atmosphere: await weather('mist-drift', { density: 0.45, wind: 10 }, s01, 'autumn mist on the frontier: the year is ending, and so is something else'),
     },
     {
-      id: 's02', from: 'l02', module: './shots/s02.js', scene: 'verdict', size: 'medium', angle: 'eye',
+      id: 's02', from: 'l03', module: './shots/s02.js', scene: 'verdict', size: 'medium', angle: 'eye',
       camera: await use('camera', 'hold-breathe', { push: 0.012 }, s02),
       light: await use('light', 'day', {}, s02),
     },

@@ -740,5 +740,19 @@
     "line": "l14",
     "approvedBy": "budget",
     "at": "2026-11-19T03:40:10.039Z"
+  },
+  {
+    "kind": "voice",
+    "provider": "system",
+    "model": "say:Daniel",
+    "units": {
+      "characters": 45
+    },
+    "estimate": 0,
+    "actual": 0,
+    "key": "b4d26f1947267fa36bba1c8515f0115d7deb09425ef788775721696715eaeaed",
+    "line": "l01",
+    "approvedBy": "budget",
+    "at": "2026-12-09T14:45:18.249Z"
   }
 ]

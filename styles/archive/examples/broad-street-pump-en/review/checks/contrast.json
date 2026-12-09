@@ -170,7 +170,7 @@
       "text": "LION BREWERY",
       "role": "label",
       "t": 36.06,
-      "ratio": 7.11,
+      "ratio": 6.78,
       "need": 4.5,
       "status": "pass"
     },
@@ -179,7 +179,7 @@
       "text": "Over 70 workers",
       "role": "label",
       "t": 37.5,
-      "ratio": 7.19,
+      "ratio": 6.87,
       "need": 4.5,
       "status": "pass"
     },
@@ -188,7 +188,7 @@
       "text": "Daily malt beer ration",
       "role": "label",
       "t": 37.71,
-      "ratio": 6.88,
+      "ratio": 7.07,
       "need": 4.5,
       "status": "pass"
     },
@@ -197,7 +197,7 @@
       "text": "Never used the pump",
       "role": "label",
       "t": 38.46,
-      "ratio": 6.76,
+      "ratio": 7.09,
       "need": 4.5,
       "status": "pass"
     },
@@ -205,8 +205,8 @@
       "id": "count:label",
       "text": "70+ workers · 0 deaths",
       "role": "label",
-      "t": 40.1,
-      "ratio": 7.83,
+      "t": 42.21,
+      "ratio": 7.9,
       "need": 4.5,
       "status": "pass"
     },
@@ -214,8 +214,8 @@
       "id": "s5-st:words",
       "text": "0 DEATHS",
       "role": "title",
-      "t": 40.56,
-      "ratio": 3.49,
+      "t": 42.21,
+      "ratio": 3.52,
       "need": 3,
       "status": "pass"
     },

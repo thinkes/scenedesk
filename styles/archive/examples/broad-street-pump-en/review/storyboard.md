@@ -9,7 +9,7 @@ Sizes: wide 3, medium 4, close 1. Angles: top 8.
 | 2 | s02 | 00:08.7 | 6.04 | medium / top | pushes in 2% | cut |
 | 3 | s03 | 00:14.8 | 6.73 | wide / top | pans left 55 px, pushes in 4% | cut |
 | 4 | s04 | 00:21.5 | 6.55 | close / top | pushes in 1% | loupe-zoom (scale) |
-| 5 | s05 | 00:28.1 | 15.97 | medium / top | pans right 55 px, pushes in 4% | cut |
+| 5 | s05 | 00:28.1 | 15.97 | medium / top | pans right 55 px, pushes in 7% | cut |
 | 6 | s06 | 00:44.0 | 9.42 | medium / top | pushes in 2% | cut |
 | 7 | s07 | 00:53.5 | 14.8 | medium / top | pushes in 6% | light-dim (chapter) |
 | 8 | s08 | 01:08.3 | 9.01 | wide / top | pulls out 6% | cut |
@@ -62,9 +62,9 @@ Sizes: wide 3, medium 4, close 1. Angles: top 8.
 - **l05** Still, the air theory only broke on two strange records. First: the Lion Brewery right on Broad Street.
 - **l06** More than seventy workers lived beside that pump, and not one of them died. They drank boiled beer instead of pump water.
 - on screen: 70+ workers · 0 deaths
-- camera pans right 55 px, pushes in 4%; just off the subject; the eye finds the subject and rests on it
+- camera pans right 55 px, pushes in 7%; just off the subject; the eye finds the subject and rests on it; hold on the picture while it is spoken about; push in a little to read the count while it is spoken
 - light: plain daylight: nothing to remark on
-- sound: paper, write ×4, tap ×7, seal
+- sound: paper, write ×4, tap ×7, seal, brush
 - music: score
 
 ### 6. s06 · 00:44.0–00:53.5 (9.42 s) · medium, top · hampstead

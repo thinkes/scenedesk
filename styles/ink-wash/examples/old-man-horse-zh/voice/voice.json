@@ -1,13 +1,13 @@
 {
   "z01": {
-    "key": "b317a22e38cf10244b535b7d23cdaa6f293ff2a4749b6390776f107e4fab9290",
+    "key": "bf537f0e36a9f38202e271c8880a6f2c59485bb105c6249dd617dd3bd9cb4a65",
     "provider": "system",
     "model": "say:Tingting",
     "voice": "Tingting",
     "words": null,
     "sampleRate": 48000,
-    "duration": 4.6574583333333335,
-    "text": "塞翁失马，焉知非福。这句话，你一定听过。",
+    "duration": 3.7750833333333333,
+    "text": "塞翁失马，焉知非福，你一定听过。",
     "aligned": {
       "model": "small",
       "in": 0,
@@ -16,104 +16,86 @@
           "text": "塞",
           "start": 0,
           "end": 0.24,
-          "prob": 0.723
+          "prob": 0.707
         },
         {
           "text": "翁",
           "start": 0.24,
           "end": 0.46,
-          "prob": 0.993
+          "prob": 0.99
         },
         {
           "text": "失",
           "start": 0.46,
           "end": 0.66,
-          "prob": 0.037
+          "prob": 0.094
         },
         {
           "text": "马，",
           "start": 0.66,
           "end": 0.92,
-          "prob": 0.004
+          "prob": 0.003
         },
         {
           "text": "焉",
           "start": 1.26,
           "end": 1.46,
-          "prob": 0.62
+          "prob": 0.613
         },
         {
           "text": "知",
           "start": 1.46,
           "end": 1.64,
-          "prob": 0.3
+          "prob": 0.234
         },
         {
           "text": "非",
           "start": 1.64,
-          "end": 1.84,
-          "prob": 0.84
+          "end": 1.86,
+          "prob": 0.786
         },
         {
-          "text": "福。",
-          "start": 1.84,
-          "end": 2.18,
-          "prob": 0.709
-        },
-        {
-          "text": "这",
-          "start": 2.46,
-          "end": 2.64,
-          "prob": 0.65
-        },
-        {
-          "text": "句",
-          "start": 2.64,
-          "end": 2.84,
-          "prob": 0.997
-        },
-        {
-          "text": "话，",
-          "start": 2.84,
-          "end": 3.12,
-          "prob": 0.998
+          "text": "福，",
+          "start": 1.86,
+          "end": 2.16,
+          "prob": 0.77
         },
         {
           "text": "你",
-          "start": 3.48,
-          "end": 3.58,
-          "prob": 0.715
+          "start": 2.58,
+          "end": 2.7,
+          "prob": 0.649
         },
         {
           "text": "一定",
-          "start": 3.58,
-          "end": 3.9,
-          "prob": 0.981
+          "start": 2.7,
+          "end": 3.02,
+          "prob": 0.985
         },
         {
           "text": "听",
-          "start": 3.9,
-          "end": 4.16,
-          "prob": 0.994
+          "start": 3.02,
+          "end": 3.28,
+          "prob": 0.981
         },
         {
           "text": "过。",
-          "start": 4.16,
-          "end": 4.4,
-          "prob": 0.996
+          "start": 3.28,
+          "end": 3.52,
+          "prob": 0.995
         }
       ]
     }
   },
   "z02": {
-    "key": "da26382dc4cc3ca9c5098193d8475622c6f3ff3b61be3507a4d35bc54a0384fa",
+    "key": "1a9df1b6429f020e8320c6944abe46433638e9fcc58c7db5fb6c83bf739aee79",
     "provider": "system",
     "model": "say:Tingting",
     "voice": "Tingting",
     "words": null,
     "sampleRate": 48000,
-    "duration": 3.799625,
-    "text": "可这个故事的后半段，很少有人讲完。",
+    "duration": 3.4745416666666666,
+    "text": "可故事的后半段，很少有人讲完。",
     "aligned": {
       "model": "small",
       "in": 0,
@@ -122,91 +104,91 @@
           "text": "这",
           "start": 0,
           "end": 0.18,
-          "prob": 0.008
+          "prob": 0.017
         },
         {
           "text": "一",
           "start": 0.18,
-          "end": 0.18,
-          "prob": 0.059
+          "end": 0.2,
+          "prob": 0.335
         },
         {
           "text": "刻",
-          "start": 0.18,
-          "end": 0.18,
-          "prob": 0.714
+          "start": 0.2,
+          "end": 0.2,
+          "prob": 0.66
         },
         {
-          "text": "的",
-          "start": 0.18,
-          "end": 0.46,
-          "prob": 0.037
+          "text": "可",
+          "start": 0.34,
+          "end": 0.36,
+          "prob": 0
         },
         {
           "text": "故",
-          "start": 0.46,
-          "end": 0.64,
-          "prob": 0.796
+          "start": 0.36,
+          "end": 0.42,
+          "prob": 0.912
         },
         {
           "text": "事",
-          "start": 0.64,
-          "end": 0.9,
-          "prob": 0.998
+          "start": 0.42,
+          "end": 0.58,
+          "prob": 0.981
         },
         {
           "text": "的",
-          "start": 0.9,
-          "end": 1.02,
-          "prob": 0.889
+          "start": 0.58,
+          "end": 0.7,
+          "prob": 0.994
         },
         {
           "text": "后",
-          "start": 1.02,
-          "end": 1.22,
-          "prob": 0.989
+          "start": 0.7,
+          "end": 0.88,
+          "prob": 0.995
         },
         {
           "text": "半",
-          "start": 1.22,
-          "end": 1.46,
-          "prob": 0.99
+          "start": 0.88,
+          "end": 1.12,
+          "prob": 0.995
         },
         {
           "text": "段，",
-          "start": 1.46,
-          "end": 1.7,
-          "prob": 0.967
+          "start": 1.12,
+          "end": 1.36,
+          "prob": 0.976
         },
         {
           "text": "很",
-          "start": 2.1,
-          "end": 2.32,
-          "prob": 0.765
+          "start": 1.84,
+          "end": 1.98,
+          "prob": 0.717
         },
         {
           "text": "少",
-          "start": 2.32,
-          "end": 2.56,
+          "start": 1.98,
+          "end": 2.22,
           "prob": 1
         },
         {
           "text": "有人",
-          "start": 2.56,
-          "end": 2.88,
-          "prob": 0.981
+          "start": 2.22,
+          "end": 2.54,
+          "prob": 0.992
         },
         {
           "text": "讲",
-          "start": 2.88,
-          "end": 3.2,
+          "start": 2.54,
+          "end": 2.88,
           "prob": 0.991
         },
         {
           "text": "完。",
-          "start": 3.2,
-          "end": 3.44,
-          "prob": 0.986
+          "start": 2.88,
+          "end": 3.12,
+          "prob": 0.99
         }
       ]
     }

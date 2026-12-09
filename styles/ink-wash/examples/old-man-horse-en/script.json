@@ -9,9 +9,8 @@
     {"id":  "c5", "title":  "Turning"}
   ],
   "lines": [
-    {"id": "l01", "chapter": "c1", "text": "Long ago, on China's northern frontier, an old man's horse ran away across the border."},
-    {"id": "l02", "chapter": "c1", "text": "His neighbours came to comfort him.", "screen": ["Bad luck"]},
-    {"id": "l03", "chapter": "c1", "text": "But the old man said: how do you know this isn't good luck?", "marks": [{"kind": "hook", "phrase": "how do you know this isn't good luck"}], "screen": ["Good luck?"], "pauseAfter": 0.7},
+    {"id": "l01", "chapter": "c1", "text": "Long ago in China, an old man lost his horse."},
+    {"id": "l03", "chapter": "c1", "text": "But the old man said: how do you know this isn't good luck?", "marks": [{"kind": "hook", "phrase": "how do you know this isn't good luck"}], "screen": ["Bad luck", "Good luck?"], "pauseAfter": 0.7},
     {"id": "l04", "chapter": "c2", "text": "Months later, the horse came home, and it brought a fine horse of the steppe with it."},
     {"id": "l05", "chapter": "c2", "text": "Now the neighbours came to congratulate him."},
     {"id": "l06", "chapter": "c2", "text": "And the old man said: how do you know this isn't bad luck?", "marks": [{"kind": "key", "phrase": "isn't bad luck"}], "pauseAfter": 0.7},

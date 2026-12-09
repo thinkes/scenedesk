@@ -296,7 +296,7 @@
     "70+ workers · 0 deaths"
    ],
    "camera": {
-    "move": "pans right 55 px, pushes in 4%",
+    "move": "pans right 55 px, pushes in 7%",
     "why": [
      {
       "t": 28.06,
@@ -305,6 +305,14 @@
      {
       "t": 30.56,
       "why": "the eye finds the subject and rests on it"
+     },
+     {
+      "t": 35.81,
+      "why": "hold on the picture while it is spoken about"
+     },
+     {
+      "t": 44.03,
+      "why": "push in a little to read the count while it is spoken"
      }
     ]
    },
@@ -328,7 +336,8 @@
     "paper": 1,
     "write": 4,
     "tap": 7,
-    "seal": 1
+    "seal": 1,
+    "brush": 1
    },
    "music": [
     "score"

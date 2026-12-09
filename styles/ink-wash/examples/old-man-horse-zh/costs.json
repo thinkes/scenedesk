@@ -250,5 +250,33 @@
     "line": "z18",
     "approvedBy": "budget",
     "at": "2026-11-19T03:55:59.336Z"
+  },
+  {
+    "kind": "voice",
+    "provider": "system",
+    "model": "say:Tingting",
+    "units": {
+      "characters": 16
+    },
+    "estimate": 0,
+    "actual": 0,
+    "key": "bf537f0e36a9f38202e271c8880a6f2c59485bb105c6249dd617dd3bd9cb4a65",
+    "line": "z01",
+    "approvedBy": "budget",
+    "at": "2026-12-09T14:48:13.167Z"
+  },
+  {
+    "kind": "voice",
+    "provider": "system",
+    "model": "say:Tingting",
+    "units": {
+      "characters": 15
+    },
+    "estimate": 0,
+    "actual": 0,
+    "key": "1a9df1b6429f020e8320c6944abe46433638e9fcc58c7db5fb6c83bf739aee79",
+    "line": "z02",
+    "approvedBy": "budget",
+    "at": "2026-12-09T14:48:13.169Z"
   }
 ]

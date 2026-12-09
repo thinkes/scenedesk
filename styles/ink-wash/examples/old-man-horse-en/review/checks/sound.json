@@ -1,14 +1,14 @@
 {
   "name": "sound",
   "status": "warn",
-  "summary": "10 sounds in the 10 s from 40.7 s: crowded",
+  "summary": "10 sounds in the 10 s from 35.8 s: crowded",
   "items": [
     {
       "kind": "density",
       "status": "warn",
-      "from": 40.734140100254315,
+      "from": 35.774140100254314,
       "count": 10,
-      "message": "10 sounds in the 10 s from 40.7 s: crowded"
+      "message": "10 sounds in the 10 s from 35.8 s: crowded"
     },
     {
       "kind": "stings",

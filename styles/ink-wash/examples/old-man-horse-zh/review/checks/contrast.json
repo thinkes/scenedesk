@@ -7,7 +7,7 @@
       "id": "saying-0",
       "text": "塞\n翁\n失\n马",
       "role": "title",
-      "t": 6.42,
+      "t": 5.81,
       "ratio": 10.74,
       "need": 3,
       "status": "pass"
@@ -16,7 +16,7 @@
       "id": "saying-1",
       "text": "焉\n知\n非\n福",
       "role": "title",
-      "t": 7,
+      "t": 6.4,
       "ratio": 11.04,
       "need": 3,
       "status": "pass"
@@ -25,7 +25,7 @@
       "id": "side-by-side:left:title",
       "text": "邻人说",
       "role": "label",
-      "t": 21.56,
+      "t": 20.35,
       "ratio": 9.71,
       "need": 4.5,
       "status": "pass"
@@ -34,8 +34,8 @@
       "id": "verdict-left",
       "text": "是祸",
       "role": "title",
-      "t": 22.13,
-      "ratio": 11.16,
+      "t": 20.92,
+      "ratio": 11.17,
       "need": 3,
       "status": "pass"
     },
@@ -43,8 +43,8 @@
       "id": "side-by-side:right:title",
       "text": "老翁说",
       "role": "label",
-      "t": 21.88,
-      "ratio": 9.4,
+      "t": 20.67,
+      "ratio": 9.41,
       "need": 4.5,
       "status": "pass"
     },
@@ -52,8 +52,8 @@
       "id": "verdict-right",
       "text": "焉知非福",
       "role": "title",
-      "t": 23.46,
-      "ratio": 10.86,
+      "t": 22.27,
+      "ratio": 11.02,
       "need": 3,
       "status": "pass"
     },
@@ -61,7 +61,7 @@
       "id": "side-by-side:left:title",
       "text": "邻人说",
       "role": "label",
-      "t": 46.21,
+      "t": 45,
       "ratio": 8.36,
       "need": 4.5,
       "status": "pass"
@@ -70,7 +70,7 @@
       "id": "verdict-left-2",
       "text": "大祸",
       "role": "title",
-      "t": 46.71,
+      "t": 45.5,
       "ratio": 9.43,
       "need": 3,
       "status": "pass"
@@ -79,7 +79,7 @@
       "id": "side-by-side:right:title",
       "text": "老翁说",
       "role": "label",
-      "t": 46.5,
+      "t": 45.29,
       "ratio": 8.14,
       "need": 4.5,
       "status": "pass"
@@ -88,7 +88,7 @@
       "id": "verdict-right-2",
       "text": "焉知非福",
       "role": "title",
-      "t": 48.21,
+      "t": 47,
       "ratio": 9.24,
       "need": 3,
       "status": "pass"
@@ -97,7 +97,7 @@
       "id": "count:label",
       "text": "十之九",
       "role": "label",
-      "t": 57.5,
+      "t": 56.31,
       "ratio": null,
       "need": 4.5,
       "status": "n/a"
@@ -106,7 +106,7 @@
       "id": "map:loss",
       "text": "失马",
       "role": "label",
-      "t": 70.73,
+      "t": 69.52,
       "ratio": 9.73,
       "need": 4.5,
       "status": "pass"
@@ -115,7 +115,7 @@
       "id": "map:gift",
       "text": "骏马",
       "role": "label",
-      "t": 71.23,
+      "t": 70.02,
       "ratio": 9.26,
       "need": 4.5,
       "status": "pass"
@@ -124,7 +124,7 @@
       "id": "map:fall",
       "text": "断腿",
       "role": "label",
-      "t": 72.54,
+      "t": 71.33,
       "ratio": 9.57,
       "need": 4.5,
       "status": "pass"
@@ -133,7 +133,7 @@
       "id": "map:life",
       "text": "保命",
       "role": "label",
-      "t": 72.79,
+      "t": 71.58,
       "ratio": 9.45,
       "need": 4.5,
       "status": "pass"
@@ -142,7 +142,7 @@
       "id": "huainanzi-0",
       "text": "福\n之\n为\n祸",
       "role": "title",
-      "t": 79.31,
+      "t": 78.1,
       "ratio": 10.39,
       "need": 3,
       "status": "pass"
@@ -151,8 +151,8 @@
       "id": "huainanzi-1",
       "text": "祸\n之\n为\n福",
       "role": "title",
-      "t": 79.96,
-      "ratio": 10.59,
+      "t": 78.75,
+      "ratio": 10.53,
       "need": 3,
       "status": "pass"
     },
@@ -160,7 +160,7 @@
       "id": "huainanzi-2",
       "text": "化\n不\n可\n极",
       "role": "title",
-      "t": 80.65,
+      "t": 79.46,
       "ratio": 10.68,
       "need": 3,
       "status": "pass"
@@ -169,8 +169,8 @@
       "id": "huainanzi-3",
       "text": "深\n不\n可\n测",
       "role": "title",
-      "t": 81.25,
-      "ratio": 10.68,
+      "t": 80.04,
+      "ratio": 10.66,
       "need": 3,
       "status": "pass"
     },
@@ -178,8 +178,8 @@
       "id": "huainanzi-4",
       "text": "录\n淮\n南\n子\n语",
       "role": "label",
-      "t": 81.46,
-      "ratio": 8.6,
+      "t": 80.25,
+      "ratio": 8.57,
       "need": 4.5,
       "status": "pass"
     }

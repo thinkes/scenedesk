@@ -1,12 +1,12 @@
 {
   "name": "hook",
-  "status": "warn",
-  "summary": "hook ends at 12.4 s (over the 8 s suggested for this genre)",
+  "status": "pass",
+  "summary": "hook ends at 7.4 s (within the 8 s suggested for this genre)",
   "items": [
     {
       "line": "l03",
       "phrase": "how do you know this isn't good luck",
-      "ends": 12.4,
+      "ends": 7.4,
       "maxSeconds": 8,
       "warnOnly": true
     }

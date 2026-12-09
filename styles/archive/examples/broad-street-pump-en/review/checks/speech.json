@@ -1,7 +1,7 @@
 {
   "name": "speech",
   "status": "warn",
-  "summary": "listen to 4 line(s): l06 expected \"pump\", heard \"pumped\"; l07 expected \"susannah eley\", heard \"susanna ely\"; l08 expected \"7\", heard \"the 7th of\"; l09 expected \"8\", heard \"the 8th of\"",
+  "summary": "listen to 4 line(s): l06 expected \"pump\", heard \"pumped\"; l07 expected \"eley\", heard \"ely\"; l08 expected \"7\", heard \"the 7th of\"; l09 expected \"8\", heard \"the 8th of\"",
   "compared": "words",
   "items": [
     {
@@ -13,9 +13,9 @@
     },
     {
       "line": "l07",
-      "expected": "susannah eley",
+      "expected": "eley",
       "small": "susanna ealy",
-      "medium": "susanna ely",
+      "medium": "ely",
       "inKeyPhrase": false
     },
     {

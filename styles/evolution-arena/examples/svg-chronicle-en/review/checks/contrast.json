@@ -329,10 +329,10 @@
     },
     {
       "id": "lane-0-meta-g4",
-      "text": "OpenAI · 2026.04",
+      "text": "OpenAI · 2026.03",
       "role": "label",
       "t": 26.55,
-      "ratio": 11.25,
+      "ratio": 11.23,
       "need": 4.5,
       "status": "pass"
     },
@@ -347,10 +347,10 @@
     },
     {
       "id": "lane-1-meta-g4",
-      "text": "Anthropic · 2026.05",
+      "text": "Anthropic · 2026.07",
       "role": "label",
       "t": 26.55,
-      "ratio": 11.3,
+      "ratio": 11.31,
       "need": 4.5,
       "status": "pass"
     },
@@ -365,19 +365,19 @@
     },
     {
       "id": "lane-2-meta-g4",
-      "text": "Google · 2026.06",
+      "text": "Google · 2026.02",
       "role": "label",
       "t": 26.55,
-      "ratio": 11.24,
+      "ratio": 11.26,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "lane-2-ver-g4",
-      "text": "Gemini 3.8",
+      "text": "Gemini 3.1 Pro",
       "role": "title",
       "t": 26.55,
-      "ratio": 17.26,
+      "ratio": 17.12,
       "need": 3,
       "status": "pass"
     },
@@ -392,19 +392,19 @@
     },
     {
       "id": "lane-0-ver-g5",
-      "text": "GPT-6",
+      "text": "GPT-6 Astra",
       "role": "title",
       "t": 32.45,
-      "ratio": 17.34,
+      "ratio": 17.25,
       "need": 3,
       "status": "pass"
     },
     {
       "id": "lane-1-meta-g5",
-      "text": "Anthropic · 2026.10",
+      "text": "Anthropic · 2026.09",
       "role": "label",
       "t": 32.45,
-      "ratio": 11.32,
+      "ratio": 11.24,
       "need": 4.5,
       "status": "pass"
     },
@@ -428,10 +428,10 @@
     },
     {
       "id": "lane-2-ver-g5",
-      "text": "Gemini 4",
+      "text": "Gemini 4 Carbon",
       "role": "title",
       "t": 32.45,
-      "ratio": 17.21,
+      "ratio": 17.04,
       "need": 3,
       "status": "pass"
     }

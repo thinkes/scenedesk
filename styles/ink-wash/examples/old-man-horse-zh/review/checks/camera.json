@@ -6,78 +6,78 @@
     {
       "kind": "move",
       "shot": "s01",
-      "from": 9.54,
-      "to": 18.17,
+      "from": 8.33,
+      "to": 16.96,
       "why": "then in, toward what the story is about"
     },
     {
       "kind": "move",
       "shot": "s02",
-      "from": 18.17,
-      "to": 23.92,
+      "from": 16.96,
+      "to": 22.71,
       "why": "a breath of movement so the picture is alive"
     },
     {
       "kind": "move",
       "shot": "s03",
-      "from": 23.92,
-      "to": 29.79,
+      "from": 22.71,
+      "to": 28.58,
       "why": "keep pace with the subject"
     },
     {
       "kind": "move",
       "shot": "s04",
-      "from": 31.38,
-      "to": 33.58,
+      "from": 30.17,
+      "to": 32.38,
       "why": "the eye finds the old man, apart, as he answers"
     },
     {
       "kind": "move",
       "shot": "s05",
-      "from": 34.71,
-      "to": 40.25,
+      "from": 33.5,
+      "to": 39.04,
       "why": "keep pace with the galloping horse"
     },
     {
       "kind": "move",
       "shot": "s05",
-      "from": 40.25,
-      "to": 40.83,
+      "from": 39.04,
+      "to": 39.63,
       "why": "the horse stops; so does the camera"
     },
     {
       "kind": "move",
       "shot": "s06",
-      "from": 42.75,
-      "to": 48.58,
+      "from": 41.54,
+      "to": 47.38,
       "why": "a breath of movement so the picture is alive"
     },
     {
       "kind": "move",
       "shot": "s07",
-      "from": 50.21,
-      "to": 54.29,
+      "from": 49,
+      "to": 53.08,
       "why": "on along the scroll to the next station"
     },
     {
       "kind": "move",
       "shot": "s09",
-      "from": 59.04,
-      "to": 61.54,
+      "from": 57.83,
+      "to": 60.33,
       "why": "the eye finds the subject and rests on it"
     },
     {
       "kind": "move",
       "shot": "s10",
-      "from": 64.88,
-      "to": 67.38,
+      "from": 63.67,
+      "to": 66.17,
       "why": "a breath of movement so the picture is alive"
     },
     {
       "kind": "move",
       "shot": "s12",
-      "from": 73.25,
-      "to": 82.38,
+      "from": 72.04,
+      "to": 81.17,
       "why": "back to that view, which now means something else"
     }
   ]

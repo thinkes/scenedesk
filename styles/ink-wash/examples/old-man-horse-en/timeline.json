@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "duration": 81.11,
+  "duration": 76.15,
   "gaps": {
     "lead": 0.5,
     "line": 0.25,
@@ -11,9 +11,9 @@
     {
       "id": "l01",
       "chapter": "c1",
-      "text": "Long ago, on China's northern frontier, an old man's horse ran away across the border.",
+      "text": "Long ago in China, an old man lost his horse.",
       "start": 0.5,
-      "end": 6.32,
+      "end": 3.74,
       "audio": "voice/l01.wav",
       "in": 0,
       "words": [
@@ -25,113 +25,47 @@
         {
           "text": "ago",
           "start": 0.7,
-          "end": 1.06
+          "end": 0.94
         },
         {
-          "text": "on",
-          "start": 1.5,
-          "end": 1.62
+          "text": "in",
+          "start": 0.94,
+          "end": 1.18
         },
         {
-          "text": "China's",
-          "start": 1.62,
-          "end": 2.16
-        },
-        {
-          "text": "northern",
-          "start": 2.16,
-          "end": 2.4
-        },
-        {
-          "text": "frontier",
-          "start": 2.4,
-          "end": 3.12
+          "text": "China",
+          "start": 1.18,
+          "end": 1.58
         },
         {
           "text": "an",
-          "start": 3.5,
-          "end": 3.62
+          "start": 1.92,
+          "end": 2.04
         },
         {
           "text": "old",
-          "start": 3.62,
-          "end": 3.8
+          "start": 2.04,
+          "end": 2.24
         },
         {
-          "text": "man's",
-          "start": 3.8,
-          "end": 4.26
+          "text": "man",
+          "start": 2.24,
+          "end": 2.5
+        },
+        {
+          "text": "lost",
+          "start": 2.5,
+          "end": 2.84
+        },
+        {
+          "text": "his",
+          "start": 2.84,
+          "end": 3.08
         },
         {
           "text": "horse",
-          "start": 4.26,
-          "end": 4.46
-        },
-        {
-          "text": "ran",
-          "start": 4.46,
-          "end": 4.82
-        },
-        {
-          "text": "away",
-          "start": 4.82,
-          "end": 5.14
-        },
-        {
-          "text": "across",
-          "start": 5.14,
-          "end": 5.52
-        },
-        {
-          "text": "the",
-          "start": 5.52,
-          "end": 5.8
-        },
-        {
-          "text": "border",
-          "start": 5.8,
-          "end": 6.06
-        }
-      ]
-    },
-    {
-      "id": "l02",
-      "chapter": "c1",
-      "text": "His neighbours came to comfort him.",
-      "start": 6.57,
-      "end": 8.7,
-      "audio": "voice/l02.wav",
-      "in": 0,
-      "words": [
-        {
-          "text": "His",
-          "start": 6.57,
-          "end": 6.69
-        },
-        {
-          "text": "neighbours",
-          "start": 6.69,
-          "end": 7.13
-        },
-        {
-          "text": "came",
-          "start": 7.13,
-          "end": 7.45
-        },
-        {
-          "text": "to",
-          "start": 7.45,
-          "end": 7.69
-        },
-        {
-          "text": "comfort",
-          "start": 7.69,
-          "end": 8.03
-        },
-        {
-          "text": "him",
-          "start": 8.03,
-          "end": 8.45
+          "start": 3.08,
+          "end": 3.4
         }
       ]
     },
@@ -139,75 +73,75 @@
       "id": "l03",
       "chapter": "c1",
       "text": "But the old man said: how do you know this isn't good luck?",
-      "start": 8.95,
-      "end": 12.6,
+      "start": 3.99,
+      "end": 7.64,
       "audio": "voice/l03.wav",
       "in": 0,
       "words": [
         {
           "text": "But",
-          "start": 8.95,
-          "end": 9.11
+          "start": 3.99,
+          "end": 4.15
         },
         {
           "text": "the",
-          "start": 9.11,
-          "end": 9.29
+          "start": 4.15,
+          "end": 4.33
         },
         {
           "text": "old",
-          "start": 9.29,
-          "end": 9.51
+          "start": 4.33,
+          "end": 4.55
         },
         {
           "text": "man",
-          "start": 9.51,
-          "end": 9.77
+          "start": 4.55,
+          "end": 4.81
         },
         {
           "text": "said",
-          "start": 9.77,
-          "end": 10.19
+          "start": 4.81,
+          "end": 5.23
         },
         {
           "text": "how",
-          "start": 10.49,
-          "end": 10.75
+          "start": 5.53,
+          "end": 5.79
         },
         {
           "text": "do",
-          "start": 10.75,
-          "end": 10.95
+          "start": 5.79,
+          "end": 5.99
         },
         {
           "text": "you",
-          "start": 10.95,
-          "end": 11.17
+          "start": 5.99,
+          "end": 6.21
         },
         {
           "text": "know",
-          "start": 11.17,
-          "end": 11.35
+          "start": 6.21,
+          "end": 6.39
         },
         {
           "text": "this",
-          "start": 11.35,
-          "end": 11.59
+          "start": 6.39,
+          "end": 6.63
         },
         {
           "text": "isn't",
-          "start": 11.59,
-          "end": 11.93
+          "start": 6.63,
+          "end": 6.97
         },
         {
           "text": "good",
-          "start": 11.93,
-          "end": 12.09
+          "start": 6.97,
+          "end": 7.13
         },
         {
           "text": "luck",
-          "start": 12.09,
-          "end": 12.37
+          "start": 7.13,
+          "end": 7.41
         }
       ]
     },
@@ -215,95 +149,95 @@
       "id": "l04",
       "chapter": "c2",
       "text": "Months later, the horse came home, and it brought a fine horse of the steppe with it.",
-      "start": 13.3,
-      "end": 18.64,
+      "start": 8.34,
+      "end": 13.68,
       "audio": "voice/l04.wav",
       "in": 0,
       "words": [
         {
           "text": "Months",
-          "start": 13.3,
-          "end": 13.78
+          "start": 8.34,
+          "end": 8.82
         },
         {
           "text": "later",
-          "start": 13.78,
-          "end": 13.96
+          "start": 8.82,
+          "end": 9
         },
         {
           "text": "the",
-          "start": 13.96,
-          "end": 14.54
+          "start": 9,
+          "end": 9.58
         },
         {
           "text": "horse",
-          "start": 14.54,
-          "end": 14.82
+          "start": 9.58,
+          "end": 9.86
         },
         {
           "text": "came",
-          "start": 14.82,
-          "end": 15.14
+          "start": 9.86,
+          "end": 10.18
         },
         {
           "text": "home",
-          "start": 15.14,
-          "end": 15.6
+          "start": 10.18,
+          "end": 10.64
         },
         {
           "text": "and",
-          "start": 15.98,
-          "end": 16.18
+          "start": 11.02,
+          "end": 11.22
         },
         {
           "text": "it",
-          "start": 16.18,
-          "end": 16.32
+          "start": 11.22,
+          "end": 11.36
         },
         {
           "text": "brought",
-          "start": 16.32,
-          "end": 16.6
+          "start": 11.36,
+          "end": 11.64
         },
         {
           "text": "a",
-          "start": 16.6,
-          "end": 16.82
+          "start": 11.64,
+          "end": 11.86
         },
         {
           "text": "fine",
-          "start": 16.82,
-          "end": 17.14
+          "start": 11.86,
+          "end": 12.18
         },
         {
           "text": "horse",
-          "start": 17.14,
-          "end": 17.4
+          "start": 12.18,
+          "end": 12.44
         },
         {
           "text": "of",
-          "start": 17.4,
-          "end": 17.62
+          "start": 12.44,
+          "end": 12.66
         },
         {
           "text": "the",
-          "start": 17.62,
-          "end": 17.76
+          "start": 12.66,
+          "end": 12.8
         },
         {
           "text": "steppe",
-          "start": 17.76,
-          "end": 18.14
+          "start": 12.8,
+          "end": 13.18
         },
         {
           "text": "with",
-          "start": 18.14,
-          "end": 18.3
+          "start": 13.18,
+          "end": 13.34
         },
         {
           "text": "it",
-          "start": 18.3,
-          "end": 18.48
+          "start": 13.34,
+          "end": 13.52
         }
       ]
     },
@@ -311,45 +245,45 @@
       "id": "l05",
       "chapter": "c2",
       "text": "Now the neighbours came to congratulate him.",
-      "start": 18.89,
-      "end": 21.56,
+      "start": 13.93,
+      "end": 16.6,
       "audio": "voice/l05.wav",
       "in": 0,
       "words": [
         {
           "text": "Now",
-          "start": 18.89,
-          "end": 19.09
+          "start": 13.93,
+          "end": 14.13
         },
         {
           "text": "the",
-          "start": 19.09,
-          "end": 19.27
+          "start": 14.13,
+          "end": 14.31
         },
         {
           "text": "neighbours",
-          "start": 19.27,
-          "end": 19.59
+          "start": 14.31,
+          "end": 14.63
         },
         {
           "text": "came",
-          "start": 19.59,
-          "end": 19.93
+          "start": 14.63,
+          "end": 14.97
         },
         {
           "text": "to",
-          "start": 19.93,
-          "end": 20.17
+          "start": 14.97,
+          "end": 15.21
         },
         {
           "text": "congratulate",
-          "start": 20.17,
-          "end": 20.73
+          "start": 15.21,
+          "end": 15.77
         },
         {
           "text": "him",
-          "start": 20.73,
-          "end": 21.29
+          "start": 15.77,
+          "end": 16.33
         }
       ]
     },
@@ -357,75 +291,75 @@
       "id": "l06",
       "chapter": "c2",
       "text": "And the old man said: how do you know this isn't bad luck?",
-      "start": 21.81,
-      "end": 25.48,
+      "start": 16.85,
+      "end": 20.52,
       "audio": "voice/l06.wav",
       "in": 0,
       "words": [
         {
           "text": "And",
-          "start": 21.81,
-          "end": 21.95
+          "start": 16.85,
+          "end": 16.99
         },
         {
           "text": "the",
-          "start": 21.95,
-          "end": 22.11
+          "start": 16.99,
+          "end": 17.15
         },
         {
           "text": "old",
-          "start": 22.11,
-          "end": 22.31
+          "start": 17.15,
+          "end": 17.35
         },
         {
           "text": "man",
-          "start": 22.31,
-          "end": 22.57
+          "start": 17.35,
+          "end": 17.61
         },
         {
           "text": "said",
-          "start": 22.57,
-          "end": 23.01
+          "start": 17.61,
+          "end": 18.05
         },
         {
           "text": "how",
-          "start": 23.31,
-          "end": 23.55
+          "start": 18.35,
+          "end": 18.59
         },
         {
           "text": "do",
-          "start": 23.55,
-          "end": 23.77
+          "start": 18.59,
+          "end": 18.81
         },
         {
           "text": "you",
-          "start": 23.77,
-          "end": 23.97
+          "start": 18.81,
+          "end": 19.01
         },
         {
           "text": "know",
-          "start": 23.97,
-          "end": 24.17
+          "start": 19.01,
+          "end": 19.21
         },
         {
           "text": "this",
-          "start": 24.17,
-          "end": 24.39
+          "start": 19.21,
+          "end": 19.43
         },
         {
           "text": "isn't",
-          "start": 24.39,
-          "end": 24.73
+          "start": 19.43,
+          "end": 19.77
         },
         {
           "text": "bad",
-          "start": 24.73,
-          "end": 24.95
+          "start": 19.77,
+          "end": 19.99
         },
         {
           "text": "luck",
-          "start": 24.95,
-          "end": 25.23
+          "start": 19.99,
+          "end": 20.27
         }
       ]
     },
@@ -433,65 +367,65 @@
       "id": "l07",
       "chapter": "c3",
       "text": "His son loved the new horse, and rode it every day.",
-      "start": 26.18,
-      "end": 29.64,
+      "start": 21.22,
+      "end": 24.68,
       "audio": "voice/l07.wav",
       "in": 0,
       "words": [
         {
           "text": "His",
-          "start": 26.18,
-          "end": 26.32
+          "start": 21.22,
+          "end": 21.36
         },
         {
           "text": "son",
-          "start": 26.32,
-          "end": 26.62
+          "start": 21.36,
+          "end": 21.66
         },
         {
           "text": "loved",
-          "start": 26.62,
-          "end": 26.9
+          "start": 21.66,
+          "end": 21.94
         },
         {
           "text": "the",
-          "start": 26.9,
-          "end": 27.1
+          "start": 21.94,
+          "end": 22.14
         },
         {
           "text": "new",
-          "start": 27.1,
-          "end": 27.28
+          "start": 22.14,
+          "end": 22.32
         },
         {
           "text": "horse",
-          "start": 27.28,
-          "end": 27.72
+          "start": 22.32,
+          "end": 22.76
         },
         {
           "text": "and",
-          "start": 28.22,
-          "end": 28.34
+          "start": 23.26,
+          "end": 23.38
         },
         {
           "text": "rode",
-          "start": 28.34,
-          "end": 28.6
+          "start": 23.38,
+          "end": 23.64
         },
         {
           "text": "it",
-          "start": 28.6,
-          "end": 28.8
+          "start": 23.64,
+          "end": 23.84
         },
         {
           "text": "every",
-          "start": 28.8,
-          "end": 29.04
+          "start": 23.84,
+          "end": 24.08
         },
         {
           "text": "day",
-          "start": 29.04,
-          "end": 29.42
+          "start": 24.08,
+          "end": 24.46
         }
       ]
     },
@@ -499,65 +433,65 @@
       "id": "l08",
       "chapter": "c3",
       "text": "Then one day it threw him, and he broke his leg.",
-      "start": 29.89,
-      "end": 33.06,
+      "start": 24.93,
+      "end": 28.1,
       "audio": "voice/l08.wav",
       "in": 0,
       "words": [
         {
           "text": "Then",
-          "start": 29.89,
-          "end": 30.07
+          "start": 24.93,
+          "end": 25.11
         },
         {
           "text": "one",
-          "start": 30.07,
-          "end": 30.31
+          "start": 25.11,
+          "end": 25.35
         },
         {
           "text": "day",
-          "start": 30.31,
-          "end": 30.61
+          "start": 25.35,
+          "end": 25.65
         },
         {
           "text": "it",
-          "start": 30.61,
-          "end": 30.73
+          "start": 25.65,
+          "end": 25.77
         },
         {
           "text": "threw",
-          "start": 30.73,
-          "end": 31.01
+          "start": 25.77,
+          "end": 26.05
         },
         {
           "text": "him",
-          "start": 31.01,
-          "end": 31.35
+          "start": 26.05,
+          "end": 26.39
         },
         {
           "text": "and",
-          "start": 31.77,
-          "end": 31.91
+          "start": 26.81,
+          "end": 26.95
         },
         {
           "text": "he",
-          "start": 31.91,
-          "end": 32.05
+          "start": 26.95,
+          "end": 27.09
         },
         {
           "text": "broke",
-          "start": 32.05,
-          "end": 32.29
+          "start": 27.09,
+          "end": 27.33
         },
         {
           "text": "his",
-          "start": 32.29,
-          "end": 32.61
+          "start": 27.33,
+          "end": 27.65
         },
         {
           "text": "leg",
-          "start": 32.61,
-          "end": 32.89
+          "start": 27.65,
+          "end": 27.93
         }
       ]
     },
@@ -565,45 +499,45 @@
       "id": "l09",
       "chapter": "c3",
       "text": "The neighbours came again, with long faces.",
-      "start": 33.31,
-      "end": 36.23,
+      "start": 28.35,
+      "end": 31.27,
       "audio": "voice/l09.wav",
       "in": 0,
       "words": [
         {
           "text": "The",
-          "start": 33.31,
-          "end": 33.43
+          "start": 28.35,
+          "end": 28.47
         },
         {
           "text": "neighbours",
-          "start": 33.43,
-          "end": 33.77
+          "start": 28.47,
+          "end": 28.81
         },
         {
           "text": "came",
-          "start": 33.77,
-          "end": 34.11
+          "start": 28.81,
+          "end": 29.15
         },
         {
           "text": "again",
-          "start": 34.11,
-          "end": 34.53
+          "start": 29.15,
+          "end": 29.57
         },
         {
           "text": "with",
-          "start": 34.93,
-          "end": 35.07
+          "start": 29.97,
+          "end": 30.11
         },
         {
           "text": "long",
-          "start": 35.07,
-          "end": 35.33
+          "start": 30.11,
+          "end": 30.37
         },
         {
           "text": "faces",
-          "start": 35.33,
-          "end": 35.67
+          "start": 30.37,
+          "end": 30.71
         }
       ]
     },
@@ -611,80 +545,80 @@
       "id": "l10",
       "chapter": "c3",
       "text": "And again the old man said: how do you know this isn't good luck?",
-      "start": 36.48,
-      "end": 40.45,
+      "start": 31.52,
+      "end": 35.49,
       "audio": "voice/l10.wav",
       "in": 0,
       "words": [
         {
           "text": "And",
-          "start": 36.48,
-          "end": 36.64
+          "start": 31.52,
+          "end": 31.68
         },
         {
           "text": "again",
-          "start": 36.64,
-          "end": 36.92
+          "start": 31.68,
+          "end": 31.96
         },
         {
           "text": "the",
-          "start": 36.92,
-          "end": 37.14
+          "start": 31.96,
+          "end": 32.18
         },
         {
           "text": "old",
-          "start": 37.14,
-          "end": 37.34
+          "start": 32.18,
+          "end": 32.38
         },
         {
           "text": "man",
-          "start": 37.34,
-          "end": 37.62
+          "start": 32.38,
+          "end": 32.66
         },
         {
           "text": "said",
-          "start": 37.62,
-          "end": 38.06
+          "start": 32.66,
+          "end": 33.1
         },
         {
           "text": "how",
-          "start": 38.38,
-          "end": 38.6
+          "start": 33.42,
+          "end": 33.64
         },
         {
           "text": "do",
-          "start": 38.6,
-          "end": 38.8
+          "start": 33.64,
+          "end": 33.84
         },
         {
           "text": "you",
-          "start": 38.8,
-          "end": 39.02
+          "start": 33.84,
+          "end": 34.06
         },
         {
           "text": "know",
-          "start": 39.02,
-          "end": 39.18
+          "start": 34.06,
+          "end": 34.22
         },
         {
           "text": "this",
-          "start": 39.18,
-          "end": 39.44
+          "start": 34.22,
+          "end": 34.48
         },
         {
           "text": "isn't",
-          "start": 39.44,
-          "end": 39.78
+          "start": 34.48,
+          "end": 34.82
         },
         {
           "text": "good",
-          "start": 39.78,
-          "end": 39.94
+          "start": 34.82,
+          "end": 34.98
         },
         {
           "text": "luck",
-          "start": 39.94,
-          "end": 40.22
+          "start": 34.98,
+          "end": 35.26
         }
       ]
     },
@@ -692,65 +626,65 @@
       "id": "l11",
       "chapter": "c4",
       "text": "A year later, horsemen from the steppe poured across the border.",
-      "start": 41.35,
-      "end": 45.02,
+      "start": 36.39,
+      "end": 40.06,
       "audio": "voice/l11.wav",
       "in": 0,
       "words": [
         {
           "text": "A",
-          "start": 41.35,
-          "end": 41.45
+          "start": 36.39,
+          "end": 36.49
         },
         {
           "text": "year",
-          "start": 41.45,
-          "end": 41.65
+          "start": 36.49,
+          "end": 36.69
         },
         {
           "text": "later",
-          "start": 41.65,
-          "end": 42.07
+          "start": 36.69,
+          "end": 37.11
         },
         {
           "text": "horsemen",
-          "start": 42.41,
-          "end": 42.89
+          "start": 37.45,
+          "end": 37.93
         },
         {
           "text": "from",
-          "start": 42.89,
-          "end": 43.09
+          "start": 37.93,
+          "end": 38.13
         },
         {
           "text": "the",
-          "start": 43.09,
-          "end": 43.25
+          "start": 38.13,
+          "end": 38.29
         },
         {
           "text": "steppe",
-          "start": 43.25,
-          "end": 43.71
+          "start": 38.29,
+          "end": 38.75
         },
         {
           "text": "poured",
-          "start": 43.71,
-          "end": 43.91
+          "start": 38.75,
+          "end": 38.95
         },
         {
           "text": "across",
-          "start": 43.91,
-          "end": 44.15
+          "start": 38.95,
+          "end": 39.19
         },
         {
           "text": "the",
-          "start": 44.15,
-          "end": 44.49
+          "start": 39.19,
+          "end": 39.53
         },
         {
           "text": "border",
-          "start": 44.49,
-          "end": 44.71
+          "start": 39.53,
+          "end": 39.75
         }
       ]
     },
@@ -758,70 +692,70 @@
       "id": "l12",
       "chapter": "c4",
       "text": "Every young man who could stand took up his bow to fight.",
-      "start": 45.27,
-      "end": 48.55,
+      "start": 40.31,
+      "end": 43.59,
       "audio": "voice/l12.wav",
       "in": 0,
       "words": [
         {
           "text": "Every",
-          "start": 45.27,
-          "end": 45.53
+          "start": 40.31,
+          "end": 40.57
         },
         {
           "text": "young",
-          "start": 45.53,
-          "end": 45.83
+          "start": 40.57,
+          "end": 40.87
         },
         {
           "text": "man",
-          "start": 45.83,
-          "end": 46.11
+          "start": 40.87,
+          "end": 41.15
         },
         {
           "text": "who",
-          "start": 46.11,
-          "end": 46.37
+          "start": 41.15,
+          "end": 41.41
         },
         {
           "text": "could",
-          "start": 46.37,
-          "end": 46.57
+          "start": 41.41,
+          "end": 41.61
         },
         {
           "text": "stand",
-          "start": 46.57,
-          "end": 46.87
+          "start": 41.61,
+          "end": 41.91
         },
         {
           "text": "took",
-          "start": 46.87,
-          "end": 47.31
+          "start": 41.91,
+          "end": 42.35
         },
         {
           "text": "up",
-          "start": 47.31,
-          "end": 47.43
+          "start": 42.35,
+          "end": 42.47
         },
         {
           "text": "his",
-          "start": 47.43,
-          "end": 47.63
+          "start": 42.47,
+          "end": 42.67
         },
         {
           "text": "bow",
-          "start": 47.63,
-          "end": 47.85
+          "start": 42.67,
+          "end": 42.89
         },
         {
           "text": "to",
-          "start": 47.85,
-          "end": 47.99
+          "start": 42.89,
+          "end": 43.03
         },
         {
           "text": "fight",
-          "start": 47.99,
-          "end": 48.27
+          "start": 43.03,
+          "end": 43.31
         }
       ]
     },
@@ -829,65 +763,65 @@
       "id": "l13",
       "chapter": "c4",
       "text": "Of the people near the frontier, nine out of ten died.",
-      "start": 48.8,
-      "end": 52.17,
+      "start": 43.84,
+      "end": 47.21,
       "audio": "voice/l13.wav",
       "in": 0,
       "words": [
         {
           "text": "Of",
-          "start": 48.8,
-          "end": 48.94
+          "start": 43.84,
+          "end": 43.98
         },
         {
           "text": "the",
-          "start": 48.94,
-          "end": 49.04
+          "start": 43.98,
+          "end": 44.08
         },
         {
           "text": "people",
-          "start": 49.04,
-          "end": 49.36
+          "start": 44.08,
+          "end": 44.4
         },
         {
           "text": "near",
-          "start": 49.36,
-          "end": 49.64
+          "start": 44.4,
+          "end": 44.68
         },
         {
           "text": "the",
-          "start": 49.64,
-          "end": 49.8
+          "start": 44.68,
+          "end": 44.84
         },
         {
           "text": "frontier",
-          "start": 49.8,
-          "end": 50.36
+          "start": 44.84,
+          "end": 45.4
         },
         {
           "text": "nine",
-          "start": 50.72,
-          "end": 50.98
+          "start": 45.76,
+          "end": 46.02
         },
         {
           "text": "out",
-          "start": 50.98,
-          "end": 51.2
+          "start": 46.02,
+          "end": 46.24
         },
         {
           "text": "of",
-          "start": 51.2,
-          "end": 51.36
+          "start": 46.24,
+          "end": 46.4
         },
         {
           "text": "ten",
-          "start": 51.36,
-          "end": 51.64
+          "start": 46.4,
+          "end": 46.68
         },
         {
           "text": "died",
-          "start": 51.64,
-          "end": 51.88
+          "start": 46.68,
+          "end": 46.92
         }
       ]
     },
@@ -895,80 +829,80 @@
       "id": "l14",
       "chapter": "c4",
       "text": "The son could not fight with his broken leg. Father and son both survived.",
-      "start": 52.42,
-      "end": 57.08,
+      "start": 47.46,
+      "end": 52.12,
       "audio": "voice/l14.wav",
       "in": 0,
       "words": [
         {
           "text": "The",
-          "start": 52.42,
-          "end": 52.54
+          "start": 47.46,
+          "end": 47.58
         },
         {
           "text": "son",
-          "start": 52.54,
-          "end": 52.82
+          "start": 47.58,
+          "end": 47.86
         },
         {
           "text": "could",
-          "start": 52.82,
-          "end": 53.02
+          "start": 47.86,
+          "end": 48.06
         },
         {
           "text": "not",
-          "start": 53.02,
-          "end": 53.24
+          "start": 48.06,
+          "end": 48.28
         },
         {
           "text": "fight",
-          "start": 53.24,
-          "end": 53.56
+          "start": 48.28,
+          "end": 48.6
         },
         {
           "text": "with",
-          "start": 53.56,
-          "end": 53.76
+          "start": 48.6,
+          "end": 48.8
         },
         {
           "text": "his",
-          "start": 53.76,
-          "end": 53.96
+          "start": 48.8,
+          "end": 49
         },
         {
           "text": "broken",
-          "start": 53.96,
-          "end": 54.34
+          "start": 49,
+          "end": 49.38
         },
         {
           "text": "leg",
-          "start": 54.34,
-          "end": 54.78
+          "start": 49.38,
+          "end": 49.82
         },
         {
           "text": "Father",
-          "start": 55.1,
-          "end": 55.48
+          "start": 50.14,
+          "end": 50.52
         },
         {
           "text": "and",
-          "start": 55.48,
-          "end": 55.78
+          "start": 50.52,
+          "end": 50.82
         },
         {
           "text": "son",
-          "start": 55.78,
-          "end": 56.04
+          "start": 50.82,
+          "end": 51.08
         },
         {
           "text": "both",
-          "start": 56.04,
-          "end": 56.3
+          "start": 51.08,
+          "end": 51.34
         },
         {
           "text": "survived",
-          "start": 56.3,
-          "end": 56.72
+          "start": 51.34,
+          "end": 51.76
         }
       ]
     },
@@ -976,85 +910,85 @@
       "id": "l15",
       "chapter": "c5",
       "text": "A loss brought a gift. The gift brought a fall. The fall saved a life.",
-      "start": 59.58,
-      "end": 64.46,
+      "start": 54.62,
+      "end": 59.5,
       "audio": "voice/l15.wav",
       "in": 0,
       "words": [
         {
           "text": "A",
-          "start": 59.58,
-          "end": 59.68
+          "start": 54.62,
+          "end": 54.72
         },
         {
           "text": "loss",
-          "start": 59.68,
-          "end": 59.94
+          "start": 54.72,
+          "end": 54.98
         },
         {
           "text": "brought",
-          "start": 59.94,
-          "end": 60.24
+          "start": 54.98,
+          "end": 55.28
         },
         {
           "text": "a",
-          "start": 60.24,
-          "end": 60.44
+          "start": 55.28,
+          "end": 55.48
         },
         {
           "text": "gift",
-          "start": 60.44,
-          "end": 60.78
+          "start": 55.48,
+          "end": 55.82
         },
         {
           "text": "The",
-          "start": 61.14,
-          "end": 61.3
+          "start": 56.18,
+          "end": 56.34
         },
         {
           "text": "gift",
-          "start": 61.3,
-          "end": 61.56
+          "start": 56.34,
+          "end": 56.6
         },
         {
           "text": "brought",
-          "start": 61.56,
-          "end": 61.92
+          "start": 56.6,
+          "end": 56.96
         },
         {
           "text": "a",
-          "start": 61.92,
-          "end": 62.12
+          "start": 56.96,
+          "end": 57.16
         },
         {
           "text": "fall",
-          "start": 62.12,
-          "end": 62.48
+          "start": 57.16,
+          "end": 57.52
         },
         {
           "text": "The",
-          "start": 62.84,
-          "end": 62.98
+          "start": 57.88,
+          "end": 58.02
         },
         {
           "text": "fall",
-          "start": 62.98,
-          "end": 63.24
+          "start": 58.02,
+          "end": 58.28
         },
         {
           "text": "saved",
-          "start": 63.24,
-          "end": 63.62
+          "start": 58.28,
+          "end": 58.66
         },
         {
           "text": "a",
-          "start": 63.62,
-          "end": 63.82
+          "start": 58.66,
+          "end": 58.86
         },
         {
           "text": "life",
-          "start": 63.82,
-          "end": 64.14
+          "start": 58.86,
+          "end": 59.18
         }
       ]
     },
@@ -1062,100 +996,100 @@
       "id": "l16",
       "chapter": "c5",
       "text": "Good luck and bad luck turn into each other, and no one can see where the turning ends.",
-      "start": 64.71,
-      "end": 70.09,
+      "start": 59.75,
+      "end": 65.13,
       "audio": "voice/l16.wav",
       "in": 0,
       "words": [
         {
           "text": "Good",
-          "start": 64.71,
-          "end": 64.91
+          "start": 59.75,
+          "end": 59.95
         },
         {
           "text": "luck",
-          "start": 64.91,
-          "end": 65.13
+          "start": 59.95,
+          "end": 60.17
         },
         {
           "text": "and",
-          "start": 65.13,
-          "end": 65.33
+          "start": 60.17,
+          "end": 60.37
         },
         {
           "text": "bad",
-          "start": 65.33,
-          "end": 65.61
+          "start": 60.37,
+          "end": 60.65
         },
         {
           "text": "luck",
-          "start": 65.61,
-          "end": 65.85
+          "start": 60.65,
+          "end": 60.89
         },
         {
           "text": "turn",
-          "start": 65.85,
-          "end": 66.23
+          "start": 60.89,
+          "end": 61.27
         },
         {
           "text": "into",
-          "start": 66.23,
-          "end": 66.43
+          "start": 61.27,
+          "end": 61.47
         },
         {
           "text": "each",
-          "start": 66.43,
-          "end": 66.79
+          "start": 61.47,
+          "end": 61.83
         },
         {
           "text": "other",
-          "start": 66.79,
-          "end": 67.13
+          "start": 61.83,
+          "end": 62.17
         },
         {
           "text": "and",
-          "start": 67.43,
-          "end": 67.53
+          "start": 62.47,
+          "end": 62.57
         },
         {
           "text": "no",
-          "start": 67.53,
-          "end": 67.77
+          "start": 62.57,
+          "end": 62.81
         },
         {
           "text": "one",
-          "start": 67.77,
-          "end": 67.99
+          "start": 62.81,
+          "end": 63.03
         },
         {
           "text": "can",
-          "start": 67.99,
-          "end": 68.21
+          "start": 63.03,
+          "end": 63.25
         },
         {
           "text": "see",
-          "start": 68.21,
-          "end": 68.55
+          "start": 63.25,
+          "end": 63.59
         },
         {
           "text": "where",
-          "start": 68.55,
-          "end": 68.81
+          "start": 63.59,
+          "end": 63.85
         },
         {
           "text": "the",
-          "start": 68.81,
-          "end": 68.99
+          "start": 63.85,
+          "end": 64.03
         },
         {
           "text": "turning",
-          "start": 68.99,
-          "end": 69.31
+          "start": 64.03,
+          "end": 64.35
         },
         {
           "text": "ends",
-          "start": 69.31,
-          "end": 69.75
+          "start": 64.35,
+          "end": 64.79
         }
       ]
     },
@@ -1163,110 +1097,110 @@
       "id": "l17",
       "chapter": "c5",
       "text": "More than two thousand years later, when luck turns, people in China still say: the old man lost his horse.",
-      "start": 71.09,
-      "end": 78.91,
+      "start": 66.13,
+      "end": 73.95,
       "audio": "voice/l17.wav",
       "in": 0,
       "words": [
         {
           "text": "More",
-          "start": 71.09,
-          "end": 71.29
+          "start": 66.13,
+          "end": 66.33
         },
         {
           "text": "than",
-          "start": 71.29,
-          "end": 71.51
+          "start": 66.33,
+          "end": 66.55
         },
         {
           "text": "two",
-          "start": 71.51,
-          "end": 71.77
+          "start": 66.55,
+          "end": 66.81
         },
         {
           "text": "thousand",
-          "start": 71.77,
-          "end": 72.25
+          "start": 66.81,
+          "end": 67.29
         },
         {
           "text": "years",
-          "start": 72.25,
-          "end": 72.49
+          "start": 67.29,
+          "end": 67.53
         },
         {
           "text": "later",
-          "start": 72.49,
-          "end": 72.93
+          "start": 67.53,
+          "end": 67.97
         },
         {
           "text": "when",
-          "start": 73.39,
-          "end": 73.57
+          "start": 68.43,
+          "end": 68.61
         },
         {
           "text": "luck",
-          "start": 73.57,
-          "end": 73.85
+          "start": 68.61,
+          "end": 68.89
         },
         {
           "text": "turns",
-          "start": 73.85,
-          "end": 74.63
+          "start": 68.89,
+          "end": 69.67
         },
         {
           "text": "people",
-          "start": 74.99,
-          "end": 75.27
+          "start": 70.03,
+          "end": 70.31
         },
         {
           "text": "in",
-          "start": 75.27,
-          "end": 75.51
+          "start": 70.31,
+          "end": 70.55
         },
         {
           "text": "China",
-          "start": 75.51,
-          "end": 75.81
+          "start": 70.55,
+          "end": 70.85
         },
         {
           "text": "still",
-          "start": 75.81,
-          "end": 76.15
+          "start": 70.85,
+          "end": 71.19
         },
         {
           "text": "say",
-          "start": 76.15,
-          "end": 76.65
+          "start": 71.19,
+          "end": 71.69
         },
         {
           "text": "the",
-          "start": 76.99,
-          "end": 77.15
+          "start": 72.03,
+          "end": 72.19
         },
         {
           "text": "old",
-          "start": 77.15,
-          "end": 77.39
+          "start": 72.19,
+          "end": 72.43
         },
         {
           "text": "man",
-          "start": 77.39,
-          "end": 77.65
+          "start": 72.43,
+          "end": 72.69
         },
         {
           "text": "lost",
-          "start": 77.65,
-          "end": 77.99
+          "start": 72.69,
+          "end": 73.03
         },
         {
           "text": "his",
-          "start": 77.99,
-          "end": 78.25
+          "start": 73.03,
+          "end": 73.29
         },
         {
           "text": "horse",
-          "start": 78.25,
-          "end": 78.55
+          "start": 73.29,
+          "end": 73.59
         }
       ]
     }
@@ -1276,31 +1210,31 @@
       "id": "c1",
       "title": "Lost",
       "start": 0.5,
-      "end": 12.6
+      "end": 7.64
     },
     {
       "id": "c2",
       "title": "Found",
-      "start": 13.3,
-      "end": 25.48
+      "start": 8.34,
+      "end": 20.52
     },
     {
       "id": "c3",
       "title": "Broken",
-      "start": 26.18,
-      "end": 40.45
+      "start": 21.22,
+      "end": 35.49
     },
     {
       "id": "c4",
       "title": "Spared",
-      "start": 41.35,
-      "end": 57.08
+      "start": 36.39,
+      "end": 52.12
     },
     {
       "id": "c5",
       "title": "Turning",
-      "start": 59.58,
-      "end": 78.91
+      "start": 54.62,
+      "end": 73.95
     }
   ],
   "marks": [
@@ -1308,43 +1242,43 @@
       "line": "l03",
       "kind": "hook",
       "phrase": "how do you know this isn't good luck",
-      "start": 10.49,
-      "end": 12.37
+      "start": 5.53,
+      "end": 7.41
     },
     {
       "line": "l06",
       "kind": "key",
       "phrase": "isn't bad luck",
-      "start": 24.39,
-      "end": 25.23
+      "start": 19.43,
+      "end": 20.27
     },
     {
       "line": "l08",
       "kind": "key",
       "phrase": "broke his leg",
-      "start": 32.05,
-      "end": 32.89
+      "start": 27.09,
+      "end": 27.93
     },
     {
       "line": "l13",
       "kind": "key",
       "phrase": "nine out of ten died",
-      "start": 50.72,
-      "end": 51.88
+      "start": 45.76,
+      "end": 46.92
     },
     {
       "line": "l14",
       "kind": "key",
       "phrase": "Father and son both survived",
-      "start": 55.1,
-      "end": 56.72
+      "start": 50.14,
+      "end": 51.76
     },
     {
       "line": "l17",
       "kind": "key",
       "phrase": "the old man lost his horse",
-      "start": 76.99,
-      "end": 78.55
+      "start": 72.03,
+      "end": 73.59
     }
   ]
 }

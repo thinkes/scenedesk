@@ -11,7 +11,7 @@ skipped in `review/gates.json`.
 | The question | When something bad happens, how do we know it is bad? |
 | The turn | Each misfortune leads to a fortune and each fortune to a misfortune, until a broken leg saves a life. |
 | Why now | It is the story people tell when luck turns; it is two thousand years old and still said every day in China. |
-| Hook | "An old man's horse ran away… he said: how do you know this isn't good luck?" |
+| Hook | "Long ago in China, an old man lost his horse. But the old man said: how do you know this isn't good luck?" |
 | Pictures | all drawn in code: frontier hills, the wall, a hut, robed figures, horses, grass, weather |
 | Facts | the story is told in the *Huainanzi* ("In the World of Men"), a book presented at the Han court in 139 BC: the horse runs off across the frontier; months later it returns with a fine horse of the steppe; the son, fond of riding, falls and breaks his leg; a year later the steppe peoples invade, the able-bodied men take up their bows, and of the people near the frontier nine in ten die; father and son both live because of the lameness; the book ends that fortune and misfortune turn into each other without end |
 | Risks | the old man's skill in divination and the son's exact injury (the thigh) are simplified; "nine in ten" is the book's own figure; the invaders are not named, to keep a people out of the role of villain |
@@ -50,7 +50,7 @@ luck?"); **counting** for "nine in ten" (ten marks, nine in seal red); **the rel
 | Shot | Lines | Size, angle | Camera | Light, weather | Cut in |
 |---|---|---|---|---|---|
 | s01 frontier | l01 | wide, eye | `establish-push`: where we are, then the hut | `dusk`, `mist-drift`: autumn, a loss | — |
-| s02 verdict | l02–l03 | medium, eye | `hold-breathe` | day | cut |
+| s02 verdict | l03 | medium, eye | `hold-breathe` | day | cut |
 | s03 return | l04 | wide, eye | `follow`: keep pace with the horses coming home | `dawn`, `falling-petals`: spring, months on | `ink-bloom-slow`, time |
 | s04 yard | l05–l06 | medium, eye | `settle-on` the old man as he answers | day | cut |
 | s05 ride | l07–l08 | wide, low | `follow`, then a freeze on the fall (recipe `freeze-annotate`) | day, `dust-in-light` | cut |

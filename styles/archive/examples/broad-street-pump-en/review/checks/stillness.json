@@ -1,13 +1,6 @@
 {
   "name": "stillness",
-  "status": "warn",
-  "summary": "the picture stands still from 34.5 to 44.0 s (9.6 s); this genre suggests at most 6 s: give it a slow push, a reveal or a cut on the line it carries",
-  "items": [
-    {
-      "from": 34.458333,
-      "to": 44.041667,
-      "duration": 9.58,
-      "maxSeconds": 6
-    }
-  ]
+  "status": "pass",
+  "summary": "the picture never stands still for more than 6 s before the last image",
+  "items": []
 }

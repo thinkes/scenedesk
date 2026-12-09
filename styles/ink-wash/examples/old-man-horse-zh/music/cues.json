@@ -8,10 +8,11 @@
     "fadeIn": 0,
     "fadeOut": 0,
     "gainDb": -5,
-    "why": "a score written to this film's timeline (8 sections), quiet under every line",
-    "meaning": "calm: quiet, open, unhurried: stories, philosophy, landscapes",
+    "why": "a pentatonic score written to this film's timeline (8 sections), shaped to its pacing",
+    "meaning": "calm (pentatonic): Chinese pentatonic guqin, bamboo flute, bronze bell and frame drum",
     "composed": {
       "mood": "calm",
+      "world": "pentatonic",
       "seed": 2608045069,
       "plan": [
         {
@@ -24,53 +25,54 @@
         {
           "section": "chapter",
           "from": 0.5,
-          "to": 9.47,
+          "to": 8.26,
           "lead": "pluck",
           "drone": 3
         },
         {
           "section": "chapter",
-          "from": 9.47,
-          "to": 24.24,
+          "from": 8.26,
+          "to": 23.03,
           "lead": "flute",
           "drone": 2
         },
         {
           "section": "chapter",
-          "from": 24.24,
-          "to": 34.71,
+          "from": 23.03,
+          "to": 33.5,
           "lead": "pluck",
           "drone": 3
         },
         {
           "section": "chapter",
-          "from": 34.71,
-          "to": 49.02,
+          "from": 33.5,
+          "to": 47.81,
           "lead": "flute",
           "drone": 0
         },
         {
           "section": "chapter",
-          "from": 49.02,
-          "to": 67.4,
+          "from": 47.81,
+          "to": 66.19,
           "lead": "pluck",
           "drone": 0
         },
         {
           "section": "chapter",
-          "from": 67.4,
-          "to": 79.98,
+          "from": 66.19,
+          "to": 78.77,
           "lead": "flute",
           "drone": 3
         },
         {
           "section": "close",
-          "from": 79.98,
-          "to": 82.38,
+          "from": 78.77,
+          "to": 81.17,
           "lead": "pluck",
           "drone": 0
         }
-      ]
+      ],
+      "basis": "3e82416e585050af228cd549429530f79f7583ce830be282a1520685f7d1f8ad"
     }
   }
 ]

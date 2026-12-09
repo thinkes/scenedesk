@@ -182,3 +182,55 @@ test('a film whose voice is in its own folder (as FLAC) needs nothing from the c
   assert.deepEqual(await materialize(loadFilm(dir)), []);
   assert.ok(existsSync(join(dir, 'voice', 'l01.wav')), 'the WAV the timeline reads is decoded from the FLAC');
 });
+
+test('the voice copied again from the cache keeps the word times recognised in that same audio', async () => {
+  tmpHome();
+  const dir = await smallFilm();
+  writeJson(join(dir, 'film.json'), { ...readJson(dir, 'film.json'), voice: { provider: 'system', voice: 'Nobody' } });
+  rmVoiceIndex(dir);
+  const cache = join(home().cache, 'voice');
+  mkdirSync(cache, { recursive: true });
+  const cacheLine = async () => {
+    const { key } = (await voicePlan(loadFilm(dir))).items[0];
+    writeWav(join(cache, `${key}.wav`), [new Float32Array(SR).map((_, i) => 0.1 * Math.sin(i / 7))]);
+    writeJson(join(cache, `${key}.json`), { model: 'say:Nobody', words: null, duration: 1 });
+    return key;
+  };
+  const key = await cacheLine();
+  const aligned = { model: 'small', in: 0, words: [{ text: 'A', start: 0, end: 0.2 }] };
+  writeJson(join(dir, 'voice', 'voice.json'), { l01: { key, provider: 'system', model: 'say:Nobody', voice: 'Nobody', words: null, sampleRate: SR, duration: 1, text: 'A horse ran away.', aligned } });
+  const { materialize } = await import('../audio/voice/index.mjs');
+  assert.deepEqual(await materialize(loadFilm(dir)), []);
+  assert.deepEqual(readJson(dir, 'voice/voice.json').l01.aligned, aligned, 'the same audio is not recognised again');
+  // a new text is a new audio: what was recognised in the old one goes with it
+  const script = readJson(dir, 'script.json');
+  script.lines[0].text = 'A horse ran away at dawn.';
+  writeJson(join(dir, 'script.json'), script);
+  const next = await cacheLine();
+  assert.notEqual(next, key);
+  assert.deepEqual(await materialize(loadFilm(dir)), []);
+  const entry = readJson(dir, 'voice/voice.json').l01;
+  assert.deepEqual([entry.key, entry.aligned], [next, undefined]);
+});
+
+test('a line taken out of the script leaves no made voice behind, but a person keeps their recording', async () => {
+  tmpHome();
+  const dir = await smallFilm();
+  writeJson(join(dir, 'film.json'), { ...readJson(dir, 'film.json'), voice: { provider: 'system', voice: 'Nobody' } });
+  rmVoiceIndex(dir);
+  const plan = await voicePlan(loadFilm(dir));
+  const tone = [new Float32Array(SR).map((_, i) => 0.1 * Math.sin(i / 7))];
+  const made = (text) => ({ key: plan.items[0].key, provider: 'system', model: 'say:Nobody', voice: 'Nobody', words: null, sampleRate: SR, duration: 1, text });
+  // l01 is in the script; l02 was cut from it after it was voiced; r01, a recording, was cut too
+  for (const id of ['l01', 'l02', 'r01']) writeWav(join(dir, 'voice', `${id}.wav`), tone);
+  writeFileSync(join(dir, 'voice', 'l02.flac'), 'a FLAC kept at delivery');
+  writeJson(join(dir, 'voice', 'voice.json'), {
+    l01: made('A horse ran away.'),
+    l02: { ...made('His neighbours came.'), key: 'cut' },
+    r01: { provider: 'recording', model: 'recording', words: null, sampleRate: SR, duration: 1, text: 'Read by a person.' },
+  });
+  const { materialize } = await import('../audio/voice/index.mjs');
+  assert.deepEqual(await materialize(loadFilm(dir)), []);
+  assert.deepEqual(Object.keys(readJson(dir, 'voice/voice.json')).sort(), ['l01', 'r01']);
+  assert.deepEqual(['l01.wav', 'l02.wav', 'l02.flac', 'r01.wav'].map((f) => existsSync(join(dir, 'voice', f))), [true, false, false, true]);
+});
