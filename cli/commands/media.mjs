@@ -11,6 +11,9 @@ const USAGE = [
   '       scenedesk media sync <film> <clip> --at <anchor|sec> [--in <sec>] [--dur <sec>] [--gain <dB>]',
 ].join('\n');
 
+export const summary = 'import, list and sync video clips';
+export const usage = USAGE;
+
 export async function run(args = [], { stdout = process.stdout, stderr = process.stderr } = {}) {
   const [sub, ...rest] = args;
   if (!sub || sub === '--help' || sub === '-h') {

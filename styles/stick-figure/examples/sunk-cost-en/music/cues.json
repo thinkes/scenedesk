@@ -8,48 +8,21 @@
     "fadeIn": 0,
     "fadeOut": 0,
     "gainDb": -5,
-    "why": "a score written to this film's timeline (5 sections), quiet under every line",
-    "meaning": "bright: light, playful, everyday life",
+    "why": "a chamber-whimsy score written to this film's timeline (1 sections), shaped to its pacing",
+    "meaning": "bright (chamber-whimsy): dry symmetrical chamber score: staccato pizzicato strings, glockenspiel, harpsichord and toy snare",
     "composed": {
       "mood": "bright",
+      "world": "chamber-whimsy",
       "seed": 1435405229,
       "plan": [
         {
-          "section": "open",
+          "section": "chamber",
           "from": 0,
-          "to": 0.5,
-          "lead": "pluck",
-          "drone": 0
-        },
-        {
-          "section": "chapter",
-          "from": 0.5,
-          "to": 21.13,
-          "lead": "pluck",
-          "drone": 3
-        },
-        {
-          "section": "chapter",
-          "from": 21.13,
-          "to": 41.99,
-          "lead": "flute",
-          "drone": 2
-        },
-        {
-          "section": "chapter",
-          "from": 41.99,
-          "to": 68.98,
-          "lead": "pluck",
-          "drone": 3
-        },
-        {
-          "section": "close",
-          "from": 68.98,
           "to": 70.98,
-          "lead": "pluck",
-          "drone": 0
+          "lead": "pizzicato & glockenspiel"
         }
-      ]
+      ],
+      "basis": "3482b5038ef2cbe366461b4319bcee6939eca80c97444a5084944d3b7aa348db"
     }
   }
 ]

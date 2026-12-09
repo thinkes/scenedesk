@@ -6,6 +6,8 @@ import { command } from '../command.mjs';
 
 const USAGE = 'usage: scenedesk mix <film> [--animatic]';
 
+export const summary = 'the four stems and the premaster, or a quick animatic mix';
+
 export const run = command('mix', USAGE, { positionals: [1, 1], options: { animatic: { type: 'boolean' } } }, async ({ values, positionals }, { stdout }) => {
   const film = loadFilm(positionals[0]);
   const result = await mix(film, { animatic: values.animatic });

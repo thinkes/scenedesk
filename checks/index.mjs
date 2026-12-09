@@ -10,9 +10,9 @@ import { libRoot } from '../lib/home.mjs';
 import { subtitlesCheck } from './subtitles.mjs';
 import { collectFacts } from './facts.mjs';
 
-export const FILM_CHECKS = ['render', 'hook', 'subtitles', 'loudness', 'speech', 'reading', 'black', 'colour', 'credits', 'images', 'reconstruction', 'framing', 'eye-trace', 'camera', 'transitions', 'sound', 'contrast', 'flashes', 'cover'];
+export const FILM_CHECKS = ['render', 'hook', 'story', 'subtitles', 'loudness', 'speech', 'reading', 'layout', 'black', 'stillness', 'colour', 'credits', 'images', 'reconstruction', 'framing', 'eye-trace', 'camera', 'transitions', 'sound', 'contrast', 'flashes', 'cover'];
 export const REPO_CHECKS = ['size', 'private', 'library', 'licence'];
-const ON_PAGE = new Set(['reading', 'credits', 'reconstruction', 'framing', 'eye-trace', 'camera', 'transitions', 'contrast', 'subtitles']);
+const ON_PAGE = new Set(['reading', 'layout', 'credits', 'reconstruction', 'framing', 'eye-trace', 'camera', 'transitions', 'contrast', 'subtitles']);
 const BESIDE = 'speech';
 
 const load = async (name) => {

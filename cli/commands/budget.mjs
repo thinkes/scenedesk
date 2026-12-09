@@ -7,6 +7,8 @@ import { command, UsageError } from '../command.mjs';
 
 const USAGE = 'usage: scenedesk budget [--voice <n> --images <n>] [--currency USD] [--film <dir>]';
 
+export const summary = 'show or save the per-film budget one-sentence mode may spend';
+
 export const run = command('budget', USAGE, { positionals: [0, 0], options: { voice: { type: 'string' }, images: { type: 'string' }, currency: { type: 'string' }, film: { type: 'string' } } }, async ({ values }, { stdout }) => {
   if (values.voice === undefined && values.images === undefined) {
     const b = userSettings().budget;

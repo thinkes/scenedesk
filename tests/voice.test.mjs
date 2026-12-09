@@ -9,6 +9,7 @@ import * as volc from '../audio/voice/volcengine.mjs';
 import { loadFilm, newFilm } from '../lib/film.mjs';
 import { BudgetError, ledger } from '../lib/ledger.mjs';
 import { fakeServer, readJson, setEnv, tmpDir, tmpHome, writeJson } from './helpers/index.mjs';
+import { needs } from './helpers/needs.mjs';
 
 // Half a second of a quiet tone as base64 s16le PCM at 24 kHz, in two chunks.
 function pcmChunks() {
@@ -63,7 +64,7 @@ async function voiceFilm(lines, budget = 1) {
   return d;
 }
 
-test('Volcano SSE: audio joined and resampled, word times in seconds, errors name the code but never the key', async (t) => {
+test('Volcano SSE: audio joined and resampled, word times in seconds, errors name the code but never the key', { skip: needs('ffmpeg') }, async (t) => {
   tmpHome();
   setEnv(t, { VOLCENGINE_TTS_API_KEY: 'SECRET-123' });
   const s = await fakeVolc();
@@ -86,7 +87,7 @@ test('the lexicon changes what is said, longest first', () => {
   assert.equal(applyLexicon('AI时代的AI', lex), 'A I 时代的A I');
 });
 
-test('plan, approve, cache, budget and a provider failing mid-batch', async (t) => {
+test('plan, approve, cache, budget and a provider failing mid-batch', { skip: needs('ffmpeg') }, async (t) => {
   tmpHome();
   setEnv(t, { VOLCENGINE_TTS_API_KEY: 'SECRET-123' });
   const s = await fakeVolc();

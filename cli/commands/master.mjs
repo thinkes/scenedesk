@@ -10,6 +10,8 @@ import { command } from '../command.mjs';
 const USAGE = 'usage: scenedesk master <film> [--no-mux]';
 const f = (n) => (Number.isFinite(n) ? n.toFixed(1) : String(n));
 
+export const summary = 'bring the premaster to delivery loudness and mux the film';
+
 export const run = command('master', USAGE, { positionals: [1, 1], options: { 'no-mux': { type: 'boolean' } } }, async ({ values, positionals }, { stdout }) => {
   const film = loadFilm(positionals[0]);
   const say = (r) => stdout.write(`premaster ${f(r.before.integrated)} LUFS, ${f(r.before.truePeak)} dBTP → master ${f(r.after.integrated)} LUFS, ${f(r.after.truePeak)} dBTP (gain ${f(r.gainDb)} dB${r.limited ? ', limited' : ''})\n${r.out}\n`);

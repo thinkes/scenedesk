@@ -56,6 +56,7 @@
    },
    "weather": [],
    "transition": null,
+   "cut": null,
    "sound": {
     "brush": 5,
     "pen": 6,
@@ -122,6 +123,7 @@
     "means": "place",
     "why": "the casing splits open onto the first stroke inside the cylinder"
    },
+   "cut": null,
    "sound": {
     "transition:split": 1,
     "brush": 1,
@@ -184,6 +186,7 @@
    },
    "weather": [],
    "transition": null,
+   "cut": null,
    "sound": {
     "pen": 5,
     "write": 3,
@@ -255,6 +258,7 @@
    },
    "weather": [],
    "transition": null,
+   "cut": null,
    "sound": {
     "flow": 3,
     "pen": 6,
@@ -320,6 +324,7 @@
     "means": "scale",
     "why": "enlarging the timing gear pair that runs the valves at half speed"
    },
+   "cut": null,
    "sound": {
     "transition:detail-view": 1,
     "brush": 5,
@@ -385,6 +390,7 @@
    },
    "weather": [],
    "transition": null,
+   "cut": null,
    "sound": {
     "brush": 5,
     "pen": 10,
@@ -445,6 +451,7 @@
    },
    "weather": [],
    "transition": null,
+   "cut": null,
    "sound": {
     "tap": 4,
     "brush": 2,
@@ -506,6 +513,7 @@
    },
    "weather": [],
    "transition": null,
+   "cut": null,
    "sound": {
     "seal": 1
    },

@@ -51,6 +51,7 @@
    },
    "weather": [],
    "transition": null,
+   "cut": null,
    "sound": {
     "brush": 7,
     "pen": 2,
@@ -107,6 +108,7 @@
    },
    "weather": [],
    "transition": null,
+   "cut": null,
    "sound": {
     "brush": 5,
     "write": 4,
@@ -164,6 +166,7 @@
    },
    "weather": [],
    "transition": null,
+   "cut": null,
    "sound": {
     "brush": 5,
     "write": 4,
@@ -229,6 +232,7 @@
     "means": "chapter",
     "why": "the illusion ends and the four-step test begins"
    },
+   "cut": null,
    "sound": {
     "transition:highlight-wipe": 1,
     "brush": 4,
@@ -287,6 +291,7 @@
    },
    "weather": [],
    "transition": null,
+   "cut": null,
    "sound": {
     "tap": 7,
     "write": 2,
@@ -343,6 +348,7 @@
    },
    "weather": [],
    "transition": null,
+   "cut": null,
    "sound": {
     "tap": 1,
     "write": 5,
@@ -399,6 +405,7 @@
    },
    "weather": [],
    "transition": null,
+   "cut": null,
    "sound": {
     "brush": 4,
     "write": 5,
@@ -470,6 +477,7 @@
     "means": "place",
     "why": "across the notebook sheet to reveal the full one-page summary"
    },
+   "cut": null,
    "sound": {
     "transition:pan-along": 1,
     "brush": 10,

@@ -8,48 +8,21 @@
     "fadeIn": 0,
     "fadeOut": 0,
     "gainDb": -5,
-    "why": "a score written to this film's timeline (5 sections), quiet under every line",
-    "meaning": "bright: light, playful, everyday life",
+    "why": "a groove score written to this film's timeline (1 sections), shaped to its pacing",
+    "meaning": "bright (groove): modern editorial groove: woody marimba, warm Rhodes chords, bass pocket and crisp rimshot",
     "composed": {
       "mood": "bright",
+      "world": "groove",
       "seed": 410822911,
       "plan": [
         {
-          "section": "open",
+          "section": "groove",
           "from": 0,
-          "to": 0.5,
-          "lead": "pluck",
-          "drone": 0
-        },
-        {
-          "section": "chapter",
-          "from": 0.5,
-          "to": 20.85,
-          "lead": "pluck",
-          "drone": 3
-        },
-        {
-          "section": "chapter",
-          "from": 20.85,
-          "to": 55.84,
-          "lead": "flute",
-          "drone": 2
-        },
-        {
-          "section": "chapter",
-          "from": 55.84,
-          "to": 71.54,
-          "lead": "pluck",
-          "drone": 3
-        },
-        {
-          "section": "close",
-          "from": 71.54,
           "to": 74.04,
-          "lead": "pluck",
-          "drone": 0
+          "lead": "marimba"
         }
-      ]
+      ],
+      "basis": "59d3816adda059587cb0f0a10b70caaec66fdfa1477e58fa1f22c39092783164"
     }
   }
 ]

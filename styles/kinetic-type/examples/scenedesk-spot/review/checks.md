@@ -19,3 +19,6 @@
 | cover | pass | the cover is inside the safe area in 16:9 |
 | reconstruction | pass | not a factual film |
 | eye-trace | pass | 2 hard cut(s) checked, eye trace holds |
+| layout | pass | 47 text(s), each inside the frame, none on another |
+| story | info | no narration: a voiceless film is told by its pictures |
+| stillness | pass | the picture never stands still for more than 3 s before the last image |

@@ -4,10 +4,16 @@ The invariants of the style. What a film may change is in `style.json`; how to d
 multi-faction chronological comparison videos — AI model benchmarks, hardware/product generational progress, software
 or graphics evolution timelines, and side-by-side technical showdowns (`genre: commercial`, voiceless-first).
 
-## 1. The six non-negotiable comparison laws
+## 1. The seven non-negotiable comparison laws
 
-Every multi-faction chronicle follows these six rules learned from real viewer feedback:
+Every multi-faction chronicle follows these seven rules learned from real viewer feedback:
 
+0. **Real outputs, or a label that says otherwise.** A lane shows what each version really made: its own SVG,
+   screenshot or recording, imported with its provenance (version, date, prompt, where it came from: `art import`,
+   `media import`), never a drawing made to pass for it. When an output cannot be had, leave the version out, or
+   redraw it and keep a plain label on screen for as long as it shows ("Illustration: redrawn, not the model's
+   output"); a version that did not exist yet when the film is made is never shown. A benchmark names the source of
+   its outputs and of any number on screen.
 1. **Continuous live motion, never static slides.** Run at **30 fps** (`fps: 30`) with continuous real animation,
    live SVG/Canvas procedural renders, or real imported video clips inside every lane from frame 0 to the last frame.
    Never assemble static screenshot cards with slide-in paper effects.

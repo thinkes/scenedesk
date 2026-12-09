@@ -8,6 +8,10 @@ Three major AI labs (**OpenAI · GPT**, **Anthropic · Claude**, **Google · Gem
 code-drawing prompt — `<svg> pelican riding a bicycle` — side-by-side across **6 distinct generational eras
 (2024 – 2026)** in continuous 30 fps live procedural animation.
 
+**Honesty.** The pelicans are drawn by scenedesk in code to show the style at work; they are not the labs' own
+outputs, so the film says so on screen from the first frame to the last (the cold open's subtitle, then the arena's
+title bar). A real chronicle imports each model's own SVG with its provenance (version, date, prompt, source).
+
 ## Two-Act Structure
 
 1. **Act I · 3D Split-Hero Cold Open (`0.0 – 4.8 s`):**

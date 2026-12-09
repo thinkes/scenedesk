@@ -8,6 +8,8 @@ const USAGE = `usage: scenedesk check <film> [--only ${FILM_CHECKS.join(',')}]
        scenedesk check --repo`;
 const mark = { pass: '✓', warn: '!', fail: '✗', info: '·' };
 
+export const summary = "run a film's checks (or the repository's, with --repo)";
+
 export const run = command('check', USAGE, { positionals: [0, 1], options: { only: { type: 'string' }, repo: { type: 'boolean' } } }, async ({ values, positionals }, { stdout }) => {
   let results;
   if (values.repo) {

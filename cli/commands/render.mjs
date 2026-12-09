@@ -12,6 +12,8 @@ import { command, UsageError, withSignals } from '../command.mjs';
 
 const USAGE = 'usage: scenedesk render <film> [--workers N] [--frames A:B] [--out FILE] [--raster gpu|software] [--relock] [--skip-checks] [--draft] [--no-cache]';
 
+export const summary = 'render the picture to out/picture.mp4, reusing unchanged segments';
+
 export const run = command('render', USAGE, {
   positionals: [1, 1],
   options: {

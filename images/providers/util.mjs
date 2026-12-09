@@ -1,10 +1,11 @@
 // What every provider adapter does around its own request: read the request from stdin, write the answer or a
 // typed error to stdout, learn a PNG's size, and run local CLI tools safely.
-import { accessSync, constants, copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs';
-import { delimiter, dirname, join, resolve } from 'node:path';
+import { copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs';
+import { dirname, join, resolve } from 'node:path';
 import { runFfmpeg } from '../../lib/ffmpeg.mjs';
 import { redact } from '../../lib/home.mjs';
 import { spawnTracked } from '../../lib/proc.mjs';
+import { findExecutable, spawnable } from '../../lib/which.mjs';
 
 /** Run an adapter: `handler(req)` resolves to the response; an error becomes { error } and exit 1. */
 export function adapter(handler) {
@@ -88,31 +89,22 @@ export function aspectRatioOf(size = '1024x1024', allowed = ['1:1', '3:2', '2:3'
   return best;
 }
 
-function isExecutable(file) {
-  try {
-    accessSync(file, constants.X_OK);
-    return statSync(file).isFile();
-  } catch {
-    return false;
-  }
-}
-
-/** Find a local CLI binary from config, an env override, or PATH. */
+/** Find a local CLI binary from config, an env override, or PATH (with PATHEXT on Windows). */
 export function findCli(defaultName, { command, envVar, env = process.env } = {}) {
   const candidate = (command ?? (envVar ? env[envVar] : undefined) ?? defaultName).trim();
   if (!candidate) return null;
-  if (candidate.includes('/')) return isExecutable(candidate) ? resolve(candidate) : null;
-  for (const dir of (env.PATH ?? '').split(delimiter)) {
-    if (!dir) continue;
-    const full = join(dir, candidate);
-    if (isExecutable(full)) return full;
-  }
-  return null;
+  return findExecutable(candidate, env) ?? null;
 }
 
 /** Run a child CLI process and capture `{ code, stdout, stderr }`. */
 export function execCli(bin, args, { cwd, env = process.env, input } = {}) {
-  const child = spawnTracked(bin, args, { cwd, env, stdio: ['pipe', 'pipe', 'pipe'] });
+  let run;
+  try {
+    run = spawnable(bin, args); // an npm .cmd shim on Windows runs through its entry point, never through cmd.exe
+  } catch (err) {
+    return Promise.resolve({ code: -1, stdout: '', stderr: err.message });
+  }
+  const child = spawnTracked(run.command, run.args, { cwd, env, stdio: ['pipe', 'pipe', 'pipe'] });
   let stdout = '';
   let stderr = '';
   child.stdout.setEncoding('utf8').on('data', (d) => { stdout += d; });

@@ -56,7 +56,7 @@
   "sound": {
     "stings": { "perFilm": 2, "comic": false },
     "bed": "synth:room",
-    "music": { "mood": "calm" },
+    "music": { "mood": "calm", "world": "cinematic" },
     "cues": {
       "brush": { "sound": "synth:brush", "gainDb": -25, "minSpacing": 0.9 },
       "colour": { "sound": "synth:paper", "gainDb": -27, "minSpacing": 0.8 },

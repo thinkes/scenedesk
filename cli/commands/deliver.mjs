@@ -5,6 +5,8 @@ import { command } from '../command.mjs';
 
 const USAGE = 'usage: scenedesk deliver <film> [--raster gpu|software]';
 
+export const summary = 'credits, subtitles, covers and every check, then the out/ package';
+
 export const run = command('deliver', USAGE, { positionals: [1, 1], options: { raster: { type: 'string' } } }, async ({ values, positionals }, { stdout }) => {
   try {
     const r = await deliver(positionals[0], { raster: values.raster, onStep: (s) => stdout.write(`${s}…\n`) });

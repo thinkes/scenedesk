@@ -1,7 +1,15 @@
 {
   "name": "speech",
-  "status": "pass",
-  "summary": "12 line(s) heard as written",
+  "status": "warn",
+  "summary": "listen to 1 line(s): l09 expected \"were\", heard \"was\"",
   "compared": "words",
-  "items": []
+  "items": [
+    {
+      "line": "l09",
+      "expected": "were",
+      "small": "was",
+      "medium": "was",
+      "inKeyPhrase": false
+    }
+  ]
 }

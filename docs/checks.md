@@ -25,6 +25,13 @@ Use `f.rand(...)` for randomness, load assets through the manifest, and give tex
 documentary after 6 s ([genres.md](genres.md#at-a-glance)); any limit set in the profile or film.json (`checks.hook.maxSeconds`)
 fails when exceeded. *Fix:* shorten the lines before the hook, or move the hook earlier ([directing.md](directing.md#opening-hooks)).
 
+**story.** The script's craft, as `scenedesk script <film> check` notes it before any voice is made: a hook that is
+marked and comes in the first two lines; no opening greeting or "in this video"; no line longer than a breath (about
+28 words or 42 Chinese characters); no narration of what the picture shows; nothing in brackets; no three numbers in
+one breath; no run of lines joined by "and then"; no last line that sums up; and not three lines or more that put
+their own words on screen (outside a commercial). A note is for the writer to weigh, so it warns. *Fix:* see
+[directing.md](directing.md#the-narration-pre-check); a note the film means to keep stays as a warning.
+
 **subtitles.** No overlapping or empty cues, no line over the format's limit, and, when subtitles are burned in,
 the text on screen is the cue at each cue's middle. *Fix:* split long lines in the script, or adjust the profile's
 subtitle settings.
@@ -33,6 +40,12 @@ subtitle settings.
 and Japanese, words ÷ 3 + 0.5 s for alphabetic text. A number counting in place (a counter, a clock) is one text, read
 at the value it stops on. A profile may change it (`checks.reading`). *Fix:* hold the text longer, say less on
 screen, or let the voice say it instead.
+
+**layout.** At the moment each text is meant to be read (as for contrast below), it lies inside the frame (a text the
+frame's edge cuts fails) and no other text sits on it (a warning). In 9:16 and 1:1, or when the film or profile sets
+`safeAreas`, a text outside the safe area, under a feed's buttons and captions, warns too; in 16:9 the margin is the
+style's to use. A counter is read at the value it stops on, and a text seen only while a transition passes is left to
+the transition. *Fix:* lay text out from `kit.safe`, give it `maxWidth`, or move one of two texts that meet.
 
 **contrast.** At the moment each text is meant to be read (the middle of its longest stretch written in full with no
 transition passing over it), the frame is drawn with the text and without it; the text's own pixels must reach
@@ -80,11 +93,11 @@ the frame diagonal. *Fix:* place the arriving subject near where the eye left th
 is the point, give the cut its meaning: `transition: { kind: 'cut', means: 'contrast', why }`.
 
 **camera.** The subject plane pans at most the genre's share of the frame width a second (a seventh in an explainer,
-about a third in a commercial; at 24 fps), so the picture never judders; inside a key marked `follow`, a faster pan is a
+0.45 in a commercial; at 24 fps), so the picture never judders; inside a key marked `follow`, a faster pan is a
 warning. The result lists every move with its reason, for the animatic gate. *Fix:* give the move more time, a smaller
 distance, or a `sine` ease.
 
-**transitions.** At most the genre's number of non-cut transitions a minute (two in an explainer, six in a commercial;
+**transitions.** At most the genre's number of non-cut transitions a minute (two in an explainer, fifteen in a commercial;
 rounded up; a profile may change it), and none over the hook or a key phrase. *Fix:* cut the transition that means
 least, or move it off the phrase.
 
@@ -92,6 +105,12 @@ least, or move it off the phrase.
 overlapping windows of the frame. *Fix:* fewer lightning flashes, slower flicker.
 
 **black.** No span of 0.2 s or more is black. *Fix:* a shot is missing, or a fade lasts too long.
+
+**stillness.** The picture never stands still (no pixel moving by more than 0.3 %) for longer than the genre allows:
+6 s in an explainer, 3 in a commercial, 10 in cinema, 8 in a documentary (`checks.stillness.maxSeconds`). The hold
+on the last image is exempt, and a freeze-frame keeps moving through what it annotates. A long hold under the voice
+reads as a slide or a stalled render; it warns. *Fix:* a slow push, a reveal or a light change that says something,
+or a cut on the line the shot carries.
 
 **colour.** The finished film is tagged BT.709, limited range, 4:2:0, so players show it as rendered. *Fix:* render
 and master with scenedesk; another encoder may drop the tags.

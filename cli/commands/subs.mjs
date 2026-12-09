@@ -10,6 +10,8 @@ import { command } from '../command.mjs';
 
 const USAGE = 'usage: scenedesk subs <film> [--no-check]';
 
+export const summary = 'the subtitle cues, written as SRT';
+
 export const run = command('subs', USAGE, { positionals: [1, 1], options: { 'no-check': { type: 'boolean' } } }, async ({ values, positionals }, { stdout }) => {
   const film = loadFilm(positionals[0]);
   if (!film.timeline) throw new Error('the film has no timeline yet: run `scenedesk timeline` first');

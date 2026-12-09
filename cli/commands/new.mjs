@@ -42,6 +42,9 @@ export function parseArgs(args) {
   return { dir: positionals[0], ...values };
 }
 
+export const summary = 'make a film folder in a style';
+export const usage = USAGE;
+
 /**
  * `scenedesk new <dir> --style <slug> [--profile <name>] [--preset <16:9|9:16|1:1>] [--lang <code>]`. Exit code 0
  * when the film is made, 1 when it cannot be, 2 for a command line that is wrong.

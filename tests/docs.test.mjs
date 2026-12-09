@@ -122,14 +122,32 @@ test('every check named in checks/index.mjs is described in docs/checks.md', asy
   for (const name of [...FILM_CHECKS, ...REPO_CHECKS]) assert.match(doc, new RegExp(`\\*\\*${name}\\.\\*\\*`), name);
 });
 
+const GENERATED = ['README.md', 'README.zh-CN.md', 'library/index.json', 'skill/claude-code/.claude-plugin/plugin.json', '.claude-plugin/marketplace.json'];
+
 test('gen:index is idempotent', () => {
   const run = () => execFileSync(process.execPath, [join(ROOT, 'scripts', 'gen-index.mjs')], { cwd: ROOT, encoding: 'utf8' });
   run();
-  const readme = readFileSync(join(ROOT, 'README.md'), 'utf8');
-  const index = readFileSync(join(ROOT, 'library', 'index.json'), 'utf8');
+  const first = GENERATED.map((file) => readFileSync(join(ROOT, file), 'utf8'));
   run();
-  assert.equal(readFileSync(join(ROOT, 'README.md'), 'utf8'), readme);
-  assert.equal(readFileSync(join(ROOT, 'library', 'index.json'), 'utf8'), index);
+  assert.deepEqual(GENERATED.map((file) => readFileSync(join(ROOT, file), 'utf8')), first);
+  const readme = first[0];
   assert.match(readme, /<!-- styles:start -->\n\| style \|[\s\S]*`ink-wash`[\s\S]*<!-- styles:end -->/);
   assert.match(readme, /<!-- library:start -->\n\| kind \|[\s\S]*\| transition \|[\s\S]*<!-- library:end -->/);
+});
+
+test('every built-in style is named, and counted right, wherever styles are listed by hand', () => {
+  const styles = readdirSync(join(ROOT, 'styles')).filter((s) => existsSync(join(ROOT, 'styles', s, 'style.json')));
+  const lists = ['AGENTS.md', 'README.md', 'README.zh-CN.md', 'skill/agents/scenedesk/SKILL.md', 'skill/claude-code/skills/scenedesk/SKILL.md'];
+  for (const file of lists) {
+    const text = readFileSync(join(ROOT, file), 'utf8');
+    for (const slug of styles) assert.match(text, new RegExp(`\\b${slug}\\b`), `${file} names ${slug}`);
+    for (const m of text.matchAll(/\b(\d+) built-in styles\b/g)) assert.equal(Number(m[1]), styles.length, `${file}: "${m[0]}"`);
+  }
+  assert.match(readFileSync(join(ROOT, 'README.zh-CN.md'), 'utf8'), new RegExp(`内置 \\*\\*${styles.length} 种`), 'README.zh-CN.md counts them');
+  // the keywords and badges are generated: gen:index keeps them, and CI fails when they are not up to date
+  const plugin = JSON.parse(readFileSync(join(ROOT, 'skill', 'claude-code', '.claude-plugin', 'plugin.json'), 'utf8'));
+  const market = JSON.parse(readFileSync(join(ROOT, '.claude-plugin', 'marketplace.json'), 'utf8'));
+  for (const slug of styles) assert.ok(plugin.keywords.includes(slug), `plugin.json lists ${slug}`);
+  assert.deepEqual(market.plugins[0].keywords, plugin.keywords, 'the marketplace lists the plugin as it is');
+  for (const file of ['README.md', 'README.zh-CN.md']) assert.match(readFileSync(join(ROOT, file), 'utf8'), new RegExp(`badge/styles-${styles.length}-`), file);
 });

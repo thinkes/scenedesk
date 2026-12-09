@@ -1,10 +1,17 @@
-// Incremental segment render cache: hashes every global and per-segment input (engine, renderer,
-// encoder, settings, film.js, timeline, style engine, assets, and contributing shot modules including
-// transition overlaps) so unchanged shot segments are reused without re-rendering frames.
+// Incremental segment render cache: hashes every global and per-segment input (the engine runtime, every style
+// engine, the techniques and library items the page can load, renderer, browser flags, encoder, settings, film.js,
+// timeline, the film's assets, and the contributing shot modules including transition overlaps) so unchanged shot
+// segments are reused without re-rendering frames, and a scenedesk update or an edited preset re-renders them.
 import { createHash } from 'node:crypto';
-import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
+import { constants, existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { copyFile, mkdir, readdir, rename, rm, stat } from 'node:fs/promises';
 import { join, relative, resolve } from 'node:path';
+import { home, libRoot } from '../../lib/home.mjs';
+import { browserArgs } from './browser.mjs';
+import { encoderArgs } from './encode.mjs';
+
+// The library kinds a film page loads through /@lib/ (sounds and music go to the mix, not the picture).
+const VISUAL_KINDS = ['transition', 'camera', 'light', 'atmosphere', 'recipe'];
 
 const MAX_STALE_SEGMENTS = 32;
 
@@ -67,11 +74,50 @@ function resolveShotFile(film, modPath) {
   return resolve(film.dir, rel);
 }
 
+function subfolders(dir) {
+  try {
+    return readdirSync(dir, { withFileTypes: true })
+      .filter((e) => e.isDirectory() && !e.name.startsWith('.'))
+      .map((e) => e.name)
+      .sort();
+  } catch {
+    return [];
+  }
+}
+
+/**
+ * One hash of everything a film page can load from the library rather than from the film: the engine runtime and
+ * its presets and font map, every style's engine and style.json (styles import each other's parts), the
+ * techniques, the transitions, camera moves, lights, atmospheres and recipes of the repository's and the user's
+ * library, and the downloaded fonts (by size and time: they are large). A scenedesk update, or an edited preset,
+ * changes it, so no segment drawn by older code is reused.
+ * @param {{ libDir?: string, userLibraryDir?: string }} [roots]
+ * @returns {string}
+ */
+export function runtimeFingerprint({ libDir = libRoot(), userLibraryDir = join(home().root, 'library') } = {}) {
+  const h = createHash('sha256');
+  const part = (label, value) => h.update(`\0${label}:${value}`);
+  part('engine/runtime', hashTreeContents(join(libDir, 'engine', 'runtime')));
+  for (const file of ['presets.json', 'fonts.json']) part(`engine/${file}`, hashFileContent(join(libDir, 'engine', file)) ?? '');
+  part('techniques', hashTreeContents(join(libDir, 'techniques')));
+  for (const slug of subfolders(join(libDir, 'styles'))) {
+    part(`styles/${slug}/style.json`, hashFileContent(join(libDir, 'styles', slug, 'style.json')) ?? '');
+    part(`styles/${slug}/engine`, hashTreeContents(join(libDir, 'styles', slug, 'engine')));
+  }
+  for (const [name, root] of [['library', join(libDir, 'library')], ['user-library', userLibraryDir]]) {
+    for (const kind of VISUAL_KINDS) part(`${name}/${kind}`, hashTreeContents(join(root, kind)));
+  }
+  part('fonts', hashTreeStats(join(libDir, 'fonts')));
+  return h.digest('hex');
+}
+
 /** Where cached encoded segments live for a film (under gitignored out/). */
 export const segmentCacheDir = (filmDir) => join(filmDir, 'out', '.segments');
 
 /**
  * Compute deterministic 24-hex-character cache keys for each planned segment.
+ * `libDir` and `userLibraryDir` are the library the page is served from (see runtimeFingerprint); tests point
+ * them elsewhere.
  */
 export function computeSegmentKeys({
   film,
@@ -84,6 +130,8 @@ export function computeSegmentKeys({
   segments,
   shots,
   fps,
+  libDir = libRoot(),
+  userLibraryDir = join(home().root, 'library'),
 }) {
   const shotFiles = new Map();
   const knownShotFileSet = new Set();
@@ -106,9 +154,11 @@ export function computeSegmentKeys({
     mode,
     reference,
     browserVersion,
-    encoder: { crf: encoder.crf ?? 14, preset: encoder.preset ?? 'medium' },
+    browserArgs: browserArgs(mode),
+    encoder: encoderArgs({ fps, out: '-', crf: encoder.crf ?? 14, preset: encoder.preset ?? 'medium' }),
     settings: normSettings,
   }));
+  base.update(`\0runtime:${runtimeFingerprint({ libDir, userLibraryDir })}`);
   const filmJsonNorm = { ...(film.json ?? {}), raster: undefined };
   base.update(`\0film.json:${JSON.stringify(filmJsonNorm)}`);
   for (const rel of ['film.js', 'index.html', 'timeline.json', 'art/manifest.json', 'media/manifest.json']) {
@@ -168,7 +218,7 @@ export async function storeCachedSegment(cacheDir, key, sourceFile) {
   await mkdir(cacheDir, { recursive: true });
   const target = join(cacheDir, `${key}.mp4`);
   const tmp = join(cacheDir, `.${key}.${process.pid}.tmp`);
-  await copyFile(sourceFile, tmp);
+  await copyFile(sourceFile, tmp, constants.COPYFILE_FICLONE); // a clone where the file system can (APFS, Btrfs)
   await rename(tmp, target);
   return target;
 }

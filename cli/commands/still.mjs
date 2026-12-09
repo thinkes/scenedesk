@@ -9,6 +9,8 @@ import { command, UsageError } from '../command.mjs';
 
 const USAGE = 'usage: scenedesk still <film> --at <seconds|anchor>[,…] [--out file.png | --dir folder] [--raster gpu|software]';
 
+export const summary = 'one frame of the film as a PNG';
+
 export const run = command('still', USAGE, { positionals: [1, 1], options: { at: { type: 'string' }, out: { type: 'string' }, dir: { type: 'string' }, raster: { type: 'string' } } }, async ({ values, positionals }, { stdout }) => {
   if (!values.at) throw new UsageError('say when: --at 3.5 (seconds) or --at l02@horse (an anchor)');
   if (values.raster && !['gpu', 'software'].includes(values.raster)) throw new UsageError('--raster must be gpu or software');

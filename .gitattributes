@@ -1,0 +1,24 @@
+# Every text file is checked out with LF line endings on every system, Windows included: the tests compare files
+# byte for byte, and SKILL.md front matter, scripts, JSON and Markdown tables are read line by line.
+* text=auto eol=lf
+
+# Pictures, sounds, fonts, models and packs are bytes, never text.
+*.jpg binary
+*.jpeg binary
+*.png binary
+*.webp binary
+*.gif binary
+*.opus binary
+*.wav binary
+*.flac binary
+*.mp3 binary
+*.m4a binary
+*.mp4 binary
+*.ttf binary
+*.otf binary
+*.woff binary
+*.woff2 binary
+*.onnx binary
+*.bin binary
+*.zip binary
+*.scenedesk-pack binary

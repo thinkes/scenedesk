@@ -7,6 +7,8 @@ import { command, UsageError } from '../command.mjs';
 
 const USAGE = 'usage: scenedesk storyboard <film> [--stills] [--contact <seconds>] [--raster gpu|software]';
 
+export const summary = 'the shot list and contact sheet a person reads at the animatic gate';
+
 export const run = command('storyboard', USAGE, { positionals: [1, 1], options: { stills: { type: 'boolean' }, contact: { type: 'string' }, raster: { type: 'string' } } }, async ({ values, positionals }, { stdout }) => {
   if (values.raster && !['gpu', 'software'].includes(values.raster)) throw new UsageError('--raster must be gpu or software');
   let contact;

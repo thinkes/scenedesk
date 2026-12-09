@@ -9,6 +9,8 @@ import { command, UsageError } from '../command.mjs';
 
 const USAGE = 'usage: scenedesk cover <film> [--preset 16:9|9:16|1:1]';
 
+export const summary = "the cover in each of the film's formats";
+
 export const run = command('cover', USAGE, { positionals: [1, 1], options: { preset: { type: 'string' } } }, async ({ values, positionals }, { stdout }) => {
   const film = loadFilm(positionals[0]);
   if (!existsSync(join(film.dir, 'cover.js'))) throw new UsageError('the film has no cover.js');

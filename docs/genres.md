@@ -23,8 +23,9 @@ The checks apply the genre's limits; a style, the profile or film.json may chang
 | Check | Explainer | Commercial | Cinema | Documentary |
 |---|---|---|---|---|
 | the hook ends by (`hook.maxSeconds`) | 8 s (warns; profile fails) | 3.5 s | no limit: reported | 6 s |
-| non-cut transitions a minute (`transitions.perMinute`) | 2 | 6 | 3 | 2.5 |
-| fastest pan, in frame widths a second (`camera.maxPanShare`) | 1/7 | 0.35 | 0.25 | 0.2 |
+| non-cut transitions a minute (`transitions.perMinute`) | 2 | 15 | 3 | 2.5 |
+| fastest pan, in frame widths a second (`camera.maxPanShare`) | 1/7 | 0.45 | 0.25 | 0.2 |
+| the longest the picture may stand still (`stillness.maxSeconds`, warns) | 6 s | 3 s | 10 s | 8 s |
 | size change across a hard cut in one scene (`framing.minRatio`) | 1.4× | 1.25× | 1.3× | 1.35× |
 
 Rhythm, as a reference and never a quota. `scenedesk storyboard` gives a film's average shot; that the lengths vary
@@ -69,7 +70,7 @@ Write three, as for any treatment, and choose one.
 - **The hook comes in the first three seconds** (checked), and the product or the brand within the first five.
 - **Muted, it still works**: the proposition, the proof and the action are on screen, and a vertical film burns its
   subtitles in (`subtitles.burnIn`).
-- **One idea a shot.** Cutting may be faster (six transitions a minute, quicker pans), and each cut still means
+- **One idea a shot.** Cutting may be faster (up to fifteen transitions a minute, quicker pans), and each cut still means
   something. A film cut to music anchors its shots to the beat grid (`scenedesk timeline <film> --bpm <n>`).
 - **The hero shot holds**: the product at its best stays long enough to be looked at, not glimpsed.
 - **The ending is the lockup**: the brand, its line and the action, held two seconds or more on a quiet frame, with
@@ -85,6 +86,9 @@ Write three, as for any treatment, and choose one.
 ## Cinema
 
 Short fiction, mood pieces and visual essays: a film that makes the viewer feel before it makes them understand.
+
+Styles that suit it: `ink-wash` for fables and legends, `cinematic-postcard` for photographs and footage, and the
+drawn styles for a small story told in pictures (`scenedesk new … --genre cinema`).
 
 **The premise comes first**: a person, what they want, what stands in the way, and what they choose. A mood piece
 has a place, an hour, a feeling and one change in it. Write it in one sentence before anything else.
@@ -108,6 +112,9 @@ has a place, an hour, a feeling and one change in it. Write it in one sentence b
 Non-fiction about real people, places and events. A documentary is believed only as far as its sources are, so
 honesty comes before every other rule here.
 
+Styles that suit it: `archive` for documents, photographs and maps, `cinematic-postcard` for footage, and
+`data-chronicle` for numbers over time (`scenedesk new … --genre documentary`).
+
 **The subject and the sources come first**: the question the film pursues; the sources that can answer it
 (documents, archives, interviews, footage, data); what may be used, and on what terms; and who is shown.
 
@@ -127,7 +134,8 @@ honesty comes before every other rule here.
 - **The hook is the strongest true thing**: a moment of footage, a document, a sentence someone said; never a
   reconstruction.
 - **Every fact has its source** in the treatment; a quotation is word for word, with who said it and when; archive
-  is credited on screen (the documentary style's `kit.citation`) and in the credits.
+  is credited on screen (a source line, `kit.text(id, 'Source: …', { role: 'label' })`, or the archive style's
+  pinned `label` tag) and in the credits.
 - **A reconstruction says so.** A generated or staged picture that could be taken for a photograph, footage or a
   document carries a visible label (`Reconstruction`, `Illustration`; in Chinese `情景再现`, `示意`) for as long as
   it is on screen, and never passes as archive. No real person's voice, or photographic likeness, is generated.

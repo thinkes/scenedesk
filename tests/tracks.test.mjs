@@ -8,6 +8,7 @@ import { clockToFilm, shotClock } from '../engine/runtime/time.js';
 import { ease, evalKeys, validateKeys } from '../engine/runtime/tracks.js';
 import { readJson } from './helpers/index.mjs';
 import { copyFixture, fixturePath, openFilm } from './helpers/page.mjs';
+import { needs } from './helpers/needs.mjs';
 
 const tl = readJson(fixturePath('basic'), 'timeline.json');
 const near = (a, b, eps = 1e-6) => Math.abs(a - b) <= eps;
@@ -75,7 +76,7 @@ test('lightning flashes once and returns to the light before it', () => {
   assert.equal(lightAt(keys, t0 + 0.5, tl, 's1').flash, 0);
 });
 
-test('the film-language contract in the page', async (t) => {
+test('the film-language contract in the page', { skip: needs('browser') }, async (t) => {
   await t.test('ready rejects a meaning the style does not allow, naming the shot', async () =>
     assert.match(await openFilm(copyFixture('language'), { query: '?variant=bad-means', expectError: true }), /s05.*ink-bloom.*contrast/));
 

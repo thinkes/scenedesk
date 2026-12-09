@@ -24,6 +24,9 @@ export function parseArgs(args) {
   return { dir, name, status, note };
 }
 
+export const summary = 'record what a person decided at a gate';
+export const usage = USAGE;
+
 /**
  * `scenedesk gate <dir> <name> <approved|changes> ["<note>"]`. Exit code 0 when the decision is recorded, 1 when it
  * cannot be, 2 for a command line that is wrong.

@@ -47,7 +47,7 @@
   "sound": {
     "stings": { "perFilm": 2, "comic": false },
     "bed": "synth:room",
-    "music": { "mood": "wonder" },
+    "music": { "mood": "wonder", "world": "chrono-pulse" },
     "cues": {
       "brush": { "sound": "synth:brush", "gainDb": -28, "minSpacing": 0.9 },
       "write": { "sound": "synth:tap", "gainDb": -30, "minSpacing": 0.5 },

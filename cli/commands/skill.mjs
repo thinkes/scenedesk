@@ -20,6 +20,8 @@ const SAYS = {
   foreign: 'something else is there',
 };
 
+export const summary = 'install, refresh and remove the agent skill entries';
+
 export const run = command(
   'skill',
   USAGE,

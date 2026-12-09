@@ -20,6 +20,8 @@ import { venvPythonPath } from '../../lib/py.mjs';
 import { doctor } from './doctor.mjs';
 
 const USAGE = 'usage: scenedesk setup [--yes] [--only <item>[,<item>...]]';
+export const usage = USAGE;
+export const summary = "install scenedesk's own pieces: the Python environment, npm packages, headless browser, fonts and models";
 const SHA256 = /^[0-9a-f]{64}$/;
 const TOOL_OUTPUT_KEPT = 4000; // characters of a failed tool's output that go into the error
 const RETRIES = 5; // tries in a row that bring nothing new before a download is given up
@@ -217,9 +219,9 @@ async function download(entry, file) {
  * Run a tool to the end. Its output is not shown unless it fails, and then the end of it goes into the error.
  * The tool is started through the process registry, so Ctrl-C stops it with everything it started.
  */
-function exec(what, command, args, { cwd, env }) {
+function exec(what, command, args, { cwd, env, shell = false }) {
   return new Promise((resolveRun, reject) => {
-    const child = spawnTracked(command, args, { cwd, env, stdio: ['ignore', 'pipe', 'pipe'] });
+    const child = spawnTracked(command, args, { cwd, env, shell, stdio: ['ignore', 'pipe', 'pipe'] });
     let tail = '';
     const keep = (text) => {
       tail = (tail + text).slice(-TOOL_OUTPUT_KEPT);
@@ -280,7 +282,7 @@ function pinnedPlaywright(libDir) {
 /** @returns {Item[]} in the order they are installed */
 function itemsFor({ libDir, env, assets, say, retryPauseMs }) {
   const at = (...parts) => join(libDir, ...parts);
-  const run = (what, command, args, extraEnv = {}) => exec(what, command, args, { cwd: libDir, env: { ...env, ...extraEnv } });
+  const run = (what, command, args, extraEnv = {}, { shell = false } = {}) => exec(what, command, args, { cwd: libDir, env: { ...env, ...extraEnv }, shell });
 
   return [
     {
@@ -314,8 +316,9 @@ function itemsFor({ libDir, env, assets, say, retryPauseMs }) {
       version: () => hashOfFile(at('package-lock.json')),
       inPlace: () => existsSync(at('node_modules', 'playwright-core', 'package.json')),
       async install() {
-        const npm = process.platform === 'win32' ? 'npm.cmd' : 'npm';
-        await run('installing the npm packages', npm, ['ci', '--ignore-scripts', '--no-audit', '--no-fund']);
+        // On Windows npm is a batch file (npm.cmd), which only cmd.exe can start; the arguments are fixed words.
+        const windows = process.platform === 'win32';
+        await run('installing the npm packages', windows ? 'npm.cmd' : 'npm', ['ci', '--ignore-scripts', '--no-audit', '--no-fund'], {}, { shell: windows });
         return 'installed';
       },
     },
@@ -459,9 +462,12 @@ class UsageError extends Error {}
 export function parseArgs(args) {
   let yes = false;
   let only;
+  let help = false;
   for (let i = 0; i < args.length; i++) {
     const arg = args[i];
-    if (arg === '--yes' || arg === '-y') {
+    if (arg === '--help' || arg === '-h') {
+      help = true;
+    } else if (arg === '--yes' || arg === '-y') {
       yes = true;
     } else if (arg === '--only' || arg.startsWith('--only=')) {
       const value = arg === '--only' ? args[++i] : arg.slice('--only='.length);
@@ -472,7 +478,7 @@ export function parseArgs(args) {
       throw new UsageError(`unknown option ${arg}`);
     }
   }
-  return { yes, only };
+  return { yes, only, help };
 }
 
 /**
@@ -491,8 +497,12 @@ export async function run(args = [], { stdout = process.stdout, stderr = process
     stderr.write(`scenedesk setup: ${err.message}\n${USAGE}\n`);
     return 2;
   }
+  if (parsed.help) {
+    stdout.write(`${USAGE}\n`);
+    return 0;
+  }
   try {
-    await setup({ ...options, ...parsed, stdout });
+    await setup({ ...options, yes: parsed.yes, only: parsed.only, stdout });
     return 0;
   } catch (err) {
     stderr.write(`scenedesk setup: ${redact(err?.message ?? String(err))}\n`);

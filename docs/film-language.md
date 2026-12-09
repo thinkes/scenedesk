@@ -52,7 +52,7 @@ transition: { kind: 'ink-bloom', dur: 1.2, means: 'time', why: 'years pass at th
 | every style | match-cut | link |
 
 - No transition covers the hook or a key phrase, and there are at most as many a minute as the genre allows (two in
-  an explainer, six in a commercial; the profile may change it). *Checked* (`transitions`).
+  an explainer, fifteen in a commercial; the profile may change it). *Checked* (`transitions`).
 - Used for decoration, a transition is a fault: if it means none of the six, cut.
 
 ## Camera
@@ -78,7 +78,7 @@ more.
 - Every move states what it tells the viewer (`why` on its key). Moves ease in and out (`sine` for long pans) or
   settle without overshoot.
 - **Pans keep to the genre's pace**: at most a seventh of the frame width a second in an explainer, a fifth in a
-  documentary, a quarter in cinema and about a third in a commercial (at 24 fps), unless the camera follows a
+  documentary, a quarter in cinema and 0.45 in a commercial (at 24 fps), unless the camera follows a
   subject (marked `follow: true`, a warning). *Checked* (`camera`), which also lists every move with its reason.
 - The push is limited by the style (ink wash: 0.13, a 1.15× enlargement); a close picture is drawn, not zoomed.
 

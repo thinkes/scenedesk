@@ -10,7 +10,7 @@
 | speech | warn | listen to 1 line(s): l01 expected "fir", heard "fur" |
 | credits | pass | nothing on screen names a tool, and the credits name everything used |
 | render | pass | all 10 pre-render checks pass (gpu) |
-| loudness | pass | -14.1 LUFS (target -14), true peak -2.3 dBTP (ceiling -1), range 1.9 LU |
+| loudness | pass | -14.1 LUFS (target -14), true peak -2.3 dBTP (ceiling -1), range 2.0 LU |
 | black | pass | no black spans of 0.2 s or more |
 | colour | pass | BT.709, limited range, 4:2:0 |
 | images | info | no pictures in art/manifest.json |
@@ -19,3 +19,6 @@
 | cover | pass | the cover is inside the safe area in 16:9 |
 | reconstruction | pass | not a factual film |
 | eye-trace | pass | 2 hard cut(s) checked, eye trace holds |
+| layout | pass | 15 text(s), each inside the frame, none on another |
+| story | pass | 10 lines: the hook is marked and early, no line runs past a breath, the ending does not sum up |
+| stillness | pass | the picture never stands still for more than 6 s before the last image |

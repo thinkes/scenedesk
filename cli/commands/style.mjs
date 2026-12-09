@@ -76,6 +76,9 @@ export async function forkStyle(baseSlug, newSlug, opts = {}) {
   return loadStyle(newSlug, libDir);
 }
 
+export const summary = 'list, show and fork styles';
+export const usage = USAGE;
+
 export async function run(args = [], { stdout = process.stdout, stderr = process.stderr } = {}) {
   const [sub, ...rest] = args;
   if (!sub || sub === '--help' || sub === '-h') {
@@ -87,6 +90,8 @@ export async function run(args = [], { stdout = process.stdout, stderr = process
       const styles = listStyleInfos();
       for (const s of styles) {
         stdout.write(`${s.slug.padEnd(20)}  ${s.genre.padEnd(12)}  [${s.source}]  ${s.name}\n`);
+        // what each style is for, so a style can be chosen from the list alone (AGENTS.md § Choosing the style)
+        if (s.topics.length) stdout.write(`${' '.repeat(22)}for: ${s.topics.join('; ')}\n`);
       }
       return 0;
     }

@@ -6,6 +6,8 @@ import { command, UsageError } from '../command.mjs';
 const USAGE = 'usage: scenedesk notes <film> [--all] | scenedesk notes <film> resolve <id> "<how it was resolved>"';
 const clock = (t) => `${String(Math.floor(t / 60)).padStart(2, '0')}:${(t % 60).toFixed(2).padStart(5, '0')}`;
 
+export const summary = 'the review notes taken in the preview, and resolving them';
+
 export const run = command('notes', USAGE, { positionals: [1, 4], options: { all: { type: 'boolean' }, json: { type: 'boolean' } } }, async ({ values, positionals }, { stdout }) => {
   const [dir, action, id, how] = positionals;
   if (action === 'resolve') {

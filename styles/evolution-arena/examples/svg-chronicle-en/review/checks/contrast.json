@@ -32,10 +32,10 @@
     },
     {
       "id": "co-sub",
-      "text": "Same prompt: draw a pelican riding a bicycle in pure SVG",
+      "text": "An illustration redrawn in code, not model output",
       "role": "label",
       "t": 3.13,
-      "ratio": 10.16,
+      "ratio": 10.09,
       "need": 4.5,
       "status": "pass"
     },
@@ -140,10 +140,10 @@
     },
     {
       "id": "tl-title",
-      "text": "Three Labs · Pelican-on-Bicycle SVG Chronicle",
+      "text": "Pelican-on-Bicycle Chronicle · illustration redrawn in code, not model output",
       "role": "label",
       "t": 20.68,
-      "ratio": 14.24,
+      "ratio": 14.07,
       "need": 4.5,
       "status": "pass"
     },

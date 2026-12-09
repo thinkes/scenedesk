@@ -8,48 +8,33 @@
     "fadeIn": 0,
     "fadeOut": 0,
     "gainDb": -5,
-    "why": "a score written to this film's timeline (5 sections), quiet under every line",
-    "meaning": "wonder: curiosity and discovery: science, nature, a reveal",
+    "why": "a chrono-pulse score written to this film's timeline (3 sections), shaped to its pacing",
+    "meaning": "wonder (chrono-pulse): clean noise-free tech chronicle pulse: warm sub-bass, soft piano/harp arpeggios, ambient chords and crystalline milestone chimes",
     "composed": {
       "mood": "wonder",
+      "world": "chrono-pulse",
       "seed": 18760509,
       "plan": [
         {
-          "section": "open",
+          "section": "hook",
           "from": 0,
-          "to": 0.5,
-          "lead": "flute",
-          "drone": 0
+          "to": 2.2222222222222223,
+          "lead": "open acoustic piano & harp"
         },
         {
-          "section": "chapter",
-          "from": 0.5,
-          "to": 25.07,
-          "lead": "flute",
-          "drone": 3
+          "section": "race",
+          "from": 2.2222222222222223,
+          "to": 65.9854,
+          "lead": "bright piano motif, wooden claves, breathing cello & climax violins"
         },
         {
-          "section": "chapter",
-          "from": 25.07,
-          "to": 55.7,
-          "lead": "pluck",
-          "drone": 2
-        },
-        {
-          "section": "chapter",
-          "from": 55.7,
-          "to": 78.27,
-          "lead": "flute",
-          "drone": 3
-        },
-        {
-          "section": "close",
-          "from": 78.27,
+          "section": "recap",
+          "from": 65.9854,
           "to": 80.47,
-          "lead": "flute",
-          "drone": 0
+          "lead": "open piano, harp & soft violins resolution"
         }
-      ]
+      ],
+      "basis": "c8bf609d002999b0598ea569c6f116c588a278d2294fe729dadb96a88581215c"
     }
   }
 ]

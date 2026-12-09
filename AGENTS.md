@@ -31,7 +31,7 @@ four gates for a person's decision.
 |---|---|---|---|
 | 0 | Machine | `scenedesk doctor`; `scenedesk setup --yes` only for what doctor reports missing | |
 | 1 | Topic and brief | find a topic if none is given (topic cards; a commercial starts from its brief, cinema from a premise, a documentary from its sources); one round of questions, then defaults | |
-| 2 | Film folder | `scenedesk new films/<slug> --style <style> --lang <code> [--genre explainer|commercial|cinema|documentary] [--profile <name>]` (10 built-in styles in `styles/*/style.json` plus private forks via `scenedesk style fork` — Explainers: `ink-wash`, `stick-figure`, `sketchnote`, `archive`, `coloured-pencil`, `cutaway`; Commercial, Benchmark & Data: `kinetic-type`, `cinematic-postcard`, `evolution-arena`, `data-chronicle`) | |
+| 2 | Film folder | `scenedesk new films/<slug> --style <style> --lang <code> [--genre explainer|commercial|cinema|documentary] [--profile <name>]` (the style: see Choosing the style) | |
 | 3 | Treatment and script | write `TREATMENT.md`, then `script.json`; `scenedesk script <film> check`, then `print` | 1: read |
 | 4 | Voice and timeline | `scenedesk voice plan <film>`; `voice synth`; `scenedesk timeline <film>` (or `--bpm <n> --duration <s>` for voiceless beat-cut spots) | |
 | 5 | Pictures & clips | code-drawn scenery first; `scenedesk art find` / `take` / `import`; `scenedesk media import` / `sync` for video clips; `scenedesk art providers` (`--provider agent` + `art fulfill` for built-in agent tools, or `art plan` / `generate` via `google`, `openai`, `antigravity` CLI, `codex` CLI or `comfyui`) | 2: look |
@@ -39,6 +39,9 @@ four gates for a person's decision.
 | 7 | Production | finish every shot; techniques; `scenedesk check <film>` along the way | |
 | 8 | Final | `scenedesk render` (incremental segment cache in `out/.segments/`, `--no-cache` to rebuild all), `mix`, `master`, `subs`, `cover` | 4: on a phone |
 | 9 | Delivery | `scenedesk deliver <film>` (every check; out/ package; `build.sh`) | |
+
+At any point, `scenedesk status <film>` reads the film's folder and says which stages are done, what is stale, and the
+one step that comes next.
 
 **Spending.** Voice and generated pictures may cost money. Before any paid batch, `voice plan` and `art plan` print
 the count and the estimate. Then:
@@ -67,6 +70,24 @@ the film, and point to `out/LISTENING.md`.
 preview, with the storyboard beside it; the final film on a phone), then record their decision exactly: `scenedesk gate <film> <script|art|animatic|final>
 <approved|changes> "<their words>"`. When something needs deciding, offer two or three concrete options, each with
 its before and after, and mark one as recommended. Never stop at a diagnosis.
+
+## Choosing the style
+
+A style the user names wins. Otherwise choose from the 10 built-in styles by what the film is about, and say why in
+the treatment; `scenedesk style list` gives each one's topics, and `scenedesk style fork` makes a private variant.
+
+| The film is about | Style | Genres it serves |
+|---|---|---|
+| a fable, a legend, a poem, a person of the past, philosophy | `ink-wash` | explainer, cinema |
+| an idea from psychology, a habit, a choice, how people behave | `stick-figure` | explainer |
+| a book's ideas, a method, a talk, a framework | `sketchnote` | explainer |
+| history from its records, evidence, an investigation | `archive` | documentary, explainer |
+| nature, animals, the body, the Earth, the very small | `coloured-pencil` | explainer |
+| how a machine, a building or a flow works | `cutaway` | explainer |
+| a launch, a manifesto, an offer that must read muted | `kinetic-type` | commercial |
+| a place, a craft, a season or a mood, on photographs or footage | `cinematic-postcard` | commercial, cinema |
+| numbers over time: a ranking, a race, a share | `data-chronicle` | commercial, documentary |
+| versions side by side: models, products, eras | `evolution-arena` | commercial |
 
 ## Library first
 
@@ -107,7 +128,8 @@ profile, the style, the genre, the defaults.
 
 ## Working on scenedesk itself
 
-- Node 22 or later, ES modules only. `npm test` (and `npm run test:py`) must pass.
+- Node 22 or later, ES modules only. `npm test` (and `npm run test:py`) must pass. A test that needs a tool the machine
+  lacks skips itself; `SCENEDESK_REQUIRE_TOOLS=1 npm test` fails instead, as CI's full-pipeline job does.
 - Check the machine with `scenedesk doctor`. Never install system software; report what is missing.
 - No private data in the repository: no channel names, voices, local paths, links, metrics or email addresses
   (`scenedesk check --repo` looks for the terms in `<user data>/private-terms.txt`).

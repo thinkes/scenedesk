@@ -12,8 +12,9 @@
 //
 // Everything else is a 404. Every reply says Cache-Control: no-store. A path whose real location (after
 // symlinks) leaves its root, or that names a hidden file, is a 404, so nothing outside these folders can be
-// read. Requests the film page makes to any other origin are blocked by newFilmPage() (browser.mjs) and
-// listed in `blocked`.
+// read. A request that names another host (a web page that has pointed its own name at 127.0.0.1, "DNS
+// rebinding") is a 403, and so is a note posted from a page of another origin. Requests the film page makes to
+// any other origin are blocked by newFilmPage() (browser.mjs) and listed in `blocked`.
 import { createReadStream, existsSync } from 'node:fs';
 import { realpath, stat } from 'node:fs/promises';
 import { createServer } from 'node:http';
@@ -67,6 +68,7 @@ export function blockedFor(origin) {
 }
 
 class NotFound extends Error {}
+class Forbidden extends Error {}
 
 // The decoded segments of a URL path. A segment that is empty, a dot name, hidden, or holds a separator once
 // decoded (%2f, %5c) is refused: none of them can name a file we serve.
@@ -189,11 +191,18 @@ export async function startServer({
   const blocked = [];
   const libraryRoots = () => [join(filmDir, 'library'), userLibraryDir, join(libDir, 'library')];
 
+  // The names this server answers to; any other Host header is refused before anything else is looked at.
+  let hosts = new Set();
+  let origins = new Set();
+
   async function route(req, res) {
+    if (!hosts.has(String(req.headers.host ?? '').toLowerCase())) throw new Forbidden();
     const url = new URL(req.url, 'http://127.0.0.1');
     const { pathname } = url;
 
     if (pathname === '/@notes' && req.method === 'POST' && onNote) {
+      // a browser names the page a POST comes from: only the preview's own page may leave a note
+      if (req.headers.origin !== undefined && !origins.has(String(req.headers.origin).toLowerCase())) throw new Forbidden();
       let note;
       try {
         note = JSON.parse((await readBody(req, MAX_NOTE_BYTES)).toString('utf8'));
@@ -260,6 +269,7 @@ export async function startServer({
         return;
       }
       if (err instanceof NotFound) send(res, 404, 'not found');
+      else if (err instanceof Forbidden) send(res, 403, 'forbidden');
       else send(res, 500, 'server error');
     });
   });
@@ -267,7 +277,10 @@ export async function startServer({
     server.once('error', reject);
     server.listen(0, '127.0.0.1', resolveListen);
   });
-  const origin = `http://127.0.0.1:${server.address().port}`;
+  const { port } = server.address();
+  const origin = `http://127.0.0.1:${port}`;
+  hosts = new Set([`127.0.0.1:${port}`, `localhost:${port}`]);
+  origins = new Set([...hosts].map((host) => `http://${host}`));
   blockedByOrigin.set(origin, blocked);
   let closed = false;
   return {

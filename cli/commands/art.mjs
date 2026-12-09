@@ -30,6 +30,8 @@ function parseFit(text) {
   return { w: Number(m[1]), h: Number(m[2]) };
 }
 
+export const summary = "the film's pictures: providers, plans and paid batches, found photos, imports";
+
 export const run = command('art', USAGE, {
   positionals: [1, 4],
   options: {

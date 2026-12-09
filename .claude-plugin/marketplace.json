@@ -12,7 +12,7 @@
       "description": "Make short films in code (explainers, commercials, cinema and documentaries): from a topic or a brief to a finished MP4 with narration, pictures or video clips, camera moves, transitions, sound, music, subtitles and a cover.",
       "version": "0.1.0",
       "license": "MIT",
-      "keywords": ["video", "film", "explainer", "commercial", "animation", "ink-wash", "stick-figure", "sketchnote", "archive", "coloured-pencil", "cutaway", "kinetic-type"]
+      "keywords": ["video", "film", "explainer", "commercial", "benchmark", "data-visualization", "animation", "archive", "coloured-pencil", "cutaway", "ink-wash", "sketchnote", "stick-figure", "cinematic-postcard", "data-chronicle", "evolution-arena", "kinetic-type"]
     }
   ]
 }

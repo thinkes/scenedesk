@@ -1,6 +1,7 @@
 // Task 4: the local server, the browser launch and raster detection.
 import assert from 'node:assert/strict';
 import { symlinkSync } from 'node:fs';
+import { request } from 'node:http';
 import { join } from 'node:path';
 import { test } from 'node:test';
 import { classifyRenderer, launchBrowser } from '../engine/render/browser.mjs';
@@ -44,6 +45,53 @@ test('serves the engine with a JavaScript type, and byte ranges', async () => {
     const part = await fetch(`${s.url}/v.txt`, { headers: { Range: 'bytes=2-4' } });
     assert.equal(part.status, 206);
     assert.equal(await part.text(), '234');
+  } finally {
+    await s.close();
+  }
+});
+
+/** A raw request, so the Host and Origin headers can be anything (fetch() fills them in itself). */
+function rawRequest(url, { method = 'GET', headers = {}, body } = {}) {
+  return new Promise((resolveRequest, reject) => {
+    const req = request(url, { method, headers }, (res) => {
+      res.resume();
+      res.on('end', () => resolveRequest(res.statusCode));
+    });
+    req.on('error', reject);
+    req.end(body);
+  });
+}
+
+test('only the names this machine gives the server are answered: another Host (DNS rebinding) is a 403', async () => {
+  const d = tmpDir('hosts');
+  write(d, 'index.html', 'ok');
+  const s = await startServer({ filmDir: d, libDir: REPO });
+  const { port } = new URL(s.url);
+  try {
+    assert.equal(await rawRequest(`${s.url}/index.html`), 200);
+    assert.equal(await rawRequest(`${s.url}/index.html`, { headers: { Host: `localhost:${port}` } }), 200);
+    for (const host of [`attacker.example:${port}`, 'attacker.example', `127.0.0.1:${Number(port) + 1}`]) {
+      assert.equal(await rawRequest(`${s.url}/index.html`, { headers: { Host: host } }), 403, host);
+    }
+  } finally {
+    await s.close();
+  }
+});
+
+test('a note is taken from the preview page itself, never from a page of another origin', async () => {
+  const d = tmpDir('notes');
+  const notes = [];
+  const s = await startServer({ filmDir: d, libDir: REPO, onNote: async (note) => (notes.push(note), { id: notes.length }) });
+  const post = (origin) => rawRequest(`${s.url}/@notes`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'text/plain', ...(origin ? { Origin: origin } : {}) },
+    body: JSON.stringify({ t: 1, text: 'too dark' }),
+  });
+  try {
+    assert.equal(await post(s.origin), 201);
+    assert.equal(await post(undefined), 201, 'a client that is not a browser sends no Origin');
+    assert.equal(await post('https://attacker.example'), 403);
+    assert.equal(notes.length, 2);
   } finally {
     await s.close();
   }

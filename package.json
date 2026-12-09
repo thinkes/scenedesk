@@ -18,7 +18,7 @@
   },
   "scripts": {
     "test": "node --test --test-concurrency=4 --test-timeout=600000 \"tests/**/*.test.mjs\"",
-    "test:py": ".venv/bin/python -I -m unittest discover -s tests/py",
+    "test:py": "node scripts/test-py.mjs",
     "setup": "node cli/scenedesk.mjs setup",
     "gen:index": "node scripts/gen-index.mjs",
     "dev-link": "node scripts/dev-link.mjs"

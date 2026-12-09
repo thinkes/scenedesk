@@ -11,6 +11,7 @@ import { allEntries, applyEntry, buildIndex, installPack, KINDS, libraryRoots, p
 import { readZip, writeZip } from '../lib/zip.mjs';
 import { tmpDir, tmpHome, writeJson } from './helpers/index.mjs';
 import { fixturePath } from './helpers/page.mjs';
+import { needs } from './helpers/needs.mjs';
 
 const repoRoot = { name: 'repo', dir: join(libRoot(), 'library') };
 
@@ -93,7 +94,7 @@ test('presets: defaults, ranges, and anchors offset from where a part starts', (
   assert.equal(offsetAnchor(2, 1.25), 3.25);
 });
 
-test('promote turns shot camera keys into an item that reproduces them', async () => {
+test('promote turns shot camera keys into an item that reproduces them', { skip: needs('browser') }, async () => {
   const h = tmpHome();
   const keys = await withFilmPage(fixturePath('presets'), (page) => page.evaluate(() => window.film.keys('cam')));
   const { item } = promotePart({ keys, style: 'ink-wash' }, 'camera', { id: 'little-push', title: 'A little push', purpose: 'p', avoid: 'a' });
@@ -130,7 +131,7 @@ test('pack refuses a sound without a known licence, by name; packs and installs,
   assert.deepEqual(validateItem({ item: renamed, folder: 'ink-drip~fixture' }), []);
 });
 
-test('a promoted sound is found by search and plays as user:<id>; the repository index never lists it', async () => {
+test('a promoted sound is found by search and plays as user:<id>; the repository index never lists it', { skip: needs('ffmpeg') }, async () => {
   tmpHome();
   const { writeWav } = await import('../lib/wav.mjs');
   const { resolveSound } = await import('../audio/sounds.mjs');

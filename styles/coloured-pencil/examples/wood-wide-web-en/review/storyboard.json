@@ -61,6 +61,7 @@
     }
    ],
    "transition": null,
+   "cut": null,
    "sound": {
     "brush": 6,
     "pen": 34,
@@ -136,6 +137,7 @@
     "means": "place",
     "why": "sinking beneath the forest floor into the hidden layers of soil and roots"
    },
+   "cut": null,
    "sound": {
     "transition:sink": 1,
     "brush": 4,
@@ -199,6 +201,7 @@
    },
    "weather": [],
    "transition": null,
+   "cut": null,
    "sound": {
     "tap": 10,
     "brush": 1,
@@ -267,6 +270,7 @@
     "means": "chapter",
     "why": "into the underground trade: sugars going down and water coming up"
    },
+   "cut": null,
    "sound": {
     "transition:colour-wash": 1,
     "pen": 26,
@@ -331,6 +335,7 @@
    },
    "weather": [],
    "transition": null,
+   "cut": null,
    "sound": {
     "brush": 6,
     "write": 3,
@@ -397,6 +402,7 @@
    },
    "weather": [],
    "transition": null,
+   "cut": null,
    "sound": {
     "brush": 1,
     "pen": 6,
@@ -472,6 +478,7 @@
     }
    ],
    "transition": null,
+   "cut": null,
    "sound": {
     "brush": 7,
     "pen": 61,

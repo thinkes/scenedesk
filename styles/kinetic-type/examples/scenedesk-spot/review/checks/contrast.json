@@ -41,19 +41,19 @@
     },
     {
       "id": "s1-4:t",
-      "text": "EIGHT",
+      "text": "TEN",
       "role": "flash",
       "t": 2.15,
-      "ratio": 5.65,
+      "ratio": 5.72,
       "need": 3,
       "status": "pass"
     },
     {
       "id": "s1-5:t",
-      "text": "WORLDS.",
+      "text": "STYLES.",
       "role": "flash",
       "t": 2.6,
-      "ratio": 5.64,
+      "ratio": 5.68,
       "need": 3,
       "status": "pass"
     },
@@ -419,10 +419,10 @@
     },
     {
       "id": "s6-url",
-      "text": "8 FILM WORLDS · ONE CLI",
+      "text": "10 FILM STYLES · ONE CLI",
       "role": "label",
       "t": 20.6,
-      "ratio": 10.01,
+      "ratio": 9.98,
       "need": 4.5,
       "status": "pass"
     }

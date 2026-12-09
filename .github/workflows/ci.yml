@@ -6,24 +6,29 @@ on:
   pull_request:
     branches: [main]
 
+permissions:
+  contents: read
+
 jobs:
-  cross-platform-unit:
-    name: Unit & repo checks (${{ matrix.os }})
+  portable:
+    name: Portable tests & repo checks (${{ matrix.os }})
     runs-on: ${{ matrix.os }}
     strategy:
       fail-fast: false
       matrix:
         os: [ubuntu-latest, macos-latest, windows-latest]
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with:
           node-version: 22
-      - name: Verify library index is up to date
-        run: npm run gen:index && git diff --exit-code library/index.json README.md
+      - name: Generated files are up to date
+        run: npm run gen:index && git diff --exit-code library/index.json README.md README.zh-CN.md .claude-plugin/marketplace.json skill/claude-code/.claude-plugin/plugin.json
       - name: Repository hygiene & licence checks
         run: node cli/scenedesk.mjs check --repo
-      - name: Cross-platform unit tests
+      # Nothing is installed here: a test that needs ffmpeg, the headless browser or the Python environment skips
+      # itself and says what it needs. The pipeline job below runs every one of them.
+      - name: Portable tests
         run: >-
           node --test
           tests/docs.test.mjs
@@ -31,9 +36,67 @@ jobs:
           tests/film.test.mjs
           tests/library.test.mjs
           tests/phase3a.test.mjs
+          tests/render-cache.test.mjs
           tests/script.test.mjs
           tests/skill.test.mjs
           tests/sound.test.mjs
           tests/subtitles.test.mjs
           tests/tracks.test.mjs
           tests/voice.test.mjs
+
+  pipeline:
+    name: Full pipeline (ubuntu-latest)
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      # a test whose tools are missing fails here instead of skipping
+      SCENEDESK_REQUIRE_TOOLS: '1'
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - id: python
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.11'
+      - name: System software (ffmpeg, and espeak-ng for the computer's own voice)
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends ffmpeg espeak-ng
+      - name: Restore scenedesk's own pieces
+        id: pieces
+        uses: actions/cache/restore@v6
+        with:
+          path: |
+            .venv
+            .browsers
+            node_modules
+            fonts
+            models
+            .setup.json
+          key: setup-${{ runner.os }}-py${{ steps.python.outputs.python-version }}-${{ hashFiles('requirements.lock', 'package-lock.json', 'cli/setup/assets.json') }}
+      # The tests use the small speech model only; the medium one (1.5 GB) is left out, so doctor reports it.
+      - name: Setup
+        run: node cli/scenedesk.mjs setup --yes --only venv,npm,browser,fonts,ocr,whisper/small
+        env:
+          SCENEDESK_PYTHON: ${{ steps.python.outputs.python-path }}
+      # saved as soon as setup has finished, so a failing test does not throw the downloads away
+      - name: Save scenedesk's own pieces
+        if: steps.pieces.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v6
+        with:
+          path: |
+            .venv
+            .browsers
+            node_modules
+            fonts
+            models
+            .setup.json
+          key: ${{ steps.pieces.outputs.cache-primary-key }}
+      - name: The headless browser's system libraries
+        run: sudo "$(command -v node)" node_modules/playwright-core/cli.js install-deps chromium-headless-shell
+      - name: Doctor (for the log)
+        run: node cli/scenedesk.mjs doctor || true
+      - name: All tests
+        run: npm test
+      - name: Python tests
+        run: npm run test:py

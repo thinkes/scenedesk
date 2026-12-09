@@ -83,8 +83,10 @@ The first five seconds decide whether the film is watched; on a phone, the first
 
 ## The narration pre-check
 
-Before any voice is made (gate 1, or before `voice plan` in one-sentence mode), read the script aloud in your
-head and check:
+Before any voice is made (gate 1, or before `voice plan` in one-sentence mode), run `scenedesk script <film> check`:
+it notes what can be counted (a hook missing or late, a greeting, a line past a breath, narration of the picture,
+brackets, a run of numbers, "and then" chains, a summing-up ending). Then read the script aloud in your head and
+check:
 
 - each line is one breath (about 10–20 words, or 12–30 Chinese characters) and says one thing;
 - it is written for the ear: the subject first, plain words, nothing in brackets, no two numbers in one breath;

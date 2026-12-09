@@ -10,6 +10,9 @@ const USAGE = [
   `       scenedesk profile init <name> [--lang <code>] [--genre ${GENRES.join('|')}] [--presets ${PRESETS.join(',')}] [--mode express|gated] [--hook <sec>] [--burn-in] [--cards] [--force]`,
 ].join('\n');
 
+export const summary = 'list, show and create private channel profiles';
+export const usage = USAGE;
+
 export async function run(args = [], { stdout = process.stdout, stderr = process.stderr } = {}) {
   const [sub, ...rest] = args;
   if (!sub || sub === '--help' || sub === '-h') {

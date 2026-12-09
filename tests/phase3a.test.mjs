@@ -15,6 +15,7 @@ import { newFilm } from '../lib/film.mjs';
 import { libRoot } from '../lib/home.mjs';
 import { initProfile, listProfiles, loadProfile } from '../lib/profile.mjs';
 import { venvPythonPath } from '../lib/py.mjs';
+import { npmShimEntry, spawnable } from '../lib/which.mjs';
 import { GENRES, GENRE_CHECKS, genreLayer } from '../lib/settings.mjs';
 import { tmpDir } from './helpers/index.mjs';
 
@@ -32,6 +33,36 @@ test('venvPythonPath and findExecutable handle Windows paths and PATHEXT extensi
   assert.equal(findExecutable('ffmpeg', env, 'win32').toLowerCase(), join(bin, 'ffmpeg.exe').toLowerCase());
   assert.equal(findExecutable('npm', env, 'win32').toLowerCase(), join(bin, 'npm.cmd').toLowerCase());
   assert.equal(findExecutable('missing-tool', env, 'win32'), undefined);
+});
+
+test('on Windows the extensionless script npm puts beside a .cmd shim is never taken for the program', () => {
+  const bin = tmpDir('npm-global');
+  writeFileSync(join(bin, 'codex'), '#!/bin/sh\nexec node "$basedir/node_modules/@openai/codex/bin/codex.js" "$@"\n');
+  writeFileSync(join(bin, 'codex.cmd'), 'stub');
+  const env = { Path: `C:\\nowhere;${bin}`, PATHEXT: '.COM;.EXE;.BAT;.CMD' };
+  assert.equal(findExecutable('codex', env, 'win32').toLowerCase(), join(bin, 'codex.cmd').toLowerCase());
+  assert.equal(findExecutable('codex.cmd', env, 'win32').toLowerCase(), join(bin, 'codex.cmd').toLowerCase());
+  assert.equal(findExecutable(join(bin, 'codex'), env, 'win32').toLowerCase(), join(bin, 'codex.cmd').toLowerCase(), 'a path is completed the same way');
+});
+
+test('an npm .cmd shim on Windows runs through the JavaScript file it names, so no argument passes through cmd.exe', () => {
+  const bin = tmpDir('npm shims');
+  const today = '@ECHO off\r\nGOTO start\r\n:find_dp0\r\nSET dp0=%~dp0\r\nEXIT /b\r\n:start\r\nSETLOCAL\r\nCALL :find_dp0\r\n' +
+    'endLocal & goto #_undefined_# 2>NUL || title %COMSPEC% & "%_prog%"  "%dp0%\\node_modules\\@openai\\codex\\bin\\codex.js" %*\r\n';
+  const older = '@IF EXIST "%~dp0\\node.exe" (\r\n  "%~dp0\\node.exe"  "%~dp0\\node_modules\\agy\\cli.mjs" %*\r\n) ELSE (\r\n  node  "%~dp0\\node_modules\\agy\\cli.mjs" %*\r\n)\r\n';
+  writeFileSync(join(bin, 'codex.cmd'), today);
+  writeFileSync(join(bin, 'agy.cmd'), older);
+  writeFileSync(join(bin, 'tool.bat'), '@echo off\r\nsomething.exe %*\r\n');
+  const codexJs = join(bin, 'node_modules', '@openai', 'codex', 'bin', 'codex.js');
+  assert.equal(npmShimEntry(join(bin, 'codex.cmd')), codexJs);
+  assert.equal(npmShimEntry(join(bin, 'agy.cmd')), join(bin, 'node_modules', 'agy', 'cli.mjs'));
+  assert.equal(npmShimEntry(join(bin, 'tool.bat')), undefined);
+
+  const prompt = 'a horse & a fence | "quoted" %PATH% ^caret';
+  assert.deepEqual(spawnable(join(bin, 'codex.cmd'), ['exec', prompt], 'win32'), { command: process.execPath, args: [codexJs, 'exec', prompt] });
+  assert.throws(() => spawnable(join(bin, 'tool.bat'), ['x'], 'win32'), /batch file/);
+  assert.deepEqual(spawnable('/usr/local/bin/codex', ['--version'], 'darwin'), { command: '/usr/local/bin/codex', args: ['--version'] });
+  assert.deepEqual(spawnable('C:\\tools\\ffmpeg.exe', ['-version'], 'win32'), { command: 'C:\\tools\\ffmpeg.exe', args: ['-version'] });
 });
 
 test('skill/bootstrap.mjs resolves a linked library and prints SCENEDESK=<path>', () => {

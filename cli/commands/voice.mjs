@@ -16,6 +16,8 @@ const USAGE = 'usage: scenedesk voice plan <film> | synth <film> (--approve <has
 const money = (n) => `$${n.toFixed(n > 0 && n < 0.01 ? 4 : 2)}`;
 const SAY_NOTICE = 'note: macOS system voices are for personal non-commercial local drafts only (Apple macOS SLA forbids public sharing or redistribution); replace with your own recordings or a licensed voice before publishing.\n';
 
+export const summary = 'plan, synthesise and import the narration';
+
 export const run = command('voice', USAGE, {
   positionals: [1, 3],
   options: { approve: { type: 'string' }, only: { type: 'string' }, lang: { type: 'string' }, 'within-budget': { type: 'boolean' }, json: { type: 'boolean' } },

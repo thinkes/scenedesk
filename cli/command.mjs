@@ -1,9 +1,19 @@
-// What every command shares: parsing its arguments, and turning its errors into exit codes and messages.
-// A command file does `export const run = command('name', USAGE, options, async (opts, io) => { … })`.
+// What every command shares: parsing its arguments, answering --help, and turning its errors into exit codes and
+// messages. A command file does `export const run = command('name', USAGE, options, async (opts, io) => { … })`,
+// and `export const summary = '…'`, the line `scenedesk --help` shows for it.
 import { parseArgs } from 'node:util';
 import { redact } from '../lib/home.mjs';
 
 export class UsageError extends Error {}
+
+/**
+ * Whether a command line asks for help: `--help` or `-h` anywhere before a `--` that ends the options.
+ * @param {string[]} args
+ */
+export function wantsHelp(args) {
+  const end = args.indexOf('--');
+  return (end === -1 ? args : args.slice(0, end)).some((arg) => arg === '--help' || arg === '-h');
+}
 
 /**
  * @param {string} name the command's name, for messages
@@ -13,7 +23,11 @@ export class UsageError extends Error {}
  * @param {(opts: { values: object, positionals: string[] }, io: { stdout, stderr, signal }) => Promise<number | void>} body
  */
 export function command(name, usage, spec, body) {
-  return async function run(args = [], { stdout = process.stdout, stderr = process.stderr, signal } = {}) {
+  async function run(args = [], { stdout = process.stdout, stderr = process.stderr, signal } = {}) {
+    if (wantsHelp(args)) {
+      stdout.write(`${usage}\n`);
+      return 0;
+    }
     let parsed;
     try {
       try {
@@ -42,7 +56,9 @@ export function command(name, usage, spec, body) {
       stderr.write(`scenedesk ${name}: ${redact(text)}\n`);
       return err?.name === 'AbortError' ? 130 : 1;
     }
-  };
+  }
+  run.usage = usage;
+  return run;
 }
 
 /** Run a function with an AbortSignal that SIGINT and SIGTERM abort, and stop listening afterwards. */

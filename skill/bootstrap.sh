@@ -24,7 +24,10 @@ if [ ! -f "$lib/cli/scenedesk.mjs" ]; then
   [ -n "$repo" ] || fail "the scenedesk library is not in $lib yet, and SCENEDESK_REPO is empty, so it is not fetched. Unset SCENEDESK_REPO to clone it from GitHub, set it to another address, or link a working copy there with \`npm run dev-link\`."
   command -v git >/dev/null 2>&1 || fail "git is needed to fetch the library, and it is not on the PATH."
   mkdir -p "$home" || fail "cannot create $home"
-  git clone --quiet "$repo" "$lib" || fail "could not clone $repo into $lib"
+  # the latest commit only: the history is for working on scenedesk, not for using it (a folder on this
+  # machine is cloned whole, as git does anyway)
+  if [ -d "$repo" ]; then depth=""; else depth="--depth 1"; fi
+  git clone --quiet $depth "$repo" "$lib" || fail "could not clone $repo into $lib"
   say "cloned the scenedesk library into $lib"
 elif [ "${1:-}" = update ]; then
   if [ -L "$lib" ]; then

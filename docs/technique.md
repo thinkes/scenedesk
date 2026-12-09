@@ -181,9 +181,11 @@ under −1 dBTP and muxes `out/film.mp4`.
 - **Private style forks:** `scenedesk style fork <base> <new-slug> [--name "..."] [--genre ...] [--accent #hex]` copies
   any style into `<user data>/styles/<new-slug>/`. `scenedesk new --style <new-slug>` and the render server resolve user
   styles alongside built-in styles.
-- **Incremental segment rendering:** `scenedesk render` hashes global film settings, style code, assets, and each
-  segment's contributing shot modules (including upstream transition overlaps) into `out/.segments/`. Unchanged shots
-  reuse their encoded `.mp4` segments bit-for-bit; pass `--no-cache` to render every segment fresh.
+- **Incremental segment rendering:** `scenedesk render` hashes global film settings, the film's assets, the engine
+  runtime, every style engine, the techniques and the library items the page can load (the repository's and the
+  user's), the browser flags and encoder settings, and each segment's contributing shot modules (including upstream
+  transition overlaps) into `out/.segments/`. Unchanged shots reuse their encoded `.mp4` segments bit-for-bit; a
+  scenedesk update or an edited preset renders them again; pass `--no-cache` to render every segment fresh.
 - **Voice direction, focus, contact sheets and vertical defaults:** script lines accept optional `delivery` (sent as
   OpenAI `instructions` or Volcano Engine `context`, keyed in the voice cache) and `speaker` (resolved in film.json
   `voices`). Camera keys accept `focus` (the sharp depth `z`, paired with the `rack-focus` preset). Music cues accept

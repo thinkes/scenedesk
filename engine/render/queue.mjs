@@ -3,7 +3,8 @@
 //
 //   1. Mode. The film's raster mode comes from film.json once a full render has locked it, otherwise from the
 //      machine. A film locked to gpu on a machine without one stops, naming --relock.
-//   2. Workers. 4 with a GPU; max(2, ¾ of the cores) in software; never more than free memory / 600 MB.
+//   2. Workers. 4 with a GPU; max(2, ¾ of the cores) in software; never more than available memory / 600 MB.
+//      They start together; a film locked to gpu learns from the first one whether this machine still has one.
 //   3. Renderer check. Every worker's WebGL renderer must equal the first one's, before its first segment and
 //      after its last, or the render stops: one film is always rendered in one mode (§3).
 //   4. Segments follow shots (long shots are split) and go longest first; each is encoded to
@@ -12,14 +13,15 @@
 //
 // Stopping (a signal, an error, a worker that dies) closes every browser and encoder and removes the
 // temporary folder.
+import { execFileSync } from 'node:child_process';
 import { availableParallelism, freemem } from 'node:os';
-import { existsSync } from 'node:fs';
+import { constants, existsSync } from 'node:fs';
 import { copyFile, mkdir, readFile, rename, rm, writeFile } from 'node:fs/promises';
 import { join, resolve } from 'node:path';
 import { loadFilm } from '../../lib/film.mjs';
 import { runFfmpeg, probeVideo } from '../../lib/ffmpeg.mjs';
 import { killAllTracked } from '../../lib/proc.mjs';
-import { detectRaster, launchBrowser, newFilmPage, waitForFilm } from './browser.mjs';
+import { classifyRenderer, detectRaster, launchBrowser, newFilmPage, waitForFilm } from './browser.mjs';
 import { computeSegmentKeys, pruneSegmentCache, segmentCacheDir, storeCachedSegment } from './cache.mjs';
 import { renderRange } from './capture.mjs';
 import { startEncoder } from './encode.mjs';
@@ -58,11 +60,36 @@ export function planSegments(shots, fps, { maxFrames = 240, total } = {}) {
   return segments;
 }
 
-/** How many workers a machine should use for a raster mode. */
-export function defaultWorkers(raster) {
-  const cores = availableParallelism();
+/**
+ * Memory a render can count on, in bytes. On macOS os.freemem() leaves out the inactive and speculative pages the
+ * system hands back as soon as they are asked for, so it reads far lower than what is there (often under a
+ * gigabyte on a machine with plenty to spare); vm_stat counts them. Elsewhere os.freemem() already does.
+ * @param {{ platform?: NodeJS.Platform, vmStat?: string }} [options] `vmStat`: vm_stat's output, for tests
+ * @returns {number}
+ */
+export function availableMemory({ platform = process.platform, vmStat } = {}) {
+  if (platform === 'darwin') {
+    try {
+      const text = vmStat ?? execFileSync('vm_stat', { encoding: 'utf8', timeout: 2000 });
+      const pageSize = Number(/page size of (\d+) bytes/.exec(text)?.[1]);
+      const pages = (name) => Number(new RegExp(`^Pages ${name}:\\s+(\\d+)`, 'm').exec(text)?.[1] ?? 0);
+      const available = (pages('free') + pages('inactive') + pages('speculative')) * pageSize;
+      if (available > 0) return available;
+    } catch {
+      // vm_stat is missing or says something else: what Node says will do
+    }
+  }
+  return freemem();
+}
+
+/**
+ * How many workers a machine should use for a raster mode.
+ * @param {'gpu' | 'software'} raster
+ * @param {{ cores?: number, memory?: number }} [machine] for tests
+ */
+export function defaultWorkers(raster, { cores = availableParallelism(), memory = availableMemory() } = {}) {
   const wanted = raster === 'gpu' ? 4 : Math.max(2, Math.floor(cores * 0.75));
-  return Math.max(1, Math.min(wanted, Math.floor(freemem() / 600e6)));
+  return Math.max(1, Math.min(wanted, Math.floor(memory / 600e6)));
 }
 
 // The concat list: one quoted path a line, with quotes escaped the way the concat demuxer reads them.
@@ -74,33 +101,36 @@ async function writeJson(file, value) {
   await rename(temp, file);
 }
 
-// One worker: its own browser and page, the film loaded and ready.
+// One worker: its own browser and page, the film loaded and ready. A worker that fails to get there closes its
+// browser itself, since it never reaches the list the render closes.
 async function openWorker({ index, raster, server, settings, override }) {
   const { browser, renderer } = await launchBrowser(raster);
-  const reported = override?.index === index ? override.renderer : renderer;
-  const page = await newFilmPage(browser, { url: server.url, size: settings.size, raster, seed: settings.seed });
-  const errors = [];
-  page.on('pageerror', (err) => errors.push(err.message));
-  await page.goto(`${server.url}/index.html`);
-  await waitForFilm(page, { timeout: 60000 });
-  const ready = await page.evaluate(async () => {
-    try {
-      await window.film.ready;
-      return {
-        ok: true,
-        duration: film.duration,
-        fps: film.fps,
-        shots: film.shots.map(({ id, start, end, module, transition }) => ({ id, start, end, module, transition })),
-      };
-    } catch (err) {
-      return { ok: false, message: String(err?.message ?? err) };
-    }
-  });
-  if (!ready.ok) {
-    await browser.close();
-    throw new Error(`the film did not load: ${ready.message}`);
+  try {
+    const reported = override?.index === index ? override.renderer : renderer;
+    const page = await newFilmPage(browser, { url: server.url, size: settings.size, raster, seed: settings.seed });
+    const errors = [];
+    page.on('pageerror', (err) => errors.push(err.message));
+    await page.goto(`${server.url}/index.html`);
+    await waitForFilm(page, { timeout: 60000 });
+    const ready = await page.evaluate(async () => {
+      try {
+        await window.film.ready;
+        return {
+          ok: true,
+          duration: film.duration,
+          fps: film.fps,
+          shots: film.shots.map(({ id, start, end, module, transition }) => ({ id, start, end, module, transition })),
+        };
+      } catch (err) {
+        return { ok: false, message: String(err?.message ?? err) };
+      }
+    });
+    if (!ready.ok) throw new Error(`the film did not load: ${ready.message}`);
+    return { index, browser, page, renderer: reported, actualRenderer: renderer, film: ready, errors };
+  } catch (err) {
+    await browser.close().catch(() => {});
+    throw err;
   }
-  return { index, browser, page, renderer: reported, film: ready, errors };
 }
 
 /**
@@ -128,6 +158,7 @@ export async function renderFilm({ filmDir, out = 'picture.mp4', workers, raster
   // 1. the raster mode
   let mode = raster ?? film.json.raster;
   let probeRenderer;
+  let verifyGpu = false;
   if (!mode || relock) {
     const probe = await detectRaster();
     if (film.json.raster === 'gpu' && probe.raster === 'software' && !relock) {
@@ -136,12 +167,11 @@ export async function renderFilm({ filmDir, out = 'picture.mp4', workers, raster
     mode = relock || !mode ? probe.raster : mode;
     probeRenderer = probe.raster === mode ? probe.renderer : undefined;
   } else if (!raster && film.json.raster === 'gpu') {
-    const probe = await detectRaster();
-    if (probe.raster !== 'gpu') {
-      throw new Error('this film is locked to gpu rendering and this machine has no GPU; render with --relock to switch it to software');
-    }
-    probeRenderer = probe.renderer;
+    // the first worker is launched in gpu mode anyway: its renderer tells whether this machine has a GPU, so no
+    // browser is started just to ask
+    verifyGpu = true;
   }
+  const noGpu = () => new Error('this film is locked to gpu rendering and this machine has no GPU; render with --relock to switch it to software');
 
   const overrideSpec = env.SCENEDESK_TEST_RENDERER_OVERRIDE ?? process.env.SCENEDESK_TEST_RENDERER_OVERRIDE;
   const override = overrideSpec ? { index: Number(overrideSpec.split(':')[0]), renderer: overrideSpec.slice(overrideSpec.indexOf(':') + 1) } : null;
@@ -161,6 +191,7 @@ export async function renderFilm({ filmDir, out = 'picture.mp4', workers, raster
     // 2. workers: the first one tells us the film's shots and the renderer every other one must match
     const first = await openWorker({ index: 0, raster: mode, server, settings, override });
     open.push(first);
+    if (verifyGpu && classifyRenderer(first.actualRenderer) !== 'gpu') throw noGpu();
     const reference = probeRenderer ?? first.renderer;
     const fps = first.film.fps;
     const total = Math.round(first.film.duration * fps);
@@ -199,7 +230,7 @@ export async function renderFilm({ filmDir, out = 'picture.mp4', workers, raster
       s.cacheKey = keys[i] ?? null;
       const hit = cache && s.cacheKey ? join(cacheDir, `${s.cacheKey}.mp4`) : null;
       if (hit && existsSync(hit)) {
-        await copyFile(hit, s.file);
+        await copyFile(hit, s.file, constants.COPYFILE_FICLONE); // a clone where the file system can (APFS, Btrfs)
         s.cached = true;
         cachedSegments++;
       } else {
@@ -209,10 +240,15 @@ export async function renderFilm({ filmDir, out = 'picture.mp4', workers, raster
     }
 
     const count = pending.length === 0 ? 1 : Math.max(1, Math.min(workers ?? defaultWorkers(mode), pending.length));
-    for (let i = 1; i < count; i++) {
-      if (stop.signal.aborted) throw abortError();
-      open.push(await openWorker({ index: i, raster: mode, server, settings, override }));
-    }
+    // the other workers start together: each launch waits mostly on its own browser and page
+    if (stop.signal.aborted) throw abortError();
+    const others = await Promise.allSettled(
+      Array.from({ length: count - 1 }, (_, k) => openWorker({ index: k + 1, raster: mode, server, settings, override })),
+    );
+    for (const started of others) if (started.status === 'fulfilled') open.push(started.value);
+    const failed = others.find((started) => started.status === 'rejected');
+    if (failed) throw failed.reason;
+    if (stop.signal.aborted) throw abortError();
 
     // 3. the renderer check, before the first segment
     for (const w of open) {

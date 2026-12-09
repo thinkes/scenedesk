@@ -44,6 +44,8 @@ const options = {
   synth: { type: 'boolean' }, list: { type: 'string' }, name: { type: 'string' }, clear: { type: 'boolean' },
 };
 
+export const summary = 'search, show, use, promote and pack presets, recipes and sounds';
+
 export const run = command('library', USAGE, { positionals: [1, Infinity], options }, async ({ values, positionals }, { stdout }) => {
   const [sub, ...rest] = positionals;
   const roots = libraryRoots(values.film ? resolve(values.film) : undefined);

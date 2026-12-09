@@ -21,6 +21,8 @@ export async function startPreview(dir) {
   return { url: `${server.url}/@scenedesk/engine/preview/`, close: server.close, server };
 }
 
+export const summary = 'the scrub preview in your own browser';
+
 export const run = command('preview', USAGE, { positionals: [1, 1], options: { open: { type: 'boolean' } } }, async ({ values, positionals }, { stdout }) => {
   const preview = await startPreview(positionals[0]);
   stdout.write(`preview: ${preview.url}\nPress N in the preview to note a moment. Ctrl-C stops the preview.\n`);

@@ -51,6 +51,7 @@
    },
    "weather": [],
    "transition": null,
+   "cut": null,
    "sound": {
     "brush": 8,
     "pen": 4,
@@ -109,6 +110,7 @@
    },
    "weather": [],
    "transition": null,
+   "cut": null,
    "sound": {
     "brush": 3,
     "pen": 4,
@@ -164,6 +166,7 @@
    },
    "weather": [],
    "transition": null,
+   "cut": null,
    "sound": {
     "brush": 5,
     "pen": 5,
@@ -224,6 +227,7 @@
     "means": "chapter",
     "why": "the story ends and the idea begins: a new chapter, so the edge of the page turns"
    },
+   "cut": null,
    "sound": {
     "brush": 2,
     "transition:wipe": 1,
@@ -280,6 +284,7 @@
    },
    "weather": [],
    "transition": null,
+   "cut": null,
    "sound": {
     "brush": 4,
     "pen": 6,
@@ -337,6 +342,7 @@
    },
    "weather": [],
    "transition": null,
+   "cut": null,
    "sound": {
     "brush": 9,
     "write": 3,
@@ -398,6 +404,7 @@
    },
    "weather": [],
    "transition": null,
+   "cut": null,
    "sound": {
     "brush": 3,
     "pen": 1,
@@ -454,6 +461,7 @@
    },
    "weather": [],
    "transition": null,
+   "cut": null,
    "sound": {
     "brush": 6,
     "write": 2,
@@ -517,6 +525,7 @@
     "means": "time",
     "why": "she steps out and it is evening: the two hours she kept are hers again"
    },
+   "cut": null,
    "sound": {
     "transition:iris": 1,
     "brush": 1
@@ -576,6 +585,7 @@
    },
    "weather": [],
    "transition": null,
+   "cut": null,
    "sound": {
     "write": 2
    },

@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { spawn, spawnSync } from 'node:child_process';
-import { chmodSync, existsSync, mkdirSync, rmSync, writeFileSync } from 'node:fs';
+import { chmodSync, existsSync, mkdirSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { homedir } from 'node:os';
 import { join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -16,6 +16,14 @@ import { fakeServer, read, setEnv, tmpDir, tmpHome, write, writeJson } from './h
 
 const CLI = fileURLToPath(new URL('../cli/scenedesk.mjs', import.meta.url));
 const PROC_URL = new URL('../lib/proc.mjs', import.meta.url).href;
+const isWindows = process.platform === 'win32';
+// Portable stand-ins for `sleep` and `sh -c 'sleep & echo $!; wait'`: a Node process that waits, and one that
+// starts a waiting child of its own (in its group), prints that child's pid, and waits.
+const WAIT = ['-e', 'setTimeout(() => {}, 60000)'];
+const WITH_CHILD = [
+  '-e',
+  "const c = require('node:child_process').spawn(process.execPath, ['-e', 'setTimeout(() => {}, 60000)'], { stdio: 'ignore' }); console.log(c.pid); setTimeout(() => {}, 60000);",
+];
 
 // ---------------------------------------------------------------- hashing
 
@@ -207,12 +215,21 @@ function within(promise, ms, what) {
 }
 
 test('killAllTracked leaves no child alive', async () => {
-  const c = spawnTracked('sleep', ['30']);
+  const c = spawnTracked(process.execPath, WAIT);
   await killAllTracked();
   assert.throws(() => process.kill(c.pid, 0));
 });
 
-test('killAllTracked kills the whole tree, and escalates to SIGKILL when SIGTERM is ignored', async () => {
+test('killAllTracked kills the whole tree, on every system', async () => {
+  const c = spawnTracked(process.execPath, WITH_CHILD, { stdio: ['ignore', 'pipe', 'inherit'] });
+  const grandchild = Number(await firstLine(c.stdout));
+  assert.doesNotThrow(() => process.kill(grandchild, 0));
+  await killAllTracked({ graceMs: 1000 });
+  await gone(c.pid);
+  await gone(grandchild);
+});
+
+test('killAllTracked escalates to SIGKILL when SIGTERM is ignored', { skip: isWindows && 'Windows has no signals to ignore' }, async () => {
   // The shell and its sleeping child both ignore SIGTERM; only SIGKILL can stop them.
   const c = spawnTracked('sh', ['-c', 'trap "" TERM; sleep 30 & echo $!; wait'], { stdio: ['ignore', 'pipe', 'inherit'] });
   const grandchild = Number(await firstLine(c.stdout));
@@ -224,7 +241,7 @@ test('killAllTracked kills the whole tree, and escalates to SIGKILL when SIGTERM
 
 test('killAllTracked has nothing to do when nothing is tracked, and a child that ended is forgotten', async () => {
   await killAllTracked();
-  const c = spawnTracked('true', []);
+  const c = spawnTracked(process.execPath, ['-e', '']);
   await new Promise((resolveExit) => c.once('exit', resolveExit));
   await killAllTracked();
 });
@@ -237,13 +254,13 @@ test('spawnTracked reports a command that does not exist through the child error
 });
 
 /**
- * Starts a node process that tracks a shell and its sleeping child, prints both pids, and then runs `ending`
+ * Starts a node process that tracks another one and its waiting child, prints both pids, and then runs `ending`
  * (source code for that process). Resolves once the pids are known.
  */
 async function trackedTree(ending) {
   const script = `
     import { spawnTracked } from ${JSON.stringify(PROC_URL)};
-    const c = spawnTracked('sh', ['-c', 'sleep 60 & echo $!; wait'], { stdio: ['ignore', 'pipe', 'inherit'] });
+    const c = spawnTracked(process.execPath, ${JSON.stringify(WITH_CHILD)}, { stdio: ['ignore', 'pipe', 'inherit'] });
     c.stdout.once('data', (data) => {
       const pids = { leader: c.pid, grandchild: Number(String(data).trim()) };
       process.stdout.write(JSON.stringify(pids) + '\\n', () => { ${ending} });
@@ -265,7 +282,7 @@ async function trackedTree(ending) {
 }
 
 for (const signal of ['SIGINT', 'SIGTERM']) {
-  test(`${signal} kills every tracked tree, and the process then ends by that signal`, async () => {
+  test(`${signal} kills every tracked tree, and the process then ends by that signal`, { skip: isWindows && 'Windows ends a process without a signal handler' }, async () => {
     const tree = await trackedTree('');
     try {
       tree.child.kill(signal);
@@ -405,6 +422,9 @@ test('tmpDir accepts CJK characters and spaces, and tmpHome points SCENEDESK_HOM
 
 const byName = (result) => Object.fromEntries(result.items.map((item) => [item.name, item]));
 
+// The fake tools below are shell scripts, which Windows cannot run: those tests run on macOS and Linux.
+const SHELL_TOOLS = isWindows && 'the fake tools are shell scripts';
+
 function fakeTool(dir, name, body) {
   mkdirSync(dir, { recursive: true });
   const file = join(dir, name);
@@ -482,7 +502,7 @@ test('doctor lists every requirement, what it found and how to fix it', async ()
   assert.equal(byName(r).node.found, process.versions.node);
 });
 
-test('doctor finds everything in a healthy setup, and a missing codex does not matter', async () => {
+test('doctor finds everything in a healthy setup, and a missing codex does not matter', { skip: SHELL_TOOLS }, async () => {
   const { env, lib, bin } = healthyLab();
   const r = await doctor(env, { libDir: lib });
   assert.equal(r.ok, true);
@@ -497,7 +517,7 @@ test('doctor finds everything in a healthy setup, and a missing codex does not m
   assert.equal(items.codex.optional, true);
 });
 
-test('doctor accepts ffmpeg and ffprobe 6 or newer, however the build names its version', async () => {
+test('doctor accepts ffmpeg and ffprobe 6 or newer, however the build names its version', { skip: SHELL_TOOLS }, async () => {
   const cases = [
     ['6.0', '58.  2.100', true],
     ['7.1.1-static', '59. 39.100', true],
@@ -519,7 +539,7 @@ test('doctor accepts ffmpeg and ffprobe 6 or newer, however the build names its 
   }
 });
 
-test('doctor requires the libx264 encoder in ffmpeg, and libx264rgb does not count', async () => {
+test('doctor requires the libx264 encoder in ffmpeg, and libx264rgb does not count', { skip: SHELL_TOOLS }, async () => {
   for (const [encoders, expected] of [
     [ENCODERS_WITH_X264, true],
     [ENCODERS_WITHOUT_X264, false],
@@ -535,7 +555,7 @@ test('doctor requires the libx264 encoder in ffmpeg, and libx264rgb does not cou
   }
 });
 
-test('doctor says so when ffmpeg is there but does not run', async () => {
+test('doctor says so when ffmpeg is there but does not run', { skip: SHELL_TOOLS }, async () => {
   const { bin, env, lib } = healthyLab();
   fakeTool(bin, 'ffmpeg', 'echo "dyld: Library not loaded" >&2; exit 1');
   const item = byName(await doctor(env, { libDir: lib })).ffmpeg;
@@ -543,7 +563,7 @@ test('doctor says so when ffmpeg is there but does not run', async () => {
   assert.match(item.found, /does not run/);
 });
 
-test('doctor looks for Python in the documented order and accepts only 3.11 or newer', async () => {
+test('doctor looks for Python in the documented order and accepts only 3.11 or newer', { skip: SHELL_TOOLS }, async () => {
   const pythonFor = async (versions, extraEnv = {}) => {
     const bin = tmpDir('py bin');
     for (const [name, version] of Object.entries(versions)) fakeTool(bin, name, `echo ${version}`);
@@ -577,7 +597,7 @@ test('doctor looks for Python in the documented order and accepts only 3.11 or n
   assert.deepEqual([item.ok, item.found], [false, undefined]);
 });
 
-test('doctor tries SCENEDESK_PYTHON first, as a path or as a name, and falls through when it is no good', async () => {
+test('doctor tries SCENEDESK_PYTHON first, as a path or as a name, and falls through when it is no good', { skip: SHELL_TOOLS }, async () => {
   const bin = tmpDir('py bin');
   fakeTool(bin, 'python3.12', 'echo 3.12.3');
   const mine = fakeTool(tmpDir('my python'), 'mypy', 'echo 3.13.2');
@@ -592,7 +612,7 @@ test('doctor tries SCENEDESK_PYTHON first, as a path or as a name, and falls thr
   assert.equal((await python(join(bin, 'does-not-exist'))).found, '3.12.3', 'missing: the search goes on');
 });
 
-test('doctor reports the venv, the browser and the pinned assets from the library folder', async () => {
+test('doctor reports the venv, the browser and the pinned assets from the library folder', { skip: SHELL_TOOLS }, async () => {
   const lib = tmpDir('lib 目录');
   const status = async () => byName(await doctor({ PATH: '/nonexistent' }, { libDir: lib }));
 
@@ -641,7 +661,7 @@ test('doctor reports the venv, the browser and the pinned assets from the librar
   assert.match(s.assets.found, /cannot be read/);
 });
 
-test('doctor counts a venv, a browser or an asset as installed only once setup has recorded it', async () => {
+test('doctor counts a venv, a browser or an asset as installed only once setup has recorded it', { skip: SHELL_TOOLS }, async () => {
   const { env, lib } = healthyLab();
   const status = async () => byName(await doctor(env, { libDir: lib }));
   assert.equal((await doctor(env, { libDir: lib })).ok, true);
@@ -679,7 +699,7 @@ test('doctor counts a venv, a browser or an asset as installed only once setup h
   assert.deepEqual([s.venv.ok, s.assets.found], [false, '0 of 2 present']);
 });
 
-test('doctor reports the optional codex CLI, working or not, and it never decides the result', async () => {
+test('doctor reports the optional codex CLI, working or not, and it never decides the result', { skip: SHELL_TOOLS }, async () => {
   const { bin, env, lib } = healthyLab();
 
   fakeTool(bin, 'codex', 'echo "codex-cli 0.99.0"');
@@ -696,7 +716,7 @@ test('doctor reports the optional codex CLI, working or not, and it never decide
   assert.equal(r.ok, true, 'a broken optional tool does not fail the check');
 });
 
-test('doctor never prints what it finds through a credential: its messages are redacted', async (t) => {
+test('doctor never prints what it finds through a credential: its messages are redacted', { skip: SHELL_TOOLS }, async (t) => {
   tmpHome();
   setEnv(t, { OPENAI_API_KEY: 'sk-doctor-SECRET' });
   const { bin, env, lib } = healthyLab();
@@ -736,6 +756,52 @@ test('scenedesk --help prints the usage on stdout and exits 0', async () => {
     assert.equal(r.code, 0);
     assert.match(r.stdout, /alpha/);
     assert.equal(r.stderr, '');
+  }
+});
+
+test('the usage lists each command with its summary; `scenedesk help` is `--help`', async () => {
+  const commands = { alpha: "export const summary = 'does the first thing'; export function run() {}", beta: 'export function run() {}', broken: 'export const = ;' };
+  const r = await cli(['help'], commands);
+  assert.equal(r.code, 0);
+  assert.match(r.stdout, /^ {2}alpha {3}does the first thing$/m, 'names are padded to the longest');
+  assert.match(r.stdout, /^ {2}beta$/m, 'a command without a summary is listed by name');
+  assert.match(r.stdout, /^ {2}broken$/m, 'a command that cannot be loaded is still listed');
+  assert.match(r.stdout, /--help` shows what a command takes/);
+});
+
+test('`scenedesk <command> --help`, `-h` and `scenedesk help <command>` print its usage without running it', async () => {
+  const commands = {
+    alpha: "export const usage = 'usage: scenedesk alpha <film>'; export function run() { globalThis.__scenedeskRan = true; return 5; }",
+    listed: "export const usage = ['usage: scenedesk listed a', '       scenedesk listed b']; export function run() { return 5; }",
+    plain: 'export function run(args) { globalThis.__scenedeskArgs = args; return 4; }',
+  };
+  for (const argv of [['alpha', '--help'], ['alpha', 'film', '-h'], ['help', 'alpha']]) {
+    const r = await cli(argv, commands);
+    assert.deepEqual([r.code, r.stdout, r.stderr], [0, 'usage: scenedesk alpha <film>\n', ''], argv.join(' '));
+  }
+  assert.equal(globalThis.__scenedeskRan, undefined);
+  assert.equal((await cli(['listed', '--help'], commands)).stdout, 'usage: scenedesk listed a\n       scenedesk listed b\n');
+  // after `--` it is an argument like any other, and a command without a usage answers --help itself
+  let r = await cli(['alpha', '--', '--help'], commands);
+  assert.equal(r.code, 5);
+  r = await cli(['plain', '--help'], commands);
+  assert.equal(r.code, 4);
+  assert.deepEqual(globalThis.__scenedeskArgs, ['--help']);
+  delete globalThis.__scenedeskRan;
+  delete globalThis.__scenedeskArgs;
+});
+
+test('every real command has a summary, and answers --help with its usage on stdout', async () => {
+  const dir = fileURLToPath(new URL('../cli/commands/', import.meta.url));
+  for (const file of readdirSync(dir).filter((f) => f.endsWith('.mjs'))) {
+    const name = file.slice(0, -4);
+    const mod = await import(new URL(`../cli/commands/${file}`, import.meta.url).href);
+    assert.equal(typeof mod.summary, 'string', `${name} exports a summary`);
+    assert.ok(mod.summary.length > 0 && mod.summary.length <= 110, `${name}: a summary fits on one line`);
+    let stdout = '';
+    const code = await main([name, '--help'], { stdout: { write: (t) => (stdout += t) }, stderr: { write: () => {} } });
+    assert.equal(code, 0, name);
+    assert.match(stdout, new RegExp(`^usage: scenedesk ${name}\\b`), name);
   }
 });
 

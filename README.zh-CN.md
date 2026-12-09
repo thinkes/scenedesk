@@ -23,8 +23,8 @@ scenedesk 让 AI Agent 用代码制作科普短片、商业广告/宣传片、�
 **支持的操作系统：**
 
 - **macOS**（Apple Silicon / Intel）：完整支持并已完成全链路实测。
-- **Linux**（x86_64 / ARM64）与 **Windows（WSL2）**：完整支持，并已接入 Ubuntu CI 自动化测试（本地草稿语音使用 `espeak-ng`）。
-- **Windows 原生（PowerShell / CMD）**：**已原生支持**——兼容 `.venv\Scripts\python.exe`、`PATHEXT` 可执行文件探测、PowerShell SAPI 本机离线语音草稿、原生浏览器预览、纯 Node 入口 `skill/bootstrap.mjs`，并纳入 GitHub Actions `windows-latest` CI 矩阵（若偏好 POSIX Shell 仍可选择 WSL2）。
+- **Linux**（x86_64 / ARM64）与 **Windows（WSL2）**：完整支持；CI 在 Ubuntu 上跑完整管线与全部测试（本地草稿语音使用 `espeak-ng`）。
+- **Windows 原生（PowerShell / CMD）**：**实验性支持**——已适配 `.venv\Scripts\python.exe` 与 `PATHEXT` 可执行文件探测、npm `.cmd` 入口免 shell 调用、`taskkill` 结束整棵子进程树、PowerShell SAPI 本机离线语音草稿、原生浏览器预览与纯 Node 入口 `skill/bootstrap.mjs`；CI 在 `windows-latest` 上运行可移植测试，但完整管线尚未在原生 Windows 上端到端验证，推荐使用 WSL2。
 
 **所需系统软件：**
 
@@ -52,7 +52,7 @@ Claude Code 用户也可以直接作为插件安装：先执行 `/plugin marketp
 
 > 用水墨风格做一个 60 秒的「塞翁失马」科普短片。
 
-Agent 会确认或发掘选题，撰写导演阐述与脚本，合成旁白，绘制或检索画面，调用素材库中的运镜、光影、天气与转场执导分镜，编写配乐并完成混音母带，运行全部可量化质检，最终交付到 `out/` 目录。涉及付费配音或生图时，Agent 只会在你设定的单片预算内花费（首次会询问预算），并在交付时明确告知尚未经过人工审看——发布前请配合 `out/LISTENING.md` 试看试听。
+Agent 会确认或发掘选题，撰写导演阐述与脚本，合成旁白，绘制或检索画面，调用素材库中的运镜、光影、天气与转场执导分镜，编写配乐并完成混音母带，运行全部可量化质检，最终交付到 `out/` 目录。涉及付费配音或生图时，Agent 只会在你设定的单片预算内花费（首次会询问预算），并在交付时明确告知尚未经过人工审看——发布前请配合 `out/LISTENING.md` 试看试听。任何时候运行 `node cli/scenedesk.mjs status films/<slug>`，都能看到这部片子进行到哪一步、下一步该做什么。
 
 即使不配置任何付费服务，整条链路依然可以完全免费地在本地跑通：使用本机系统语音（macOS 仅限个人非商用草稿，见下方[开源协议](#开源协议)）、代码绘制画面与博物馆开放馆藏素材、代码编曲配乐与代码合成音效。
 
@@ -113,6 +113,8 @@ npm test
 npm run test:py
 node cli/scenedesk.mjs check --repo
 ```
+
+在运行 `scenedesk setup` 之前，依赖 ffmpeg、无头浏览器或 Python 环境的测试会自动跳过并注明缺少什么；设置 `SCENEDESK_REQUIRE_TOOLS=1` 后这些跳过会变成失败（CI 的完整管线任务即如此设置）。
 
 ## 开源协议
 

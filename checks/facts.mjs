@@ -7,7 +7,7 @@ export async function collectFacts(page, { textHz = 10 } = {}) {
     const texts = [];
     for (let k = 0; k * (1 / hz) < duration; k++) {
       const t = Math.round((k / hz) * 1000) / 1000;
-      texts.push({ t, items: f.texts(t).map(({ id, text, box, role, size, progress }) => ({ id, text, box, role, size, progress: progress ?? 1 })) });
+      texts.push({ t, items: f.texts(t).map(({ id, text, box, role, size, progress, alpha }) => ({ id, text, box, role, size, progress: progress ?? 1, alpha: alpha ?? 1 })) });
     }
     const frames = [];
     const n = Math.round(duration * f.fps);

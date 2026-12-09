@@ -11,7 +11,7 @@ export function draw(f) {
   const smoothMilestone = Math.min(maxGen, genIndex === 0 ? 0 : genIndex - 1 + Math.min(1, local / 0.65));
 
   f.kit.timelineBar({
-    title: 'Three Labs · Pelican-on-Bicycle SVG Chronicle',
+    title: 'Pelican-on-Bicycle Chronicle · illustration redrawn in code, not model output',
     startLabel: '2024.05',
     endLabel: '2026.11',
     total: LANES[0].generations.length,

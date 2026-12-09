@@ -56,6 +56,7 @@
     }
    ],
    "transition": null,
+   "cut": null,
    "sound": {
     "paper": 3,
     "write": 4,
@@ -118,6 +119,7 @@
    },
    "weather": [],
    "transition": null,
+   "cut": null,
    "sound": {
     "brush": 1,
     "write": 2,
@@ -183,6 +185,7 @@
    },
    "weather": [],
    "transition": null,
+   "cut": null,
    "sound": {
     "paper": 3,
     "write": 2,
@@ -252,6 +255,7 @@
     "means": "scale",
     "why": "into the loupe: the Broad Street pump at the centre of the Soho deaths"
    },
+   "cut": null,
    "sound": {
     "transition:loupe-zoom": 1,
     "brush": 1,
@@ -319,6 +323,7 @@
    },
    "weather": [],
    "transition": null,
+   "cut": null,
    "sound": {
     "paper": 1,
     "write": 4,
@@ -384,6 +389,7 @@
    },
    "weather": [],
    "transition": null,
+   "cut": null,
    "sound": {
     "paper": 3,
     "write": 5,
@@ -455,6 +461,7 @@
     "means": "chapter",
     "why": "evening of September 7, 1854: Snow presents his records to the parish board"
    },
+   "cut": null,
    "sound": {
     "transition:light-dim": 1,
     "paper": 2,
@@ -517,6 +524,7 @@
    },
    "weather": [],
    "transition": null,
+   "cut": null,
    "sound": {
     "paper": 4,
     "tap": 5,

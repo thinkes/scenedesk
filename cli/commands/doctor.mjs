@@ -1,14 +1,17 @@
 // `scenedesk doctor`: compares this machine with what scenedesk needs, and says how to fix what is missing.
 // It only looks. It never installs anything.
 import { execFile } from 'node:child_process';
-import { accessSync, constants, existsSync, readFileSync, statSync } from 'node:fs';
-import { delimiter, join, resolve } from 'node:path';
+import { existsSync, readFileSync } from 'node:fs';
+import { join } from 'node:path';
 import { promisify } from 'node:util';
 import { libRoot, redact } from '../../lib/home.mjs';
 import { sha256 } from '../../lib/hash.mjs';
 import { browserFolder, readInstalled } from '../../lib/installed.mjs';
 import { venvPythonPath } from '../../lib/py.mjs';
 import { ENTRIES, entryStatus, userHome } from '../../lib/skills.mjs';
+import { findExecutable, isExecutableFile, spawnable } from '../../lib/which.mjs';
+
+export { findExecutable };
 
 const execFileAsync = promisify(execFile);
 const PROBE_TIMEOUT_MS = 10_000;
@@ -217,46 +220,12 @@ function checkSkills(libDir, homeDir) {
 
 // ---------------------------------------------------------------- finding and running tools
 
-function isExecutableFile(file, platform = process.platform) {
-  try {
-    if (platform !== 'win32') accessSync(file, constants.X_OK);
-    return statSync(file).isFile();
-  } catch {
-    return false;
-  }
-}
-
-// Resolve a command the way a shell would, but with the PATH of `env` rather than our own. A name with a
-// slash is a path. On Windows, PATHEXT extensions (.exe, .cmd, .bat) are tried when the name has none.
-export function findExecutable(command, env = process.env, platform = process.platform) {
-  const exts =
-    platform === 'win32'
-      ? ['', ...(env.PATHEXT ?? '.EXE;.CMD;.BAT;.COM').split(';').filter(Boolean).flatMap((e) => [e.toLowerCase(), e.toUpperCase()])]
-      : [''];
-  const tryFile = (base) => {
-    for (const ext of exts) {
-      const candidate = ext && !base.toLowerCase().endsWith(ext.toLowerCase()) ? `${base}${ext}` : base;
-      if (isExecutableFile(candidate, platform)) return candidate;
-    }
-    return undefined;
-  };
-  if (command.includes('/') || (platform === 'win32' && command.includes('\\'))) {
-    const found = tryFile(resolve(command));
-    return found;
-  }
-  const pathKey = platform === 'win32' ? Object.keys(env).find((k) => k.toLowerCase() === 'path') ?? 'PATH' : 'PATH';
-  const sep = platform === 'win32' ? ';' : delimiter;
-  for (const dir of (env[pathKey] ?? '').split(sep)) {
-    if (dir === '') continue;
-    const found = tryFile(join(dir, command));
-    if (found) return found;
-  }
-  return undefined;
-}
-
+// Run a tool and collect what it says. On Windows an npm .cmd shim is run through its own entry point (see
+// lib/which.mjs), because a batch file cannot be started without a shell.
 async function probe(file, args, env) {
   try {
-    const { stdout, stderr } = await execFileAsync(file, args, {
+    const run = spawnable(file, args);
+    const { stdout, stderr } = await execFileAsync(run.command, run.args, {
       env,
       timeout: PROBE_TIMEOUT_MS,
       encoding: 'utf8',
@@ -264,7 +233,10 @@ async function probe(file, args, env) {
     });
     return { ok: true, stdout, stderr };
   } catch (err) {
-    return { ok: false, stdout: String(err.stdout ?? ''), stderr: String(err.stderr ?? ''), error: err };
+    const stdout = String(err.stdout ?? '');
+    // a tool that could not be started at all says nothing: the reason is the error's own message
+    const stderr = String(err.stderr ?? '') || (stdout ? '' : `Error: ${err.message}`);
+    return { ok: false, stdout, stderr, error: err };
   }
 }
 
@@ -288,15 +260,22 @@ function format({ ok, items }) {
   return `${lines.join('\n')}\n`;
 }
 
+export const summary = 'compare this machine with what scenedesk needs, and say how to fix the rest';
+export const usage = 'usage: scenedesk doctor [--json]';
+
 /**
  * `scenedesk doctor [--json]`. Exit code 0 when everything required is in place, 1 when not, 2 for a bad option.
  * @param {string[]} [args]
  * @returns {Promise<number>}
  */
 export async function run(args = []) {
+  if (args.includes('--help') || args.includes('-h')) {
+    process.stdout.write(`${usage}\n`);
+    return 0;
+  }
   const unknown = args.find((arg) => arg !== '--json');
   if (unknown !== undefined) {
-    process.stderr.write(`scenedesk doctor: unknown option ${unknown}\nusage: scenedesk doctor [--json]\n`);
+    process.stderr.write(`scenedesk doctor: unknown option ${unknown}\n${usage}\n`);
     return 2;
   }
   const result = await doctor();

@@ -16,7 +16,7 @@
     {
       "check": "first-frame",
       "ok": true,
-      "detail": "frame 0 luma spread 13.24 (mean 17.3)"
+      "detail": "frame 0 luma spread 13.20 (mean 17.3)"
     },
     {
       "check": "repeatable",

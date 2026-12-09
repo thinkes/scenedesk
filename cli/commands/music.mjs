@@ -1,6 +1,6 @@
 // `scenedesk music`: the film's music.
 //   scenedesk music moods                       the moods a score can be composed in
-//   scenedesk music compose <film> [--mood m] [--seed n] [--gain dB]
+//   scenedesk music compose <film> [--mood m] [--world w] [--seed n] [--gain dB]
 //                                             compose an original score to the timeline (music/score.wav), CC0
 //   scenedesk music add <film> <file> --title … --author … --licence … --why … --meaning …
 //                     [--url …] [--attribution …] [--from a] [--to a] [--at a] [--gain dB] [--id name]
@@ -14,7 +14,7 @@ import { loadFilm } from '../../lib/film.mjs';
 import { command, UsageError } from '../command.mjs';
 
 const USAGE = `usage: scenedesk music moods
-       scenedesk music compose <film> [--mood calm|wonder|sorrow|tension|bright|epic] [--world pentatonic|stomp|groove|cinematic|anthem|waltz-noir|chamber-whimsy|jazz-noir|doc-pulse] [--seed N] [--gain dB]
+       scenedesk music compose <film> [--mood ${Object.keys(MOODS).join('|')}] [--world ${Object.keys(WORLDS).join('|')}] [--seed N] [--gain dB]
        scenedesk music add <film> <file> --title T --author A --licence L --why W --meaning M [--url U] [--attribution A] [--from a] [--to a] [--at a] [--gain dB] [--id name]
        scenedesk music list <film>`;
 
@@ -30,6 +30,8 @@ const numberOf = (v, name) => {
   if (!Number.isFinite(n)) throw new UsageError(`--${name} must be a number`);
   return n;
 };
+
+export const summary = "list moods and worlds, and compose the film's music";
 
 export const run = command('music', USAGE, { positionals: [1, 3], options }, async ({ values, positionals }, { stdout }) => {
   const [sub, filmDir, file] = positionals;

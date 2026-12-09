@@ -12,6 +12,8 @@ import { command, UsageError } from '../command.mjs';
 
 const USAGE = 'usage: scenedesk timeline <film> [--estimate] [--model small|medium] [--bpm <n>] [--duration <sec>] [--beats-per-bar <n>]';
 
+export const summary = 'timeline.json from the voice, from reading speed, or from a beat grid';
+
 export const run = command(
   'timeline',
   USAGE,

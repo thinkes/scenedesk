@@ -9,7 +9,7 @@ export function draw(f) {
     eyebrow: 'SVG CODING BENCHMARK · 2024 – 2026',
     titleTop: '36 Seconds',
     titleAccent: '3 Labs · 6 Eras',
-    subtitle: 'Same prompt: draw a pelican riding a bicycle in pure SVG',
+    subtitle: 'An illustration redrawn in code, not model output',
     factions: LANES.map((l) => ({ label: l.pill, color: l.color })),
     windowTitle: 'pelican-riding-bicycle.svg',
     windowBadge: 'PURE SVG',

@@ -248,4 +248,8 @@ test("the kinetic-type example's numbers are the repository's own: styles and li
   const counter = (key) => Number(proof.match(new RegExp(`key: '${key}', from: \\d+, to: (\\d+)`))[1]);
   assert.equal(counter('s3-c1'), styles.length);
   assert.equal(counter('s3-c2'), libIndex.length);
+  // the hook's word and the lockup say the same count of styles
+  const words = ['ZERO', 'ONE', 'TWO', 'THREE', 'FOUR', 'FIVE', 'SIX', 'SEVEN', 'EIGHT', 'NINE', 'TEN', 'ELEVEN', 'TWELVE', 'THIRTEEN', 'FOURTEEN', 'FIFTEEN'];
+  assert.match(readFileSync(join(spot, 's01.js'), 'utf8'), new RegExp(`text: '${words[styles.length]}'[^\\n]*\\n[^\\n]*text: 'STYLES\\.'`));
+  assert.match(readFileSync(join(spot, 's06.js'), 'utf8'), new RegExp(`'${styles.length} FILM STYLES · ONE CLI'`));
 });

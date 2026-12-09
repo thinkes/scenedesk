@@ -838,11 +838,13 @@ test('doctor agrees with setup: after a setup, every item setup installs is ok',
 
 // ---------------------------------------------------------------- the command line
 
-test('setup arguments: --yes or -y, and --only with a comma-separated or repeated list', () => {
-  assert.deepEqual(parseArgs([]), { yes: false, only: undefined });
-  assert.deepEqual(parseArgs(['--yes']), { yes: true, only: undefined });
-  assert.deepEqual(parseArgs(['-y', '--only', 'venv,browser']), { yes: true, only: ['venv', 'browser'] });
-  assert.deepEqual(parseArgs(['--only=fonts', '--only', 'ocr,whisper/small']), { yes: false, only: ['fonts', 'ocr', 'whisper/small'] });
+test('setup arguments: --yes or -y, --only with a comma-separated or repeated list, and --help or -h', () => {
+  assert.deepEqual(parseArgs([]), { yes: false, only: undefined, help: false });
+  assert.deepEqual(parseArgs(['--yes']), { yes: true, only: undefined, help: false });
+  assert.deepEqual(parseArgs(['-y', '--only', 'venv,browser']), { yes: true, only: ['venv', 'browser'], help: false });
+  assert.deepEqual(parseArgs(['--only=fonts', '--only', 'ocr,whisper/small']), { yes: false, only: ['fonts', 'ocr', 'whisper/small'], help: false });
+  assert.equal(parseArgs(['--help']).help, true);
+  assert.equal(parseArgs(['-h']).help, true);
   for (const bad of [['--wat'], ['fonts'], ['--only'], ['--only', ''], ['--only', ','], ['--yes=1']]) {
     assert.throws(() => parseArgs(bad), /unknown option|--only needs/, JSON.stringify(bad));
   }
@@ -862,6 +864,13 @@ test('the setup command prints the plan without --yes, exits 0, and passes error
   assert.equal(failed, 1);
   assert.match(stderr.text, /^scenedesk setup: unknown setup item 'nope'/);
   assert.doesNotMatch(stderr.text, /\n\s+at /, 'a message, not a stack trace');
+});
+
+test('the real CLI: setup --help prints the usage on stdout, exits 0 and installs nothing', () => {
+  const r = spawnSync(process.execPath, [CLI, 'setup', '--help'], { env: { PATH: '/nonexistent', SCENEDESK_HOME: tmpHome().root }, encoding: 'utf8' });
+  assert.equal(r.status, 0, r.stderr);
+  assert.match(r.stdout, /^usage: scenedesk setup \[--yes\]/);
+  assert.equal(r.stderr, '');
 });
 
 test('the real CLI: setup rejects an unknown option with exit code 2 and the usage line', () => {

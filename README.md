@@ -32,8 +32,8 @@ same on any machine.
 **Supported platforms:**
 
 - **macOS** (Apple Silicon / Intel): fully supported and tested end-to-end.
-- **Linux** (x86_64 / ARM64) & **Windows via WSL2**: supported and tested on Ubuntu in CI (`espeak-ng` for local drafts).
-- **Windows (native PowerShell / CMD)**: **supported** — native `.venv\Scripts\python.exe` and `PATHEXT` detection, offline Windows SAPI voice drafts via PowerShell, native browser preview, pure-Node `skill/bootstrap.mjs`, and automated Windows CI checks (WSL2 remains an optional alternative for shell workflows).
+- **Linux** (x86_64 / ARM64) & **Windows via WSL2**: supported; CI runs the whole pipeline, with every test, on Ubuntu (`espeak-ng` for local drafts).
+- **Windows (native PowerShell / CMD)**: **experimental**. The pieces are in place (`.venv\Scripts\python.exe` and `PATHEXT` detection, npm `.cmd` shims run without a shell, process trees ended with `taskkill`, offline Windows SAPI voice drafts, native browser preview, the pure-Node `skill/bootstrap.mjs`), and CI runs the portable tests on Windows, but the full pipeline is not yet tested there end to end: WSL2 is the tested path.
 
 **System software:**
 
@@ -70,7 +70,8 @@ The agent finds or confirms the topic, writes a treatment and a script, makes th
 directs the shots with the library's camera moves, light, weather and transitions, composes the music, mixes and
 masters the sound, checks everything that can be measured, and delivers `out/`. It spends money only within a
 per-film budget you set (it asks once), and it tells you plainly that no person has watched the film yet: watch
-it with `out/LISTENING.md` before you publish it.
+it with `out/LISTENING.md` before you publish it. To see where a film stands at any point, and the one step that
+comes next, run `node cli/scenedesk.mjs status films/<slug>`.
 
 With no paid service set up, everything still works locally: the computer's own voice (for personal drafts on macOS;
 see Licence below), pictures drawn in code and open-access/CC0 collections, music composed to the beat with bundled
@@ -129,6 +130,10 @@ clip of every item at work (a sound: its audio and waveform) and a page to brows
 npm test
 npm run test:py
 ```
+
+Until `scenedesk setup` has run, a test that needs ffmpeg, the headless browser or the Python environment skips
+itself and says what it needs. `SCENEDESK_REQUIRE_TOOLS=1` turns those skips into failures; CI's full-pipeline job
+sets it.
 
 ## Licence
 

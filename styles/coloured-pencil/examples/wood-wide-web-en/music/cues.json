@@ -8,48 +8,21 @@
     "fadeIn": 0,
     "fadeOut": 0,
     "gainDb": -5,
-    "why": "a score written to this film's timeline (5 sections), quiet under every line",
-    "meaning": "calm: quiet, open, unhurried: stories, philosophy, landscapes",
+    "why": "a cinematic score written to this film's timeline (1 sections), shaped to its pacing",
+    "meaning": "calm (cinematic): widescreen atmospheric cinema: intimate felt piano and warm Lydian pad swells; sweeping taiko when the mood is epic, tense or bright",
     "composed": {
       "mood": "calm",
+      "world": "cinematic",
       "seed": 19970807,
       "plan": [
         {
-          "section": "open",
+          "section": "cinematic",
           "from": 0,
-          "to": 0.5,
-          "lead": "pluck",
-          "drone": 0
-        },
-        {
-          "section": "chapter",
-          "from": 0.5,
-          "to": 17.89,
-          "lead": "pluck",
-          "drone": 3
-        },
-        {
-          "section": "chapter",
-          "from": 17.89,
-          "to": 51.04,
-          "lead": "flute",
-          "drone": 2
-        },
-        {
-          "section": "chapter",
-          "from": 51.04,
-          "to": 76.69,
-          "lead": "pluck",
-          "drone": 3
-        },
-        {
-          "section": "close",
-          "from": 76.69,
           "to": 78.89,
-          "lead": "pluck",
-          "drone": 0
+          "lead": "felt-piano & pad"
         }
-      ]
+      ],
+      "basis": "73d339399a6cd191631066dda77558ae456eabe225a42c13270d161b82f92400"
     }
   }
 ]

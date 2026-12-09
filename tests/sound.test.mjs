@@ -5,7 +5,7 @@ import { existsSync, mkdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { test } from 'node:test';
 import { planBeds, renderBeds } from '../audio/beds.mjs';
-import { gridSections, compose, MOODS, sectionsOf } from '../audio/compose.mjs';
+import { gridSections, compose, MOODS, NARRATED_RMS_DB, sectionsOf } from '../audio/compose.mjs';
 import { beatTimeline } from '../audio/beats.mjs';
 import { peak, peakTime, rms, SR } from '../audio/dsp.mjs';
 import { bedGain, duckGain } from '../audio/ducking.mjs';
@@ -19,6 +19,7 @@ import { measureLoudness, probeDuration, runFfmpeg } from '../lib/ffmpeg.mjs';
 import { loadFilm, newFilm } from '../lib/film.mjs';
 import { readWav, writeWav } from '../lib/wav.mjs';
 import { readJson, tmpDir, tmpHome, writeJson } from './helpers/index.mjs';
+import { needs } from './helpers/needs.mjs';
 
 const db = (x) => 20 * Math.log10(Math.max(1e-12, x));
 const near = (a, b, eps) => Math.abs(a - b) <= eps;
@@ -163,14 +164,33 @@ test('a composed score: the timeline’s length, one section per chapter, the sa
     const a = compose(timeline, { mood, seed: 3 });
     assert.equal(a.left.length, 24 * SR);
     assert.ok(a.left.every(Number.isFinite) && a.right.every(Number.isFinite), mood);
+    // a narrated film's score sits at one loudness under the voice, never peaking above -3 dBFS
     const p = Math.max(peak(a.left), peak(a.right));
-    assert.ok(near(db(p), -3, 0.05), `${mood} peaks at ${db(p)}`);
+    assert.ok(db(p) <= -3 + 0.05, `${mood} peaks at ${db(p)}`);
+    const level = db(Math.sqrt((rms(a.left) ** 2 + rms(a.right) ** 2) / 2));
+    assert.ok(near(level, NARRATED_RMS_DB, 0.1) || near(db(p), -3, 0.05), `${mood} sits at ${level} dB`);
     assert.ok(db(rms(a.left, 3 * SR, 9 * SR)) > -40, `${mood} is audible`);
     assert.notDeepEqual(a.left.subarray(0, SR * 4), a.right.subarray(0, SR * 4), `${mood} is stereo`);
   }
   assert.deepEqual(compose(timeline, { seed: 3 }).left, compose(timeline, { seed: 3 }).left);
   assert.notDeepEqual(compose(timeline, { seed: 4 }).left, compose(timeline, { seed: 3 }).left);
   assert.throws(() => compose(timeline, { mood: 'jazzy' }), /no mood called 'jazzy'/);
+});
+
+test('under a voice, a dense loop and a sparse pentatonic score sit at the same loudness; a voiceless score keeps its own', () => {
+  const narrated = {
+    duration: 30,
+    lines: [{ id: 'a', start: 1, end: 9 }, { id: 'b', start: 10, end: 19 }, { id: 'c', start: 20, end: 28 }],
+    chapters: [{ id: 'c1', start: 1, end: 19 }, { id: 'c2', start: 20, end: 28 }],
+  };
+  const level = (x) => db(Math.sqrt((rms(x.left) ** 2 + rms(x.right) ** 2) / 2));
+  const levels = ['pentatonic', 'doc-pulse', 'groove', 'chamber-whimsy', 'cinematic', 'chrono-pulse'].map((world) => level(compose(narrated, { mood: 'calm', world, seed: 2 })));
+  assert.ok(Math.max(...levels) - Math.min(...levels) < 2, `levels under a voice: ${levels.map((l) => l.toFixed(1)).join(', ')}`);
+  // a breath before the second chapter: the score falls away just before the turn
+  const doc = compose(narrated, { mood: 'calm', world: 'doc-pulse', seed: 2 });
+  assert.ok(db(rms(doc.left, 19.8 * SR, 20 * SR)) < db(rms(doc.left, 16 * SR, 18.5 * SR)) - 8, 'a breath before the turn');
+  const voiceless = compose({ duration: 12, lines: [] }, { mood: 'calm', world: 'doc-pulse', seed: 2 });
+  assert.ok(near(db(Math.max(peak(voiceless.left), peak(voiceless.right))), -3, 0.05), 'a voiceless score is the soundtrack, at full level');
 });
 
 test('a voiceless film cut to a beat grid gets a score at its tempo: a pulse on the beats, the cadence on the last two bars', () => {
@@ -229,7 +249,7 @@ async function soundFilm() {
   return dir;
 }
 
-test('the mix: four stems and a premaster; the score ducks under the line; music needs a licence and a why', async () => {
+test('the mix: four stems and a premaster; the score ducks under the line; music needs a licence and a why', { skip: needs('ffmpeg') }, async () => {
   const dir = await soundFilm();
   let film = loadFilm(dir);
   const { cue } = await composeScore(film, { mood: 'calm' });
@@ -266,7 +286,7 @@ test('the mix: four stems and a premaster; the score ducks under the line; music
   assert.throws(() => readMusicCues(loadFilm(dir)), /has no licence entry/);
 });
 
-test('mastering reaches −14 LUFS with the true peak at or under −1 dBTP; the mux copies the picture', async () => {
+test('mastering reaches −14 LUFS with the true peak at or under −1 dBTP; the mux copies the picture', { skip: needs('ffmpeg') }, async () => {
   const dir = await soundFilm();
   const film = loadFilm(dir);
   await composeScore(film, { mood: 'tension' });

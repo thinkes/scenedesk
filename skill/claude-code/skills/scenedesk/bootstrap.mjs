@@ -31,7 +31,10 @@ if (!existsSync(cliPath)) {
     );
   }
   mkdirSync(homeDir, { recursive: true });
-  const cloned = spawnSync('git', ['clone', '--quiet', repo, lib], { stdio: 'inherit' });
+  // the latest commit only: the history is for working on scenedesk, not for using it (a folder on this machine
+  // is cloned whole, as git does anyway)
+  const depth = existsSync(repo) ? [] : ['--depth', '1'];
+  const cloned = spawnSync('git', ['clone', '--quiet', ...depth, repo, lib], { stdio: 'inherit' });
   if (cloned.error?.code === 'ENOENT') fail('git is needed to fetch the library, and it is not on the PATH.');
   if (cloned.status !== 0) fail(`could not clone ${repo} into ${lib}`);
   say(`cloned the scenedesk library into ${lib}`);

@@ -8,48 +8,21 @@
     "fadeIn": 0,
     "fadeOut": 0,
     "gainDb": -5,
-    "why": "a score written to this film's timeline (5 sections), quiet under every line",
-    "meaning": "calm: quiet, open, unhurried: stories, philosophy, landscapes",
+    "why": "a doc-pulse score written to this film's timeline (1 sections), shaped to its pacing",
+    "meaning": "calm (doc-pulse): understated documentary bed: pulsing muted piano ostinato and solemn sustained cello",
     "composed": {
       "mood": "calm",
+      "world": "doc-pulse",
       "seed": 18540908,
       "plan": [
         {
-          "section": "open",
+          "section": "doc-pulse",
           "from": 0,
-          "to": 0.5,
-          "lead": "pluck",
-          "drone": 0
-        },
-        {
-          "section": "chapter",
-          "from": 0.5,
-          "to": 21.51,
-          "lead": "pluck",
-          "drone": 3
-        },
-        {
-          "section": "chapter",
-          "from": 21.51,
-          "to": 53.45,
-          "lead": "flute",
-          "drone": 2
-        },
-        {
-          "section": "chapter",
-          "from": 53.45,
-          "to": 75.06,
-          "lead": "pluck",
-          "drone": 3
-        },
-        {
-          "section": "close",
-          "from": 75.06,
           "to": 77.26,
-          "lead": "pluck",
-          "drone": 0
+          "lead": "muted piano & cello"
         }
-      ]
+      ],
+      "basis": "c01c30ee0381498464bb7baac471db2153db37b76897308f7963da5736b3baea"
     }
   }
 ]

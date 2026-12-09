@@ -10,6 +10,7 @@ import { parseSrt, readSrt, toSrt, writeSrt } from '../engine/subtitles/srt.mjs'
 import { loadFilm } from '../lib/film.mjs';
 import { readJson, tmpDir, writeJson } from './helpers/index.mjs';
 import { copyFixture, openFilm } from './helpers/page.mjs';
+import { needs } from './helpers/needs.mjs';
 
 const presets = JSON.parse(readFileSync(new URL('../engine/presets.json', import.meta.url), 'utf8'));
 
@@ -89,6 +90,9 @@ test('burned in: the text on screen must be the cue', async (t) => {
   assert.equal(wrong.status, 'fail');
   assert.ok(wrong.items.every((i) => i.problem === 'on screen differs'));
 
+  // the text the page really draws needs the headless browser
+  const missing = needs('browser');
+  if (missing) return t.skip(missing);
   const opened = await openFilm(dir);
   t.after(() => opened.close());
   const right = await subtitlesCheck(film, { page: opened.page });
