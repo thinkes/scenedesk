@@ -2,7 +2,7 @@
 //
 // Importing this module points SCENEDESK_HOME at a fresh temporary folder, so a test that forgets to call
 // tmpHome() still cannot touch the real ~/.scenedesk. Every folder made here is removed when the process exits.
-import { cpSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { copyFileSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { createServer } from 'node:http';
 import { tmpdir } from 'node:os';
 import { dirname, join, resolve } from 'node:path';
@@ -60,7 +60,14 @@ export function readJson(...parts) {
  * @param {string} to
  */
 export function copyDir(from, to) {
-  cpSync(resolve(REPO, from), to, { recursive: true });
+  // folder by folder, not a recursive cpSync: on Windows that copies nothing into a path outside ASCII (a profile
+  // named in Chinese; nodejs/node#61878)
+  const source = resolve(REPO, from);
+  mkdirSync(to, { recursive: true });
+  for (const entry of readdirSync(source, { withFileTypes: true })) {
+    if (entry.isDirectory()) copyDir(join(source, entry.name), join(to, entry.name));
+    else copyFileSync(join(source, entry.name), join(to, entry.name));
+  }
 }
 
 /** Write `text` to `rel` inside `dir`, creating folders as needed. Returns the file's path. */

@@ -12,7 +12,8 @@
 //   audio-dir [<folder> | --clear]                 point user: sounds and music at your local audio folder
 //   preview <id> [--kind k] [--film dir]           a short clip of the item at work (a sound: its audio)
 //   gallery [--style s] [--kind k,…] [--film dir]  every item's preview, and the gallery page
-import { cpSync, existsSync, readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
+import { cp } from 'node:fs/promises';
 import { join, resolve } from 'node:path';
 import { buildSoundPack } from '../../audio/pack.mjs';
 import { SYNTH_PACK } from '../../audio/pack-v1.mjs';
@@ -88,7 +89,7 @@ export const run = command('library', USAGE, { positionals: [1, Infinity], optio
     const dest = join(film.dir, 'library', e.item.kind, e.item.id);
     if (e.root === 'film') stdout.write(`${id} is already in the film\n`);
     else {
-      cpSync(e.dir, dest, { recursive: true });
+      await cp(e.dir, dest, { recursive: true }); // not cpSync: see lib/deliver.mjs
       stdout.write(`copied ${e.item.kind} ${id} into ${dest}\n`);
     }
     return 0;

@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { spawn, spawnSync } from 'node:child_process';
-import { chmodSync, existsSync, mkdirSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
+import { chmodSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { homedir } from 'node:os';
 import { join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -858,4 +858,25 @@ test('the real CLI prints a readable doctor report, and rejects an unknown optio
   const bad = spawnSync(process.execPath, [CLI, 'doctor', '--wat'], { env, encoding: 'utf8' });
   assert.equal(bad.status, 2);
   assert.match(bad.stderr, /unknown option --wat/);
+});
+
+test('no recursive cpSync in scenedesk itself: on Windows it copies nothing, or crashes, on a path outside ASCII', () => {
+  // A film in a folder named in Chinese, or a home folder under a Chinese user name, is an everyday path; Node's
+  // native cpSync mishandles it on Windows (nodejs/node#61878). fs.promises.cp, copyFileSync and a mkdir + copyFile
+  // walk do not.
+  const root = fileURLToPath(new URL('..', import.meta.url));
+  const found = [];
+  const walk = (dir) => {
+    for (const entry of readdirSync(dir, { withFileTypes: true })) {
+      if (entry.name === 'node_modules' || entry.name.startsWith('.')) continue;
+      const path = join(dir, entry.name);
+      if (entry.isDirectory()) walk(path);
+      else if (/\.m?js$/.test(entry.name)) {
+        const code = readFileSync(path, 'utf8').split('\n').filter((line) => !/^\s*(\/\/|\*)/.test(line)).join('\n');
+        if (/\bcpSync\s*\(/.test(code)) found.push(path.slice(root.length));
+      }
+    }
+  };
+  for (const dir of ['lib', 'cli', 'engine', 'images', 'audio', 'checks', 'scripts', 'skill']) walk(join(root, dir));
+  assert.deepEqual(found, []);
 });

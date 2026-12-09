@@ -31,6 +31,7 @@ jobs:
       - name: Portable tests
         run: >-
           node --test
+          tests/craft-checks.test.mjs
           tests/docs.test.mjs
           tests/foundation.test.mjs
           tests/film.test.mjs
@@ -40,6 +41,7 @@ jobs:
           tests/script.test.mjs
           tests/skill.test.mjs
           tests/sound.test.mjs
+          tests/status.test.mjs
           tests/subtitles.test.mjs
           tests/tracks.test.mjs
           tests/voice.test.mjs

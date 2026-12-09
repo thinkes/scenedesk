@@ -170,9 +170,9 @@ test('local CLI bridge providers (antigravity agy & codex): direct write, stdout
   const fakeAgy = join(binDir, 'agy.mjs');
   const scratchPng = join(tmpDir('agy-scratch'), 'gen.png');
   writeFileSync(fakeAgy, `#!${process.execPath}
-import { mkdirSync, writeFileSync } from 'node:fs';
+import { mkdirSync, writeFileSync, writeSync } from 'node:fs';
 import { dirname } from 'node:path';
-if (process.argv[2] === '--version') { console.log('1.5.13'); process.exit(0); }
+if (process.argv[2] === '--version') { writeSync(1, '1.5.13\\n'); process.exit(0); }
 const f = ${JSON.stringify(scratchPng)};
 mkdirSync(dirname(f), { recursive: true });
 writeFileSync(f, Buffer.from(${JSON.stringify(pngB64)}, 'base64'));
@@ -184,8 +184,8 @@ console.log('Saved image to ' + f);
   const fakeCodex = join(binDir, 'codex.mjs');
   const argsLog = join(binDir, 'codex-args.json');
   writeFileSync(fakeCodex, `#!${process.execPath}
-import { writeFileSync } from 'node:fs';
-if (process.argv[2] === '--version') { console.log('codex-cli 0.99.0'); process.exit(0); }
+import { writeFileSync, writeSync } from 'node:fs';
+if (process.argv[2] === '--version') { writeSync(1, 'codex-cli 0.99.0\\n'); process.exit(0); }
 writeFileSync(${JSON.stringify(argsLog)}, JSON.stringify(process.argv.slice(2)));
 writeFileSync('codex-0.png', Buffer.from(${JSON.stringify(pngB64)}, 'base64'));
 `);

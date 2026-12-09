@@ -445,14 +445,16 @@ test('the library folders are ignored at the root of the checkout only', () => {
 // ---------------------------------------------------------------- setup, with fake tools
 
 // The fakes are Node scripts. Each writes what it was called with to $FAKE_LOG and makes the files the real
-// tool would make, so setup can be followed from start to finish without installing or downloading anything.
+// tool would make, so setup can be followed from start to finish without installing or downloading anything. What a
+// fake says before it exits is written synchronously (fs.writeSync): on Linux and macOS a pipe takes writes
+// asynchronously, and process.exit() drops what has not gone out yet.
 
 const FAKE_PLAYWRIGHT_CLI = `
 const fs = require('node:fs');
 const path = require('node:path');
 fs.appendFileSync(process.env.FAKE_LOG, JSON.stringify({ tool: 'playwright', args: process.argv.slice(2), browsers: process.env.PLAYWRIGHT_BROWSERS_PATH }) + '\\n');
 console.log('NOISE: downloading chromium-headless-shell');
-if (process.env.FAKE_FAIL === 'browser') { process.stderr.write('Failed to download chromium-headless-shell\\n'); process.exit(1); }
+if (process.env.FAKE_FAIL === 'browser') { fs.writeSync(2, 'Failed to download chromium-headless-shell\\n'); process.exit(1); }
 if (process.env.FAKE_FAIL === 'browser-silent') process.exit(0); // says nothing, makes nothing
 fs.mkdirSync(path.join(process.env.PLAYWRIGHT_BROWSERS_PATH, 'chromium_headless_shell-9999'), { recursive: true });
 `;
@@ -463,7 +465,7 @@ const path = require('node:path');
 const args = process.argv.slice(2);
 fs.appendFileSync(process.env.FAKE_LOG, JSON.stringify({ tool: 'npm', args, cwd: process.cwd() }) + '\\n');
 console.log('NOISE: added 1 package');
-if (process.env.FAKE_FAIL === 'npm') { process.stderr.write('npm error code E404\\n'); process.exit(1); }
+if (process.env.FAKE_FAIL === 'npm') { fs.writeSync(2, 'npm error code E404\\n'); process.exit(1); }
 if (process.env.FAKE_FAIL === 'npm-silent') process.exit(0); // says nothing, makes nothing
 const dir = path.join(process.cwd(), 'node_modules', 'playwright-core');
 fs.mkdirSync(dir, { recursive: true });
@@ -477,18 +479,18 @@ const args = process.argv.slice(2);
 fs.appendFileSync(process.env.FAKE_LOG, JSON.stringify({ tool: 'venv-python', args }) + '\\n');
 console.log('NOISE: Collecting six');
 if (process.env.FAKE_FAIL === 'pip' && args.includes('pip')) {
-  for (let i = 0; i < 3000; i++) process.stderr.write('NOISE line ' + i + '\\n');
-  process.stderr.write('ERROR: No matching distribution found for six==0\\n');
+  for (let i = 0; i < 3000; i++) fs.writeSync(2, 'NOISE line ' + i + '\\n');
+  fs.writeSync(2, 'ERROR: No matching distribution found for six==0\\n');
   process.exit(1);
 }
-if (process.env.FAKE_FAIL === 'import' && args[0] === '-I' && args[1] === '-c') { process.stderr.write('ImportError: libonnxruntime.dylib not loaded\\n'); process.exit(1); }
+if (process.env.FAKE_FAIL === 'import' && args[0] === '-I' && args[1] === '-c') { fs.writeSync(2, 'ImportError: libonnxruntime.dylib not loaded\\n'); process.exit(1); }
 `;
 
 const FAKE_PYTHON = `
 const fs = require('node:fs');
 const path = require('node:path');
 const args = process.argv.slice(2);
-if (args[1] === '-c') { console.log(process.env.FAKE_PYTHON_VERSION || '3.11.4'); process.exit(0); } // doctor asking for the version
+if (args[1] === '-c') { fs.writeSync(1, (process.env.FAKE_PYTHON_VERSION || '3.11.4') + '\\n'); process.exit(0); } // doctor asking for the version
 fs.appendFileSync(process.env.FAKE_LOG, JSON.stringify({ tool: 'python', args, self: process.argv[1] }) + '\\n');
 const dir = args[args.length - 1];
 fs.mkdirSync(path.join(dir, 'bin'), { recursive: true });
