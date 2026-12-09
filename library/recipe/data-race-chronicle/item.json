@@ -1,0 +1,17 @@
+{
+  "id": "data-race-chronicle",
+  "kind": "recipe",
+  "title": "Three-act data race chronicle",
+  "purpose": "Three-act animated data story: 3s living contrast hook -> 60fps PCHIP bar chart race with milestones -> rank-trajectory ribbon recap with closing insight and source.",
+  "avoid": "Qualitative narrative stories without a verified multi-period numerical dataset.",
+  "styles": ["data-chronicle"],
+  "genres": ["commercial", "explainer"],
+  "moods": ["bright", "wonder", "epic"],
+  "uses": ["hold-breathe", "data-wipe", "day"],
+  "params": {
+    "raceSeconds": { "type": "number", "default": 31.2, "min": 15, "max": 90, "help": "seconds for the live chart race" }
+  },
+  "tags": ["data", "race", "gdp", "ranking", "bar-chart", "bump-chart", "chronicle"],
+  "licence": "MIT",
+  "author": "scenedesk contributors"
+}

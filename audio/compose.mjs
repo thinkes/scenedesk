@@ -1136,14 +1136,19 @@ function composeAnthem(timeline, { mood, seed }) {
   return { left, right, mood, world: 'anthem', plan };
 }
 
-/** Clean, zero-noise dark-tech pulse for multi-lane evolution chronicles and benchmark arenas. */
+/**
+ * Airy, uplifting, zero-fatigue acoustic chamber-fintech pulse powered by real CC0 concert samples:
+ * crisp upright piano melody, light wooden claves & tambourine clockwork, breathing acoustic cello,
+ * soaring upper-register violins in Act II's climax, and crystalline glockenspiel milestone accents.
+ * Zero continuous sine bass drones, zero muddy synth pads, zero hypnotic ping-pong loops.
+ */
 function composeChronoPulse(timeline, { mood, seed }) {
   const duration = timeline.duration;
   const n = Math.round((duration + 0.5) * SR);
   const L = new Float32Array(n);
   const R = new Float32Array(n);
   const grid = gridOf(timeline);
-  const bpm = grid ? grid.bpm : 100;
+  const bpm = grid ? grid.bpm : 108;
   const beat = 60 / bpm;
   const bpb = grid?.beatsPerBar ?? 4;
   const lines = timeline.lines ?? [];
@@ -1162,108 +1167,132 @@ function composeChronoPulse(timeline, { mood, seed }) {
     addInto(R, pair[1], s, g);
   };
 
-  // Pure tonal soft kick (zero noise hiss — pure pitched sine drop 105 Hz -> 42 Hz)
-  const softSubKick = (vel) => {
-    const kn = Math.round(0.24 * SR);
-    const out = new Float32Array(kn);
-    let ph = 0;
-    for (let i = 0; i < kn; i++) {
-      const t = i / SR;
-      ph += (2 * Math.PI * (42 + 65 * Math.exp(-t / 0.032))) / SR;
-      out[i] = Math.sin(ph) * Math.min(1, t / 0.004) * Math.exp(-t / 0.095) * vel * 0.72;
-    }
-    return out;
-  };
-
-  // Pure glassy marimba-sine pluck (zero broadband noise)
-  const cleanPluck = (f, durS, vel) => {
-    const pn = Math.round(durS * SR);
-    const out = new Float32Array(pn);
-    for (let i = 0; i < pn; i++) {
-      const t = i / SR;
-      const e = Math.min(1, t / 0.004) * Math.exp(-t / (durS * 0.34));
-      out[i] = (Math.sin(2 * Math.PI * f * t) * 0.78 + Math.sin(2 * Math.PI * f * 2 * t) * 0.16 * Math.exp(-t / 0.08)) * e * vel;
-    }
-    return out;
-  };
-
-  // Sleek modern Lydian / Minor-9th tech progression: Am9 -> Fmaj7 -> Cmaj9 -> G6
+  // Bright, uplifting neoclassical progression in C Major: Cmaj9 -> G6/B -> Am9 -> Fmaj7
   const prog = [
-    { bass: 45, pad: [57, 64, 67, 71], arp: [69, 71, 76, 79, 76, 71, 69, 64] },
-    { bass: 41, pad: [53, 60, 64, 69], arp: [65, 69, 72, 76, 72, 69, 65, 60] },
-    { bass: 48, pad: [60, 64, 67, 74], arp: [72, 74, 76, 79, 76, 74, 72, 67] },
-    { bass: 43, pad: [55, 62, 64, 71], arp: [67, 71, 74, 76, 74, 71, 67, 62] },
+    { cello: 48, chord: [60, 64, 67, 74], mel: [76, null, 74, 72, null, 74, 79, null] },
+    { cello: 47, chord: [59, 62, 67, 71], mel: [74, null, 71, 67, null, 71, 74, null] },
+    { cello: 45, chord: [57, 60, 64, 71], mel: [72, null, 76, 74, null, 72, 69, null] },
+    { cello: 41, chord: [53, 57, 60, 67], mel: [69, null, 72, 74, null, 76, 72, null] },
   ];
 
-  // Optional step marks (generation flips) and portal mark in timeline.marks
+  // Cleanly split the musical arc around portal marks (Hook -> Main Race -> Closing Recap)
+  const portalMarks = (timeline.marks ?? []).filter((m) => m.kind === 'portal').sort((a, b) => a.start - b.start);
   const stepMarks = (timeline.marks ?? []).filter((m) => m.kind === 'step');
-  const portalMark = (timeline.marks ?? []).find((m) => m.kind === 'portal');
-  const startPulse = portalMark ? portalMark.start : beat * 4;
+  const startPulse = portalMarks[0] ? portalMarks[0].start : Math.min(duration * 0.12, beat * 4);
+  const recapStart = portalMarks.length >= 2 ? portalMarks[portalMarks.length - 1].start : duration * 0.82;
+  const raceMid = startPulse + (recapStart - startPulse) * 0.45;
 
   const barLen = beat * bpb;
   const totalHalf = Math.floor(duration / (beat * 0.5));
   for (let h = 0; h <= totalHalf; h++) {
     const at = h * (beat * 0.5);
-    if (at >= duration - 0.5) break;
+    if (at >= duration - 0.45) break;
     const barIdx = Math.floor(h / (bpb * 2));
-    const step = h % (bpb * 2);
+    const step = h % (bpb * 2); // 0..7 eighth-note grid
     const ch = prog[barIdx % prog.length];
     const inIntro = at < startPulse - 0.05;
+    const inRecap = at >= recapStart - 0.05;
+    const inClimax = !inIntro && !inRecap && at >= raceMid;
     const quiet = speaking(at);
-    const q = (quiet ? 0.6 : 1) * (inIntro ? 0.62 : 1);
+    const q = quiet ? 0.55 : 1;
 
-    // Warm airy chord bed on each bar downbeat (zero hiss)
+    // 1. Open, breathable acoustic Piano chord on bar downbeat (with gentle syncopated lift on beat 3.5 in race)
     if (step === 0) {
-      const padLen = Math.min(barLen * 1.06, duration - at);
-      const [pl, pr] = warmPad(ch.pad, Math.max(0.4, padLen), 0.28 * q);
-      addInto(L, pl, Math.round(at * SR));
-      addInto(R, pr, Math.round(at * SR));
-      // Warm sustained low sine bass root
-      const bLen = Math.min(barLen * 0.96, duration - at);
-      const bN = Math.round(bLen * SR);
-      const bassBuf = new Float32Array(bN);
-      const bf = hz(ch.bass);
-      for (let i = 0; i < bN; i++) {
-        const t = i / SR;
-        const env = Math.min(1, t / 0.035) * Math.min(1, (bLen - t) / 0.14) * (0.34 + 0.12 * Math.exp(-t / 0.5));
-        bassBuf[i] = (Math.sin(2 * Math.PI * bf * t) * 0.85 + Math.sin(2 * Math.PI * bf * 2 * t) * 0.15) * env * q;
+      const chDur = Math.min(inRecap ? barLen * 1.1 : barLen * 0.72, duration - at);
+      const pnCh = sampleChord('piano', ch.chord, Math.max(0.45, chDur), (inIntro ? 0.36 : inRecap ? 0.42 : 0.46) * q, { attack: 0.008, release: 0.45 });
+      if (pnCh) placeStereo(pnCh, at, 0.78);
+      else place(feltPiano(hz(ch.chord[0]), chDur, 0.36 * q, seed + barIdx), at, -0.12, 0.65);
+
+      // Organic short breathing acoustic Cello root (decays in 1.3s — never drones!)
+      if (!inIntro) {
+        const celDur = Math.min(inRecap ? barLen * 0.9 : beat * 2.1, duration - at);
+        const cel = sampleNote('cello', ch.cello, Math.max(0.4, celDur), (inClimax ? 0.44 : 0.34) * q, { attack: 0.04, release: 0.48, panBias: -0.06 });
+        if (cel) placeStereo(cel, at, 0.66);
       }
-      place(bassBuf, at, 0, 0.82);
+
+      // Soaring airy upper Violin harmony enters gracefully in the second half of the race + recap
+      if (inClimax || inRecap) {
+        const vDur = Math.min(barLen * 1.02, duration - at);
+        const vNotes = inRecap ? [ch.chord[1], ch.chord[2]] : [ch.chord[2], ch.chord[3]];
+        const vln = sampleChord('violin', vNotes, Math.max(0.5, vDur), (inRecap ? 0.26 : 0.34) * q, { attack: 0.32, release: 0.55 });
+        if (vln) placeStereo(vln, at, 0.62);
+      }
     }
 
-    // Gentle muted sub-kick heartbeat once the arena opens
-    if (!inIntro && (step === 0 || step === 4)) {
-      place(softSubKick((step === 0 ? 0.72 : 0.48) * q), at, 0, 0.82);
+    // 2. Human-phrased Piano & Harp melody with real musical rests (no robotic 8th-note monotony)
+    const melNote = ch.mel[step];
+    if (melNote != null) {
+      const noteDur = Math.min(beat * (inRecap ? 2.0 : 1.35), duration - at);
+      const panPos = step < 4 ? -0.16 : 0.16;
+      if (inIntro) {
+        if (step === 0 || step === 3 || step === 6) {
+          const hp = sampleNote('harp', melNote, Math.max(0.35, noteDur), 0.36 * q, { attack: 0.004, release: 0.35, panBias: panPos });
+          if (hp) placeStereo(hp, at, 0.72);
+        }
+      } else if (inRecap) {
+        if (step === 0 || step === 2 || step === 5) {
+          const hp = sampleNote('harp', melNote, Math.max(0.45, noteDur * 1.2), 0.38 * q, { attack: 0.004, release: 0.48, panBias: panPos });
+          if (hp) placeStereo(hp, at, 0.72);
+        }
+      } else {
+        const vel = (step === 0 ? 0.5 : step === 6 ? 0.44 : 0.36) * q;
+        const pn = sampleNote('piano', melNote, Math.max(0.35, noteDur), vel, { attack: 0.005, release: 0.28, panBias: panPos });
+        if (pn) placeStereo(pn, at, 0.76);
+        else place(feltPiano(hz(melNote), noteDur, vel * 0.8, seed + h), at, panPos, 0.65);
+        // Subtle harp shimmer doubling on beat 1 & 4 during climax
+        if (inClimax && (step === 0 || step === 6)) {
+          const hp = sampleNote('harp', melNote, Math.max(0.35, beat * 1.4), 0.28 * q, { attack: 0.004, release: 0.3, panBias: -panPos });
+          if (hp) placeStereo(hp, at, 0.62);
+        }
+      }
     }
 
-    // Crisp crystalline plucked arpeggio moving steadily forward
-    const midi = ch.arp[step % ch.arp.length];
-    const accent = step === 0 || step === 3 || step === 6 ? 0.42 : 0.26;
-    const panPos = step % 2 === 0 ? -0.26 : 0.26;
-    if (!inIntro || step % 2 === 0) {
-      const hp = sampleNote('harp', midi, beat * 1.1, accent * 0.65 * q, { attack: 0.004, release: 0.25, panBias: panPos });
-      if (hp && step % 2 === 0) placeStereo(hp, at, 0.78);
-      else place(cleanPluck(hz(midi), beat * 0.95, accent * 0.52 * q), at, panPos, 0.72);
+    // 3. Light, crisp clockwork percussion during Act II ONLY (zero low-end sub-kick mud!)
+    if (!inIntro && !inRecap) {
+      // Crisp wooden claves on beats 2 & 4 (step 2 and step 6)
+      if (step === 2 || step === 6) {
+        const cl = sampleHit(step === 2 ? 'claves-1' : 'claves-2', { velocity: (inClimax ? 0.34 : 0.24) * q, panBias: step === 2 ? -0.22 : 0.22 });
+        if (cl) placeStereo(cl, at, 0.68);
+      }
+      // Subtle airy tambourine brush on off-beat 4 (step 5) & during climax step 1
+      if (step === 5 || (inClimax && step === 1)) {
+        const tb = sampleHit('tambourine', { velocity: (inClimax ? 0.2 : 0.14) * q, panBias: 0.28 });
+        if (tb) placeStereo(tb, at, 0.56);
+      }
+      // Very gentle acoustic concert bass drum pulse on beat 1 only in climax (never booming!)
+      if (inClimax && step === 0) {
+        const bd = sampleHit(barIdx % 2 === 0 ? 'bassdrum-1' : 'bassdrum-2', { velocity: 0.24 * q });
+        if (bd) placeStereo(bd, at, 0.48);
+      }
     }
   }
 
-  // Layer clean noise-free tonal step chimes on every synchronous generation milestone mark
+  // Sparkling acoustic Glockenspiel bell notes on milestone marks (crisp high clarity, zero sub pressure)
+  const bellScale = [84, 86, 88, 91, 93, 96];
   stepMarks.forEach((m, idx) => {
-    const ch = sampleFx('cine-step-chime', { velocity: idx === stepMarks.length - 1 ? 0.68 : 0.48, rate: idx === stepMarks.length - 1 ? 1.122 : 1.0 });
-    if (ch) placeStereo(ch, m.start, 0.72);
-    else place(cleanPluck(hz(81 + (idx % 3) * 2), 1.1, 0.36), m.start, 0, 0.7);
+    const midi = bellScale[idx % bellScale.length];
+    const gl = sampleNote('glock', midi, Math.min(1.8, Math.max(0.5, duration - m.start)), 0.38, { attack: 0.002, release: 0.65, panBias: idx % 2 === 0 ? -0.18 : 0.18 });
+    if (gl) placeStereo(gl, m.start, 0.68);
   });
 
-  // Gentle open final chord decay
-  const closeAt = Math.max(0, duration - 3.2);
-  const finPiano = sampleChord('piano', [57, 64, 69, 71, 76], Math.min(3.1, duration - closeAt), 0.46, { attack: 0.02, release: 1.1 });
-  if (finPiano) placeStereo(finPiano, closeAt, 0.65);
+  // Gentle open final Cmaj9 concert piano + harp resolution
+  const closeAt = Math.max(0, duration - 2.8);
+  const finPiano = sampleChord('piano', [60, 64, 67, 71, 74], Math.min(2.7, duration - closeAt), 0.48, { attack: 0.015, release: 1.0 });
+  if (finPiano) placeStereo(finPiano, closeAt, 0.72);
+  const finHarp = sampleNote('harp', 79, Math.min(2.4, duration - closeAt), 0.34, { attack: 0.004, release: 0.85, panBias: 0.18 });
+  if (finHarp) placeStereo(finHarp, closeAt + 0.12, 0.62);
+
+  // Clean high-pass clarity trim (80 Hz) so low-end never clouds headphones or speakers
+  const hp = biquad('highpass', 80, 0.707);
+  const cleanL = filter(L, hp);
+  const cleanR = filter(R, hp);
 
   const plan = [
-    { section: 'cold-open', from: 0, to: Math.min(duration, startPulse), lead: 'ambient aurora pad & sparse harp' },
-    { section: 'arena', from: Math.min(duration, startPulse), to: duration, lead: 'clean sub-pulse, plucked arpeggios & harmonic step chimes' },
+    { section: 'hook', from: 0, to: Math.min(duration, startPulse), lead: 'open acoustic piano & harp' },
+    { section: 'race', from: Math.min(duration, startPulse), to: Math.min(duration, recapStart), lead: 'bright piano motif, wooden claves, breathing cello & climax violins' },
+    { section: 'recap', from: Math.min(duration, recapStart), to: duration, lead: 'open piano, harp & soft violins resolution' },
   ];
-  const { left, right } = finishScore(L, R, duration, { room: 0.58, damp: 0.46, wet: 0.18, fadeIn: 0.25, fadeOut: 1.6 });
+  const { left, right } = finishScore(cleanL, cleanR, duration, { room: 0.52, damp: 0.38, wet: 0.16, fadeIn: 0.18, fadeOut: 1.45 });
   return { left, right, mood, world: 'chrono-pulse', plan };
 }
 

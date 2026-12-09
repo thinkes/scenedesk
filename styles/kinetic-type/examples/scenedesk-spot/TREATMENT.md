@@ -8,7 +8,7 @@ Modelled on Apple's *Don't Blink* kinetic stomp commercial grammar: zero decorat
 ## Structure & Rhythm Curve
 1. **Bars 1–2 (0–3.8 s) — Stomp Hook:** `DON'T` / `BLINK.` / `ONE` / `SENTENCE.` / `EIGHT` / `WORLDS.` / `ZERO` / `SLIDES.`
 2. **Bars 3–4 (3.8–7.6 s) — Pain-Point Escalation (`snap-wipe`):** `NO` / `TIMELINE` / `DRAGGING.` / `NO` / `KEYFRAME` / `GUESSING.`
-3. **Bars 5–6 (7.6–11.4 s) — Proof Counters (`band-split`):** Live counters `01 → 09` film worlds and `10 → 137` presets.
+3. **Bars 5–6 (7.6–11.4 s) — Proof Counters (`band-split`):** Live counters `01 → 10` film worlds and `10 → 139` presets.
 4. **Bars 7–8 (11.4–14.3 s) — Dead-Silence Pause:** Music cuts out completely (`pause` mark); one calm question holds the screen: *"Wait. Can code really feel like cinema?"*
 5. **Bars 9–10 (14.3–18.1 s) — Bass Drop Flash Montage:** `WATCH.` / `INK.` / `SKETCH.` / `TYPE.` / `FRAME.` / `CUT.` / `MIX.` / `MASTER.`
 6. **Bars 11–12 (18.1–22.9 s) — Lockup (`snap-wipe`):** `SCENEDESK` / `DIRECT IN CODE.` / `8 FILM WORLDS · ONE CLI`.

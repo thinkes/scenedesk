@@ -1,0 +1,40 @@
+[
+  {
+    "id": "score",
+    "file": "music/score.wav",
+    "at": 0,
+    "from": 0,
+    "to": "film.end",
+    "fadeIn": 0,
+    "fadeOut": 0,
+    "gainDb": -1,
+    "why": "a chrono-pulse score written to this film's timeline (3 sections), shaped to its pacing",
+    "meaning": "bright (chrono-pulse): clean noise-free tech chronicle pulse: warm sub-bass, soft piano/harp arpeggios, ambient chords and crystalline milestone chimes",
+    "composed": {
+      "mood": "bright",
+      "world": "chrono-pulse",
+      "seed": 3003714364,
+      "plan": [
+        {
+          "section": "hook",
+          "from": 0,
+          "to": 3.2,
+          "lead": "open acoustic piano & harp"
+        },
+        {
+          "section": "race",
+          "from": 3.2,
+          "to": 27.2,
+          "lead": "bright piano motif, wooden claves, breathing cello & climax violins"
+        },
+        {
+          "section": "recap",
+          "from": 27.2,
+          "to": 34,
+          "lead": "open piano, harp & soft violins resolution"
+        }
+      ],
+      "basis": "ee36c8ef67dadffdc6b985b7cc235a6820c3f733620225c6f347da92291bf71a"
+    }
+  }
+]

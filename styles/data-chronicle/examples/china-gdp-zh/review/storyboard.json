@@ -1,0 +1,150 @@
+{
+ "rows": [
+  {
+   "n": 1,
+   "id": "s01",
+   "start": 0,
+   "end": 3.2,
+   "duration": 3.2,
+   "chapter": null,
+   "scene": "hook",
+   "size": "wide",
+   "angle": "eye",
+   "narration": [],
+   "screen": [],
+   "camera": {
+    "move": "holds",
+    "why": []
+   },
+   "light": {
+    "changes": "steady",
+    "why": [
+     {
+      "t": 0,
+      "why": "plain daylight: nothing to remark on"
+     }
+    ]
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": null,
+   "cut": null,
+   "sound": {},
+   "music": [
+    "score"
+   ]
+  },
+  {
+   "n": 2,
+   "id": "s02",
+   "start": 3.2,
+   "end": 27.2,
+   "duration": 24,
+   "chapter": null,
+   "scene": "race",
+   "size": "wide",
+   "angle": "eye",
+   "narration": [],
+   "screen": [],
+   "camera": {
+    "move": "holds",
+    "why": []
+   },
+   "light": {
+    "changes": "steady",
+    "why": [
+     {
+      "t": 3.2,
+      "why": "plain daylight: nothing to remark on"
+     }
+    ]
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": {
+    "kind": "data-wipe",
+    "dur": 0.55,
+    "means": "chapter",
+    "why": "sweep cleanly into the next data visualization act"
+   },
+   "cut": null,
+   "sound": {
+    "transition:data-wipe": 1
+   },
+   "music": [
+    "score"
+   ]
+  },
+  {
+   "n": 3,
+   "id": "s03",
+   "start": 27.2,
+   "end": 34,
+   "duration": 6.8,
+   "chapter": null,
+   "scene": "recap",
+   "size": "wide",
+   "angle": "eye",
+   "narration": [],
+   "screen": [],
+   "camera": {
+    "move": "holds",
+    "why": []
+   },
+   "light": {
+    "changes": "steady",
+    "why": [
+     {
+      "t": 27.2,
+      "why": "plain daylight: nothing to remark on"
+     }
+    ]
+   },
+   "time": {
+    "notes": [],
+    "why": []
+   },
+   "weather": [],
+   "transition": {
+    "kind": "data-wipe",
+    "dur": 0.55,
+    "means": "scale",
+    "why": "sweep cleanly into the next data visualization act"
+   },
+   "cut": null,
+   "sound": {
+    "transition:data-wipe": 1
+   },
+   "music": [
+    "score"
+   ]
+  }
+ ],
+ "summary": {
+  "shots": 3,
+  "duration": 34,
+  "meanShot": 11.33,
+  "shortest": 3.2,
+  "longest": 24,
+  "sizes": {
+   "wide": 3
+  },
+  "angles": {
+   "eye": 3
+  },
+  "transitions": 2,
+  "transitionsPerMinute": 3.53,
+  "unnarrated": [
+   "s01",
+   "s02",
+   "s03"
+  ],
+  "unreasoned": []
+ }
+}

@@ -1,6 +1,6 @@
 ---
 name: scenedesk
-description: Make a short film in code from a topic to a finished MP4 with narration or beat grid, code art, photos or video clips, camera moves, transitions, grading, sound, music, subtitles and a cover; in 9 built-in styles across explainers (ink-wash, stick-figure, sketchnote, archive, coloured-pencil, cutaway) and commercials/benchmarks (kinetic-type, cinematic-postcard, evolution-arena), plus forked styles. Use for videos, explainers, ads, promos or side-by-side chronicles (视频、短片、科普、广告、宣传片、对比编年史).
+description: Make a short film in code from a topic to an MP4 with narration or beat grid, code art, photos/video clips, camera, transitions, grading, sound, music, subtitles and a cover; in 10 built-in styles across explainers (ink-wash, stick-figure, sketchnote, archive, coloured-pencil, cutaway) and commercials/data (kinetic-type, cinematic-postcard, evolution-arena, data-chronicle), plus forked styles. Use for videos, explainers, ads, comparisons or data races (视频、科普、广告、对比编年史、动态数据图).
 ---
 
 # scenedesk (Claude Code)
@@ -16,7 +16,7 @@ description: Make a short film in code from a topic to a finished MP4 with narra
    `codex` CLI. Import clips via `media import`. Curate photos visually; never repeat plates.
 5. **Sound, music & QC.** Bundled CC0 concert samples (`library/audio/samples/`) and cinema FX (`pack:cine-*`) work
    offline. If `library audio-dir` is set, search it (`library search --kind sound|music`) for private `user:<rel>`
-   tracks. Keep `kinetic-type`/`cinematic-postcard`/`evolution-arena` voiceless unless asked; check `contact` & `still`
-   frames before `deliver`.
+   tracks. Keep `kinetic-type`/`cinematic-postcard`/`evolution-arena`/`data-chronicle` voiceless unless asked; check
+   `contact` & `still` frames before `deliver`.
 
 Make films in a folder the user chooses (default `films/<slug>`), never inside `$SCENEDESK`.

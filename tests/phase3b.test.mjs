@@ -158,3 +158,43 @@ defineFilm({
   assert.deepEqual(hashes[0], hashes[1]);
   assert.equal(new Set(hashes[0]).size, 5);
 });
+
+test('data-chronicle renders contrast hook, 60fps PCHIP bar chart race, rank ribbons & data-wipe deterministically and passes pre-render checks', async (t) => {
+  const dir = await scaffold(
+    'data-chronicle',
+    `import { defineFilm } from '/@scenedesk/engine/runtime/film.js';
+import { presetContext, usePreset } from '/@scenedesk/engine/runtime/library.js';
+import { dataChronicle } from '/@scenedesk/styles/data-chronicle/engine/index.js';
+const { size } = await (await fetch('/@settings')).json();
+const c1 = presetContext({ from: 'film.start', to: 'l02', dur: 3, size });
+const c2 = presetContext({ from: 'l02', to: 'l03', dur: 3, size });
+const c3 = presetContext({ from: 'l03', to: 'film.end', dur: 3, size });
+defineFilm({
+  style: dataChronicle(),
+  shots: [
+    { id: 's01', from: 'film.start', to: 'l02', module: './shots/s01.js', scene: 'hook', size: 'wide', angle: 'eye', camera: await usePreset('camera', 'hold-breathe', { push: 0.008 }, c1), light: await usePreset('light', 'day', {}, c1) },
+    { id: 's02', from: 'l02', to: 'l03', module: './shots/s02.js', scene: 'race', size: 'wide', angle: 'eye', transition: await usePreset('transition', 'data-wipe', { dur: 0.55, means: 'chapter' }, c2), camera: await usePreset('camera', 'hold-breathe', { push: 0.006 }, c2), light: await usePreset('light', 'day', {}, c2) },
+    { id: 's03', from: 'l03', to: 'film.end', module: './shots/s03.js', scene: 'recap', size: 'wide', angle: 'eye', transition: await usePreset('transition', 'data-wipe', { dur: 0.55, means: 'scale' }, c3), camera: await usePreset('camera', 'hold-breathe', { push: 0.006 }, c3), light: await usePreset('light', 'day', {}, c3) },
+  ],
+});`,
+    {
+      's01.js': `export function draw(f) { f.kit.dataHook({ p: f.p, eyebrow: 'DATA TEST', line1: 'Who led first?', line2: 'Shift Over Time', stats: [{ label: 'Start', value: '100', accent: '#38bdf8' }, { label: 'End', value: '900', accent: '#fb7185' }] }); }`,
+      's02.js': `const DATA = { title: 'Test Race', unit: 'B', years: [2000, 2010, 2020], entities: [{ id: 'a', name: 'Alpha', color: '#fb7185', values: [100, 400, 900] }, { id: 'b', name: 'Beta', color: '#38bdf8', values: [220, 380, 620] }] }; export function draw(f) { const y = f.kit.series.pacedYear(f.p, 2000, 2020); f.kit.barRace({ data: DATA, year: y, topN: 2, lang: 'en' }); }`,
+      's03.js': `const DATA = { title: 'Test Ribbons', years: [2000, 2010, 2020], entities: [{ id: 'a', name: 'Alpha', color: '#fb7185', values: [100, 400, 900] }, { id: 'b', name: 'Beta', color: '#38bdf8', values: [220, 380, 620] }] }; export function draw(f) { f.kit.bumpChart({ data: DATA, p: f.p, maxRank: 2, title: 'Rank Recap', insight: 'Alpha took the lead' }); }`,
+    },
+  );
+  const res = await prerenderChecks(dir, { raster: 'software' });
+  assert.equal(res.status, 'pass', JSON.stringify(res.items?.filter((i) => i.status === 'fail'), null, 1));
+  const hashes = [];
+  for (let i = 0; i < 2; i++) {
+    const open = await openFilm(dir);
+    t.after(() => open.close());
+    const snap = async (tm) => {
+      await open.page.evaluate((s) => { window.__scenedesk.setTime(s * 1000); window.film.render(s); }, tm);
+      return sha256(await open.page.screenshot({ type: 'png' }));
+    };
+    hashes.push([await snap(1.5), await snap(3.25), await snap(4.5), await snap(6.25), await snap(7.8)]);
+  }
+  assert.deepEqual(hashes[0], hashes[1]);
+  assert.equal(new Set(hashes[0]).size, 5);
+});

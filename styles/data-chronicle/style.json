@@ -1,0 +1,63 @@
+{
+  "slug": "data-chronicle",
+  "name": "Data chronicle",
+  "genre": "commercial",
+  "topics": [
+    "historical GDP, market-cap and ranking bar chart races",
+    "multi-decade rank trajectories and rise-and-fall bump charts",
+    "two-axis scatter bubble evolutions over time",
+    "market share, energy mix and composition stream flows",
+    "one-sentence verified data stories with milestones and insights"
+  ],
+  "showing": "Dark fintech terminal cinema stage with a 3-second contrast hook, liquid-silk 60fps PCHIP spline horizontal bar chart race, animated rank-trajectory ribbons, 2D bubble drift and share stream flows, locked tabular numerals, milestone tickers and airy zero-noise acoustic chamber music",
+  "techniques": ["counting", "side-by-side"],
+  "palette": {
+    "paper": "#050a14",
+    "surface": "#0c1526",
+    "surface2": "#122038",
+    "grid": "#17253d",
+    "ink": "#f3f7fd",
+    "ink2": "#9fb0c8",
+    "ink3": "#64748b",
+    "east": "#38bdf8",
+    "south": "#fb7185",
+    "west": "#34d399",
+    "north": "#a78bfa",
+    "northeast": "#94a3b8",
+    "gold": "#f59e0b",
+    "accent": "#38bdf8",
+    "white": "#ffffff",
+    "black": "#030711"
+  },
+  "fonts": {
+    "en": { "title": "Barlow Semi Condensed", "label": "Barlow Semi Condensed", "subtitle": "Barlow Semi Condensed", "seal": "Courier Prime" },
+    "zh": { "title": "LXGW WenKai", "label": "LXGW WenKai", "subtitle": "LXGW WenKai", "seal": "Barlow Semi Condensed" },
+    "ja": { "title": "LXGW WenKai", "label": "LXGW WenKai", "subtitle": "LXGW WenKai", "seal": "Barlow Semi Condensed" },
+    "default": { "title": "Barlow Semi Condensed", "label": "Barlow Semi Condensed", "subtitle": "Barlow Semi Condensed", "seal": "Courier Prime" }
+  },
+  "transitions": {
+    "data-wipe": { "means": ["chapter", "contrast", "scale"], "dur": 0.55, "sound": "air" },
+    "match-cut": { "means": ["link"], "dur": 0.35 }
+  },
+  "depth": { "haze": 0.06, "maxPush": 0.08 },
+  "light": { "warm": "#ffe1b8", "cool": "#b8d4ff", "presets": "library/light" },
+  "atmosphere": {
+    "dust": { "bed": "synth:room" }
+  },
+  "sound": {
+    "stings": { "perFilm": 2, "comic": false },
+    "bed": null,
+    "music": { "mood": "bright", "world": "chrono-pulse" },
+    "cues": {
+      "brush": { "sound": "pack:cine-step-chime", "gainDb": -20, "minSpacing": 1.2 },
+      "tap": { "sound": "pack:cine-step-chime", "gainDb": -16, "minSpacing": 1.2 },
+      "transition:data-wipe": { "sound": "pack:cine-sub-whoosh", "gainDb": -12, "minSpacing": 0.8 }
+    }
+  },
+  "art": {
+    "alpha": "none",
+    "balance": "100% deterministic code-drawn data cinema driven by verified JSON time-series datasets (series.json) with zero external images required",
+    "costNote": "All data charts, smooth rankings, milestones and typography render natively in code at zero cost."
+  },
+  "checks": { "image": { "cleanBorder": 0, "paletteP90": 90 } }
+}

@@ -11,7 +11,8 @@
    "cutaway",
    "evolution-arena",
    "ink-wash",
-   "kinetic-type"
+   "kinetic-type",
+   "data-chronicle"
   ],
   "genres": [
    "any"
@@ -137,7 +138,8 @@
   "styles": [
    "cinematic-postcard",
    "evolution-arena",
-   "kinetic-type"
+   "kinetic-type",
+   "data-chronicle"
   ],
   "genres": [
    "cinema",
@@ -164,7 +166,8 @@
    "ink-wash",
    "kinetic-type",
    "sketchnote",
-   "stick-figure"
+   "stick-figure",
+   "data-chronicle"
   ],
   "genres": [
    "any"
@@ -191,7 +194,8 @@
    "ink-wash",
    "kinetic-type",
    "sketchnote",
-   "stick-figure"
+   "stick-figure",
+   "data-chronicle"
   ],
   "genres": [
    "any"
@@ -218,7 +222,8 @@
    "ink-wash",
    "kinetic-type",
    "sketchnote",
-   "stick-figure"
+   "stick-figure",
+   "data-chronicle"
   ],
   "genres": [
    "any"
@@ -245,7 +250,8 @@
    "ink-wash",
    "kinetic-type",
    "sketchnote",
-   "stick-figure"
+   "stick-figure",
+   "data-chronicle"
   ],
   "genres": [
    "cinema",
@@ -277,7 +283,8 @@
    "ink-wash",
    "kinetic-type",
    "sketchnote",
-   "stick-figure"
+   "stick-figure",
+   "data-chronicle"
   ],
   "genres": [
    "any"
@@ -304,7 +311,8 @@
    "ink-wash",
    "kinetic-type",
    "sketchnote",
-   "stick-figure"
+   "stick-figure",
+   "data-chronicle"
   ],
   "genres": [
    "any"
@@ -330,7 +338,8 @@
    "ink-wash",
    "kinetic-type",
    "sketchnote",
-   "stick-figure"
+   "stick-figure",
+   "data-chronicle"
   ],
   "genres": [
    "any"
@@ -357,7 +366,8 @@
    "ink-wash",
    "kinetic-type",
    "sketchnote",
-   "stick-figure"
+   "stick-figure",
+   "data-chronicle"
   ],
   "genres": [
    "any"
@@ -384,7 +394,8 @@
    "ink-wash",
    "kinetic-type",
    "sketchnote",
-   "stick-figure"
+   "stick-figure",
+   "data-chronicle"
   ],
   "genres": [
    "any"
@@ -410,7 +421,8 @@
    "ink-wash",
    "kinetic-type",
    "sketchnote",
-   "stick-figure"
+   "stick-figure",
+   "data-chronicle"
   ],
   "genres": [
    "any"
@@ -438,7 +450,8 @@
    "ink-wash",
    "kinetic-type",
    "sketchnote",
-   "stick-figure"
+   "stick-figure",
+   "data-chronicle"
   ],
   "genres": [
    "any"
@@ -464,7 +477,8 @@
    "ink-wash",
    "kinetic-type",
    "sketchnote",
-   "stick-figure"
+   "stick-figure",
+   "data-chronicle"
   ],
   "genres": [
    "any"
@@ -485,7 +499,8 @@
   "styles": [
    "cinematic-postcard",
    "evolution-arena",
-   "kinetic-type"
+   "kinetic-type",
+   "data-chronicle"
   ],
   "genres": [
    "cinema",
@@ -532,7 +547,8 @@
    "ink-wash",
    "kinetic-type",
    "sketchnote",
-   "stick-figure"
+   "stick-figure",
+   "data-chronicle"
   ],
   "genres": [
    "any"
@@ -623,7 +639,8 @@
    "ink-wash",
    "kinetic-type",
    "sketchnote",
-   "stick-figure"
+   "stick-figure",
+   "data-chronicle"
   ],
   "genres": [
    "any"
@@ -653,7 +670,8 @@
    "ink-wash",
    "kinetic-type",
    "sketchnote",
-   "stick-figure"
+   "stick-figure",
+   "data-chronicle"
   ],
   "genres": [
    "any"
@@ -681,7 +699,8 @@
    "ink-wash",
    "kinetic-type",
    "sketchnote",
-   "stick-figure"
+   "stick-figure",
+   "data-chronicle"
   ],
   "genres": [
    "any"
@@ -711,7 +730,8 @@
    "ink-wash",
    "kinetic-type",
    "sketchnote",
-   "stick-figure"
+   "stick-figure",
+   "data-chronicle"
   ],
   "genres": [
    "any"
@@ -763,7 +783,8 @@
    "ink-wash",
    "kinetic-type",
    "sketchnote",
-   "stick-figure"
+   "stick-figure",
+   "data-chronicle"
   ],
   "genres": [
    "any"
@@ -793,7 +814,8 @@
    "ink-wash",
    "kinetic-type",
    "sketchnote",
-   "stick-figure"
+   "stick-figure",
+   "data-chronicle"
   ],
   "genres": [
    "any"
@@ -822,7 +844,8 @@
    "ink-wash",
    "kinetic-type",
    "sketchnote",
-   "stick-figure"
+   "stick-figure",
+   "data-chronicle"
   ],
   "genres": [
    "any"
@@ -848,7 +871,8 @@
    "ink-wash",
    "kinetic-type",
    "sketchnote",
-   "stick-figure"
+   "stick-figure",
+   "data-chronicle"
   ],
   "genres": [
    "commercial"
@@ -904,7 +928,8 @@
    "ink-wash",
    "kinetic-type",
    "sketchnote",
-   "stick-figure"
+   "stick-figure",
+   "data-chronicle"
   ],
   "genres": [
    "any"
@@ -995,6 +1020,34 @@
   ]
  },
  {
+  "id": "data-race-chronicle",
+  "kind": "recipe",
+  "title": "Three-act data race chronicle",
+  "purpose": "Three-act animated data story: 3s living contrast hook -> 60fps PCHIP bar chart race with milestones -> rank-trajectory ribbon recap with closing insight and source.",
+  "styles": [
+   "data-chronicle"
+  ],
+  "genres": [
+   "commercial",
+   "explainer"
+  ],
+  "moods": [
+   "bright",
+   "wonder",
+   "epic"
+  ],
+  "means": [],
+  "tags": [
+   "data",
+   "race",
+   "gdp",
+   "ranking",
+   "bar-chart",
+   "bump-chart",
+   "chronicle"
+  ]
+ },
+ {
   "id": "document-read",
   "kind": "recipe",
   "title": "A document read",
@@ -1037,7 +1090,8 @@
    "ink-wash",
    "kinetic-type",
    "sketchnote",
-   "stick-figure"
+   "stick-figure",
+   "data-chronicle"
   ],
   "genres": [
    "commercial"
@@ -1170,7 +1224,8 @@
    "ink-wash",
    "kinetic-type",
    "sketchnote",
-   "stick-figure"
+   "stick-figure",
+   "data-chronicle"
   ],
   "genres": [
    "commercial"
@@ -1272,7 +1327,8 @@
    "ink-wash",
    "kinetic-type",
    "sketchnote",
-   "stick-figure"
+   "stick-figure",
+   "data-chronicle"
   ],
   "genres": [
    "any"
@@ -1346,7 +1402,8 @@
    "ink-wash",
    "kinetic-type",
    "sketchnote",
-   "stick-figure"
+   "stick-figure",
+   "data-chronicle"
   ],
   "genres": [
    "explainer",
@@ -1372,7 +1429,8 @@
    "evolution-arena",
    "ink-wash",
    "kinetic-type",
-   "stick-figure"
+   "stick-figure",
+   "data-chronicle"
   ],
   "genres": [
    "explainer",
@@ -1570,7 +1628,8 @@
   "styles": [
    "cinematic-postcard",
    "evolution-arena",
-   "ink-wash"
+   "ink-wash",
+   "data-chronicle"
   ],
   "genres": [
    "any"
@@ -2684,7 +2743,8 @@
    "ink-wash",
    "kinetic-type",
    "sketchnote",
-   "stick-figure"
+   "stick-figure",
+   "data-chronicle"
   ],
   "genres": [
    "any"
@@ -2699,6 +2759,35 @@
   "tags": [
    "cut",
    "default"
+  ]
+ },
+ {
+  "id": "data-wipe",
+  "kind": "transition",
+  "title": "Data wipe",
+  "purpose": "Directional obsidian-cyan glass sweep moving cleanly from a data hook to a live chart race or closing trajectory recap.",
+  "styles": [
+   "data-chronicle"
+  ],
+  "genres": [
+   "commercial",
+   "explainer"
+  ],
+  "moods": [
+   "bright",
+   "wonder"
+  ],
+  "means": [
+   "chapter",
+   "contrast",
+   "scale"
+  ],
+  "tags": [
+   "wipe",
+   "data",
+   "chart",
+   "terminal",
+   "sweep"
   ]
  },
  {
@@ -2982,7 +3071,8 @@
    "ink-wash",
    "kinetic-type",
    "sketchnote",
-   "stick-figure"
+   "stick-figure",
+   "data-chronicle"
   ],
   "genres": [
    "any"

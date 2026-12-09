@@ -1,0 +1,20 @@
+{
+  "id": "data-wipe",
+  "kind": "transition",
+  "title": "Data wipe",
+  "purpose": "Directional obsidian-cyan glass sweep moving cleanly from a data hook to a live chart race or closing trajectory recap.",
+  "avoid": "More than twice in a short data film, or during a rapid montage.",
+  "styles": ["data-chronicle"],
+  "genres": ["commercial", "explainer"],
+  "moods": ["bright", "wonder"],
+  "means": ["chapter", "contrast", "scale"],
+  "engine": "data-wipe",
+  "params": {
+    "dur": { "type": "number", "default": 0.55, "min": 0.35, "max": 0.9, "help": "seconds" },
+    "means": { "type": "enum", "default": "chapter", "options": ["chapter", "contrast", "scale"], "help": "what this cut means here" },
+    "why": { "type": "string", "default": "sweep cleanly into the next data visualization act", "help": "why the cut means it, for the treatment" }
+  },
+  "tags": ["wipe", "data", "chart", "terminal", "sweep"],
+  "licence": "MIT",
+  "author": "scenedesk contributors"
+}

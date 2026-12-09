@@ -1,0 +1,23 @@
+{
+  "name": "china-gdp-zh",
+  "title": "1978–2025 中国各省 GDP 47 年风云录",
+  "language": "zh",
+  "style": "data-chronicle",
+  "profile": null,
+  "preset": "16:9",
+  "fps": 60,
+  "seed": 3003714364,
+  "raster": "gpu",
+  "voice": null,
+  "images": {
+    "provider": null,
+    "model": null
+  },
+  "budget": {
+    "images": 0,
+    "voice": 0,
+    "currency": "USD"
+  },
+  "checks": {},
+  "genre": "commercial"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "transitions",
+  "status": "pass",
+  "summary": "2 transition(s), at most 9 allowed, none over the hook or a key phrase",
+  "items": [
+    {
+      "kind": "transition",
+      "shot": "s02",
+      "transition": "data-wipe",
+      "means": "chapter",
+      "why": "sweep cleanly into the next data visualization act"
+    },
+    {
+      "kind": "transition",
+      "shot": "s03",
+      "transition": "data-wipe",
+      "means": "scale",
+      "why": "sweep cleanly into the next data visualization act"
+    }
+  ]
+}

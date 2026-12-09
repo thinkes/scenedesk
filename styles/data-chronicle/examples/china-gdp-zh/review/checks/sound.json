@@ -1,0 +1,14 @@
+{
+  "name": "sound",
+  "status": "pass",
+  "summary": "2 placed sound(s) in sync; 0 sting(s)",
+  "items": [
+    {
+      "kind": "stings",
+      "status": "pass",
+      "count": 0,
+      "allowed": 2,
+      "message": "0 sting(s), at most 2"
+    }
+  ]
+}

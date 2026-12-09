@@ -158,18 +158,9 @@
     },
     {
       "id": "s3-c1:num",
-      "text": "5 STYLES",
-      "role": "title",
-      "t": 7.9,
-      "ratio": 4.98,
-      "need": 3,
-      "status": "pass"
-    },
-    {
-      "id": "s3-c1:num",
       "text": "6 STYLES",
       "role": "title",
-      "t": 8,
+      "t": 7.9,
       "ratio": 4.99,
       "need": 3,
       "status": "pass"
@@ -178,7 +169,7 @@
       "id": "s3-c1:num",
       "text": "7 STYLES",
       "role": "title",
-      "t": 8.1,
+      "t": 8,
       "ratio": 4.98,
       "need": 3,
       "status": "pass"
@@ -187,8 +178,8 @@
       "id": "s3-c1:num",
       "text": "8 STYLES",
       "role": "title",
-      "t": 8.25,
-      "ratio": 4.99,
+      "t": 8.1,
+      "ratio": 4.98,
       "need": 3,
       "status": "pass"
     },
@@ -196,17 +187,26 @@
       "id": "s3-c1:num",
       "text": "9 STYLES",
       "role": "title",
-      "t": 8.96,
+      "t": 8.25,
       "ratio": 4.98,
       "need": 3,
       "status": "pass"
     },
     {
+      "id": "s3-c1:num",
+      "text": "10 STYLES",
+      "role": "title",
+      "t": 8.96,
+      "ratio": 4.99,
+      "need": 3,
+      "status": "pass"
+    },
+    {
       "id": "s3-c2:num",
-      "text": "38",
+      "text": "39",
       "role": "title",
       "t": 9.6,
-      "ratio": 14.75,
+      "ratio": 14.81,
       "need": 3,
       "status": "pass"
     },
@@ -230,34 +230,34 @@
     },
     {
       "id": "s3-c2:num",
-      "text": "57",
+      "text": "58",
       "role": "title",
       "t": 9.7,
-      "ratio": 15.03,
+      "ratio": 15.1,
       "need": 3,
       "status": "pass"
     },
     {
       "id": "s3-c2:num",
-      "text": "77",
+      "text": "79",
       "role": "title",
       "t": 9.8,
-      "ratio": 14.45,
+      "ratio": 14.93,
       "need": 3,
       "status": "pass"
     },
     {
       "id": "s3-c2:num",
-      "text": "94",
+      "text": "95",
       "role": "title",
       "t": 9.9,
-      "ratio": 15.03,
+      "ratio": 14.74,
       "need": 3,
       "status": "pass"
     },
     {
       "id": "s3-c2:num",
-      "text": "107",
+      "text": "109",
       "role": "title",
       "t": 10,
       "ratio": 14.85,
@@ -266,37 +266,28 @@
     },
     {
       "id": "s3-c2:num",
-      "text": "118",
+      "text": "119",
       "role": "title",
       "t": 10.1,
-      "ratio": 14.88,
+      "ratio": 14.86,
       "need": 3,
       "status": "pass"
     },
     {
       "id": "s3-c2:num",
-      "text": "125",
+      "text": "127",
       "role": "title",
       "t": 10.2,
-      "ratio": 15.1,
+      "ratio": 14.41,
       "need": 3,
       "status": "pass"
     },
     {
       "id": "s3-c2:num",
-      "text": "130",
+      "text": "132",
       "role": "title",
       "t": 10.3,
-      "ratio": 14.72,
-      "need": 3,
-      "status": "pass"
-    },
-    {
-      "id": "s3-c2:num",
-      "text": "134",
-      "role": "title",
-      "t": 10.4,
-      "ratio": 14.65,
+      "ratio": 15.11,
       "need": 3,
       "status": "pass"
     },
@@ -304,17 +295,26 @@
       "id": "s3-c2:num",
       "text": "136",
       "role": "title",
-      "t": 10.5,
-      "ratio": 14.7,
+      "t": 10.4,
+      "ratio": 14.58,
       "need": 3,
       "status": "pass"
     },
     {
       "id": "s3-c2:num",
-      "text": "137",
+      "text": "138",
+      "role": "title",
+      "t": 10.5,
+      "ratio": 14.72,
+      "need": 3,
+      "status": "pass"
+    },
+    {
+      "id": "s3-c2:num",
+      "text": "139",
       "role": "title",
       "t": 11,
-      "ratio": 13.82,
+      "ratio": 14.26,
       "need": 3,
       "status": "pass"
     },
