@@ -211,6 +211,24 @@ test('eye-trace check warns on large hard-cut subject jump unless cut means cont
   assert.equal(contrastCut.status, 'pass');
 });
 
+test('eye-trace looks only at what is seen: a word still below the frame or not yet faded in is not the subject', () => {
+  const shots = [
+    { id: 's01', start: 0, end: 2, transition: null },
+    { id: 's02', start: 2, end: 4, transition: null },
+  ];
+  const frames = [{ t: 1.9, shot: 's01', assets: [] }, { t: 2.05, shot: 's02', assets: [] }];
+  const box = (x, y, w, h) => ({ x, y, w, h });
+  const before = { t: 1.9, items: [{ id: 'tag', role: 'label', alpha: 1, box: box(500, 450, 200, 60) }] };
+  const map = { id: 'map', role: 'title', alpha: 1, box: box(560, 420, 220, 50) }; // seen, near where the eye is
+  const check = (largest) => eyeTraceCheck({}, { size: { w: 1920, h: 1080 }, shots, frames, texts: [before, { t: 2.05, items: [largest, map] }], textHz: 10 });
+  // each of these, taken for the subject, would be a jump of more than 55 % of the frame
+  const below = { id: 'card', role: 'title', alpha: 1, box: box(1400, 1150, 400, 80) }; // a card still sliding up
+  const unseen = { id: 'ghost', role: 'title', alpha: 0, box: box(1700, 40, 200, 300) }; // a word not yet faded in
+  for (const largest of [below, unseen]) assert.equal(check(largest).status, 'pass', largest.id);
+  // a word that is seen, far away, still counts
+  assert.equal(check({ ...unseen, alpha: 1 }).status, 'warn');
+});
+
 test('subtitles join short Chinese clauses with a space while they fit the line limit', () => {
   const tl = {
     duration: 4,

@@ -721,8 +721,7 @@
    "transition": null,
    "cut": null,
    "sound": {
-    "brush": 7,
-    "write": 4
+    "brush": 7
    },
    "music": [
     "score"

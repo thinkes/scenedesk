@@ -5,6 +5,7 @@ import { join } from 'node:path';
 import { test } from 'node:test';
 import { run as statusCli } from '../cli/commands/status.mjs';
 import { newFilm } from '../lib/film.mjs';
+import { printScript } from '../lib/script.mjs';
 import { checkStatuses, filmStatus, treatmentWritten } from '../lib/status.mjs';
 import { tmpDir, tmpHome } from './helpers/index.mjs';
 
@@ -104,4 +105,25 @@ test('a voiceless beat-grid film skips the script and the voice; gated mode wait
   assert.equal(await statusCli([gated], { stdout: { write: (x) => { out += x; } }, stderr: { write: () => {} } }), 0);
   assert.match(out, /explainer in ink-wash, en, gated\n {2}✓ 1 treatment/);
   assert.match(out, /\nnext: `scenedesk voice plan/);
+});
+
+test('a copied or checked-out film stays as made when only its file times changed; a changed source makes it stale', async () => {
+  tmpHome('status-home-4');
+  const dir = join(tmpDir('status-4'), 'pump');
+  await newFilm(dir, { style: 'archive', lang: 'en' });
+  write(dir, 'TREATMENT.md', '# Treatment\n\n## Logline\n\nA doctor maps deaths to a pump.\n\nAudience: the curious.\n\nBeats: four.\n');
+  const script = { title: 'Pump', language: 'en', chapters: [], lines: [{ id: 'l01', text: 'Why did five hundred people die in a few streets?', marks: [{ kind: 'hook', phrase: 'Why did five hundred people die' }] }] };
+  json(dir, 'script.json', script);
+  await printScript(dir, script); // writes review/script.md and records what it was made from
+  assert.match(step(dir), /scenedesk voice plan/);
+
+  // a checkout or a copy: the script now looks newer than its print, but its contents are the ones printed
+  touch(dir, 'review/script.md', 5);
+  touch(dir, 'script.json', 30);
+  assert.match(step(dir), /scenedesk voice plan/, 'the record says the print was made from this script');
+
+  // an edit: the same times, other contents
+  json(dir, 'script.json', { ...script, lines: [...script.lines, { id: 'l02', text: 'A doctor counted them.' }] });
+  touch(dir, 'script.json', 30);
+  assert.match(step(dir), /scenedesk script/, 'a changed script needs printing again');
 });

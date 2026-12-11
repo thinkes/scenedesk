@@ -33,12 +33,13 @@
 
 ## The whole page
 
-**l09** At college, Feynman kept a notebook called «key: Things I Do Not Know About». Every gap was a map of what to learn next. *(pause 0.6 s)*
+**l09** As a student, Feynman kept a notebook called «key: Things I Do Not Know About». Every gap was a map of what to learn next. *(pause 0.6 s)*
   - on screen: TEST WHAT YOU KNOW
+  - on screen: Notebook of Things I Don't Know About
 
 **l10** If you cannot say it simply, you do not own it yet. Pick one idea today, and «key: test it on a blank page».
   - on screen: OWN IT
 
 ---
 
-10 lines, about 192 words: roughly 1.3 minutes spoken.
+10 lines, about 193 words: roughly 1.3 minutes spoken.

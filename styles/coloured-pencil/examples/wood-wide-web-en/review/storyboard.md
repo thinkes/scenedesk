@@ -49,7 +49,7 @@ Sizes: wide 4, medium 2, close 1. Angles: eye 7.
 - on screen: 9 in 10 land plants
 - camera pushes in 2%; hold on the picture while it is spoken about; a breath of movement so the picture is alive
 - light: plain daylight: nothing to remark on
-- sound: tap ×10, brush, pen ×8, colour ×10, write
+- sound: tap ×10, pen ×8, write
 - music: score
 
 ### 4. s04 · 00:31.4–00:40.1 (8.65 s) · medium, eye · trade
@@ -60,7 +60,7 @@ Sizes: wide 4, medium 2, close 1. Angles: eye 7.
 - camera pans left 50 px, pushes in 4%; just off the subject; the eye finds the subject and rests on it
 - light: plain daylight: nothing to remark on
 - transition in: colour-wash, 1.1 s, means chapter: into the underground trade: sugars going down and water coming up
-- sound: transition:colour-wash, pen ×26, colour ×2, brush ×3, write ×2, tap
+- sound: transition:colour-wash, pen ×27, colour ×2, brush ×3, write ×2
 - music: score
 
 ### 5. s05 · 00:40.1–00:51.0 (10.94 s) · wide, eye · birch-fir

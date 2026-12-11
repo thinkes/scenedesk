@@ -74,7 +74,8 @@ photographic finish or neon colour does not belong: regenerate it.
 ## 7. Sound
 
 The pencil is quiet: a soft `brush` once for each thing outlined, a faint scratch of paper (`colour`) as a patch
-is coloured, a `tap` for counted dots. Beds come from the weather (rain, wind) or room tone; music calm
+is coloured, a `tap` for counted dots. When a count or an arrow carries the moment, what is drawn beside it stays
+quiet (`sound: null` on a plant, leaf, patch or stipple). Beds come from the weather (rain, wind) or room tone; music calm
 (`music.mood`). The body's own sounds (a heartbeat, breath) belong here, from the sound pack. No comic sounds and
 at most two stings in a film.
 
@@ -93,3 +94,15 @@ style:
 - The paper's grain lightens every mark a little: labels must still reach 4.5:1 against the paper; graphite
   (`ink`, `ink2`) does, `ink3` only at a large size.
 - A colour-wash band and the smudge's blur are inside transitions; the flash check confirms neither flashes.
+
+## 10. Example films
+
+Read them only after your treatment is written (see docs/directing.md, "Comparing with the example").
+
+- `examples/wood-wide-web-en/`: *What Happens Under a Forest Floor*, a 79-second narrated explainer in English for
+  viewers who walk past trees every day. It opens on a fir sapling in deep shade that should starve and does not,
+  opens the soil in coloured layers to the fungal threads around the roots, follows sugar one way and water and
+  minerals the other, and returns to the whole forest: half of it is under your boots.
+
+It was made in one-sentence mode: no person has watched or listened to it yet. It rebuilds from its folder with
+`sh build.sh --offline`.

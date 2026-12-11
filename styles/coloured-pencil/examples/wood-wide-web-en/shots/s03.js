@@ -12,5 +12,6 @@ export function draw(f) {
     labelSize: h * 0.052,
     p: f.between(0.3, 4.4),
   });
-  k.plant({ key: 's3-fl', kind: 'flower', x: s.x + s.w * 0.82, y: s.y + s.h * 0.68, h: s.h * 0.44, roots: 0.42, grow: f.between(0.8, 3.6) });
+  // the count is what is heard here: the flower beside it, roots and all, grows quietly
+  k.plant({ key: 's3-fl', kind: 'flower', x: s.x + s.w * 0.82, y: s.y + s.h * 0.68, h: s.h * 0.44, roots: 0.42, grow: f.between(0.8, 3.6), sound: null });
 }

@@ -8,16 +8,16 @@
       "text": "Four-Stroke Cycle",
       "role": "title",
       "t": 9.04,
-      "ratio": 8.89,
+      "ratio": 8.9,
       "need": 3,
       "status": "pass"
     },
     {
       "id": "s1-tb:sub",
-      "text": "Otto, 1876 · Section A–A",
+      "text": "Otto cycle · Section A–A",
       "role": "label",
       "t": 9.04,
-      "ratio": 5.62,
+      "ratio": 5.71,
       "need": 4.5,
       "status": "pass"
     },
@@ -26,7 +26,7 @@
       "text": "1/4",
       "role": "label",
       "t": 8.29,
-      "ratio": 8.35,
+      "ratio": 8.34,
       "need": 4.5,
       "status": "pass"
     },
@@ -35,7 +35,7 @@
       "text": "cylinder",
       "role": "label",
       "t": 10.5,
-      "ratio": 8.51,
+      "ratio": 8.31,
       "need": 4.5,
       "status": "pass"
     },
@@ -44,7 +44,7 @@
       "text": "piston",
       "role": "label",
       "t": 14.71,
-      "ratio": 8.1,
+      "ratio": 8.26,
       "need": 4.5,
       "status": "pass"
     },
@@ -71,7 +71,7 @@
       "text": "intake valve",
       "role": "label",
       "t": 22,
-      "ratio": 8.46,
+      "ratio": 8.44,
       "need": 4.5,
       "status": "pass"
     },
@@ -80,7 +80,7 @@
       "text": "air + fuel in",
       "role": "label",
       "t": 22.6,
-      "ratio": 7.39,
+      "ratio": 7.53,
       "need": 4.5,
       "status": "pass"
     },
@@ -133,7 +133,7 @@
       "id": "s3-c1:n",
       "text": "1",
       "role": "label",
-      "t": 29.17,
+      "t": 29.1,
       "ratio": 6.23,
       "need": 4.5,
       "status": "pass"
@@ -142,7 +142,7 @@
       "id": "s3-c2:n",
       "text": "2",
       "role": "label",
-      "t": 29.96,
+      "t": 29.92,
       "ratio": 7.27,
       "need": 4.5,
       "status": "pass"
@@ -152,7 +152,7 @@
       "text": "spark plug",
       "role": "label",
       "t": 37.42,
-      "ratio": 7.66,
+      "ratio": 7.35,
       "need": 4.5,
       "status": "pass"
     },
@@ -161,7 +161,7 @@
       "text": "power stroke",
       "role": "label",
       "t": 38.31,
-      "ratio": 7.54,
+      "ratio": 7.63,
       "need": 4.5,
       "status": "pass"
     },
@@ -187,8 +187,8 @@
       "id": "s4-c3:text",
       "text": "hot exhaust out",
       "role": "label",
-      "t": 44.58,
-      "ratio": 7.36,
+      "t": 44.44,
+      "ratio": 7.28,
       "need": 4.5,
       "status": "pass"
     },
@@ -196,7 +196,7 @@
       "id": "s4-c3:n",
       "text": "3",
       "role": "label",
-      "t": 44.23,
+      "t": 44.08,
       "ratio": 7.29,
       "need": 4.5,
       "status": "pass"
@@ -205,8 +205,8 @@
       "id": "s5-c1:text",
       "text": "cam gear (1/2 speed)",
       "role": "label",
-      "t": 52.71,
-      "ratio": 8.05,
+      "t": 52.4,
+      "ratio": 7.95,
       "need": 4.5,
       "status": "pass"
     },
@@ -214,8 +214,8 @@
       "id": "s5-c2:text",
       "text": "crank gear (2 : 1)",
       "role": "label",
-      "t": 53.29,
-      "ratio": 8.13,
+      "t": 53,
+      "ratio": 8.32,
       "need": 4.5,
       "status": "pass"
     },
@@ -223,7 +223,7 @@
       "id": "s5-det:label",
       "text": "A",
       "role": "label",
-      "t": 52.25,
+      "t": 51.96,
       "ratio": 7.34,
       "need": 4.5,
       "status": "pass"
@@ -232,7 +232,7 @@
       "id": "s5-c1:n",
       "text": "1",
       "role": "label",
-      "t": 52.35,
+      "t": 52.06,
       "ratio": 8.73,
       "need": 4.5,
       "status": "pass"
@@ -241,8 +241,8 @@
       "id": "s5-c2:n",
       "text": "2",
       "role": "label",
-      "t": 52.96,
-      "ratio": 7.17,
+      "t": 52.65,
+      "ratio": 7.68,
       "need": 4.5,
       "status": "pass"
     },
@@ -250,7 +250,7 @@
       "id": "s6-1:text",
       "text": "head & valves",
       "role": "label",
-      "t": 60.65,
+      "t": 60.35,
       "ratio": 8.64,
       "need": 4.5,
       "status": "pass"
@@ -259,8 +259,8 @@
       "id": "s6-2:text",
       "text": "cylinder liner",
       "role": "label",
-      "t": 60.9,
-      "ratio": 7.7,
+      "t": 60.6,
+      "ratio": 7.69,
       "need": 4.5,
       "status": "pass"
     },
@@ -268,7 +268,7 @@
       "id": "s6-3:text",
       "text": "piston",
       "role": "label",
-      "t": 61.15,
+      "t": 60.85,
       "ratio": 7.85,
       "need": 4.5,
       "status": "pass"
@@ -277,8 +277,8 @@
       "id": "s6-4:text",
       "text": "timing gear",
       "role": "label",
-      "t": 61.4,
-      "ratio": 8.15,
+      "t": 61.1,
+      "ratio": 8.31,
       "need": 4.5,
       "status": "pass"
     },
@@ -286,7 +286,7 @@
       "id": "s6-5:text",
       "text": "crankcase",
       "role": "label",
-      "t": 61.65,
+      "t": 61.35,
       "ratio": 7.92,
       "need": 4.5,
       "status": "pass"
@@ -295,7 +295,7 @@
       "id": "s6-1:n",
       "text": "1",
       "role": "label",
-      "t": 60.46,
+      "t": 60.15,
       "ratio": 5.5,
       "need": 4.5,
       "status": "pass"
@@ -304,7 +304,7 @@
       "id": "s6-2:n",
       "text": "2",
       "role": "label",
-      "t": 60.71,
+      "t": 60.4,
       "ratio": 8.18,
       "need": 4.5,
       "status": "pass"
@@ -313,7 +313,7 @@
       "id": "s6-3:n",
       "text": "3",
       "role": "label",
-      "t": 60.96,
+      "t": 60.65,
       "ratio": 6.92,
       "need": 4.5,
       "status": "pass"
@@ -322,7 +322,7 @@
       "id": "s6-4:n",
       "text": "4",
       "role": "label",
-      "t": 61.21,
+      "t": 60.9,
       "ratio": 6.98,
       "need": 4.5,
       "status": "pass"
@@ -331,7 +331,7 @@
       "id": "s6-5:n",
       "text": "5",
       "role": "label",
-      "t": 61.46,
+      "t": 61.15,
       "ratio": 7.51,
       "need": 4.5,
       "status": "pass"
@@ -340,7 +340,7 @@
       "id": "count:label",
       "text": "1 power stroke in 4",
       "role": "label",
-      "t": 69.6,
+      "t": 69.29,
       "ratio": 8.78,
       "need": 4.5,
       "status": "pass"
@@ -349,7 +349,7 @@
       "id": "s7-c1:text",
       "text": "heavy flywheel",
       "role": "label",
-      "t": 70,
+      "t": 69.69,
       "ratio": 8.25,
       "need": 4.5,
       "status": "pass"
@@ -358,7 +358,7 @@
       "id": "s7-c1:n",
       "text": "1",
       "role": "label",
-      "t": 69.71,
+      "t": 69.4,
       "ratio": 6.23,
       "need": 4.5,
       "status": "pass"

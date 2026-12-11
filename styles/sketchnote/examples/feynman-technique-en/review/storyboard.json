@@ -351,7 +351,7 @@
    "cut": null,
    "sound": {
     "tap": 1,
-    "write": 5,
+    "write": 1,
     "brush": 12,
     "pen": 5
    },
@@ -419,8 +419,8 @@
    "n": 8,
    "id": "s08",
    "start": 55.84,
-   "end": 74.04,
-   "duration": 18.2,
+   "end": 74.1,
+   "duration": 18.26,
    "chapter": {
     "id": "c3",
     "title": "The whole page"
@@ -431,7 +431,7 @@
    "narration": [
     {
      "id": "l09",
-     "text": "At college, Feynman kept a notebook called Things I Do Not Know About. Every gap was a map of what to learn next.",
+     "text": "As a student, Feynman kept a notebook called Things I Do Not Know About. Every gap was a map of what to learn next.",
      "continues": false
     },
     {
@@ -442,17 +442,18 @@
    ],
    "screen": [
     "TEST WHAT YOU KNOW",
+    "Notebook of Things I Don't Know About",
     "OWN IT"
    ],
    "camera": {
-    "move": "pulls out 62%",
+    "move": "tilts down 151 px, pulls out 62%",
     "why": [
      {
       "t": 55.84,
       "why": "on the last part of the page as it is drawn"
      },
      {
-      "t": 60.64,
+      "t": 59.44,
       "why": "back over the whole page: everything the film drew, seen together, is its summary"
      }
     ]
@@ -480,9 +481,9 @@
    "cut": null,
    "sound": {
     "transition:pan-along": 1,
-    "brush": 10,
-    "pen": 3,
-    "write": 5,
+    "brush": 14,
+    "pen": 5,
+    "write": 6,
     "seal": 1
    },
    "music": [
@@ -492,10 +493,10 @@
  ],
  "summary": {
   "shots": 8,
-  "duration": 74.04,
+  "duration": 74.1,
   "meanShot": 9.26,
   "shortest": 5.81,
-  "longest": 18.2,
+  "longest": 18.26,
   "sizes": {
    "wide": 3,
    "medium": 5

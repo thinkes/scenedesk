@@ -5,7 +5,7 @@
 **l01** Inside a four stroke engine, the piston makes four trips up and down, yet «hook: only one of them makes power». *(pause 0.5 s)*
   - on screen: FOUR-STROKE CYCLE
 
-**l02** Nikolaus Otto solved how to make that single spark run smoothly in eighteen seventy six. «key: Cut the cylinder open» to watch. *(pause 0.5 s)*
+**l02** In 1876, Nikolaus Otto built the first practical engine to run on that cycle. «key: Cut the cylinder open» to watch. *(pause 0.5 s)*
 
 **l03** Stroke one, intake: the intake valve opens and the piston drops, pulling a cool mist of «key: air and fuel inside».
   - on screen: 1 intake
@@ -20,7 +20,7 @@
   - on screen: spark
   - on screen: power stroke
 
-**l06** Stroke four, exhaust: the exhaust valve opens and the piston «key: pushes the hot spent gas out».
+**l06** Stroke four, exhaust: the exhaust valve opens and the piston «key: pushes the burnt gas out».
   - on screen: hot exhaust
 
 **l07** Because all four strokes take two full turns of the crankshaft, a pair of timing gears runs the valves at «key: exactly half speed». *(pause 0.6 s)*
@@ -35,7 +35,7 @@
   - on screen: 4 gears
   - on screen: 5 case
 
-**l09** Only one stroke in four pushes the wheels. The heavy flywheel stores that push and «key: carries the piston through the other three». *(pause 0.5 s)*
+**l09** Only one stroke in four pushes the wheels. The heavy flywheel stores that push, «key: carrying the piston through the other three». *(pause 0.5 s)*
   - on screen: 1 power stroke in 4
 
 **l10** Put the parts back together, and one tiny spark turns into «key: steady, unbroken rotation».
@@ -43,4 +43,4 @@
 
 ---
 
-10 lines, about 183 words: roughly 1.2 minutes spoken.
+10 lines, about 180 words: roughly 1.2 minutes spoken.

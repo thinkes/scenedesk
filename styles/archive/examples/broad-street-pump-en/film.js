@@ -1,4 +1,4 @@
-// The Map That Stopped a Plague: eight shots looking straight down on an archive light table.
+// The Evidence on Broad Street: eight shots looking straight down on an archive light table.
 // Every camera move, light, atmosphere and transition comes from the library with its reason.
 import { defineFilm } from '/@scenedesk/engine/runtime/film.js';
 import { presetContext, usePreset } from '/@scenedesk/engine/runtime/library.js';

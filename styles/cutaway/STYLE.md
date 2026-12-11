@@ -106,3 +106,15 @@ style:
 - Words sit on the pale paper: `ink` to `ink2` reach 4.5:1; `ink3` only at a large size; never letter on a fill.
 - The scan line and the split's lined edges are inside transitions; the flash check confirms neither flashes.
 - The flow's chevrons move at most a few widths a second; a faster flow reads as a flicker.
+
+## 10. Example films
+
+Read them only after your treatment is written (see docs/directing.md, "Comparing with the example").
+
+- `examples/four-stroke-en/`: *How One Spark Becomes Motion*, an 80-second narrated explainer in English for viewers
+  who ride past engines every day. It opens on a puzzle (four trips of the piston, one of them makes power), cuts the
+  cylinder open, runs the four strokes with the valves and their half-speed cams, gives the flywheel its job of
+  carrying the other three, and closes the exploded parts back into steady rotation.
+
+It was made in one-sentence mode: no person has watched or listened to it yet. It rebuilds from its folder with
+`sh build.sh --offline`.

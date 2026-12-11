@@ -1,51 +1,115 @@
 # Data chronicle
 
 The invariants of the style. What a film may change is in `style.json`; how to draw it is in `engine/`. Made for
-high-retention animated data stories — multi-decade GDP and market-cap bar chart races, rank-trajectory chronicles,
-two-axis bubble evolutions and composition share flows (`genre: commercial`, voiceless-first, zero noise floor).
+numbers over time: a ranking that changes hands, places or companies racing, a share of a whole that shifts, two
+measures moving together. It serves a voiceless commercial spot (`genre: commercial`) and a documentary told from a
+dataset. For one number or one claim, use [kinetic type](../kinetic-type/STYLE.md).
 
-## 1. One unified visual language, four animated data modes
+## 1. Look
 
-Choose the chart mode (or 3-act combination) that best exposes the story inside the dataset:
+- A dark terminal stage (`paper`, a navy obsidian) with a faint grid (`grid`). The data is the only thing lit.
+- One chart a shot: a race of bars, the ribbons of the ranks, a field of bubbles or a stream of shares. The year
+  stands large and pale in a corner, the total under it; the unit and the source are always on screen at the bottom.
+- Colour says which group a thing belongs to (a region, a sector), never decoration: members of one group share its
+  colour, the legend names the groups, and a gold line is kept for the milestone.
+- Depth is shallow (`depth.haze` 0.06) and the camera is a tripod (`depth.maxPush` 0.08): the data moves, the frame
+  does not.
 
-- **Horizontal bar chart race (`kit.barRace`):** Top-N rankings competing over time (provincial/national GDP, company
-  market cap, EV deliveries, language popularity). Smooth log-linear interpolation, continuous fractional rank gliding,
-  auto-scaling gridlines, category legend, giant bottom-right watermark year, live total counter, and milestone banner.
-- **Rank-trajectory ribbons (`kit.bumpChart`):** Smooth cubic-Bezier ribbons sweeping left to right, revealing who
-  climbed from mid-table to `#1` and who slid off the board. Ideal as an **Act III 6–8 s recap** right after a bar race.
-- **2D quadrant bubble drift (`kit.bubbleDrift`):** Hans Rosling scatter evolution (two axes + bubble area + glowing
-  trails) for two-variable correlations (GDP per capita vs life expectancy, sales vs margin).
-- **Composition share stream (`kit.streamShare`):** 100% stacked flow over time for market share, energy mix or
-  regional share shifts.
+## 2. Motion grammar
 
-## 2. Three-act data cinema rhythm (from one sentence)
+- The year is the clock. `kit.series.pacedYear` turns a shot's progress into the year: steady through the decades,
+  easing out of the first year and into the last. A race never stops and starts again.
+- Between data years a value follows a monotone curve in log space (PCHIP), so a bar never overshoots its data; ranks
+  glide, a swap taking about a third of a year. A race runs at 60 fps (`fps` in `film.json`), where gliding bars do
+  not judder.
+- Three acts. A hook of 3 to 4 s (`kit.dataHook`), readable on frame 0: then against now, and the multiple between
+  them. The race, 20 to 36 s. A recap of 6 to 9 s (`kit.bumpChart`): every rank from the first year to the last in one
+  picture, and one sentence of insight. Never open on a still chart, and never cut away on the last year: land, then
+  hold.
+- A milestone banner glides in as the clock nears its year and out after it. Each milestone after the first year has
+  a `step` mark in `timeline.json` at the moment the race reaches its year, and the music rings a chime on it; a
+  milestone moved in the data moves its mark too.
+- Transitions: **data-wipe** (a clean sweep from one chart to the next: chapter, contrast, scale) and **match cut**
+  (link). A hard cut is the default and needs no reason. Lead changes glow softly, never flash.
 
-Never start cold on a static bar chart and never cut abruptly at the last year:
+## 3. Typography
 
-1. **Act I — 3–4 s Contrast Hook (`kit.dataHook`):** Open visibly on frame 0 with an immediate surprise or magnitude
-   contrast (e.g. *"In 1978, China's #1 provincial economy was neither Guangdong nor Jiangsu"* + start/end multiplier
-   cards). Stops a thumb before the race begins.
-2. **Act II — Liquid-Silk Live Race (`kit.barRace` / `bubbleDrift` / `streamShare`, 20–36 s @ 60 fps):** Use
-   `kit.series.pacedYear()` to cruise smoothly across steady periods while gently lingering through major historical
-   turning points as milestone cards appear. Mirror milestone/lead-change timestamps as `{ "kind": "step" }` marks in
-   `timeline.json` so `chrono-pulse` lands pure tonal chimes cleanly on the beat.
-3. **Act III — Recap & Insight Hold (`kit.bumpChart`, 6–9 s):** Transition via `data-wipe` (`0.55 s` +
-   `pack:cine-sub-whoosh`), sweep the full multi-decade rank ribbons across screen, and hold one crisp closing insight
-   sentence + official source attribution.
+- Barlow Semi Condensed for titles and labels; LXGW WenKai for Chinese and Japanese. Digits are set in the seal face
+  (`fonts.seal`: Courier Prime with Latin, Barlow Semi Condensed with Chinese) at a fixed advance, so a counting value
+  does not shake.
+- Values are compact and carry their unit (`万亿`, `亿`, `B`, `T`, through `kit.series.formatValue`); a label never
+  sits on a bar too short to hold it.
+- A value between two data years more than a year apart is an estimate: the race writes `约` (or `~`) before it, and
+  the source line says which years were interpolated. Every year the sources give goes into the series.
+- Words and numbers are always drawn by code, never by an image generator.
 
-## 3. Data-driven authoring & factual integrity
+## 4. Colour
 
-- **Separate data from rendering (`shots/series.js`):** Store `years`, `entities` (`id`, `name`, `color`, `values`),
-  `legend`, `totals`, `milestones`, `unit`, and `source` cleanly in one data module so swapping topics requires zero
-  engine changes.
-- **Verified real data only:** Always verify key historical anchor years against authoritative public sources (National
-  Bureau of Statistics, World Bank, IMF, Our World in Data, official filings) before writing `series.js`. Never invent
-  fake numbers. Always show the unit and exact source line at the bottom of the frame.
-- **Zero-noise studio audio:** Keep `"bed": null` (absolute `-180 dB` silence floor), pair with `chrono-pulse` music
-  and pure tonal `pack:cine-sub-whoosh` / `pack:cine-step-chime`. Default voiceless; add narration only when requested.
+- Ivory type (`ink`) on the stage; greys (`ink2`, `ink3`) for axes, ticks and the source line.
+- Group colours, one per group: `east` (sky), `south` (coral), `west` (emerald), `north` (violet), `northeast`
+  (slate). A film names its own groups in its series and keeps the same colour for a group in every act.
+- `gold` for milestones and the multiple in the hook; `accent` (sky) for the one thing to look at.
 
-## 4. Visual check before delivery
+## 5. Image recipe
 
-Extract `scenedesk still` frames for: (a) Act I contrast hook (`1.8 s`), (b) early race (`7 s`), (c) a mid-race
-overtake + milestone card (`~18 s`), (d) final year before wipe, and (e) Act III `bumpChart` finale + `cover-16x9.png`.
-Confirm zero overlapping labels, smooth readable units (`万亿` / `B` / `T`), legible text on mobile, and clean source credit.
+- The data is the picture: a film needs no image. `art/recipe.json` exists for a rare backdrop (a map texture, a
+  skyline), which sits behind the chart at low contrast and never carries a number.
+- The series lives in its own module (`shots/series.js`): `years`, `entities` (`id`, `name`, `color`, `values`),
+  `legend`, `totals`, `milestones`, `unit` and `source`. A new topic changes the series, not the engine.
+
+## 6. Sound
+
+- No bed: the floor is silence (`sound.bed: null`). The music is `chrono-pulse`, airy chamber music that rings a
+  tonal chime on each `step` mark; `scenedesk music compose <film>` reads the marks.
+- A soft sub whoosh under the data-wipe; the hook's cards land with a quiet chime. At most two stings in a film, no
+  comic sounds. A voiceless film is the default; narration only when asked for.
+
+## 7. The kit and techniques
+
+On top of the shared kit ([technique.md](../../docs/technique.md)); each call takes `p` (0 to 1) or `year`:
+
+| Call | Draws |
+|---|---|
+| `kit.dataHook({ p, eyebrow, line1, line2, stats, footer })` | the hook: an eyebrow, a two-line contrast and up to three cards counting to their values |
+| `kit.barRace({ data, year, topN, lang, rankWindow })` | the race: bars gliding by rank, the year, the total, the legend, milestone banners and the source |
+| `kit.bumpChart({ data, p, maxRank, focusIds, title, subtitle, insight, source })` | the recap: rank ribbons swept left to right, rises and falls coloured, one insight |
+| `kit.bubbleDrift({ data, year, xDomain, yDomain, maxRadius, title })` | two measures and a size moving through time, with trails |
+| `kit.streamShare({ data, p, title })` | shares of a whole flowing over time |
+| `kit.series.pacedYear(p, first, last)` | the year for a shot's progress |
+| `kit.series.formatValue(v, { unit, lang })` | a compact value with its unit |
+
+The shared techniques work here: counting (a share of a whole) and side by side (two series, before and after).
+
+## 8. What to avoid
+
+- A number without its year, its unit or its source on screen.
+- A year made up to fill a gap, or an interpolated value shown as if it were data.
+- Two charts in one frame, or a legend that names more than the groups on screen.
+- Ranks claimed beyond what the chart counts: a recap of fifteen places ranks them among those fifteen, and says so.
+- A camera move over a chart, a spin, a bounce, a flash on a lead change.
+
+## 9. Checks
+
+The shared checks apply with the genre's limits ([genres.md](../../docs/genres.md#at-a-glance)). In this style they
+bite here:
+
+- Reading time: the hook's lines and the source line stay on screen long enough to be read (`reading`); a longer
+  source line needs a longer shot.
+- Contrast is measured against the stage: greys below 4.5:1 fail (`contrast`).
+- Every character drawn is in the film's font subset (`glyphs`); a new label adds its characters.
+- Flashes: lead-change glows and wipes stay under three flashes a second (`flashes`).
+- Before the final render, look at frames from the hook, the early race, a milestone, the last year and the recap
+  (`scenedesk still`), and write what they show in the director's notes.
+
+## 10. Example films
+
+Read them only after your treatment is written (see docs/directing.md, "Comparing with the example").
+
+- `examples/china-gdp-zh/`: *1978–2025 中国各省 GDP 47 年风云录*, a 34-second voiceless chronicle in Chinese at
+  60 fps. The hook asks who led in 1978 (neither Guangdong nor Jiangsu) and counts the national total up some 380
+  times; fifteen provinces race from 1978 to 2025 past six milestones (Guangdong first in 1989, never since
+  overtaken); the recap draws eight provinces' ranks across the 47 years. No series of one vintage for 2016–2019 was at
+  hand, so those years are interpolated, and marked as such on screen.
+
+It was made in one-sentence mode: no person has watched it yet. It rebuilds from its folder with
+`sh build.sh --offline`.

@@ -160,7 +160,7 @@
       "id": "old",
       "text": "already put in",
       "role": "label",
-      "t": 49.6,
+      "t": 50.46,
       "ratio": 5.16,
       "need": 4.5,
       "status": "pass"
@@ -169,7 +169,7 @@
       "id": "new",
       "text": "starting today",
       "role": "title",
-      "t": 50.65,
+      "t": 51.5,
       "ratio": 9.8,
       "need": 3,
       "status": "pass"
@@ -178,8 +178,8 @@
       "id": "side-by-side:left:title",
       "text": "a reason to stay",
       "role": "label",
-      "t": 57.1,
-      "ratio": 9.31,
+      "t": 56.5,
+      "ratio": 9.32,
       "need": 4.5,
       "status": "pass"
     },
@@ -187,7 +187,7 @@
       "id": "coin-l:mark",
       "text": "$",
       "role": "label",
-      "t": 56.85,
+      "t": 56.1,
       "ratio": 6.14,
       "need": 3,
       "status": "pass"
@@ -196,8 +196,8 @@
       "id": "side-by-side:right:title",
       "text": "the price of a lesson",
       "role": "label",
-      "t": 57.85,
-      "ratio": 8.93,
+      "t": 57.6,
+      "ratio": 9.46,
       "need": 4.5,
       "status": "pass"
     },
@@ -205,8 +205,8 @@
       "id": "coin-r:mark",
       "text": "$",
       "role": "label",
-      "t": 57.6,
-      "ratio": 6.01,
+      "t": 57.21,
+      "ratio": 6.08,
       "need": 3,
       "status": "pass"
     },

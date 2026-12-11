@@ -162,7 +162,7 @@ export function cta(kit, o = {}) {
 }
 
 /**
- * Apple "Don't Blink" stomp-cut flash frame: full-bleed polarity background ('dark' | 'light' | 'accent')
+ * Stomp-cut flash frame: full-bleed polarity background ('dark' | 'light' | 'accent')
  * with a giant center-anchored word slamming into place on a single percussive beat (`role: 'flash'`).
  */
 export function stomp(kit, o = {}) {
@@ -177,7 +177,7 @@ export function stomp(kit, o = {}) {
   if (o.p !== undefined) kit.cue('tap', p, `${key}:hit`);
   kit.raw((ctx) => {
     if (theme === 'dark') {
-      // Rich lit studio obsidian-graphite stage (reads as deep Apple dark while staying clear of dead-black frames)
+      // Rich lit studio obsidian-graphite stage (reads as a deep dark stage while staying clear of dead-black frames)
       const g = ctx.createRadialGradient(w * 0.5, h * 0.45, 0, w * 0.5, h * 0.5, Math.hypot(w, h) * 0.65);
       g.addColorStop(0, '#232938');
       g.addColorStop(1, '#121620');

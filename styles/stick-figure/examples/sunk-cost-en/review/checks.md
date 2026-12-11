@@ -10,11 +10,11 @@
 | contrast | pass | 25 text(s), each with enough contrast |
 | render | pass | all 10 pre-render checks pass (gpu) |
 | loudness | pass | -14.2 LUFS (target -14), true peak -2.3 dBTP (ceiling -1), range 2.1 LU |
-| speech | warn | listen to 1 line(s): l09 expected "were", heard "was" |
+| speech | pass | 12 line(s) heard as written; written otherwise but sounding as written: l09 "were" as "was" |
 | black | pass | no black spans of 0.2 s or more |
 | colour | pass | BT.709, limited range, 4:2:0 |
 | images | info | no pictures in art/manifest.json |
-| sound | pass | 23 placed sound(s) in sync; 0 sting(s) |
+| sound | pass | 25 placed sound(s) in sync; 0 sting(s) |
 | flashes | pass | no more than three flashes in any second |
 | cover | pass | the cover is inside the safe area in 16:9 |
 | reconstruction | pass | not a factual film |

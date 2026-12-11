@@ -151,3 +151,29 @@ test('every built-in style is named, and counted right, wherever styles are list
   assert.deepEqual(market.plugins[0].keywords, plugin.keywords, 'the marketplace lists the plugin as it is');
   for (const file of ['README.md', 'README.zh-CN.md']) assert.match(readFileSync(join(ROOT, file), 'utf8'), new RegExp(`badge/styles-${styles.length}-`), file);
 });
+
+test("every example film's treatment has the template's headings, in order", () => {
+  // the examples are what an agent compares its own treatment with: they follow the template a new film starts from
+  const template = readFileSync(join(ROOT, 'cli', 'templates', 'film', 'TREATMENT.md'), 'utf8').match(/^## .+$/gm);
+  for (const file of files(['styles/*/examples/*/TREATMENT.md'])) {
+    const headings = readFileSync(join(ROOT, file), 'utf8').match(/^## .+$/gm) ?? [];
+    assert.deepEqual(headings, template, `${file} uses the template's headings, in order`);
+  }
+});
+
+test('every style guide has the house sections, numbered, and describes each of its example films', () => {
+  const required = ['Look', 'Motion grammar', 'Typography', 'Colour', 'Image recipe', 'Sound', 'What to avoid', 'Checks', 'Example films'];
+  for (const file of files(['styles/*/STYLE.md'])) {
+    const text = readFileSync(join(ROOT, file), 'utf8');
+    const lines = prose(text).filter((l) => /^## /.test(l));
+    const titles = lines.map((l) => l.replace(/^##\s+(\d+\.\s+)?/, '').trim());
+    for (const title of required) assert.ok(titles.includes(title), `${file} has a "${title}" section`);
+    assert.ok(titles.some((t) => /\bkit\b|techniques/i.test(t)), `${file} says what its kit and techniques add`);
+    const numbers = lines.map((l) => Number(l.match(/^## (\d+)\./)?.[1]));
+    assert.deepEqual(numbers, numbers.map((_, i) => i + 1), `${file} numbers its sections 1, 2, 3…`);
+    const examples = join(ROOT, dirname(file), 'examples');
+    const section = text.slice(text.search(/^## (\d+\.\s+)?Example films/m));
+    const films = existsSync(examples) ? readdirSync(examples, { withFileTypes: true }).filter((d) => d.isDirectory()).map((d) => d.name) : [];
+    for (const name of films) assert.ok(section.includes(`examples/${name}/`), `${file} describes examples/${name}/`);
+  }
+});

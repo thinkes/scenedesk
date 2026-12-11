@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "duration": 77.26,
+  "duration": 77.21,
   "gaps": {
     "lead": 0.5,
     "line": 0.25,
@@ -11,101 +11,121 @@
     {
       "id": "l01",
       "chapter": "c1",
-      "text": "In ten days of September 1854, cholera killed more than five hundred people on one street in London.",
+      "text": "In ten days at the turn of September 1854, cholera killed more than five hundred people in a few streets of London.",
       "start": 0.5,
-      "end": 8.24,
+      "end": 8.93,
       "audio": "voice/l01.wav",
       "in": 0,
       "words": [
         {
           "text": "In",
           "start": 0.5,
-          "end": 0.64
+          "end": 0.66
         },
         {
           "text": "ten",
-          "start": 0.64,
-          "end": 0.88
+          "start": 0.66,
+          "end": 0.9
         },
         {
           "text": "days",
-          "start": 0.88,
-          "end": 1.16
+          "start": 0.9,
+          "end": 1.18
+        },
+        {
+          "text": "at",
+          "start": 1.18,
+          "end": 1.4
+        },
+        {
+          "text": "the",
+          "start": 1.4,
+          "end": 1.54
+        },
+        {
+          "text": "turn",
+          "start": 1.54,
+          "end": 1.8
         },
         {
           "text": "of",
-          "start": 1.16,
-          "end": 1.38
+          "start": 1.8,
+          "end": 1.98
         },
         {
           "text": "September",
-          "start": 1.38,
-          "end": 1.94
+          "start": 1.98,
+          "end": 2.5
         },
         {
           "text": "1854",
-          "start": 1.94,
-          "end": 3.58
+          "start": 2.5,
+          "end": 4.2
         },
         {
           "text": "cholera",
-          "start": 4.12,
-          "end": 4.58
-        },
-        {
-          "text": "killed",
-          "start": 4.58,
-          "end": 4.86
-        },
-        {
-          "text": "more",
-          "start": 4.86,
+          "start": 4.74,
           "end": 5.18
         },
         {
-          "text": "than",
+          "text": "killed",
           "start": 5.18,
-          "end": 5.38
+          "end": 5.46
+        },
+        {
+          "text": "more",
+          "start": 5.46,
+          "end": 5.76
+        },
+        {
+          "text": "than",
+          "start": 5.76,
+          "end": 6
         },
         {
           "text": "five",
-          "start": 5.38,
-          "end": 5.7
+          "start": 6,
+          "end": 6.32
         },
         {
           "text": "hundred",
-          "start": 5.7,
-          "end": 6.12
+          "start": 6.32,
+          "end": 6.72
         },
         {
           "text": "people",
-          "start": 6.12,
-          "end": 6.54
-        },
-        {
-          "text": "on",
-          "start": 6.54,
-          "end": 6.76
-        },
-        {
-          "text": "one",
-          "start": 6.76,
-          "end": 7
-        },
-        {
-          "text": "street",
-          "start": 7,
-          "end": 7.38
+          "start": 6.72,
+          "end": 7.12
         },
         {
           "text": "in",
-          "start": 7.38,
-          "end": 7.62
+          "start": 7.12,
+          "end": 7.36
+        },
+        {
+          "text": "a",
+          "start": 7.36,
+          "end": 7.46
+        },
+        {
+          "text": "few",
+          "start": 7.46,
+          "end": 7.66
+        },
+        {
+          "text": "streets",
+          "start": 7.66,
+          "end": 7.98
+        },
+        {
+          "text": "of",
+          "start": 7.98,
+          "end": 8.32
         },
         {
           "text": "London",
-          "start": 7.62,
-          "end": 7.88
+          "start": 8.32,
+          "end": 8.56
         }
       ]
     },
@@ -113,80 +133,80 @@
       "id": "l02",
       "chapter": "c1",
       "text": "Almost every doctor blamed the foul night air. Physician John Snow suspected the water.",
-      "start": 8.74,
-      "end": 14.53,
+      "start": 9.43,
+      "end": 15.22,
       "audio": "voice/l02.wav",
       "in": 0,
       "words": [
         {
           "text": "Almost",
-          "start": 8.74,
-          "end": 9.04
+          "start": 9.43,
+          "end": 9.73
         },
         {
           "text": "every",
-          "start": 9.04,
-          "end": 9.52
+          "start": 9.73,
+          "end": 10.21
         },
         {
           "text": "doctor",
-          "start": 9.52,
-          "end": 9.9
+          "start": 10.21,
+          "end": 10.59
         },
         {
           "text": "blamed",
-          "start": 9.9,
-          "end": 10.3
+          "start": 10.59,
+          "end": 10.99
         },
         {
           "text": "the",
-          "start": 10.3,
-          "end": 10.54
+          "start": 10.99,
+          "end": 11.23
         },
         {
           "text": "foul",
-          "start": 10.54,
-          "end": 10.86
+          "start": 11.23,
+          "end": 11.55
         },
         {
           "text": "night",
-          "start": 10.86,
-          "end": 11.12
+          "start": 11.55,
+          "end": 11.81
         },
         {
           "text": "air",
-          "start": 11.12,
-          "end": 11.52
+          "start": 11.81,
+          "end": 12.21
         },
         {
           "text": "Physician",
-          "start": 11.8,
-          "end": 12.42
+          "start": 12.49,
+          "end": 13.11
         },
         {
           "text": "John",
-          "start": 12.42,
-          "end": 12.68
+          "start": 13.11,
+          "end": 13.37
         },
         {
           "text": "Snow",
-          "start": 12.68,
-          "end": 13.02
+          "start": 13.37,
+          "end": 13.71
         },
         {
           "text": "suspected",
-          "start": 13.02,
-          "end": 13.54
+          "start": 13.71,
+          "end": 14.23
         },
         {
           "text": "the",
-          "start": 13.54,
-          "end": 13.94
+          "start": 14.23,
+          "end": 14.63
         },
         {
           "text": "water",
-          "start": 13.94,
-          "end": 14.24
+          "start": 14.63,
+          "end": 14.93
         }
       ]
     },
@@ -194,110 +214,110 @@
       "id": "l03",
       "chapter": "c1",
       "text": "He took the weekly death register, and marked every fatal home as a black bar on a map of Soho.",
-      "start": 14.78,
-      "end": 20.91,
+      "start": 15.47,
+      "end": 21.6,
       "audio": "voice/l03.wav",
       "in": 0,
       "words": [
         {
           "text": "He",
-          "start": 14.78,
-          "end": 14.9
+          "start": 15.47,
+          "end": 15.59
         },
         {
           "text": "took",
-          "start": 14.9,
-          "end": 15.2
+          "start": 15.59,
+          "end": 15.89
         },
         {
           "text": "the",
-          "start": 15.2,
-          "end": 15.34
+          "start": 15.89,
+          "end": 16.03
         },
         {
           "text": "weekly",
-          "start": 15.34,
-          "end": 15.7
+          "start": 16.03,
+          "end": 16.39
         },
         {
           "text": "death",
-          "start": 15.7,
-          "end": 16.06
+          "start": 16.39,
+          "end": 16.75
         },
         {
           "text": "register",
-          "start": 16.06,
-          "end": 16.68
+          "start": 16.75,
+          "end": 17.37
         },
         {
           "text": "and",
-          "start": 17,
-          "end": 17.16
+          "start": 17.69,
+          "end": 17.85
         },
         {
           "text": "marked",
-          "start": 17.16,
-          "end": 17.54
+          "start": 17.85,
+          "end": 18.23
         },
         {
           "text": "every",
-          "start": 17.54,
-          "end": 17.84
+          "start": 18.23,
+          "end": 18.53
         },
         {
           "text": "fatal",
-          "start": 17.84,
-          "end": 18.28
+          "start": 18.53,
+          "end": 18.97
         },
         {
           "text": "home",
-          "start": 18.28,
-          "end": 18.66
+          "start": 18.97,
+          "end": 19.35
         },
         {
           "text": "as",
-          "start": 18.66,
-          "end": 18.86
+          "start": 19.35,
+          "end": 19.55
         },
         {
           "text": "a",
-          "start": 18.86,
-          "end": 18.98
+          "start": 19.55,
+          "end": 19.67
         },
         {
           "text": "black",
-          "start": 18.98,
-          "end": 19.2
+          "start": 19.67,
+          "end": 19.89
         },
         {
           "text": "bar",
-          "start": 19.2,
-          "end": 19.54
+          "start": 19.89,
+          "end": 20.23
         },
         {
           "text": "on",
-          "start": 19.54,
-          "end": 19.78
+          "start": 20.23,
+          "end": 20.47
         },
         {
           "text": "a",
-          "start": 19.78,
-          "end": 19.86
+          "start": 20.47,
+          "end": 20.55
         },
         {
           "text": "map",
-          "start": 19.86,
-          "end": 20.1
+          "start": 20.55,
+          "end": 20.79
         },
         {
           "text": "of",
-          "start": 20.1,
-          "end": 20.26
+          "start": 20.79,
+          "end": 20.95
         },
         {
           "text": "Soho",
-          "start": 20.26,
-          "end": 20.7
+          "start": 20.95,
+          "end": 21.39
         }
       ]
     },
@@ -305,312 +325,307 @@
       "id": "l04",
       "chapter": "c2",
       "text": "Look closely at the cluster. Almost every mark surrounded one iron water pump on Broad Street.",
-      "start": 21.51,
-      "end": 27.81,
+      "start": 22.2,
+      "end": 28.5,
       "audio": "voice/l04.wav",
       "in": 0,
       "words": [
         {
           "text": "Look",
-          "start": 21.51,
-          "end": 21.71
+          "start": 22.2,
+          "end": 22.4
         },
         {
           "text": "closely",
-          "start": 21.71,
-          "end": 22.25
+          "start": 22.4,
+          "end": 22.94
         },
         {
           "text": "at",
-          "start": 22.25,
-          "end": 22.49
+          "start": 22.94,
+          "end": 23.18
         },
         {
           "text": "the",
-          "start": 22.49,
-          "end": 22.63
+          "start": 23.18,
+          "end": 23.32
         },
         {
           "text": "cluster",
-          "start": 22.63,
-          "end": 23.09
+          "start": 23.32,
+          "end": 23.78
         },
         {
           "text": "Almost",
-          "start": 23.49,
-          "end": 23.79
+          "start": 24.18,
+          "end": 24.48
         },
         {
           "text": "every",
-          "start": 23.79,
-          "end": 24.27
+          "start": 24.48,
+          "end": 24.96
         },
         {
           "text": "mark",
-          "start": 24.27,
-          "end": 24.69
+          "start": 24.96,
+          "end": 25.38
         },
         {
           "text": "surrounded",
-          "start": 24.69,
-          "end": 25.27
+          "start": 25.38,
+          "end": 25.96
         },
         {
           "text": "one",
-          "start": 25.27,
-          "end": 25.57
+          "start": 25.96,
+          "end": 26.26
         },
         {
           "text": "iron",
-          "start": 25.57,
-          "end": 25.83
+          "start": 26.26,
+          "end": 26.52
         },
         {
           "text": "water",
-          "start": 25.83,
-          "end": 26.15
+          "start": 26.52,
+          "end": 26.84
         },
         {
           "text": "pump",
-          "start": 26.15,
-          "end": 26.55
+          "start": 26.84,
+          "end": 27.24
         },
         {
           "text": "on",
-          "start": 26.55,
-          "end": 26.77
+          "start": 27.24,
+          "end": 27.46
         },
         {
           "text": "Broad",
-          "start": 26.77,
-          "end": 27.05
+          "start": 27.46,
+          "end": 27.74
         },
         {
           "text": "Street",
-          "start": 27.05,
-          "end": 27.45
+          "start": 27.74,
+          "end": 28.14
         }
       ]
     },
     {
       "id": "l05",
       "chapter": "c2",
-      "text": "Still, the air theory only broke on two strange records. First: the Lion Brewery right on Broad Street.",
-      "start": 28.06,
-      "end": 35.56,
+      "text": "Still, two strange records did not fit the air theory. First: the Lion Brewery right on Broad Street.",
+      "start": 28.75,
+      "end": 35.95,
       "audio": "voice/l05.wav",
       "in": 0,
       "words": [
         {
           "text": "Still",
-          "start": 28.06,
-          "end": 28.5
-        },
-        {
-          "text": "the",
-          "start": 28.88,
-          "end": 28.98
-        },
-        {
-          "text": "air",
-          "start": 28.98,
-          "end": 29.2
-        },
-        {
-          "text": "theory",
-          "start": 29.2,
-          "end": 29.58
-        },
-        {
-          "text": "only",
-          "start": 29.58,
-          "end": 29.84
-        },
-        {
-          "text": "broke",
-          "start": 29.84,
-          "end": 30.18
-        },
-        {
-          "text": "on",
-          "start": 30.18,
-          "end": 30.5
+          "start": 28.75,
+          "end": 29.17
         },
         {
           "text": "two",
-          "start": 30.5,
-          "end": 30.72
+          "start": 29.49,
+          "end": 29.73
         },
         {
           "text": "strange",
-          "start": 30.72,
-          "end": 31.08
+          "start": 29.73,
+          "end": 30.13
         },
         {
           "text": "records",
-          "start": 31.08,
-          "end": 31.74
+          "start": 30.13,
+          "end": 30.69
         },
         {
-          "text": "First",
-          "start": 32.32,
-          "end": 32.7
+          "text": "did",
+          "start": 30.69,
+          "end": 31.01
+        },
+        {
+          "text": "not",
+          "start": 31.01,
+          "end": 31.25
+        },
+        {
+          "text": "fit",
+          "start": 31.25,
+          "end": 31.53
         },
         {
           "text": "the",
-          "start": 33.2,
-          "end": 33.32
+          "start": 31.53,
+          "end": 31.73
+        },
+        {
+          "text": "air",
+          "start": 31.73,
+          "end": 31.93
+        },
+        {
+          "text": "theory",
+          "start": 31.93,
+          "end": 32.35
+        },
+        {
+          "text": "First",
+          "start": 32.67,
+          "end": 33.09
+        },
+        {
+          "text": "the",
+          "start": 33.57,
+          "end": 33.69
         },
         {
           "text": "Lion",
-          "start": 33.32,
-          "end": 33.58
+          "start": 33.69,
+          "end": 33.95
         },
         {
           "text": "Brewery",
-          "start": 33.58,
-          "end": 34.12
+          "start": 33.95,
+          "end": 34.51
         },
         {
           "text": "right",
-          "start": 34.12,
-          "end": 34.34
+          "start": 34.51,
+          "end": 34.75
         },
         {
           "text": "on",
-          "start": 34.34,
-          "end": 34.54
+          "start": 34.75,
+          "end": 34.91
         },
         {
           "text": "Broad",
-          "start": 34.54,
-          "end": 34.8
+          "start": 34.91,
+          "end": 35.19
         },
         {
           "text": "Street",
-          "start": 34.8,
-          "end": 35.2
+          "start": 35.19,
+          "end": 35.59
         }
       ]
     },
     {
       "id": "l06",
       "chapter": "c2",
-      "text": "More than seventy workers lived beside that pump, and not one of them died. They drank boiled beer instead of pump water.",
-      "start": 35.81,
-      "end": 43.53,
+      "text": "More than seventy men worked beside that pump. Not one of them died. They drank boiled beer instead of pump water.",
+      "start": 36.2,
+      "end": 43.63,
       "audio": "voice/l06.wav",
       "in": 0,
       "words": [
         {
           "text": "More",
-          "start": 35.81,
-          "end": 35.99
+          "start": 36.2,
+          "end": 36.38
         },
         {
           "text": "than",
-          "start": 35.99,
-          "end": 36.25
+          "start": 36.38,
+          "end": 36.64
         },
         {
           "text": "seventy",
-          "start": 36.25,
-          "end": 36.73
+          "start": 36.64,
+          "end": 37.02
         },
         {
-          "text": "workers",
-          "start": 36.73,
-          "end": 37.13
+          "text": "men",
+          "start": 37.02,
+          "end": 37.42
         },
         {
-          "text": "lived",
-          "start": 37.13,
-          "end": 37.51
+          "text": "worked",
+          "start": 37.42,
+          "end": 37.72
         },
         {
           "text": "beside",
-          "start": 37.51,
-          "end": 37.89
+          "start": 37.72,
+          "end": 38.06
         },
         {
           "text": "that",
-          "start": 37.89,
-          "end": 38.27
+          "start": 38.06,
+          "end": 38.52
         },
         {
           "text": "pump",
-          "start": 38.27,
-          "end": 38.67
+          "start": 38.52,
+          "end": 38.9
         },
         {
-          "text": "and",
-          "start": 38.99,
-          "end": 39.15
-        },
-        {
-          "text": "not",
-          "start": 39.15,
-          "end": 39.39
+          "text": "Not",
+          "start": 39.24,
+          "end": 39.46
         },
         {
           "text": "one",
-          "start": 39.39,
-          "end": 39.65
+          "start": 39.46,
+          "end": 39.76
         },
         {
           "text": "of",
-          "start": 39.65,
-          "end": 39.81
+          "start": 39.76,
+          "end": 39.92
         },
         {
           "text": "them",
-          "start": 39.81,
-          "end": 39.99
+          "start": 39.92,
+          "end": 40.08
         },
         {
           "text": "died",
-          "start": 39.99,
-          "end": 40.31
+          "start": 40.08,
+          "end": 40.38
         },
         {
           "text": "They",
-          "start": 40.69,
-          "end": 40.85
+          "start": 40.8,
+          "end": 40.96
         },
         {
           "text": "drank",
-          "start": 40.85,
-          "end": 41.15
+          "start": 40.96,
+          "end": 41.22
         },
         {
           "text": "boiled",
-          "start": 41.15,
-          "end": 41.53
+          "start": 41.22,
+          "end": 41.62
         },
         {
           "text": "beer",
-          "start": 41.53,
-          "end": 41.89
+          "start": 41.62,
+          "end": 42
         },
         {
           "text": "instead",
-          "start": 41.89,
-          "end": 42.33
+          "start": 42,
+          "end": 42.4
         },
         {
           "text": "of",
-          "start": 42.33,
-          "end": 42.59
+          "start": 42.4,
+          "end": 42.68
         },
         {
           "text": "pump",
-          "start": 42.59,
-          "end": 42.85
+          "start": 42.68,
+          "end": 42.94
         },
         {
           "text": "water",
-          "start": 42.85,
-          "end": 43.25
+          "start": 42.94,
+          "end": 43.32
         }
       ]
     },
@@ -618,226 +633,226 @@
       "id": "l07",
       "chapter": "c2",
       "text": "Second: a widow named Susannah Eley died miles away in Hampstead. She loved Broad Street water so much she had a cart bring it daily.",
-      "start": 44.03,
-      "end": 52.85,
+      "start": 44.13,
+      "end": 52.95,
       "audio": "voice/l07.wav",
       "in": 0,
       "words": [
         {
           "text": "Second",
-          "start": 44.03,
-          "end": 44.45
+          "start": 44.13,
+          "end": 44.55
         },
         {
           "text": "a",
-          "start": 44.93,
-          "end": 45.07
+          "start": 45.03,
+          "end": 45.17
         },
         {
           "text": "widow",
-          "start": 45.07,
-          "end": 45.29
+          "start": 45.17,
+          "end": 45.39
         },
         {
           "text": "named",
-          "start": 45.29,
-          "end": 45.61
+          "start": 45.39,
+          "end": 45.71
         },
         {
           "text": "Susannah",
-          "start": 45.61,
-          "end": 46.17
+          "start": 45.71,
+          "end": 46.27
         },
         {
           "text": "Eley",
-          "start": 46.17,
-          "end": 46.51
+          "start": 46.27,
+          "end": 46.61
         },
         {
           "text": "died",
-          "start": 46.51,
-          "end": 46.71
+          "start": 46.61,
+          "end": 46.81
         },
         {
           "text": "miles",
-          "start": 46.71,
-          "end": 47.13
+          "start": 46.81,
+          "end": 47.23
         },
         {
           "text": "away",
-          "start": 47.13,
-          "end": 47.51
+          "start": 47.23,
+          "end": 47.61
         },
         {
           "text": "in",
-          "start": 47.51,
-          "end": 47.75
+          "start": 47.61,
+          "end": 47.85
         },
         {
           "text": "Hampstead",
-          "start": 47.75,
-          "end": 48.43
+          "start": 47.85,
+          "end": 48.53
         },
         {
           "text": "She",
-          "start": 48.69,
-          "end": 48.89
+          "start": 48.79,
+          "end": 48.99
         },
         {
           "text": "loved",
-          "start": 48.89,
-          "end": 49.15
+          "start": 48.99,
+          "end": 49.25
         },
         {
           "text": "Broad",
-          "start": 49.15,
-          "end": 49.51
+          "start": 49.25,
+          "end": 49.61
         },
         {
           "text": "Street",
-          "start": 49.51,
-          "end": 49.87
+          "start": 49.61,
+          "end": 49.97
         },
         {
           "text": "water",
-          "start": 49.87,
-          "end": 50.29
+          "start": 49.97,
+          "end": 50.39
         },
         {
           "text": "so",
-          "start": 50.29,
-          "end": 50.65
+          "start": 50.39,
+          "end": 50.75
         },
         {
           "text": "much",
-          "start": 50.65,
-          "end": 50.93
+          "start": 50.75,
+          "end": 51.03
         },
         {
           "text": "she",
-          "start": 50.93,
-          "end": 51.19
+          "start": 51.03,
+          "end": 51.29
         },
         {
           "text": "had",
-          "start": 51.19,
-          "end": 51.41
+          "start": 51.29,
+          "end": 51.51
         },
         {
           "text": "a",
-          "start": 51.41,
-          "end": 51.53
+          "start": 51.51,
+          "end": 51.63
         },
         {
           "text": "cart",
-          "start": 51.53,
-          "end": 51.79
+          "start": 51.63,
+          "end": 51.89
         },
         {
           "text": "bring",
-          "start": 51.79,
-          "end": 52.13
+          "start": 51.89,
+          "end": 52.23
         },
         {
           "text": "it",
-          "start": 52.13,
-          "end": 52.33
+          "start": 52.23,
+          "end": 52.43
         },
         {
           "text": "daily",
-          "start": 52.33,
-          "end": 52.55
+          "start": 52.43,
+          "end": 52.65
         }
       ]
     },
     {
       "id": "l08",
       "chapter": "c3",
-      "text": "On the evening of September 7, Snow laid his map and records before the parish guardians.",
-      "start": 53.45,
-      "end": 59.66,
+      "text": "On the evening of September 7, Snow laid what he had found before the parish guardians.",
+      "start": 53.55,
+      "end": 59.61,
       "audio": "voice/l08.wav",
       "in": 0,
       "words": [
         {
           "text": "On",
-          "start": 53.45,
-          "end": 53.57
+          "start": 53.55,
+          "end": 53.67
         },
         {
           "text": "the",
-          "start": 53.57,
-          "end": 53.69
+          "start": 53.67,
+          "end": 53.79
         },
         {
           "text": "evening",
-          "start": 53.69,
-          "end": 53.97
+          "start": 53.79,
+          "end": 54.07
         },
         {
           "text": "of",
-          "start": 53.97,
-          "end": 54.25
+          "start": 54.07,
+          "end": 54.35
         },
         {
           "text": "September",
-          "start": 54.25,
-          "end": 54.53
+          "start": 54.35,
+          "end": 54.65
         },
         {
           "text": "7",
-          "start": 54.53,
-          "end": 54.71
+          "start": 54.65,
+          "end": 54.79
         },
         {
           "text": "Snow",
-          "start": 55.89,
-          "end": 56.27
+          "start": 55.97,
+          "end": 56.37
         },
         {
           "text": "laid",
-          "start": 56.27,
-          "end": 56.57
+          "start": 56.37,
+          "end": 56.67
         },
         {
-          "text": "his",
-          "start": 56.57,
-          "end": 56.75
+          "text": "what",
+          "start": 56.67,
+          "end": 56.89
         },
         {
-          "text": "map",
-          "start": 56.75,
-          "end": 56.99
+          "text": "he",
+          "start": 56.89,
+          "end": 57.07
         },
         {
-          "text": "and",
-          "start": 56.99,
-          "end": 57.15
+          "text": "had",
+          "start": 57.07,
+          "end": 57.27
         },
         {
-          "text": "records",
-          "start": 57.15,
+          "text": "found",
+          "start": 57.27,
           "end": 57.61
         },
         {
           "text": "before",
           "start": 57.61,
-          "end": 57.99
+          "end": 57.95
         },
         {
           "text": "the",
-          "start": 57.99,
-          "end": 58.25
+          "start": 57.95,
+          "end": 58.19
         },
         {
           "text": "parish",
-          "start": 58.25,
-          "end": 58.63
+          "start": 58.19,
+          "end": 58.57
         },
         {
           "text": "guardians",
-          "start": 58.63,
-          "end": 59.07
+          "start": 58.57,
+          "end": 59.13
         }
       ]
     },
@@ -845,85 +860,85 @@
       "id": "l09",
       "chapter": "c3",
       "text": "The next morning, September 8, 1854, workers unscrewed the handle of the Broad Street pump.",
-      "start": 59.91,
-      "end": 67.65,
+      "start": 59.86,
+      "end": 67.6,
       "audio": "voice/l09.wav",
       "in": 0,
       "words": [
         {
           "text": "The",
-          "start": 59.91,
-          "end": 60.03
+          "start": 59.86,
+          "end": 59.98
         },
         {
           "text": "next",
-          "start": 60.03,
-          "end": 60.31
+          "start": 59.98,
+          "end": 60.26
         },
         {
           "text": "morning",
-          "start": 60.31,
-          "end": 60.83
+          "start": 60.26,
+          "end": 60.78
         },
         {
           "text": "September",
-          "start": 61.21,
-          "end": 61.43
+          "start": 61.16,
+          "end": 61.38
         },
         {
           "text": "8",
-          "start": 61.43,
-          "end": 61.63
+          "start": 61.38,
+          "end": 61.58
         },
         {
           "text": "1854",
-          "start": 62.83,
-          "end": 64.03
+          "start": 62.78,
+          "end": 63.98
         },
         {
           "text": "workers",
-          "start": 64.55,
-          "end": 64.87
+          "start": 64.5,
+          "end": 64.82
         },
         {
           "text": "unscrewed",
-          "start": 64.87,
-          "end": 65.65
+          "start": 64.82,
+          "end": 65.6
         },
         {
           "text": "the",
-          "start": 65.65,
-          "end": 65.75
+          "start": 65.6,
+          "end": 65.7
         },
         {
           "text": "handle",
-          "start": 65.75,
-          "end": 66.07
+          "start": 65.7,
+          "end": 66.02
         },
         {
           "text": "of",
-          "start": 66.07,
-          "end": 66.29
+          "start": 66.02,
+          "end": 66.24
         },
         {
           "text": "the",
-          "start": 66.29,
-          "end": 66.39
+          "start": 66.24,
+          "end": 66.34
         },
         {
           "text": "Broad",
-          "start": 66.39,
-          "end": 66.67
+          "start": 66.34,
+          "end": 66.62
         },
         {
           "text": "Street",
-          "start": 66.67,
-          "end": 67.05
+          "start": 66.62,
+          "end": 67
         },
         {
           "text": "pump",
-          "start": 67.05,
-          "end": 67.47
+          "start": 67,
+          "end": 67.42
         }
       ]
     },
@@ -931,110 +946,110 @@
       "id": "l10",
       "chapter": "c3",
       "text": "Modern epidemiology began right there: not from a theory in the air, but from evidence laid out on a table.",
-      "start": 68.25,
-      "end": 75.06,
+      "start": 68.2,
+      "end": 75.01,
       "audio": "voice/l10.wav",
       "in": 0,
       "words": [
         {
           "text": "Modern",
-          "start": 68.25,
-          "end": 68.53
+          "start": 68.2,
+          "end": 68.48
         },
         {
           "text": "epidemiology",
-          "start": 68.53,
-          "end": 69.51
+          "start": 68.48,
+          "end": 69.46
         },
         {
           "text": "began",
-          "start": 69.51,
-          "end": 69.89
+          "start": 69.46,
+          "end": 69.84
         },
         {
           "text": "right",
-          "start": 69.89,
-          "end": 70.29
+          "start": 69.84,
+          "end": 70.24
         },
         {
           "text": "there",
-          "start": 70.29,
-          "end": 70.77
+          "start": 70.24,
+          "end": 70.72
         },
         {
           "text": "not",
-          "start": 71.01,
-          "end": 71.21
+          "start": 70.96,
+          "end": 71.16
         },
         {
           "text": "from",
-          "start": 71.21,
-          "end": 71.45
+          "start": 71.16,
+          "end": 71.4
         },
         {
           "text": "a",
-          "start": 71.45,
-          "end": 71.59
+          "start": 71.4,
+          "end": 71.54
         },
         {
           "text": "theory",
-          "start": 71.59,
-          "end": 71.95
+          "start": 71.54,
+          "end": 71.9
         },
         {
           "text": "in",
-          "start": 71.95,
-          "end": 72.13
+          "start": 71.9,
+          "end": 72.08
         },
         {
           "text": "the",
-          "start": 72.13,
-          "end": 72.25
+          "start": 72.08,
+          "end": 72.2
         },
         {
           "text": "air",
-          "start": 72.25,
-          "end": 72.61
+          "start": 72.2,
+          "end": 72.56
         },
         {
           "text": "but",
-          "start": 72.87,
-          "end": 73.01
+          "start": 72.82,
+          "end": 72.96
         },
         {
           "text": "from",
-          "start": 73.01,
-          "end": 73.23
+          "start": 72.96,
+          "end": 73.18
         },
         {
           "text": "evidence",
-          "start": 73.23,
-          "end": 73.57
+          "start": 73.18,
+          "end": 73.52
         },
         {
           "text": "laid",
-          "start": 73.57,
-          "end": 73.99
+          "start": 73.52,
+          "end": 73.94
         },
         {
           "text": "out",
-          "start": 73.99,
-          "end": 74.21
+          "start": 73.94,
+          "end": 74.16
         },
         {
           "text": "on",
-          "start": 74.21,
-          "end": 74.37
+          "start": 74.16,
+          "end": 74.32
         },
         {
           "text": "a",
-          "start": 74.37,
-          "end": 74.49
+          "start": 74.32,
+          "end": 74.44
         },
         {
           "text": "table",
-          "start": 74.49,
-          "end": 74.81
+          "start": 74.44,
+          "end": 74.76
         }
       ]
     }
@@ -1044,19 +1059,19 @@
       "id": "c1",
       "title": "The register",
       "start": 0.5,
-      "end": 20.91
+      "end": 21.6
     },
     {
       "id": "c2",
       "title": "The evidence",
-      "start": 21.51,
-      "end": 52.85
+      "start": 22.2,
+      "end": 52.95
     },
     {
       "id": "c3",
       "title": "The handle",
-      "start": 53.45,
-      "end": 75.06
+      "start": 53.55,
+      "end": 75.01
     }
   ],
   "marks": [
@@ -1064,57 +1079,57 @@
       "line": "l01",
       "kind": "hook",
       "phrase": "more than five hundred people",
-      "start": 4.86,
-      "end": 6.54
+      "start": 5.46,
+      "end": 7.12
     },
     {
       "line": "l02",
       "kind": "key",
       "phrase": "suspected the water",
-      "start": 13.02,
-      "end": 14.24
+      "start": 13.71,
+      "end": 14.93
     },
     {
       "line": "l03",
       "kind": "key",
       "phrase": "black bar on a map",
-      "start": 18.98,
-      "end": 20.1
+      "start": 19.67,
+      "end": 20.79
     },
     {
       "line": "l04",
       "kind": "key",
       "phrase": "one iron water pump",
-      "start": 25.27,
-      "end": 26.55
+      "start": 25.96,
+      "end": 27.24
     },
     {
       "line": "l06",
       "kind": "key",
-      "phrase": "not one of them died",
-      "start": 39.15,
-      "end": 40.31
+      "phrase": "Not one of them died",
+      "start": 39.24,
+      "end": 40.38
     },
     {
       "line": "l07",
       "kind": "key",
       "phrase": "cart bring it daily",
-      "start": 51.53,
-      "end": 52.55
+      "start": 51.63,
+      "end": 52.65
     },
     {
       "line": "l09",
       "kind": "key",
       "phrase": "unscrewed the handle",
-      "start": 64.87,
-      "end": 66.07
+      "start": 64.82,
+      "end": 66.02
     },
     {
       "line": "l10",
       "kind": "key",
       "phrase": "evidence laid out on a table",
-      "start": 73.23,
-      "end": 74.81
+      "start": 73.18,
+      "end": 74.76
     }
   ]
 }

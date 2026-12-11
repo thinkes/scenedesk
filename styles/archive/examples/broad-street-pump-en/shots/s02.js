@@ -6,7 +6,7 @@ export function draw(f) {
   const { h } = k.size;
   sideBySide(k, f, {
     reveal: 'left-first',
-    p: f.between(0.25, 4.6),
+    p: f.between(0, 4.6),
     left: {
       title: 'Miasma (Bad Air)',
       draw(ff, b) {

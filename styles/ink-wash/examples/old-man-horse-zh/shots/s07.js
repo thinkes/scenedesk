@@ -37,7 +37,8 @@ export function draw(f) {
 
 export function cues() {
   return [
-    { at: 'z13', type: 'war-drums' },
+    // the drums come in with the brush-sweep: war arrives with the cut, one hit, not a sweep and then a drum
+    { at: 0, type: 'war-drums' },
     { at: 'z13@骑兵', type: 'gallop' },
   ];
 }

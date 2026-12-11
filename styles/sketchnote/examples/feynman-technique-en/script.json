@@ -15,7 +15,7 @@
     { "id": "l06", "chapter": "c2", "text": "Step two: notice where you stall, reach for jargon, or wave your hands. Those are the real gaps.", "marks": [{ "kind": "key", "phrase": "Those are the real gaps" }], "screen": ["2. Find Gaps", "3 gaps in 8"] },
     { "id": "l07", "chapter": "c2", "text": "Step three: return to the source, only for those gaps, until the missing pieces click into place.", "screen": ["3. Re-read Source"] },
     { "id": "l08", "chapter": "c2", "text": "Step four: strip the draft down again, with one clear example, until it fits on a single page.", "marks": [{ "kind": "key", "phrase": "fits on a single page" }], "screen": ["4. Simplify"], "pauseAfter": 0.7 },
-    { "id": "l09", "chapter": "c3", "text": "At college, Feynman kept a notebook called Things I Do Not Know About. Every gap was a map of what to learn next.", "marks": [{ "kind": "key", "phrase": "Things I Do Not Know About" }], "screen": ["TEST WHAT YOU KNOW"], "pauseAfter": 0.6 },
+    { "id": "l09", "chapter": "c3", "text": "As a student, Feynman kept a notebook called Things I Do Not Know About. Every gap was a map of what to learn next.", "marks": [{ "kind": "key", "phrase": "Things I Do Not Know About" }], "screen": ["TEST WHAT YOU KNOW", "Notebook of Things I Don't Know About"], "pauseAfter": 0.6 },
     { "id": "l10", "chapter": "c3", "text": "If you cannot say it simply, you do not own it yet. Pick one idea today, and test it on a blank page.", "marks": [{ "kind": "key", "phrase": "test it on a blank page" }], "screen": ["OWN IT"] }
   ]
 }

@@ -25,7 +25,7 @@ export function relationMap(kit, f, { nodes = [], edges = [], p = 1, appear = 0.
     const rb = (b.r ?? 56) * 1.25;
     kit.mark('arrow', { x: a.x + (dx / d) * ra, y: a.y + (dy / d) * ra, x2: b.x - (dx / d) * rb, y2: b.y - (dy / d) * rb, p: ep, key: `map:edge:${e.from}:${e.to}` });
     if (e.label) {
-      kit.text(`map:edge:${e.from}:${e.to}`, e.label, { x: (a.x + b.x) / 2 + (dy / d) * size, y: (a.y + b.y) / 2 - (dx / d) * size, size: size * 0.8, role: 'label', align: 'center', reveal: 'write', p: clamp01(ep * 1.5 - 0.5) });
+      kit.text(`map:edge:${e.from}:${e.to}`, e.label, { x: (a.x + b.x) / 2 + (dy / d) * size, y: (a.y + b.y) / 2 - (dx / d) * size, size: size * 0.8, role: 'label', align: 'center', reveal: 'write', sound: null, p: clamp01(ep * 1.5 - 0.5) });
     }
   }
   for (const n of nodes) {
@@ -35,6 +35,7 @@ export function relationMap(kit, f, { nodes = [], edges = [], p = 1, appear = 0.
     else kit.mark('circle', { x: n.x, y: n.y, r: n.r ?? 56, p: np, key: `map:${n.id}` });
     // a small picture drawn by code inside the node (a horse, a figure), revealed with it
     if (!n.asset && typeof n.draw === 'function') n.draw(f, { x: n.x, y: n.y, r: n.r ?? 56, p: np });
-    if (n.label) kit.text(`map:${n.id}`, n.label, { x: n.x, y: n.y + (n.r ?? 56) + size * 1.1, size, role: 'label', align: 'center', reveal: 'write', p: clamp01(np * 1.4 - 0.4) });
+    // the node and its name are one thing drawn, and sound once: the name is written in silently (so is an edge's word)
+    if (n.label) kit.text(`map:${n.id}`, n.label, { x: n.x, y: n.y + (n.r ?? 56) + size * 1.1, size, role: 'label', align: 'center', reveal: 'write', sound: null, p: clamp01(np * 1.4 - 0.4) });
   }
 }

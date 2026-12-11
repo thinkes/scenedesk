@@ -136,14 +136,14 @@
     }
   },
   "l02": {
-    "key": "f739a44ecadc98648c05fdc69ea17dd30fa7538bf4034107602da05c839c2799",
+    "key": "5ad0e1c8a5e83133832c7db969ef656d75dac51e1b560509852437c4dd9b3384",
     "provider": "system",
     "model": "say:Daniel",
     "voice": "Daniel",
     "words": null,
     "sampleRate": 48000,
-    "duration": 8.593541666666667,
-    "text": "In 1876, Nikolaus Otto solved how to make that single spark run smoothly. Cut the cylinder open to watch.",
+    "duration": 8.5819375,
+    "text": "In 1876, Nikolaus Otto built the first practical engine to run on that cycle. Cut the cylinder open to watch.",
     "aligned": {
       "model": "small",
       "in": 0,
@@ -152,115 +152,121 @@
           "text": "In",
           "start": 0,
           "end": 0.14,
-          "prob": 0.891
+          "prob": 0.911
         },
         {
           "text": "1876,",
           "start": 0.14,
-          "end": 1.42,
-          "prob": 0.997
+          "end": 1.4,
+          "prob": 0.998
         },
         {
           "text": "Nikolaus",
-          "start": 1.96,
+          "start": 1.98,
           "end": 2.6,
-          "prob": 0.463
+          "prob": 0.482
         },
         {
           "text": "Otto",
           "start": 2.6,
-          "end": 2.8,
-          "prob": 0.872
+          "end": 2.82,
+          "prob": 0.941
         },
         {
-          "text": "solved",
-          "start": 2.8,
-          "end": 3.28,
-          "prob": 0.981
-        },
-        {
-          "text": "how",
-          "start": 3.28,
-          "end": 3.62,
-          "prob": 0.998
-        },
-        {
-          "text": "to",
-          "start": 3.62,
-          "end": 3.78,
-          "prob": 0
-        },
-        {
-          "text": "make",
-          "start": 3.78,
-          "end": 3.94,
-          "prob": 0.997
-        },
-        {
-          "text": "that",
-          "start": 3.94,
-          "end": 4.24,
-          "prob": 0.101
-        },
-        {
-          "text": "single",
-          "start": 4.24,
-          "end": 4.6,
-          "prob": 0.99
-        },
-        {
-          "text": "spark",
-          "start": 4.6,
-          "end": 4.94,
+          "text": "built",
+          "start": 2.82,
+          "end": 3.14,
           "prob": 0.987
-        },
-        {
-          "text": "run",
-          "start": 4.94,
-          "end": 5.38,
-          "prob": 0.987
-        },
-        {
-          "text": "smoothly.",
-          "start": 5.38,
-          "end": 5.94,
-          "prob": 0.997
-        },
-        {
-          "text": "Cut",
-          "start": 6.42,
-          "end": 6.64,
-          "prob": 0.933
         },
         {
           "text": "the",
-          "start": 6.64,
-          "end": 6.82,
-          "prob": 0.377
+          "start": 3.14,
+          "end": 3.38,
+          "prob": 0
+        },
+        {
+          "text": "first",
+          "start": 3.38,
+          "end": 3.68,
+          "prob": 0.994
+        },
+        {
+          "text": "practical",
+          "start": 3.68,
+          "end": 4.2,
+          "prob": 0.978
+        },
+        {
+          "text": "engine",
+          "start": 4.2,
+          "end": 4.62,
+          "prob": 0.994
+        },
+        {
+          "text": "to",
+          "start": 4.62,
+          "end": 4.88,
+          "prob": 0.094
+        },
+        {
+          "text": "run",
+          "start": 4.88,
+          "end": 5.12,
+          "prob": 0.992
+        },
+        {
+          "text": "on",
+          "start": 5.12,
+          "end": 5.28,
+          "prob": 0.987
+        },
+        {
+          "text": "that",
+          "start": 5.28,
+          "end": 5.48,
+          "prob": 0.418
+        },
+        {
+          "text": "cycle.",
+          "start": 5.48,
+          "end": 5.96,
+          "prob": 0.995
+        },
+        {
+          "text": "Cut",
+          "start": 6.38,
+          "end": 6.62,
+          "prob": 0.742
+        },
+        {
+          "text": "the",
+          "start": 6.62,
+          "end": 6.8,
+          "prob": 0.367
         },
         {
           "text": "cylinder",
-          "start": 6.82,
-          "end": 7.22,
-          "prob": 0.993
+          "start": 6.8,
+          "end": 7.2,
+          "prob": 0.992
         },
         {
           "text": "open",
-          "start": 7.22,
+          "start": 7.2,
           "end": 7.56,
-          "prob": 0.993
+          "prob": 0.965
         },
         {
           "text": "to",
           "start": 7.56,
-          "end": 7.8,
-          "prob": 0.547
+          "end": 7.78,
+          "prob": 0.568
         },
         {
           "text": "watch.",
-          "start": 7.8,
+          "start": 7.78,
           "end": 8.06,
-          "prob": 0.989
+          "prob": 0.987
         }
       ]
     }
@@ -602,33 +608,33 @@
     }
   },
   "l06": {
-    "key": "b637e5d7dff983bb0e5419c44d21bad97f8e7cbde803eb56f4ff3bc67dfda777",
+    "key": "f9bedb0f14e81eb29aa23c36fb52b6b8af4ac5737902de9cde4a62efa225dbb9",
     "provider": "system",
     "model": "say:Daniel",
     "voice": "Daniel",
     "words": null,
     "sampleRate": 48000,
-    "duration": 6.640270833333333,
-    "text": "Stroke four, exhaust: the exhaust valve opens and the piston pushes the hot spent gas out.",
+    "duration": 6.350020833333334,
+    "text": "Stroke four, exhaust: the exhaust valve opens and the piston pushes the burnt gas out.",
     "aligned": {
       "model": "small",
       "in": 0,
       "words": [
         {
           "text": "the",
-          "start": 1.34,
-          "end": 2.02,
+          "start": 1.4,
+          "end": 2.04,
           "prob": 0
         },
         {
           "text": "exhaust",
-          "start": 2.02,
-          "end": 2.7,
-          "prob": 0.912
+          "start": 2.04,
+          "end": 2.68,
+          "prob": 0.798
         },
         {
           "text": "valve",
-          "start": 2.7,
+          "start": 2.68,
           "end": 3.1,
           "prob": 0.998
         },
@@ -648,49 +654,43 @@
           "text": "the",
           "start": 3.82,
           "end": 3.92,
-          "prob": 0.325
+          "prob": 0.31
         },
         {
           "text": "piston",
           "start": 3.92,
           "end": 4.24,
-          "prob": 0.999
+          "prob": 0.998
         },
         {
           "text": "pushes",
           "start": 4.24,
-          "end": 4.66,
-          "prob": 0.987
+          "end": 4.7,
+          "prob": 0.988
         },
         {
           "text": "the",
-          "start": 4.66,
+          "start": 4.7,
           "end": 5,
-          "prob": 0.302
+          "prob": 0.361
         },
         {
-          "text": "hot",
+          "text": "burnt",
           "start": 5,
-          "end": 5.24,
-          "prob": 0.625
-        },
-        {
-          "text": "spent",
-          "start": 5.24,
-          "end": 5.52,
-          "prob": 0.596
+          "end": 5.28,
+          "prob": 0.131
         },
         {
           "text": "gas",
-          "start": 5.52,
-          "end": 5.86,
-          "prob": 0.996
+          "start": 5.28,
+          "end": 5.58,
+          "prob": 0.998
         },
         {
           "text": "out.",
-          "start": 5.86,
-          "end": 6.26,
-          "prob": 0.995
+          "start": 5.58,
+          "end": 5.98,
+          "prob": 0.996
         }
       ]
     }

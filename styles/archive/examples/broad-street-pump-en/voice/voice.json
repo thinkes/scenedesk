@@ -1,13 +1,13 @@
 {
   "l01": {
-    "key": "703669924943bddbb67582d981a180dc2733df53a9f078b101b9392c207939aa",
+    "key": "1cd9520d037e3f2babbb77d3c6008b37fee23e25c3caea65e82deb6f1f7963fa",
     "provider": "system",
     "model": "say:Daniel",
     "voice": "Daniel",
     "words": null,
     "sampleRate": 48000,
-    "duration": 7.943395833333334,
-    "text": "In ten days of September 1854, cholera killed more than five hundred people on one street in London.",
+    "duration": 8.628375,
+    "text": "In ten days at the turn of September 1854, cholera killed more than five hundred people in a few streets of London.",
     "aligned": {
       "model": "small",
       "in": 0,
@@ -15,110 +15,134 @@
         {
           "text": "In",
           "start": 0,
-          "end": 0.14,
-          "prob": 0.817
+          "end": 0.16,
+          "prob": 0.831
         },
         {
           "text": "ten",
-          "start": 0.14,
-          "end": 0.38,
+          "start": 0.16,
+          "end": 0.4,
           "prob": 0
         },
         {
           "text": "days",
-          "start": 0.38,
-          "end": 0.66,
-          "prob": 0.997
+          "start": 0.4,
+          "end": 0.68,
+          "prob": 0.998
+        },
+        {
+          "text": "at",
+          "start": 0.68,
+          "end": 0.9,
+          "prob": 0.99
+        },
+        {
+          "text": "the",
+          "start": 0.9,
+          "end": 1.04,
+          "prob": 0.029
+        },
+        {
+          "text": "turn",
+          "start": 1.04,
+          "end": 1.3,
+          "prob": 0.076
         },
         {
           "text": "of",
-          "start": 0.66,
-          "end": 0.88,
-          "prob": 0.997
-        },
-        {
-          "text": "September",
-          "start": 0.88,
-          "end": 1.44,
-          "prob": 0.741
-        },
-        {
-          "text": "1854,",
-          "start": 1.44,
-          "end": 3.08,
-          "prob": 0.696
-        },
-        {
-          "text": "cholera",
-          "start": 3.62,
-          "end": 4.08,
-          "prob": 0.904
-        },
-        {
-          "text": "killed",
-          "start": 4.08,
-          "end": 4.36,
-          "prob": 0.994
-        },
-        {
-          "text": "more",
-          "start": 4.36,
-          "end": 4.68,
-          "prob": 0.994
-        },
-        {
-          "text": "than",
-          "start": 4.68,
-          "end": 4.88,
-          "prob": 0.997
-        },
-        {
-          "text": "five",
-          "start": 4.88,
-          "end": 5.2,
-          "prob": 0.026
-        },
-        {
-          "text": "hundred",
-          "start": 5.2,
-          "end": 5.62,
-          "prob": 0.979
-        },
-        {
-          "text": "people",
-          "start": 5.62,
-          "end": 6.04,
-          "prob": 0.996
-        },
-        {
-          "text": "on",
-          "start": 6.04,
-          "end": 6.26,
-          "prob": 0.993
-        },
-        {
-          "text": "one",
-          "start": 6.26,
-          "end": 6.5,
-          "prob": 0.968
-        },
-        {
-          "text": "street",
-          "start": 6.5,
-          "end": 6.88,
+          "start": 1.3,
+          "end": 1.48,
           "prob": 0.972
         },
         {
+          "text": "September",
+          "start": 1.48,
+          "end": 2,
+          "prob": 0.557
+        },
+        {
+          "text": "1854,",
+          "start": 2,
+          "end": 3.7,
+          "prob": 0.813
+        },
+        {
+          "text": "cholera",
+          "start": 4.24,
+          "end": 4.68,
+          "prob": 0.84
+        },
+        {
+          "text": "killed",
+          "start": 4.68,
+          "end": 4.96,
+          "prob": 0.974
+        },
+        {
+          "text": "more",
+          "start": 4.96,
+          "end": 5.26,
+          "prob": 0.974
+        },
+        {
+          "text": "than",
+          "start": 5.26,
+          "end": 5.5,
+          "prob": 0.478
+        },
+        {
+          "text": "five",
+          "start": 5.5,
+          "end": 5.82,
+          "prob": 0.037
+        },
+        {
+          "text": "hundred",
+          "start": 5.82,
+          "end": 6.22,
+          "prob": 0.966
+        },
+        {
+          "text": "people",
+          "start": 6.22,
+          "end": 6.62,
+          "prob": 0.979
+        },
+        {
           "text": "in",
-          "start": 6.88,
-          "end": 7.12,
-          "prob": 0.997
+          "start": 6.62,
+          "end": 6.86,
+          "prob": 0.948
+        },
+        {
+          "text": "a",
+          "start": 6.86,
+          "end": 6.96,
+          "prob": 0.93
+        },
+        {
+          "text": "few",
+          "start": 6.96,
+          "end": 7.16,
+          "prob": 0.941
+        },
+        {
+          "text": "streets",
+          "start": 7.16,
+          "end": 7.48,
+          "prob": 0.972
+        },
+        {
+          "text": "of",
+          "start": 7.48,
+          "end": 7.82,
+          "prob": 0.984
         },
         {
           "text": "London.",
-          "start": 7.12,
-          "end": 7.38,
-          "prob": 0.975
+          "start": 7.82,
+          "end": 8.06,
+          "prob": 0.957
         }
       ]
     }
@@ -472,14 +496,14 @@
     }
   },
   "l05": {
-    "key": "96823741a29c161b467ac26d75429b57c9bae9752826a212c5ba86c7bd644285",
+    "key": "ce09fe9fee4387cfc07ccaa99b226660d699715eac447dbf8fb05aa9fe419653",
     "provider": "system",
     "model": "say:Daniel",
     "voice": "Daniel",
     "words": null,
     "sampleRate": 48000,
-    "duration": 7.710958333333333,
-    "text": "Still, the air theory only broke on two strange records. First: the Lion Brewery right on Broad Street.",
+    "duration": 7.3975,
+    "text": "Still, two strange records did not fit the air theory. First: the Lion Brewery right on Broad Street.",
     "aligned": {
       "model": "small",
       "in": 0,
@@ -487,123 +511,123 @@
         {
           "text": "Still,",
           "start": 0,
-          "end": 0.44,
-          "prob": 0.862
-        },
-        {
-          "text": "the",
-          "start": 0.82,
-          "end": 0.92,
-          "prob": 0.001
-        },
-        {
-          "text": "air",
-          "start": 0.92,
-          "end": 1.14,
-          "prob": 0.897
-        },
-        {
-          "text": "theory",
-          "start": 1.14,
-          "end": 1.52,
-          "prob": 0.335
-        },
-        {
-          "text": "only",
-          "start": 1.52,
-          "end": 1.78,
-          "prob": 0.959
-        },
-        {
-          "text": "broke",
-          "start": 1.78,
-          "end": 2.12,
-          "prob": 0.99
-        },
-        {
-          "text": "on",
-          "start": 2.12,
-          "end": 2.44,
-          "prob": 0.963
+          "end": 0.42,
+          "prob": 0.843
         },
         {
           "text": "two",
-          "start": 2.44,
-          "end": 2.66,
-          "prob": 0.275
+          "start": 0.74,
+          "end": 0.98,
+          "prob": 0
         },
         {
           "text": "strange",
-          "start": 2.66,
-          "end": 3.02,
-          "prob": 0.566
+          "start": 0.98,
+          "end": 1.38,
+          "prob": 0.847
         },
         {
-          "text": "records.",
-          "start": 3.02,
-          "end": 3.68,
-          "prob": 0.961
+          "text": "records",
+          "start": 1.38,
+          "end": 1.94,
+          "prob": 0.984
         },
         {
-          "text": "First,",
-          "start": 4.26,
-          "end": 4.64,
-          "prob": 0.953
+          "text": "did",
+          "start": 1.94,
+          "end": 2.26,
+          "prob": 0.993
+        },
+        {
+          "text": "not",
+          "start": 2.26,
+          "end": 2.5,
+          "prob": 0.989
+        },
+        {
+          "text": "fit",
+          "start": 2.5,
+          "end": 2.78,
+          "prob": 0.998
         },
         {
           "text": "the",
-          "start": 5.14,
-          "end": 5.26,
-          "prob": 0.121
+          "start": 2.78,
+          "end": 2.98,
+          "prob": 0.145
+        },
+        {
+          "text": "air",
+          "start": 2.98,
+          "end": 3.18,
+          "prob": 0.94
+        },
+        {
+          "text": "theory.",
+          "start": 3.18,
+          "end": 3.6,
+          "prob": 0.415
+        },
+        {
+          "text": "First,",
+          "start": 3.92,
+          "end": 4.34,
+          "prob": 0.913
+        },
+        {
+          "text": "the",
+          "start": 4.82,
+          "end": 4.94,
+          "prob": 0.147
         },
         {
           "text": "Lion",
-          "start": 5.26,
-          "end": 5.52,
-          "prob": 0.383
+          "start": 4.94,
+          "end": 5.2,
+          "prob": 0.493
         },
         {
           "text": "Brewery",
-          "start": 5.52,
-          "end": 6.06,
-          "prob": 0.852
+          "start": 5.2,
+          "end": 5.76,
+          "prob": 0.83
         },
         {
           "text": "right",
-          "start": 6.06,
-          "end": 6.28,
-          "prob": 0.854
+          "start": 5.76,
+          "end": 6,
+          "prob": 0.805
         },
         {
           "text": "on",
-          "start": 6.28,
-          "end": 6.48,
-          "prob": 0.972
+          "start": 6,
+          "end": 6.16,
+          "prob": 0.959
         },
         {
           "text": "Broad",
-          "start": 6.48,
-          "end": 6.74,
-          "prob": 0.915
+          "start": 6.16,
+          "end": 6.44,
+          "prob": 0.916
         },
         {
           "text": "Street.",
-          "start": 6.74,
-          "end": 7.14,
-          "prob": 0.96
+          "start": 6.44,
+          "end": 6.84,
+          "prob": 0.968
         }
       ]
     }
   },
   "l06": {
-    "key": "ccba27478aa49fc5d0ffba8923527214695dfb75ee63fe88b2e025fcd6659396",
+    "key": "d75f6710fc46d29136c7d9349bcab82cf6ab7d4a5ecd335652b40b788cf661c9",
     "provider": "system",
     "model": "say:Daniel",
     "voice": "Daniel",
     "words": null,
     "sampleRate": 48000,
-    "duration": 7.9080208333333335,
-    "text": "More than seventy workers lived beside that pump, and not one of them died. They drank boiled beer instead of pump water.",
+    "duration": 7.606208333333333,
+    "text": "More than seventy men worked beside that pump. Not one of them died. They drank boiled beer instead of pump water.",
     "aligned": {
       "model": "small",
       "in": 0,
@@ -612,133 +636,127 @@
           "text": "More",
           "start": 0,
           "end": 0.18,
-          "prob": 0.872
+          "prob": 0.838
         },
         {
           "text": "than",
           "start": 0.18,
           "end": 0.44,
-          "prob": 0.048
+          "prob": 0.034
         },
         {
           "text": "seventy",
           "start": 0.44,
-          "end": 0.92,
-          "prob": 0.05
+          "end": 0.82,
+          "prob": 0.047
         },
         {
-          "text": "workers",
-          "start": 0.92,
-          "end": 1.32,
-          "prob": 0.991
+          "text": "men",
+          "start": 0.82,
+          "end": 1.22,
+          "prob": 0.995
         },
         {
-          "text": "lived",
-          "start": 1.32,
-          "end": 1.7,
-          "prob": 0.977
+          "text": "worked",
+          "start": 1.22,
+          "end": 1.52,
+          "prob": 0.969
         },
         {
           "text": "beside",
-          "start": 1.7,
-          "end": 2.08,
-          "prob": 0.986
-        },
-        {
-          "text": "that",
-          "start": 2.08,
-          "end": 2.46,
-          "prob": 0.002
-        },
-        {
-          "text": "pump,",
-          "start": 2.46,
-          "end": 2.86,
-          "prob": 0.988
-        },
-        {
-          "text": "and",
-          "start": 3.18,
-          "end": 3.34,
+          "start": 1.52,
+          "end": 1.86,
           "prob": 0.973
         },
         {
-          "text": "not",
-          "start": 3.34,
-          "end": 3.58,
-          "prob": 0.981
+          "text": "that",
+          "start": 1.86,
+          "end": 2.32,
+          "prob": 0.002
+        },
+        {
+          "text": "pump.",
+          "start": 2.32,
+          "end": 2.7,
+          "prob": 0.986
+        },
+        {
+          "text": "Not",
+          "start": 3.04,
+          "end": 3.26,
+          "prob": 0.973
         },
         {
           "text": "one",
-          "start": 3.58,
-          "end": 3.84,
+          "start": 3.26,
+          "end": 3.56,
           "prob": 0.971
         },
         {
           "text": "of",
-          "start": 3.84,
-          "end": 4,
-          "prob": 0.874
+          "start": 3.56,
+          "end": 3.72,
+          "prob": 0.923
         },
         {
           "text": "them",
-          "start": 4,
-          "end": 4.18,
-          "prob": 0.517
+          "start": 3.72,
+          "end": 3.88,
+          "prob": 0.507
         },
         {
           "text": "died.",
-          "start": 4.18,
-          "end": 4.5,
-          "prob": 0.988
+          "start": 3.88,
+          "end": 4.18,
+          "prob": 0.985
         },
         {
           "text": "They",
-          "start": 4.88,
-          "end": 5.04,
-          "prob": 0.951
+          "start": 4.6,
+          "end": 4.76,
+          "prob": 0.964
         },
         {
           "text": "drank",
-          "start": 5.04,
-          "end": 5.34,
-          "prob": 0.829
+          "start": 4.76,
+          "end": 5.02,
+          "prob": 0.708
         },
         {
           "text": "boiled",
-          "start": 5.34,
-          "end": 5.72,
-          "prob": 0.945
+          "start": 5.02,
+          "end": 5.42,
+          "prob": 0.942
         },
         {
           "text": "beer",
-          "start": 5.72,
-          "end": 6.08,
-          "prob": 0.909
+          "start": 5.42,
+          "end": 5.8,
+          "prob": 0.897
         },
         {
           "text": "instead",
-          "start": 6.08,
-          "end": 6.52,
-          "prob": 0.921
+          "start": 5.8,
+          "end": 6.2,
+          "prob": 0.867
         },
         {
           "text": "of",
-          "start": 6.52,
-          "end": 6.78,
-          "prob": 0.94
+          "start": 6.2,
+          "end": 6.48,
+          "prob": 0.922
         },
         {
           "text": "pump",
-          "start": 6.78,
-          "end": 7.04,
-          "prob": 0.126
+          "start": 6.48,
+          "end": 6.74,
+          "prob": 0.108
         },
         {
           "text": "water.",
-          "start": 7.04,
-          "end": 7.44,
-          "prob": 0.818
+          "start": 6.74,
+          "end": 7.12,
+          "prob": 0.782
         }
       ]
     }
@@ -910,14 +928,14 @@
     }
   },
   "l08": {
-    "key": "98786b62aead93c8a42b2468371b59ade15210e7bb7ebc020f2f3fb4722be6f4",
+    "key": "7d40bde97aa80917306bab2e7bf69ba76881e78a0e7bbfb337ff64cfe02d46e4",
     "provider": "system",
     "model": "say:Daniel",
     "voice": "Daniel",
     "words": null,
     "sampleRate": 48000,
-    "duration": 6.410875,
-    "text": "On the evening of September 7, Snow laid his map and records before the parish guardians.",
+    "duration": 6.2715625,
+    "text": "On the evening of September 7, Snow laid what he had found before the parish guardians.",
     "aligned": {
       "model": "small",
       "in": 0,
@@ -926,97 +944,97 @@
           "text": "On",
           "start": 0,
           "end": 0.12,
-          "prob": 0.914
+          "prob": 0.93
         },
         {
           "text": "the",
           "start": 0.12,
           "end": 0.24,
-          "prob": 0.001
+          "prob": 0.002
         },
         {
           "text": "evening",
           "start": 0.24,
           "end": 0.52,
-          "prob": 0.99
+          "prob": 0.993
         },
         {
           "text": "of",
           "start": 0.52,
           "end": 0.8,
-          "prob": 0.988
+          "prob": 0.993
         },
         {
           "text": "September",
           "start": 0.8,
-          "end": 1.08,
-          "prob": 0.003
+          "end": 1.1,
+          "prob": 0.004
         },
         {
           "text": "7,",
-          "start": 1.08,
-          "end": 1.26,
+          "start": 1.1,
+          "end": 1.24,
           "prob": 0.966
         },
         {
           "text": "Snow",
-          "start": 2.44,
+          "start": 2.42,
           "end": 2.82,
-          "prob": 0.925
+          "prob": 0.892
         },
         {
           "text": "laid",
           "start": 2.82,
           "end": 3.12,
-          "prob": 0.831
+          "prob": 0.89
         },
         {
-          "text": "his",
+          "text": "what",
           "start": 3.12,
-          "end": 3.3,
+          "end": 3.34,
+          "prob": 0.983
+        },
+        {
+          "text": "he",
+          "start": 3.34,
+          "end": 3.52,
           "prob": 0.985
         },
         {
-          "text": "map",
-          "start": 3.3,
-          "end": 3.54,
-          "prob": 0.99
+          "text": "had",
+          "start": 3.52,
+          "end": 3.72,
+          "prob": 0.992
         },
         {
-          "text": "and",
-          "start": 3.54,
-          "end": 3.7,
-          "prob": 0.985
-        },
-        {
-          "text": "records",
-          "start": 3.7,
-          "end": 4.16,
-          "prob": 0.964
+          "text": "found",
+          "start": 3.72,
+          "end": 4.06,
+          "prob": 0.993
         },
         {
           "text": "before",
-          "start": 4.16,
-          "end": 4.54,
-          "prob": 0.984
+          "start": 4.06,
+          "end": 4.4,
+          "prob": 0.988
         },
         {
           "text": "the",
-          "start": 4.54,
-          "end": 4.8,
-          "prob": 0.045
+          "start": 4.4,
+          "end": 4.64,
+          "prob": 0.02
         },
         {
           "text": "parish",
-          "start": 4.8,
-          "end": 5.18,
-          "prob": 0.764
+          "start": 4.64,
+          "end": 5.02,
+          "prob": 0.767
         },
         {
           "text": "guardians.",
-          "start": 5.18,
-          "end": 5.62,
-          "prob": 0.844
+          "start": 5.02,
+          "end": 5.58,
+          "prob": 0.831
         }
       ]
     }

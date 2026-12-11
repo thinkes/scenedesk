@@ -1,25 +1,25 @@
 # Storyboard: How One Spark Becomes Motion
 
-8 shots in 01:20.5: on average 10.06 s a shot (shortest 6.95 s, longest 16.6 s); 2 transition(s), 1.49 a minute.
+8 shots in 01:20.2: on average 10.02 s a shot (shortest 6.95 s, longest 16.59 s); 2 transition(s), 1.5 a minute.
 Sizes: wide 3, medium 4, close 1. Angles: high 8.
 
 | # | shot | time | s | size / angle | camera | transition in |
 |---|---|---|---|---|---|---|
-| 1 | s01 | 00:00.0 | 16.6 | wide / high | tilts down 25 px, pushes in 5% | cut |
+| 1 | s01 | 00:00.0 | 16.59 | wide / high | tilts down 25 px, pushes in 5% | cut |
 | 2 | s02 | 00:16.6 | 8.47 | medium / high | pushes in 2% | split (place) |
 | 3 | s03 | 00:25.1 | 6.95 | medium / high | pans left 50 px, pushes in 4% | cut |
-| 4 | s04 | 00:32.0 | 14.76 | medium / high | pushes in 2% | cut |
-| 5 | s05 | 00:46.8 | 8.92 | close / high | pans left 38 px, tilts down 22 px, pushes in 6% | detail-view (scale) |
-| 6 | s06 | 00:55.7 | 7.95 | wide / high | pushes in 2% | cut |
-| 7 | s07 | 01:03.6 | 8.45 | medium / high | pans right 50 px, pushes in 4% | cut |
-| 8 | s08 | 01:12.1 | 8.37 | wide / high | tilts up 4 px, pulls out 6% | cut |
+| 4 | s04 | 00:32.0 | 14.47 | medium / high | pushes in 2% | cut |
+| 5 | s05 | 00:46.5 | 8.92 | close / high | pans left 38 px, tilts down 22 px, pushes in 6% | detail-view (scale) |
+| 6 | s06 | 00:55.4 | 7.95 | wide / high | pushes in 2% | cut |
+| 7 | s07 | 01:03.4 | 8.45 | medium / high | pans right 50 px, pushes in 4% | cut |
+| 8 | s08 | 01:11.8 | 8.37 | wide / high | tilts up 4 px, pulls out 6% | cut |
 
 ## One stroke in four
 
-### 1. s01 · 00:00.0–00:16.6 (16.6 s) · wide, high · cylinder
+### 1. s01 · 00:00.0–00:16.6 (16.59 s) · wide, high · cylinder
 
 - **l01** Inside a four stroke engine, the piston makes four trips up and down, yet only one of them makes power.
-- **l02** In 1876, Nikolaus Otto solved how to make that single spark run smoothly. Cut the cylinder open to watch.
+- **l02** In 1876, Nikolaus Otto built the first practical engine to run on that cycle. Cut the cylinder open to watch.
 - on screen: FOUR-STROKE CYCLE
 - camera tilts down 25 px, pushes in 5%; the whole place first, so the viewer knows where we are; then in, toward what the story is about
 - light: plain daylight: nothing to remark on
@@ -48,10 +48,10 @@ Sizes: wide 3, medium 4, close 1. Angles: high 8.
 - sound: pen ×5, write ×3, brush
 - music: score
 
-### 4. s04 · 00:32.0–00:46.8 (14.76 s) · medium, high · power
+### 4. s04 · 00:32.0–00:46.5 (14.47 s) · medium, high · power
 
 - **l05** Stroke three, power: a spark ignites the compressed gas, driving the piston down to turn the crankshaft.
-- **l06** Stroke four, exhaust: the exhaust valve opens and the piston pushes the hot spent gas out.
+- **l06** Stroke four, exhaust: the exhaust valve opens and the piston pushes the burnt gas out.
 - on screen: spark
 - on screen: power stroke
 - on screen: hot exhaust
@@ -60,7 +60,7 @@ Sizes: wide 3, medium 4, close 1. Angles: high 8.
 - sound: flow ×3, pen ×6, write ×3
 - music: score
 
-### 5. s05 · 00:46.8–00:55.7 (8.92 s) · close, high · timing
+### 5. s05 · 00:46.5–00:55.4 (8.92 s) · close, high · timing
 
 - **l07** Because all four strokes take two full turns of the crankshaft, a pair of timing gears runs the valves at exactly half speed.
 - on screen: 2 : 1 timing gears
@@ -72,7 +72,7 @@ Sizes: wide 3, medium 4, close 1. Angles: high 8.
 
 ## Together again
 
-### 6. s06 · 00:55.7–01:03.6 (7.95 s) · wide, high · exploded
+### 6. s06 · 00:55.4–01:03.4 (7.95 s) · wide, high · exploded
 
 - **l08** Pull the engine apart and only five working groups appear: cylinder, piston, valves, springs and gears.
 - on screen: 1 cylinder
@@ -85,7 +85,7 @@ Sizes: wide 3, medium 4, close 1. Angles: high 8.
 - sound: brush ×5, pen ×10, write ×5
 - music: score
 
-### 7. s07 · 01:03.6–01:12.1 (8.45 s) · medium, high · ratio
+### 7. s07 · 01:03.4–01:11.8 (8.45 s) · medium, high · ratio
 
 - **l09** Only one stroke in four pushes the wheels. The heavy flywheel stores that push, carrying the piston through the other three.
 - on screen: 1 power stroke in 4
@@ -94,7 +94,7 @@ Sizes: wide 3, medium 4, close 1. Angles: high 8.
 - sound: tap ×4, brush ×2, write ×2, pen ×2
 - music: score
 
-### 8. s08 · 01:12.1–01:20.5 (8.37 s) · wide, high · assembled
+### 8. s08 · 01:11.8–01:20.2 (8.37 s) · wide, high · assembled
 
 - **l10** Put the parts back together, and one tiny spark turns into steady, unbroken rotation.
 - on screen: 720 DEG

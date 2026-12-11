@@ -1,15 +1,15 @@
 {
   "name": "speech",
-  "status": "warn",
-  "summary": "listen to 1 line(s): l01 expected \"fir\", heard \"fur\"",
+  "status": "pass",
+  "summary": "10 line(s) heard as written; written otherwise but sounding as written: l01 \"fir\" as \"fur\"",
   "compared": "words",
-  "items": [
+  "items": [],
+  "soundAlike": [
     {
       "line": "l01",
       "expected": "fir",
-      "small": "satling",
-      "medium": "fur",
-      "inKeyPhrase": false
+      "heard": "fur",
+      "gap": -0.97
     }
   ]
 }

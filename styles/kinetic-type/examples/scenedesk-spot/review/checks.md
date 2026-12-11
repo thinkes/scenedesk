@@ -14,7 +14,7 @@
 | black | pass | no black spans of 0.2 s or more |
 | colour | pass | BT.709, limited range, 4:2:0 |
 | images | info | no pictures in art/manifest.json |
-| sound | warn | 19 sounds in the 10 s from 0.0 s: crowded |
+| sound | pass | 30 placed sound(s) in sync; 0 sting(s) |
 | flashes | pass | no more than three flashes in any second |
 | cover | pass | the cover is inside the safe area in 16:9 |
 | reconstruction | pass | not a factual film |

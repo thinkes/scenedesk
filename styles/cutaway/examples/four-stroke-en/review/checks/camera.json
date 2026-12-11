@@ -28,35 +28,35 @@
       "kind": "move",
       "shot": "s04",
       "from": 32,
-      "to": 46.75,
+      "to": 46.46,
       "why": "a breath of movement so the picture is alive"
     },
     {
       "kind": "move",
       "shot": "s05",
-      "from": 46.75,
-      "to": 55.67,
+      "from": 46.46,
+      "to": 55.38,
       "why": "in on the small thing that will matter"
     },
     {
       "kind": "move",
       "shot": "s06",
-      "from": 55.67,
-      "to": 63.63,
+      "from": 55.38,
+      "to": 63.33,
       "why": "a breath of movement so the picture is alive"
     },
     {
       "kind": "move",
       "shot": "s07",
-      "from": 63.63,
-      "to": 66.13,
+      "from": 63.33,
+      "to": 65.83,
       "why": "the eye finds the subject and rests on it"
     },
     {
       "kind": "move",
       "shot": "s08",
-      "from": 73.08,
-      "to": 80.46,
+      "from": 72.79,
+      "to": 80.17,
       "why": "pull back: now we see what it belongs to"
     }
   ]

@@ -1,18 +1,81 @@
 # Treatment — SVG Benchmark Chronicle
 
-**Style:** `evolution-arena` (commercial / benchmark chronicle, 16:9, 30 fps, 36.0 s, 100 BPM, voiceless).
+**Genre:** commercial (a benchmark chronicle) · **Style:** `evolution-arena` · **Length:** 36 s at 30 fps, voiceless, on
+a 100-beat grid · **Language:** English · **Music:** `chrono-pulse`
 
-## Premise & Neutral Comparison Arc
+Made in one-sentence mode: no person has read, watched or listened to this film yet.
 
-Three major AI labs (**OpenAI · GPT**, **Anthropic · Claude**, **Google · Gemini**) facing the exact same iconic
-code-drawing prompt — `<svg> pelican riding a bicycle` — side-by-side across **6 distinct generational eras
-(2024 – 2026)** in continuous 30 fps live procedural animation.
+## Topic cards or brief
 
-**Honesty.** The pelicans are drawn by scenedesk in code to show the style at work; they are not the labs' own
-outputs, so the film says so on screen from the first frame to the last (the cold open's subtitle, then the arena's
-title bar). A real chronicle imports each model's own SVG with its provenance (version, date, prompt, source).
+| Field | |
+|---|---|
+| Subject | three labs' models answering one prompt, `<svg> pelican riding a bicycle`, across six eras from 2024 to 2026 |
+| Audience | developers and makers who follow models and like to see progress rather than read scores |
+| Proposition | what this style does: versions side by side, moving, flipping together, no winner declared |
+| Honesty | the pelicans are drawn by scenedesk in code to show the style at work; they are not the labs' outputs, and the film says so on screen from the first frame to the last |
+| Mandatories | equal lanes, neutral colours, no scores or crowns; every version a released model at its release month |
+| Platforms | 16:9 for a README and a talk; muted autoplay must still read |
 
-## Versions and dates
+## Logline
+
+Three labs, one prompt, six eras: a pelican learns to ride a bicycle in three lanes at once, redrawn in code to show
+how a side-by-side chronicle reads.
+
+## Audience: understand / feel
+
+Understand: how three lines of progress compare when they advance in step, era by era. Feel: the pleasure of watching
+three drawings improve together, and of judging for yourself.
+
+## Candidate structures (three)
+
+1. **One lab at a time**, each through its six eras: three separate stories, and the comparison is lost.
+2. **Three lanes in lockstep**, flipping together every two bars, with a cold open that shows the prompt. Chosen.
+3. **A ranked countdown** with scores: refused by the style (no scores, no winners), and the scores would be invented.
+
+## Chosen structure and why
+
+The second: comparing needs the three drawings still and together, and a steady flip interval lets the eye travel
+across the lanes before the next era arrives.
+
+## Beat sheet and time budget
+
+| Time | Beat | On screen |
+|---|---|---|
+| 0–4.8 s | cold open | `SVG CODING BENCHMARK · 2024 – 2026`; `36 Seconds` / `3 Labs · 6 Eras`; `An illustration redrawn in code, not model output`; three equal lab pills; a tilted window drawing the pelican's blueprint |
+| 4.8–5.45 s | portal-zoom | the camera dives into the window and comes out in the arena |
+| 4.8–28.8 s | eras 1 to 5 | three lanes, a flip every 4.8 s (2 bars), each lane's header naming its version and month |
+| 28.8–36 s | era 6 | the last flip, held 7.2 s |
+
+## First image, last image
+
+First: the prompt in a window, its pelican drawing itself. Last: the three 2026 pelicans side by side, still riding.
+
+## Voice
+
+None. The headers carry the facts; the music carries the steps.
+
+## References: learn / do not take
+
+The prompt is an informal benchmark that a developer's blog made popular in 2024: ask a model for an SVG of a pelican
+riding a bicycle. The film takes the prompt's idea, not anyone's results or images. Learn from side-by-side product
+comparisons in general: equal frames, one variable changing at a time.
+
+## Style and techniques
+
+`evolution-arena`: `kit.coldOpen3D`, `kit.timelineBar` and `kit.arenaLanes`; lanes from `shots/chronicle.js`, pelicans
+from `shots/pelican-renderer.js`. The side-by-side technique is the style's grammar.
+
+## Film language
+
+The camera holds except for the portal-zoom, which says "into the subject" (scale, chapter). Every lane advances on the
+same beat; headers flip with a spring and a sheen, viewports wipe left to right. No lane is dimmed or spotlit.
+
+## Music plan
+
+`chrono-pulse`, bright, 100 beats a minute, no bed. A `portal` mark at 4.8 s, and a `step` mark on each flip (9.6,
+14.4, 19.2, 24 and 28.8 s), where the music rings a chime.
+
+## Facts and sources
 
 Each header names a released model and the month it came out. The 2024–2025 entries are the labs' own launch
 dates. The 2026 entries were checked on 2026-12-09: the first cut of this example had three of their months wrong
@@ -31,19 +94,13 @@ only as a Flash model; the two newest headers now name the exact models (GPT-6 A
 
 When the chronicle is extended, each new header gets a row here before it goes on screen.
 
-## Two-Act Structure
+## Risks
 
-1. **Act I · 3D Split-Hero Cold Open (`0.0 – 4.8 s`):**
-   - Left column: eyebrow pill `SVG CODING BENCHMARK · 2024 – 2026`, bold two-line aurora title **`36 Seconds` /
-     `3 Labs · 6 Eras`**, subtitle, and three equal-weight neutral lab pills.
-   - Right column: pseudo-3D tilted macOS frosted-glass code window (`pelican-riding-bicycle.svg`) progressively
-     drawing a glowing technical schematic of the pelican & bicycle.
-   - **`4.8 – 5.45 s` (`portal-zoom` + `pack:cine-sub-whoosh`):** exponential camera dive straight into the 3D glass
-     window with directional radial motion blur, emerging into the 3-lane Arena.
-2. **Act II · 3-Lane Synchronous Evolution Arena (`4.8 – 36.0 s`):**
-   - Minimal top milestone bar (`2024.05` → `2026.11`, 6 evenly spaced dots) + fixed oversized dual-line version headers
-     above each lane.
-   - All three lanes advance **in lockstep** every `4.8 s` (3D spring-flip header + diagonal glass sheen + smooth
-     left-to-right wipe + crystalline `pack:cine-step-chime`), with a serene `7.2 s` hold on the 2026 flagship era.
-   - **Zero subjective scores, zero crowns, zero in-frame callout clutter, zero background noise** (`bed: null`, clean
-     `chrono-pulse` score mastered to `-14 LUFS`).
+- The pelicans could be taken for the labs' outputs: the cold open's subtitle and the arena's title say they are
+  redrawn, on every frame.
+- Dates go stale as labs release: each new header gets a row in the table above before it goes on screen.
+- Vendor names on screen: declared in `film.json` (`checks.credits.allow`), since the film is about them.
+
+## How this film differs from the style's example
+
+It is the style's example. A new arena film should not reuse this prompt, the three labs, or a 4.8-second flip.

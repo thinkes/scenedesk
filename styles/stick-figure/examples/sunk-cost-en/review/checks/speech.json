@@ -1,15 +1,15 @@
 {
   "name": "speech",
-  "status": "warn",
-  "summary": "listen to 1 line(s): l09 expected \"were\", heard \"was\"",
+  "status": "pass",
+  "summary": "12 line(s) heard as written; written otherwise but sounding as written: l09 \"were\" as \"was\"",
   "compared": "words",
-  "items": [
+  "items": [],
+  "soundAlike": [
     {
       "line": "l09",
       "expected": "were",
-      "small": "was",
-      "medium": "was",
-      "inKeyPhrase": false
+      "heard": "was",
+      "gap": -1.43
     }
   ]
 }

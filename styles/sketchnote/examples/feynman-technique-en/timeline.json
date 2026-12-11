@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "duration": 74.04,
+  "duration": 74.1,
   "gaps": {
     "lead": 0.5,
     "line": 0.25,
@@ -829,126 +829,131 @@
     {
       "id": "l09",
       "chapter": "c3",
-      "text": "At college, Feynman kept a notebook called Things I Do Not Know About. Every gap was a map of what to learn next.",
+      "text": "As a student, Feynman kept a notebook called Things I Do Not Know About. Every gap was a map of what to learn next.",
       "start": 55.84,
-      "end": 63.55,
+      "end": 63.61,
       "audio": "voice/l09.wav",
       "in": 0,
       "words": [
         {
-          "text": "At",
+          "text": "As",
           "start": 55.84,
-          "end": 55.98
+          "end": 56
         },
         {
-          "text": "college",
-          "start": 55.98,
-          "end": 56.44
+          "text": "a",
+          "start": 56,
+          "end": 56.1
+        },
+        {
+          "text": "student",
+          "start": 56.1,
+          "end": 56.52
         },
         {
           "text": "Feynman",
-          "start": 56.88,
-          "end": 57.38
+          "start": 56.96,
+          "end": 57.44
         },
         {
           "text": "kept",
-          "start": 57.38,
-          "end": 57.68
+          "start": 57.44,
+          "end": 57.74
         },
         {
           "text": "a",
-          "start": 57.68,
-          "end": 57.9
+          "start": 57.74,
+          "end": 57.96
         },
         {
           "text": "notebook",
-          "start": 57.9,
-          "end": 58.16
+          "start": 57.96,
+          "end": 58.24
         },
         {
           "text": "called",
-          "start": 58.16,
-          "end": 58.64
+          "start": 58.24,
+          "end": 58.7
         },
         {
           "text": "Things",
-          "start": 58.64,
-          "end": 59.02
+          "start": 58.7,
+          "end": 59.1
         },
         {
           "text": "I",
-          "start": 59.02,
-          "end": 59.32
+          "start": 59.1,
+          "end": 59.38
         },
         {
           "text": "Do",
-          "start": 59.32,
-          "end": 59.52
+          "start": 59.38,
+          "end": 59.58
         },
         {
           "text": "Not",
-          "start": 59.52,
-          "end": 59.72
+          "start": 59.58,
+          "end": 59.8
         },
         {
           "text": "Know",
-          "start": 59.72,
-          "end": 60
+          "start": 59.8,
+          "end": 60.06
         },
         {
           "text": "About",
-          "start": 60,
-          "end": 60.32
+          "start": 60.06,
+          "end": 60.4
         },
         {
           "text": "Every",
-          "start": 60.78,
-          "end": 61.06
+          "start": 60.84,
+          "end": 61.12
         },
         {
           "text": "gap",
-          "start": 61.06,
-          "end": 61.38
+          "start": 61.12,
+          "end": 61.46
         },
         {
           "text": "was",
-          "start": 61.38,
-          "end": 61.64
+          "start": 61.46,
+          "end": 61.7
         },
         {
           "text": "a",
-          "start": 61.64,
-          "end": 61.76
+          "start": 61.7,
+          "end": 61.82
         },
         {
           "text": "map",
-          "start": 61.76,
-          "end": 61.94
+          "start": 61.82,
+          "end": 62
         },
         {
           "text": "of",
-          "start": 61.94,
-          "end": 62.14
+          "start": 62,
+          "end": 62.22
         },
         {
           "text": "what",
-          "start": 62.14,
-          "end": 62.34
+          "start": 62.22,
+          "end": 62.4
         },
         {
           "text": "to",
-          "start": 62.34,
-          "end": 62.54
+          "start": 62.4,
+          "end": 62.6
         },
         {
           "text": "learn",
-          "start": 62.54,
-          "end": 62.78
+          "start": 62.6,
+          "end": 62.84
         },
         {
           "text": "next",
-          "start": 62.78,
-          "end": 63.22
+          "start": 62.84,
+          "end": 63.32
         }
       ]
     },
@@ -956,125 +961,125 @@
       "id": "l10",
       "chapter": "c3",
       "text": "If you cannot say it simply, you do not own it yet. Pick one idea today, and test it on a blank page.",
-      "start": 64.15,
-      "end": 71.54,
+      "start": 64.21,
+      "end": 71.6,
       "audio": "voice/l10.wav",
       "in": 0,
       "words": [
         {
           "text": "If",
-          "start": 64.15,
-          "end": 64.31
+          "start": 64.21,
+          "end": 64.37
         },
         {
           "text": "you",
-          "start": 64.31,
-          "end": 64.45
+          "start": 64.37,
+          "end": 64.51
         },
         {
           "text": "cannot",
-          "start": 64.45,
-          "end": 64.75
+          "start": 64.51,
+          "end": 64.81
         },
         {
           "text": "say",
-          "start": 64.75,
-          "end": 65.13
+          "start": 64.81,
+          "end": 65.19
         },
         {
           "text": "it",
-          "start": 65.13,
-          "end": 65.29
+          "start": 65.19,
+          "end": 65.35
         },
         {
           "text": "simply",
-          "start": 65.29,
-          "end": 65.69
+          "start": 65.35,
+          "end": 65.75
         },
         {
           "text": "you",
-          "start": 66.15,
-          "end": 66.27
+          "start": 66.21,
+          "end": 66.33
         },
         {
           "text": "do",
-          "start": 66.27,
-          "end": 66.47
+          "start": 66.33,
+          "end": 66.53
         },
         {
           "text": "not",
-          "start": 66.47,
-          "end": 66.67
+          "start": 66.53,
+          "end": 66.73
         },
         {
           "text": "own",
-          "start": 66.67,
-          "end": 66.91
+          "start": 66.73,
+          "end": 66.97
         },
         {
           "text": "it",
-          "start": 66.91,
-          "end": 67.05
+          "start": 66.97,
+          "end": 67.11
         },
         {
           "text": "yet",
-          "start": 67.05,
-          "end": 67.39
+          "start": 67.11,
+          "end": 67.45
         },
         {
           "text": "Pick",
-          "start": 67.83,
-          "end": 68.01
+          "start": 67.89,
+          "end": 68.07
         },
         {
           "text": "one",
-          "start": 68.01,
-          "end": 68.35
+          "start": 68.07,
+          "end": 68.41
         },
         {
           "text": "idea",
-          "start": 68.35,
-          "end": 68.63
+          "start": 68.41,
+          "end": 68.69
         },
         {
           "text": "today",
-          "start": 68.63,
-          "end": 69.41
+          "start": 68.69,
+          "end": 69.47
         },
         {
           "text": "and",
-          "start": 69.69,
-          "end": 69.79
+          "start": 69.75,
+          "end": 69.85
         },
         {
           "text": "test",
-          "start": 69.79,
-          "end": 70.11
+          "start": 69.85,
+          "end": 70.17
         },
         {
           "text": "it",
-          "start": 70.11,
-          "end": 70.29
+          "start": 70.17,
+          "end": 70.35
         },
         {
           "text": "on",
-          "start": 70.29,
-          "end": 70.45
+          "start": 70.35,
+          "end": 70.51
         },
         {
           "text": "a",
-          "start": 70.45,
-          "end": 70.55
+          "start": 70.51,
+          "end": 70.61
         },
         {
           "text": "blank",
-          "start": 70.55,
-          "end": 70.79
+          "start": 70.61,
+          "end": 70.85
         },
         {
           "text": "page",
-          "start": 70.79,
-          "end": 71.25
+          "start": 70.85,
+          "end": 71.31
         }
       ]
     }
@@ -1096,7 +1101,7 @@
       "id": "c3",
       "title": "The whole page",
       "start": 55.84,
-      "end": 71.54
+      "end": 71.6
     }
   ],
   "marks": [
@@ -1146,15 +1151,15 @@
       "line": "l09",
       "kind": "key",
       "phrase": "Things I Do Not Know About",
-      "start": 58.64,
-      "end": 60.32
+      "start": 58.7,
+      "end": 60.4
     },
     {
       "line": "l10",
       "kind": "key",
       "phrase": "test it on a blank page",
-      "start": 69.79,
-      "end": 71.25
+      "start": 69.85,
+      "end": 71.31
     }
   ]
 }

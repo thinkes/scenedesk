@@ -1,6 +1,6 @@
 # Storyboard: The Ticket You Already Paid For
 
-10 shots in 01:11.0: on average 7.1 s a shot (shortest 5.37 s, longest 9.89 s); 2 transition(s), 1.69 a minute.
+10 shots in 01:11.0: on average 7.1 s a shot (shortest 5.02 s, longest 11.59 s); 2 transition(s), 1.69 a minute.
 Sizes: wide 6, medium 4. Angles: eye 7, high 2, top 1.
 
 | # | shot | time | s | size / angle | camera | transition in |
@@ -11,8 +11,8 @@ Sizes: wide 6, medium 4. Angles: eye 7, high 2, top 1.
 | 4 | s04 | 00:21.1 | 6.78 | medium / eye | pushes in 2% | wipe (chapter) |
 | 5 | s05 | 00:27.9 | 8.71 | wide / high | tilts up 216 px, pulls out 10% | cut |
 | 6 | s06 | 00:36.6 | 5.37 | wide / top | pushes in 1% | cut |
-| 7 | s07 | 00:42.0 | 9.89 | medium / eye | pans right 80 px, pushes in 4% | cut |
-| 8 | s08 | 00:51.9 | 6.72 | wide / eye | pushes in 1% | cut |
+| 7 | s07 | 00:42.0 | 11.59 | medium / eye | pans right 80 px, pushes in 4% | cut |
+| 8 | s08 | 00:53.6 | 5.02 | wide / eye | pushes in 1% | cut |
 | 9 | s09 | 00:58.6 | 6.61 | wide / eye | pans right 200 px | iris (time) |
 | 10 | s10 | 01:05.2 | 5.77 | wide / high | pans left 120 px | cut |
 
@@ -69,26 +69,27 @@ Sizes: wide 6, medium 4. Angles: eye 7, high 2, top 1.
 - on screen: harder to stop
 - on screen: spend more
 - camera pushes in 1%; hold on the picture while it is spoken about; a breath of movement so the picture is alive
-- sound: brush ×9, write ×3, pen ×4
+- sound: brush ×9, pen ×4
 - music: score
 
 ## The way out
 
-### 7. s07 · 00:42.0–00:51.9 (9.89 s) · medium, eye · question
+### 7. s07 · 00:42.0–00:53.6 (11.59 s) · medium, eye · question
 
 - **l08** Here is the way out. Ask a different question.
 - **l09** Not: what have I already put in? But: if I were starting today, would I choose this?
+- **l10** If the answer is no, the fifteen dollars are not a reason to stay. They are the price of a lesson.
 - on screen: already put in
 - on screen: starting today
+- on screen: a reason to stay
+- on screen: the price of a lesson
 - camera pans right 80 px, pushes in 4%; just off the subject; the eye finds the subject and rests on it
 - sound: brush ×3, pen, write ×2
 - music: score
 
-### 8. s08 · 00:51.9–00:58.6 (6.72 s) · wide, eye · price
+### 8. s08 · 00:53.6–00:58.6 (5.02 s) · wide, eye · price
 
-- **l10** If the answer is no, the fifteen dollars are not a reason to stay. They are the price of a lesson.
-- on screen: a reason to stay
-- on screen: the price of a lesson
+- **l10** (continues) If the answer is no, the fifteen dollars are not a reason to stay. They are the price of a lesson.
 - camera pushes in 1%; hold on the picture while it is spoken about; a breath of movement so the picture is alive
 - sound: brush ×6, write ×2, pen ×4
 - music: score

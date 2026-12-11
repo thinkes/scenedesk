@@ -21,7 +21,7 @@
     {
       "check": "repeatable",
       "ok": true,
-      "detail": "t=4.375 drew the same pixels twice"
+      "detail": "t=4.708 drew the same pixels twice"
     },
     {
       "check": "workers",

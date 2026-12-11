@@ -21,8 +21,9 @@ const s03 = part('l04', 'l05', { x: w * 0.65, y: h * 0.5 });
 const s04 = part('l05', 'l06');
 const s05 = part('l06', 'l07');
 const s06 = part('l07', 'l08');
-const s07 = part('l08', 'l10');
-const s08 = part('l10', 'l11');
+const s07 = part('l08', 'l10@fifteen');
+// s08 cuts in when the fifteen dollars are named: until then the question of s07 is still the picture
+const s08 = part('l10@fifteen', 'l11');
 const s09 = part('l11', 'l12', { x: w * 0.4, y: h * 0.7 });
 const s10 = part('l12', 'film.end', { x: w * 0.5, y: h * 0.8 });
 
@@ -60,7 +61,7 @@ defineFilm({
       camera: await use('camera', 'settle-on', { dx: -80, push: 0.04 }, s07),
     },
     {
-      id: 's08', from: 'l10', module: './shots/s08.js', scene: 'price', size: 'wide', angle: 'eye',
+      id: 's08', from: 'l10@fifteen', module: './shots/s08.js', scene: 'price', size: 'wide', angle: 'eye',
       camera: await use('camera', 'hold-breathe', { push: 0.012 }, s08),
     },
     {

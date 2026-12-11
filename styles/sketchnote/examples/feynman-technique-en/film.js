@@ -58,7 +58,7 @@ defineFilm({
     {
       id: 's08', from: 'l09', module: './shots/s08.js', scene: 'summary', size: 'wide', angle: 'eye',
       transition: await use('transition', 'pan-along', { dur: 0.85, means: 'place', dir: 'right', why: 'across the notebook sheet to reveal the full one-page summary' }, s08),
-      camera: await use('camera', 'summary-pull', { amount: 0.62, x: 0, y: 0, delay: 1.8, move: 3.0 }, s08),
+      camera: await use('camera', 'summary-pull', { amount: 0.62, x: 0, y: h * 0.14, delay: 0.8, move: 2.8 }, s08),
       light: await use('light', 'day', {}, s08),
     },
   ],

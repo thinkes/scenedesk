@@ -1,5 +1,6 @@
 // Open a film's page for a check or a still: its server, a browser in the film's raster mode, the page, ready.
 import { loadFilm } from '../../lib/film.mjs';
+import { subsetFonts } from '../../lib/fonts.mjs';
 import { launchBrowser, newFilmPage, waitForFilm } from './browser.mjs';
 import { filmServer, pageSettings } from './page-settings.mjs';
 
@@ -16,6 +17,12 @@ import { filmServer, pageSettings } from './page-settings.mjs';
 export async function withFilmPage(filmDir, fn, { raster, readyTimeoutMs = 60000, page: pageFile = 'index.html', preset } = {}) {
   const film = loadFilm(filmDir);
   const mode = raster ?? film.json.raster ?? 'software';
+  // the page loads the film's font subsets: make them hold what the film draws now (kept as they are when they do).
+  // Without the Python environment or the font files they cannot be made: the page then draws with the subsets made
+  // before (or the whole fonts), and `scenedesk render`, which needs them, says what is missing
+  await subsetFonts(film).catch((err) => {
+    process.stderr.write(`fonts: not subset again (${String(err?.message ?? err).split('\n')[0]}); drawing with the fonts already there\n`);
+  });
   const server = await filmServer(film.dir);
   let browser;
   try {

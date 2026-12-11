@@ -1,23 +1,25 @@
 # Director's notes
 
-The agent's own reading of the animatic and of the final render, beat by beat. They are not a person's review and
-stand in for no gate; `out/LISTENING.md` lists what a person must still watch and hear.
+The agent's own reading of the final render: a contact sheet every second with the frames on both sides of each
+cut, and the lockup at full size. They are not a person's review and stand in for no gate; `out/LISTENING.md` lists
+what a person must still watch and hear.
 
-1. **First frame, hook.** Frame zero opens straight onto `DON'T` in bold condensed white on lit studio obsidian, then
-   stomps across `BLINK.` / `ONE` / `SENTENCE.` / `SEVEN` / `WORLDS.` / `ZERO` / `SLIDES.` locked to the 126 BPM
-   kick/clap grid (0.476 s per beat) with dark/light/vermilion polarity switches safely under 2 flashes/s.
-2. **Pain-point escalation (`s02`).** A `snap-wipe` (0.28 s, `contrast`) slashes into `NO` / `TIMELINE` / `DRAGGING.` /
-   `NO` / `KEYFRAME` / `GUESSING.`, ending on a bold vermilion accent frame before the board splits open.
-3. **Proof counters (`s03`).** A `band-split` (0.34 s, `chapter`) opens onto live capability counters (`01 → 7 STYLES`
-   and `10 → 123` presets/cameras/sounds/recipes), matching the repository's exact counts with high contrast on dark
-   then off-white boards.
-4. **Dead-silence pause (`s04`).** At 11.43 s the `stomp` percussion drops to silence (`pause` mark in `timeline.json`)
-   for 2.86 s while a single calm line holds dead-center: *"Wait. Can code really feel like cinema?"*
-5. **Bass-drop flash montage & lockup (`s05`–`s06`).** At 14.29 s the beat slams back in for eight rapid hits (`WATCH.` /
-   `INK.` / `SKETCH.` / `TYPE.` / `FRAME.` / `CUT.` / `MIX.` / `MASTER.`), followed by a `snap-wipe` into the clean
-   hero lockup (`SCENEDESK` / `DIRECT IN CODE` / `7 FILM WORLDS · ONE CLI`).
-6. **Contact-sheet inspection.** Checked 18 frames across the 22.9 s spot (including all cut edges): no black-frame
-   false positives, no outgoing-transition wrap-around glitch, no text clipping or low contrast.
+1. **The call and the promise (0–3.8 s).** Frame 0 opens on `ROLL` in white on the dark board, on the first kick; the
+   words change on each beat (`CAMERA.` `ONE` `SENTENCE.` `TEN` `STYLES.` `ZERO` `SLIDES.`) and the board flips
+   between dark, ivory and vermilion, never more than twice a second.
+2. **The chores (3.8–7.6 s).** The snap-wipe's vermilion band crosses into `NO` `TIMELINE` `DRAGGING.` `NO` `KEYFRAME`
+   `GUESSING.`; at the band-split (7.67 s) the board parts along a line straight through `GUESSING.`, which reads as
+   the word being struck out.
+3. **The proof (7.6–11.4 s).** The first counter runs from 1 to `10 STYLES` (it shows 7 at 8.0 s, in mid-count); the
+   second, on ivory, runs to `139` over `PRESETS · CAMERAS · SOUNDS · RECIPES`, with `EVERY FRAME DETERMINISTIC`
+   under it. Both numbers match the repository and are held there by a test.
+4. **The doubt (11.4–14.3 s).** The music stops; one line, `Wait. Can code really feel like cinema?`, fades in on the
+   dark board and holds. It is set much smaller than the beat words, which makes the silence feel like a pause and
+   not a slide.
+5. **The answer and the lockup (14.3–22.9 s).** Eight beat words (`WATCH.` to `MASTER.`), then `SCENEDESK` over its
+   accent rule, the `DIRECT IN CODE` pill and `10 FILM STYLES · ONE CLI`. That last line was a quarter of the
+   headline's size and too small for a phone; it is now a third (the style's rule for a sub-line) and reads clearly.
+6. **Checks.** Every check passes, none warns.
 
-For a person to judge: whether the 126 BPM stomp groove and beat-locked cuts feel crisp without becoming fatiguing,
-and whether the 2.86 s silent pause builds the right tension before the bass drop.
+For a person to judge: whether twelve stomp hits in ten seconds tire before the silence rests them; whether the
+silence is long enough for the question to land; whether the counters' labels read on a phone.

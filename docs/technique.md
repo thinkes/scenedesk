@@ -17,7 +17,7 @@ delivered MP4. The craft is in [directing.md](directing.md) and the grammar in [
 | `cover.js` | the cover, in every format |
 | `art/` | `manifest.json` (each picture and its provenance), `assets/`, `bible.json` |
 | `voice/`, `music/`, `sound/`, `mix/` | narration, music cues and licences, placed foley and beds, stems and master |
-| `review/` | checks, gates, notes, stills, `storyboard.md` |
+| `review/` | checks, gates, notes, stills, `storyboard.md`; `made.json`, what each made file was made from (for `scenedesk status`) |
 | `out/` | the delivery |
 
 ## The script
@@ -108,7 +108,8 @@ style's colours. Then `stroke(points, o)`, `text(id, str, o)`, `asset(name, o)` 
 `water`, `boat`, `clouds`, `moon`, `sun`, `birds`, `grass`, `figure`, `horse`; every other style lists its own in its
 `STYLE.md`; each needs a `key`). Every call takes a depth `z` (1 the subject plane; farther is paler and softer in ink
 wash) and, while it is being drawn, a progress `p` or `progress`; a call that starts being drawn reports a sound event
-(`brush`, `write`, `ink`, `paper`, `seal`, `tap`, or its own `sound`; an event no cue maps makes no sound). Words and
+(`brush`, `write`, `ink`, `paper`, `seal`, `tap`, or its own `sound`; an event no cue maps makes no sound, and
+`sound: null` keeps a written word silent when it belongs to a thing already heard). Words and
 numbers are always `kit.text`; `vertical: true` writes a column of Chinese or Japanese, one character under the next,
 and its `write` reveal runs down the column. Lay several columns out right to left, one call each, so each column can be
 written as its words are spoken.

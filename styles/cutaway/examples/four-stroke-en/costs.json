@@ -166,5 +166,33 @@
     "line": "l02",
     "approvedBy": "budget",
     "at": "2026-12-07T05:36:14.056Z"
+  },
+  {
+    "kind": "voice",
+    "provider": "system",
+    "model": "say:Daniel",
+    "units": {
+      "characters": 109
+    },
+    "estimate": 0,
+    "actual": 0,
+    "key": "5ad0e1c8a5e83133832c7db969ef656d75dac51e1b560509852437c4dd9b3384",
+    "line": "l02",
+    "approvedBy": "budget",
+    "at": "2026-12-10T07:26:57.356Z"
+  },
+  {
+    "kind": "voice",
+    "provider": "system",
+    "model": "say:Daniel",
+    "units": {
+      "characters": 86
+    },
+    "estimate": 0,
+    "actual": 0,
+    "key": "f9bedb0f14e81eb29aa23c36fb52b6b8af4ac5737902de9cde4a62efa225dbb9",
+    "line": "l06",
+    "approvedBy": "budget",
+    "at": "2026-12-10T07:40:03.037Z"
   }
 ]

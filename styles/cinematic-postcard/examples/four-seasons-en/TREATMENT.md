@@ -1,28 +1,103 @@
 # Treatment — Four Seasons
 
-**Style:** `cinematic-postcard` (commercial / visual anthem, 16:9, 24 fps, 24.0 s, 100 BPM, voiceless).
+**Genre:** commercial (a seasonal anthem) · **Style:** `cinematic-postcard` · **Length:** 24 s, ten bars at 100 beats a
+minute, voiceless · **Language:** English (five words) · **Music:** `anthem`
 
-## Premise & Visual World
+Made in one-sentence mode: no person has read, watched or listened to this film yet.
 
-One unmistakably universal living theme — **the turning of the four seasons across the living earth** — told without narration through **30 completely unique full-bleed 35mm photographs** (zero repeated frames, zero sterile studio cutouts, zero UI chrome).
+## Topic cards or brief
 
-Every act locks directly onto a 4-beat bar boundary at **100 BPM** (`2.40 s/bar`, 10 exact bars = `24.00 s`), accelerating from tranquil dawn mist through Spring, Summer, Autumn and Winter into a double-time four-season kaleidoscope and releasing through a luminous `light-bloom` graphic match-cut (snowy fog valley → Himalayan sunrise above morning clouds).
+| Field | |
+|---|---|
+| Subject | the turning of the four seasons across the living earth |
+| Audience | anyone scrolling a feed, muted; no knowledge needed |
+| Proposition | the style at work: one world in many places, cut on the music, almost without words |
+| Pictures | thirty full-bleed plates, none shown twice: 24 open-licence photographs (CC0) and 6 generated where the archives had nothing fitting |
+| Words | five: `Spring`, `Summer`, `Autumn`, `Winter`, `Four Seasons.` |
+| Platforms | 16:9 for a README and a talk; muted autoplay must still read |
 
-## Five-Act Rhythm
+## Logline
 
-| Act | Time | Bars | Cuts | Visual World | Screen Words | Score (`anthem`, CC0 concert samples + cinema FX) |
-|---|---|---|---|---|---|---|
-| I · Dawn | `0.00–2.40 s` | 1 | 1 × 4 beats | Misty spring hills at dawn | *(none)* | Concert cello fifths & resonant harp |
-| II · Spring | `2.40–7.20 s` | 2–3 | 4 × 2 beats (`1.20 s`) | Pink cherry blossoms, emerald tea terraces, backlit wildflowers, vibrant sakura canopy | `Spring` | 2-beat concert bass drum, claves & piano |
-| IIIa · Summer | `7.20–9.60 s` | 4 | 4 × 1 beat (`0.60 s`) | Sunflowers, emerald backlit ocean wave, turquoise alpine lake, golden ocean sunset | `Summer` | 1-beat strings, bass drum & tambourine |
-| IIIb · Autumn | `9.60–12.00 s` | 5 | 4 × 1 beat (`0.60 s`) | Aerial autumn forest road, crimson Japanese maple, misty amber road, mirrored forest cabin | `Autumn` | Driving strings, harp & wood percussion |
-| IIIc · Winter | `12.00–14.40 s` | 6 | 4 × 1 beat (`0.60 s`) | Snow-laden pines, rose-gold alpenglow peak, warm steaming tea by snowy window, mirror winter lake | `Winter` | Full orchestral build |
-| IIId · Cycle | `14.40–16.80 s` | 7 | 4 × 1 beat (`0.60 s`) | Cloud-wrapped green ridge, turquoise wave barrel, autumn hearth sparks, full winter moon | *(none)* | 4-second cinema riser begins at `15.20 s` |
-| IV · Climax | `16.80–19.20 s` | 8 | 8 × ½ beat (`0.30 s`) | 8 unseen plates racing across Spring, Summer, Autumn and Winter, ending on rolling valley fog | *(none)* | Half-beat concert snare & bass drum crescendo |
-| V · Release | `19.20–24.00 s` | 9–10 | 1 × 8 beats (`4.80 s`) | `light-bloom` into sunlit Himalayan peaks above a golden sea of morning clouds | `Four Seasons.` | Cinema sub-drop, concert gong, glock chime & open piano |
+A year in twenty-four seconds: dawn mist, then spring, summer, autumn and winter quicken from two beats a picture to
+half a beat, and open into one wide morning above the clouds.
 
-## Why This Design Works
+## Audience: understand / feel
 
-- **Six+ distinct living visual facets** (blossoms, hills, ocean, sky, forest, fire, snow, human warmth) eliminate catalogue monotony.
-- **1-to-1 unique plate discipline**: 30 shots = 30 distinct 1920×1080 photographs.
-- **Locked typography**: five minimal serif words (`Spring`, `Summer`, `Autumn`, `Winter`, `Four Seasons.`) hold steady screen coordinates while switching adaptive `light`/`dark` polarity cleanly against each frame's sky luminance.
+Understand: nothing to learn; the film is a mood and a shape. Feel: calm at the first plate, momentum as the cuts
+quicken, release in the last wide picture.
+
+## Candidate structures (three)
+
+1. **One season after another at one pace**: honest but flat; nothing builds.
+2. **Accelerate, then release**: two beats a cut, then one, then half, then a long hold. Chosen.
+3. **A day and a year intercut** (dawn to night against spring to winter): richer, but two clocks confuse in 24 s.
+
+## Chosen structure and why
+
+The second: the quickening pace is the film's only story, and the score can carry it bar for bar.
+
+## Beat sheet and time budget
+
+| Act | Time | Bars | Cuts | Pictures | Words |
+|---|---|---|---|---|---|
+| I · dawn | 0–2.4 s | 1 | one plate, four beats | misty hills at dawn | none |
+| II · spring | 2.4–7.2 s | 2–3 | four, two beats each | blossom, tea terraces, backlit wildflowers, a blossom canopy | `Spring` |
+| III · summer | 7.2–9.6 s | 4 | four, one beat each | sunflowers, a backlit wave, an alpine lake, an ocean sunset | `Summer` |
+| III · autumn | 9.6–12 s | 5 | four, one beat each | a forest road from above, maple leaves, a misty road, a cabin mirrored in a lake | `Autumn` |
+| III · winter | 12–14.4 s | 6 | four, one beat each | snowy pines, alpenglow, hands round a cup by a frosted window, a winter lake | `Winter` |
+| III · the cycle | 14.4–16.8 s | 7 | four, one beat each | a misty green ridge, a breaking wave, hearth sparks, a winter moon | none |
+| IV · climax | 16.8–19.2 s | 8 | eight, half a beat each | eight unseen plates across the seasons, ending on a valley of fog | none |
+| V · release | 19.2–24 s | 9–10 | one, eight beats | light-bloom to snow peaks above a sea of morning cloud | `Four Seasons.` |
+
+## First image, last image
+
+First: hills breathing in dawn mist, no words. Last: peaks above a sea of cloud under `Four Seasons.`, held almost five
+seconds.
+
+## Voice
+
+None. The five words and the score carry it.
+
+## References: learn / do not take
+
+Learn from seasonal and destination reels in general: a cut on the bar, a word that stays put while places change
+under it, a long hold to finish. Do not take any reel's pictures, words, grading or music: the plates are open-licence
+or generated for this film, and the score is composed in code to this timeline.
+
+## Style and techniques
+
+`cinematic-postcard`: `kit.matchPlate` for every plate, `kit.arcTitle` for the season words, `kit.horizonWord` for the
+title, `kit.atmosphereGlow` where the air should be felt.
+
+## Film language
+
+Hard cuts on the beat for thirty plates; light-bloom (0.55 s) into the release, which says "the year opens out". Every
+plate pushes in gently (1.02 to 1.07); a season's word keeps its place across its four cuts. In the climax,
+neighbouring plates step in brightness so the half-beat cuts stay under three flashes a second.
+
+## Music plan
+
+`anthem`, CC0 concert samples: cello fifths and harp for the dawn; bass drum, claves and piano at two beats; strings and
+tambourine at one; a riser from 15.2 s; snare and bass drum at half beats; a sub drop, a gong swell, a glockenspiel and
+open piano for the release. `phase` marks at 2.4, 7.2, 16.8 and 19.2 s, all on downbeats.
+
+## Facts and sources
+
+- Every plate's source, licence and credit is in `art/manifest.json` and in `out/CREDITS.md`: 24 from Wikimedia
+  Commons (Unsplash photographs under CC0) and 6 generated (`p07-ocean-wave`, `p16-winter-tea`, `p20-autumn-fire`,
+  `p21-winter-moon`, `p27-golden-dune`, `p30-summit-dawn`).
+- No plate names a place on screen. The last plate is generated: snow peaks above cloud, not a particular range, and
+  the film does not say where it is.
+
+## Risks
+
+- A wallpaper reel: held off by one subject, six facets and no repeated plate.
+- Flashes in the climax: neighbouring plates step in brightness; the `flashes` check holds it.
+- A word over a sun or a peak: each word's plate was chosen with open sky at the sightline, and the contrast check
+  measures it.
+- Generated plates taken for photographs of real places: none is named, and none shows an event.
+
+## How this film differs from the style's example
+
+It is the style's example. A new postcard film should not tell the seasons, reuse the five-act timing of 24 s, or end
+on a wide view above the clouds.

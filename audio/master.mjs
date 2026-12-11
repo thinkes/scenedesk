@@ -6,8 +6,9 @@
 // the MP4, not just the WAV, stays under it. Then the picture and the master are muxed.
 import { existsSync } from 'node:fs';
 import { rename, rm } from 'node:fs/promises';
-import { join } from 'node:path';
+import { join, resolve } from 'node:path';
 import { measureLoudness, probeDuration, runFfmpeg } from '../lib/ffmpeg.mjs';
+import { madeSources, recordMade } from '../lib/made.mjs';
 
 const fmt = (n) => (Number.isFinite(n) ? n.toFixed(1) : String(n));
 
@@ -75,7 +76,11 @@ export async function masterAndMux(film, { picture, out, comment } = {}) {
     const m = await master(film, { margin });
     const file = await mux(picture, m.out, out, { fps: film.json.fps ?? 24, comment });
     const { truePeak } = await measureLoudness(file);
-    if (truePeak <= tpMax || tries === 3) return { master: m, out: file, truePeak, tries };
+    if (truePeak <= tpMax || tries === 3) {
+      // the film itself is recorded as made from its sources, for `scenedesk status`
+      if (resolve(file) === resolve(join(film.dir, 'out', 'film.mp4'))) recordMade(film.dir, 'out/film.mp4', madeSources(film)['out/film.mp4']);
+      return { master: m, out: file, truePeak, tries };
+    }
     margin += truePeak - tpMax + 0.2;
   }
 }

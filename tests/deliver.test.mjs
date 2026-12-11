@@ -40,6 +40,21 @@ test('LISTENING.md has the hook time and every music cue', async () => {
   assert.match(text, /^- \[ \] 00:00 — the last 5 s/m);
 });
 
+test('LISTENING.md asks about each line the speech check warned of, and each it judged to sound as written', async () => {
+  tmpHome();
+  const dir = await smallFilm();
+  const film = loadFilm(dir);
+  const line = film.timeline.lines[0];
+  writeJson(join(dir, 'review', 'checks', 'speech.json'), {
+    name: 'speech', status: 'warn',
+    items: [{ line: line.id, expected: 'seventy', small: 'seventeen', medium: 'seventeen', inKeyPhrase: false }],
+    soundAlike: [{ line: line.id, expected: 'fir', heard: 'fur', gap: -1.3 }],
+  });
+  const text = readFileSync(await writeListening(loadFilm(dir)), 'utf8');
+  assert.match(text, new RegExp(`line ${line.id}: the speech check expected "seventy" and heard "seventeen"; is it said right\\?`));
+  assert.match(text, new RegExp(`line ${line.id}: written "fir", transcribed "fur", which the speech check judged to sound the same; does it\\?`));
+});
+
 test('deliver produces the package in a path with spaces, and in express mode records the gates as skipped', async () => {
   tmpHome();
   const dir = await smallFilm('a b', tmpDir('交付 a b'));

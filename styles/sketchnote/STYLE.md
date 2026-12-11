@@ -101,3 +101,15 @@ specific to this style:
   highlighter, fail. Words on the accent (a banner, a sticker) are the paper's colour.
 - The summary pull-out is a push below zero; the camera check reads it as a move, not a pan, and the framing
   check may list the page as small: that is the point of it, so say so in its `why`.
+
+## 10. Example films
+
+Read them only after your treatment is written (see docs/directing.md, "Comparing with the example").
+
+- `examples/feynman-technique-en/`: *How to Know If You Actually Understand Something*, a 74-second narrated
+  explainer in English for people who highlight books and still go blank when asked to explain. It opens on a bird
+  you can name in every language and still not know, builds the four-step test on one page as it is said, and ends
+  on Feynman's notebook of things he did not know and one blank page to try it on.
+
+It was made in one-sentence mode: no person has watched or listened to it yet. It rebuilds from its folder with
+`sh build.sh --offline`.

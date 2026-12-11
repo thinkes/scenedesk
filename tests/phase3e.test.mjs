@@ -29,6 +29,9 @@ test('scenedesk style fork creates a private user style in SCENEDESK_HOME that b
     assert.equal(forked.json.palette.accent, '#ff4d6d');
     assert.ok(listStyles().includes('midnight-brand'));
     assert.equal(loadStyle('midnight-brand').source, 'user');
+    // the example films (and their renders) stay with the base style, and the fork's guide says where they are
+    assert.equal(existsSync(join(forked.dir, 'examples')), false);
+    assert.match(readFileSync(join(forked.dir, 'STYLE.md'), 'utf8'), /a fork of `kinetic-type`; its example films are the base style's/);
 
     // Verify CLI list and show work with user styles
     let out = '';

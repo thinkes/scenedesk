@@ -1,4 +1,4 @@
-// s08 the price (l10): side by side. On the left, the fifteen dollars as a reason to stay (crossed); on the right,
+// s08 the price (l10, from "fifteen dollars"): side by side. On the left, the fifteen dollars as a reason to stay (crossed); on the right,
 // the same coin as the price of a lesson, with the bulb it bought.
 import { sideBySide } from '/@scenedesk/techniques/side-by-side/index.js';
 import { span } from './common.js';
@@ -7,7 +7,7 @@ export function draw(f) {
   const k = f.kit;
   sideBySide(k, f, {
     reveal: 'left-first',
-    p: f.between('l10@reason', 'l10.end', 'linear'),
+    p: f.between('l10@fifteen', 'l10.end', 'linear'),
     divider: 'brush',
     left: {
       title: 'a reason to stay',

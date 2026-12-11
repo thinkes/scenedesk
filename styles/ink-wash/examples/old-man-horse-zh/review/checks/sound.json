@@ -1,15 +1,8 @@
 {
   "name": "sound",
-  "status": "warn",
-  "summary": "10 sounds in the 10 s from 39.6 s: crowded",
+  "status": "pass",
+  "summary": "41 placed sound(s) in sync; 1 sting(s)",
   "items": [
-    {
-      "kind": "density",
-      "status": "warn",
-      "from": 39.57591973128995,
-      "count": 10,
-      "message": "10 sounds in the 10 s from 39.6 s: crowded"
-    },
     {
       "kind": "stings",
       "status": "pass",

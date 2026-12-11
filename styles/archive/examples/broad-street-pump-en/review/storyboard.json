@@ -4,8 +4,8 @@
    "n": 1,
    "id": "s01",
    "start": 0,
-   "end": 8.74,
-   "duration": 8.74,
+   "end": 9.43,
+   "duration": 9.43,
    "chapter": {
     "id": "c1",
     "title": "The register"
@@ -16,7 +16,7 @@
    "narration": [
     {
      "id": "l01",
-     "text": "In ten days of September 1854, cholera killed more than five hundred people on one street in London.",
+     "text": "In ten days at the turn of September 1854, cholera killed more than five hundred people in a few streets of London.",
      "continues": false
     }
    ],
@@ -31,7 +31,7 @@
       "why": "the whole place first, so the viewer knows where we are"
      },
      {
-      "t": 8.74,
+      "t": 9.43,
       "why": "then in, toward what the story is about"
      }
     ]
@@ -59,7 +59,6 @@
    "cut": null,
    "sound": {
     "paper": 3,
-    "write": 4,
     "brush": 1,
     "pen": 1
    },
@@ -70,8 +69,8 @@
   {
    "n": 2,
    "id": "s02",
-   "start": 8.74,
-   "end": 14.78,
+   "start": 9.43,
+   "end": 15.47,
    "duration": 6.04,
    "chapter": {
     "id": "c1",
@@ -95,11 +94,11 @@
     "move": "pushes in 2%",
     "why": [
      {
-      "t": 8.74,
+      "t": 9.43,
       "why": "hold on the picture while it is spoken about"
      },
      {
-      "t": 14.78,
+      "t": 15.47,
       "why": "a breath of movement so the picture is alive"
      }
     ]
@@ -108,7 +107,7 @@
     "changes": "steady",
     "why": [
      {
-      "t": 8.74,
+      "t": 9.43,
       "why": "overcast: flat and cool, nothing shines"
      }
     ]
@@ -133,8 +132,8 @@
   {
    "n": 3,
    "id": "s03",
-   "start": 14.78,
-   "end": 21.51,
+   "start": 15.47,
+   "end": 22.2,
    "duration": 6.73,
    "chapter": {
     "id": "c1",
@@ -157,11 +156,11 @@
     "move": "pans left 55 px, pushes in 4%",
     "why": [
      {
-      "t": 14.78,
+      "t": 15.47,
       "why": "just off the subject"
      },
      {
-      "t": 17.28,
+      "t": 17.97,
       "why": "the eye finds the subject and rests on it"
      }
     ]
@@ -170,11 +169,11 @@
     "changes": "changes",
     "why": [
      {
-      "t": 14.78,
+      "t": 15.47,
       "why": "the whole picture"
      },
      {
-      "t": 15.98,
+      "t": 16.67,
       "why": "the light gathers on what matters"
      }
     ]
@@ -188,7 +187,6 @@
    "cut": null,
    "sound": {
     "paper": 3,
-    "write": 2,
     "pen": 1
    },
    "music": [
@@ -198,8 +196,8 @@
   {
    "n": 4,
    "id": "s04",
-   "start": 21.51,
-   "end": 28.06,
+   "start": 22.2,
+   "end": 28.75,
    "duration": 6.55,
    "chapter": {
     "id": "c2",
@@ -222,11 +220,11 @@
     "move": "pushes in 1%",
     "why": [
      {
-      "t": 21.51,
+      "t": 22.2,
       "why": "hold on the picture while it is spoken about"
      },
      {
-      "t": 28.06,
+      "t": 28.75,
       "why": "a breath of movement so the picture is alive"
      }
     ]
@@ -235,11 +233,11 @@
     "changes": "changes",
     "why": [
      {
-      "t": 21.51,
+      "t": 22.2,
       "why": "the whole picture"
      },
      {
-      "t": 22.71,
+      "t": 23.4,
       "why": "the light gathers on what matters"
      }
     ]
@@ -260,8 +258,7 @@
     "transition:loupe-zoom": 1,
     "brush": 1,
     "tap": 1,
-    "paper": 1,
-    "write": 1
+    "paper": 1
    },
    "music": [
     "score"
@@ -270,9 +267,9 @@
   {
    "n": 5,
    "id": "s05",
-   "start": 28.06,
-   "end": 44.03,
-   "duration": 15.97,
+   "start": 28.75,
+   "end": 44.13,
+   "duration": 15.38,
    "chapter": {
     "id": "c2",
     "title": "The evidence"
@@ -283,12 +280,12 @@
    "narration": [
     {
      "id": "l05",
-     "text": "Still, the air theory only broke on two strange records. First: the Lion Brewery right on Broad Street.",
+     "text": "Still, two strange records did not fit the air theory. First: the Lion Brewery right on Broad Street.",
      "continues": false
     },
     {
      "id": "l06",
-     "text": "More than seventy workers lived beside that pump, and not one of them died. They drank boiled beer instead of pump water.",
+     "text": "More than seventy men worked beside that pump. Not one of them died. They drank boiled beer instead of pump water.",
      "continues": false
     }
    ],
@@ -299,19 +296,19 @@
     "move": "pans right 55 px, pushes in 7%",
     "why": [
      {
-      "t": 28.06,
+      "t": 28.75,
       "why": "just off the subject"
      },
      {
-      "t": 30.56,
+      "t": 31.25,
       "why": "the eye finds the subject and rests on it"
      },
      {
-      "t": 35.81,
+      "t": 36.2,
       "why": "hold on the picture while it is spoken about"
      },
      {
-      "t": 44.03,
+      "t": 44.13,
       "why": "push in a little to read the count while it is spoken"
      }
     ]
@@ -320,7 +317,7 @@
     "changes": "steady",
     "why": [
      {
-      "t": 28.06,
+      "t": 28.75,
       "why": "plain daylight: nothing to remark on"
      }
     ]
@@ -334,8 +331,8 @@
    "cut": null,
    "sound": {
     "paper": 1,
-    "write": 4,
     "tap": 7,
+    "write": 1,
     "seal": 1,
     "brush": 1
    },
@@ -346,8 +343,8 @@
   {
    "n": 6,
    "id": "s06",
-   "start": 44.03,
-   "end": 53.45,
+   "start": 44.13,
+   "end": 53.55,
    "duration": 9.42,
    "chapter": {
     "id": "c2",
@@ -370,11 +367,11 @@
     "move": "pushes in 2%",
     "why": [
      {
-      "t": 44.03,
+      "t": 44.13,
       "why": "hold on the picture while it is spoken about"
      },
      {
-      "t": 53.45,
+      "t": 53.55,
       "why": "a breath of movement so the picture is alive"
      }
     ]
@@ -383,11 +380,11 @@
     "changes": "changes",
     "why": [
      {
-      "t": 44.03,
+      "t": 44.13,
       "why": "the whole picture"
      },
      {
-      "t": 45.23,
+      "t": 45.33,
       "why": "the light gathers on what matters"
      }
     ]
@@ -401,9 +398,8 @@
    "cut": null,
    "sound": {
     "paper": 3,
-    "write": 5,
-    "tap": 3,
-    "pen": 1
+    "tap": 2,
+    "pen": 2
    },
    "music": [
     "score"
@@ -412,9 +408,9 @@
   {
    "n": 7,
    "id": "s07",
-   "start": 53.45,
-   "end": 68.25,
-   "duration": 14.8,
+   "start": 53.55,
+   "end": 68.2,
+   "duration": 14.65,
    "chapter": {
     "id": "c3",
     "title": "The handle"
@@ -425,7 +421,7 @@
    "narration": [
     {
      "id": "l08",
-     "text": "On the evening of September 7, Snow laid his map and records before the parish guardians.",
+     "text": "On the evening of September 7, Snow laid what he had found before the parish guardians.",
      "continues": false
     },
     {
@@ -441,11 +437,11 @@
     "move": "pushes in 6%",
     "why": [
      {
-      "t": 53.45,
+      "t": 53.55,
       "why": "the subject small in its world"
      },
      {
-      "t": 68.25,
+      "t": 68.2,
       "why": "in on the small thing that will matter"
      }
     ]
@@ -454,7 +450,7 @@
     "changes": "steady",
     "why": [
      {
-      "t": 53.45,
+      "t": 53.55,
       "why": "plain daylight: nothing to remark on"
      }
     ]
@@ -475,7 +471,6 @@
     "transition:light-dim": 1,
     "paper": 2,
     "tap": 2,
-    "write": 5,
     "seal": 1
    },
    "music": [
@@ -485,8 +480,8 @@
   {
    "n": 8,
    "id": "s08",
-   "start": 68.25,
-   "end": 77.26,
+   "start": 68.2,
+   "end": 77.21,
    "duration": 9.01,
    "chapter": {
     "id": "c3",
@@ -509,11 +504,11 @@
     "move": "pulls out 6%",
     "why": [
      {
-      "t": 68.25,
+      "t": 68.2,
       "why": "close on the detail, before we know what it is part of"
      },
      {
-      "t": 77.26,
+      "t": 77.21,
       "why": "pull back: now we see what it belongs to"
      }
     ]
@@ -522,7 +517,7 @@
     "changes": "steady",
     "why": [
      {
-      "t": 68.25,
+      "t": 68.2,
       "why": "plain daylight: nothing to remark on"
      }
     ]
@@ -536,8 +531,8 @@
    "cut": null,
    "sound": {
     "paper": 4,
-    "tap": 5,
-    "write": 1,
+    "tap": 3,
+    "pen": 2,
     "seal": 1
    },
    "music": [
@@ -547,10 +542,10 @@
  ],
  "summary": {
   "shots": 8,
-  "duration": 77.26,
-  "meanShot": 9.66,
+  "duration": 77.21,
+  "meanShot": 9.65,
   "shortest": 6.04,
-  "longest": 15.97,
+  "longest": 15.38,
   "sizes": {
    "wide": 3,
    "medium": 4,

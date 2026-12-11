@@ -3,7 +3,7 @@ export function draw(f) {
   const k = f.kit;
   const { w, h } = k.size;
   const s = k.safe;
-  const map = k.document({ key: 's3-map', kind: 'map', x: w * 0.5, y: h * 0.52, w: s.w * 0.72, h: s.h * 0.76, rotate: -1, title: 'SOHO · LONDON · 1854', p: f.between(0.2, 1.1) });
+  const map = k.document({ key: 's3-map', kind: 'map', x: w * 0.5, y: h * 0.52, w: s.w * 0.72, h: s.h * 0.76, rotate: -1, title: 'SOHO · LONDON · 1854', p: f.between(0, 1.1) });
   // Soho street grid + clustered death bars drawn around Broad Street (centre)
   const bars = [
     [-0.08, -0.05, 5], [-0.04, -0.02, 7], [0.02, -0.04, 8], [0.06, 0.01, 6],

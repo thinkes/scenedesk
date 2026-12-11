@@ -2,16 +2,20 @@
 // kit: graphite outlines first, then colour laid in hatching as `p` (or `colour`) goes, the way a naturalist colours
 // a drawing as they explain it. Every call needs a key; colours are tokens (leaf, water, earth …) or colour strings.
 //
-//   kit.colour({ key, shape, color, angle, gap, p, cross })   hatching inside a shape: points, { x, y, rx, ry }, { x, y, w, h }
+//   kit.colour({ key, shape, color, angle, gap, p, cross, sound })  hatching inside a shape: points, { x, y, rx, ry }, { x, y, w, h }
 //   kit.strata({ key, x, y, w, h, layers, p, labels })       a cross-section: layers [{ h, color, label, texture }] from the top
 //       texture  rock | soil | sand | water | magma | cells | plain;  p outlines (to 0.3), then colours layer by layer
-//   kit.plant({ key, x, y, h, kind, grow, roots, color, bloom })  sprout | flower | tree, growing from (x, y) as grow goes 0 → 1
-//   kit.leaf({ key, x, y, size, angle, color, p })            a leaf, its veins, then its colour
+//   kit.plant({ key, x, y, h, kind, grow, roots, color, bloom, sound })  sprout | flower | tree, growing from (x, y) as grow goes 0 → 1
+//   kit.leaf({ key, x, y, size, angle, color, p, sound })     a leaf, its veins, then its colour
 //   kit.cell({ key, x, y, r, kind, p })                       an animal or plant cell, cut open
 //   kit.cycle({ key, x, y, r, n, p, color })                  n arrows chasing round a circle: a cycle
 //   kit.note({ key, x, y, text, to, p, size, align })         a field-guide label, its leader line to `to`
-//   kit.stipple({ key, x, y, w, h, n, r, color, p })          keyed dots in a box: grains, seeds, molecules
+//   kit.stipple({ key, x, y, w, h, n, r, color, p, sound })   keyed dots in a box: grains, seeds, molecules
 //   kit.sun({ key, x, y, r, p }), kit.cloud({ key, x, y, w, rain, p }), kit.water({ key, x, y, w, h, t, p })
+//
+// A drawn thing sounds once: a plant as it starts to grow, a leaf or a patch as its colour starts, a stipple as its
+// first dot lands. `sound: null` keeps a thing quiet (all its parts) when another sound carries the moment: a count
+// beside it, the arrow it illustrates.
 import { curve, ring } from '../../../engine/runtime/lines.js';
 import { rand } from '../../../engine/runtime/random.js';
 import { bounds, hatch, tint } from './pencil.js';
@@ -23,12 +27,12 @@ const QUIET = 'pen';
 const lineFor = (kit, scale = 1) => Math.max(2, (3.2 * kit.size.h * scale) / 1080);
 const gapFor = (kit) => Math.max(2, (6 * kit.size.h) / 1080);
 
-/** Colour laid into a shape in hatching. The colouring sounds once, as it starts. */
+/** Colour laid into a shape in hatching. The colouring sounds once, as it starts (`sound: null`: quiet). */
 export function colour(kit, o = {}) {
   const { key, shape, p = 1, z = 1 } = o;
   if (!key) throw new Error('kit.colour needs a key');
   if (!shape) throw new Error('kit.colour needs a shape: points, { x, y, rx, ry } or { x, y, w, h }');
-  if (o.p !== undefined) kit.cue('colour', p, `${key}:colour`);
+  if (o.p !== undefined && o.sound !== null) kit.cue('colour', p, `${key}:colour`);
   if (p <= 0) return;
   kit.raw((ctx, haze) => hatch(ctx, shape, { color: o.color, angle: o.angle, gap: o.gap ?? gapFor(kit), p, alpha: o.alpha, cross: o.cross, key, haze, tone: o.tone }, kit.tokens), { z });
 }
@@ -138,7 +142,9 @@ export function plant(kit, o = {}) {
   const { key, x = kit.size.w / 2, y = kit.size.h * 0.7, h = kit.size.h * 0.4, kind = 'flower', z = 1 } = o;
   if (!key) throw new Error('kit.plant needs a key');
   const g = clamp01(o.grow ?? o.p ?? 1);
-  if (o.grow !== undefined || o.p !== undefined) kit.cue('brush', g, `${key}:grow`);
+  // quiet: no sound as it grows, and none from its leaves, bark or flower
+  const quiet = o.sound === null ? { sound: null } : {};
+  if ((o.grow !== undefined || o.p !== undefined) && o.sound !== null) kit.cue('brush', g, `${key}:grow`);
   if (g <= 0) return { x, y, h };
   const w = lineFor(kit);
   const leaf = o.color ?? 'leaf';
@@ -159,7 +165,7 @@ export function plant(kit, o = {}) {
     const tw = h * 0.07;
     if (th > 1) {
       const trunk = [[x - tw / 2, y], [x - tw * 0.35, y - th], [x + tw * 0.35, y - th], [x + tw / 2, y]];
-      colour(kit, { key: `${key}:bark`, shape: trunk, color: 'bark', angle: 80, p: span(g, 0.3, 0.6), z });
+      colour(kit, { key: `${key}:bark`, shape: trunk, color: 'bark', angle: 80, p: span(g, 0.3, 0.6), z, ...quiet });
       kit.stroke([[x - tw / 2, y], [x - tw * 0.35, y - th]], { key: `${key}:trunk-l`, width: w, z, sound: QUIET });
       kit.stroke([[x + tw / 2, y], [x + tw * 0.35, y - th]], { key: `${key}:trunk-r`, width: w, z, sound: QUIET });
     }
@@ -172,7 +178,7 @@ export function plant(kit, o = {}) {
         const bump = 1 + 0.12 * Math.sin(a * 7 + rand('crown', key) * 6);
         return [x + Math.cos(a) * cr * 1.15 * bump, cy + Math.sin(a) * cr * bump];
       });
-      colour(kit, { key: `${key}:leaves`, shape: crown, color: leaf, p: span(g, 0.6, 1), z });
+      colour(kit, { key: `${key}:leaves`, shape: crown, color: leaf, p: span(g, 0.6, 1), z, ...quiet });
       kit.stroke(crown, { key: `${key}:crown`, width: w, z, progress: cg < 1 ? cg : undefined, sound: QUIET });
     }
     return { x, y, h, top: { x, y: y - h } };
@@ -186,7 +192,7 @@ export function plant(kit, o = {}) {
     const lp = span(g, at * 0.6, at * 0.6 + 0.3);
     if (lp <= 0) return;
     const ly = y - h * (kind === 'sprout' ? 0.5 : 1) * at;
-    leafShape(kit, { key: `${key}:leaf${i}`, x: x + side * h * 0.02, y: ly, size: h * (kind === 'sprout' ? 0.2 : 0.16) * (0.5 + 0.5 * lp), angle: side < 0 ? -150 : -30, color: leaf, p: lp, z });
+    leafShape(kit, { key: `${key}:leaf${i}`, x: x + side * h * 0.02, y: ly, size: h * (kind === 'sprout' ? 0.2 : 0.16) * (0.5 + 0.5 * lp), angle: side < 0 ? -150 : -30, color: leaf, p: lp, z, ...quiet });
   });
   if (kind === 'flower') {
     const fp = span(g, 0.7, 1);
@@ -195,9 +201,9 @@ export function plant(kit, o = {}) {
       for (let i = 0; i < 6; i++) {
         const a = (i / 6) * Math.PI * 2;
         const r = h * 0.07 * fp;
-        colour(kit, { key: `${key}:petal${i}`, shape: { x: top[0] + Math.cos(a) * r * 1.2, y: top[1] + Math.sin(a) * r * 1.2, rx: r, ry: r * 0.6, rotate: a }, color: o.bloom ?? 'petal', p: 1, z, cross: false });
+        colour(kit, { key: `${key}:petal${i}`, shape: { x: top[0] + Math.cos(a) * r * 1.2, y: top[1] + Math.sin(a) * r * 1.2, rx: r, ry: r * 0.6, rotate: a }, color: o.bloom ?? 'petal', p: 1, z, cross: false, ...quiet });
       }
-      colour(kit, { key: `${key}:heart`, shape: { x: top[0], y: top[1], rx: h * 0.035 * fp, ry: h * 0.035 * fp }, color: 'sun', p: 1, z });
+      colour(kit, { key: `${key}:heart`, shape: { x: top[0], y: top[1], rx: h * 0.035 * fp, ry: h * 0.035 * fp }, color: 'sun', p: 1, z, ...quiet });
     }
   }
   return { x, y, h, top: { x: x - h * 0.02, y: y - h } };
@@ -210,7 +216,7 @@ export function leafShape(kit, o = {}) {
   const a = (angle * Math.PI) / 180;
   const at = (u, v) => [x + (u * Math.cos(a) - v * Math.sin(a)) * size, y + (u * Math.sin(a) + v * Math.cos(a)) * size];
   const outline = [...Array.from({ length: 13 }, (_, i) => { const u = i / 12; return at(u, -Math.sin(u * Math.PI) * 0.32); }), ...Array.from({ length: 12 }, (_, i) => { const u = 1 - (i + 1) / 12; return at(u, Math.sin(u * Math.PI) * 0.32); })];
-  colour(kit, { key: `${key}:green`, shape: outline, color: o.color ?? 'leaf', p: p < 1 ? span(p, 0.5, 1) : 1, angle: angle + 60, z });
+  colour(kit, { key: `${key}:green`, shape: outline, color: o.color ?? 'leaf', p: p < 1 ? span(p, 0.5, 1) : 1, angle: angle + 60, z, sound: o.sound });
   kit.stroke(outline, { key: `${key}:edge`, width: lineFor(kit, 0.8), z, progress: prog(p, 0, 0.5), sound: QUIET });
   if (p >= 0.5) {
     kit.stroke([at(0, 0), at(0.95, 0)], { key: `${key}:rib`, width: lineFor(kit, 0.6), z, tone: 0.8, sound: QUIET });
@@ -268,7 +274,7 @@ export function stipple(kit, o = {}) {
   for (let i = 0; i < n; i++) {
     const dp = p < 1 ? span(p, i / n, (i + 1) / n) : undefined;
     if (dp === 0) continue;
-    kit.mark('dot', { key: `${key}:${i}`, x: x + w * rand('stipple', key, i), y: y + h * rand('stipple-y', key, i), r: (o.r ?? 4) * (0.7 + 0.6 * rand('stipple-r', key, i)), color: o.color ?? 'ink', z, p: dp, sound: i === 0 ? 'tap' : QUIET });
+    kit.mark('dot', { key: `${key}:${i}`, x: x + w * rand('stipple', key, i), y: y + h * rand('stipple-y', key, i), r: (o.r ?? 4) * (0.7 + 0.6 * rand('stipple-r', key, i)), color: o.color ?? 'ink', z, p: dp, sound: i === 0 && o.sound !== null ? 'tap' : QUIET });
   }
 }
 

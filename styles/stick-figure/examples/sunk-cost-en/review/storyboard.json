@@ -345,7 +345,6 @@
    "cut": null,
    "sound": {
     "brush": 9,
-    "write": 3,
     "pen": 4
    },
    "music": [
@@ -356,8 +355,8 @@
    "n": 7,
    "id": "s07",
    "start": 41.99,
-   "end": 51.88,
-   "duration": 9.89,
+   "end": 53.58,
+   "duration": 11.59,
    "chapter": {
     "id": "c3",
     "title": "The way out"
@@ -375,11 +374,18 @@
      "id": "l09",
      "text": "Not: what have I already put in? But: if I were starting today, would I choose this?",
      "continues": false
+    },
+    {
+     "id": "l10",
+     "text": "If the answer is no, the fifteen dollars are not a reason to stay. They are the price of a lesson.",
+     "continues": false
     }
    ],
    "screen": [
     "already put in",
-    "starting today"
+    "starting today",
+    "a reason to stay",
+    "the price of a lesson"
    ],
    "camera": {
     "move": "pans right 80 px, pushes in 4%",
@@ -417,9 +423,9 @@
   {
    "n": 8,
    "id": "s08",
-   "start": 51.88,
+   "start": 53.58,
    "end": 58.6,
-   "duration": 6.72,
+   "duration": 5.02,
    "chapter": {
     "id": "c3",
     "title": "The way out"
@@ -431,18 +437,15 @@
     {
      "id": "l10",
      "text": "If the answer is no, the fifteen dollars are not a reason to stay. They are the price of a lesson.",
-     "continues": false
+     "continues": true
     }
    ],
-   "screen": [
-    "a reason to stay",
-    "the price of a lesson"
-   ],
+   "screen": [],
    "camera": {
     "move": "pushes in 1%",
     "why": [
      {
-      "t": 51.88,
+      "t": 53.58,
       "why": "hold on the picture while it is spoken about"
      },
      {
@@ -598,8 +601,8 @@
   "shots": 10,
   "duration": 70.98,
   "meanShot": 7.1,
-  "shortest": 5.37,
-  "longest": 9.89,
+  "shortest": 5.02,
+  "longest": 11.59,
   "sizes": {
    "wide": 6,
    "medium": 4

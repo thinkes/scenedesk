@@ -1,9 +1,9 @@
-# The Ticket You Already Paid For — treatment
+# Treatment — The Ticket You Already Paid For
 
 Made in one-sentence mode: no person has read, watched or listened to this film yet. Every gate is recorded as
 skipped in `review/gates.json`.
 
-## The topic
+## Topic cards or brief
 
 | Field | |
 |---|---|
@@ -13,32 +13,69 @@ skipped in `review/gates.json`.
 | Why now | Everyone has sat through a bad film, kept a failing project going or stayed in a job for the years already spent; the habit is old enough to have a name. |
 | Hook | "You paid fifteen dollars for a movie ticket. Twenty minutes in, you know the movie is bad." |
 | Pictures | all drawn in code: one person, a cinema row, coins, clocks, a rising line, a map of three words, a long road |
-| Facts | the *sunk cost fallacy* is the name behavioural economists give to letting past, unrecoverable spending decide a present choice; the *Concorde fallacy* is the same error, named after the supersonic airliner that the British and French governments kept funding after it was clear it would not recover its costs (Arkes and Ayton, "The sunk cost and Concorde effects: are humans less rational than lower animals?", *Psychological Bulletin*, 1999) |
+| Facts | the *sunk cost fallacy*, and the *Concorde fallacy* (see Facts and sources) |
 | Risks | the film does not say every past investment should be abandoned (it asks one question, not for quitting); the Concorde is told as a government decision, with no figures; the fifteen dollars is an illustration, not a statistic |
 
-## The audience
+## Logline
 
-English speakers who have heard the phrase "sunk cost" and could not say what it means, watching on a phone. They
-should understand the one question that undoes the trap: *if I were starting today, would I choose this?* They should
-feel the small ache of the fifteen dollars first, then a release when the question makes the money stop being a
-reason.
+She paid fifteen dollars for a film that is bad, and stays so as not to waste them; one question, *if I were starting
+today, would I choose this?*, turns the money from a reason to stay into the price of a lesson, and she walks out.
 
-## Three structures
+## Audience: understand / feel
 
-1. **A definition first**: "The sunk cost fallacy is…", then examples. The cliché of every explainer, and the
-   viewer has left before the example arrives.
+English speakers who have heard the phrase "sunk cost" and could not say what it means, watching on a phone.
+
+- **Understand:** the one question that undoes the trap: *if I were starting today, would I choose this?*
+- **Feel:** the small ache of the fifteen dollars first, then a release when the question makes the money stop being
+  a reason.
+
+## Candidate structures (three)
+
+1. **A definition first**: "The sunk cost fallacy is…", then examples. The cliché of every explainer, and the viewer
+   has left before the example arrives.
 2. **A list of tips** at the end (three ways to avoid it). A list is not a change; the film would become a leaflet.
-3. **One small story, then the idea, then the story again with a different ending** (chosen). The ticket opens the
-   film and the same person closes it, standing up. The idea sits in the middle, with its one big example
-   (the Concorde), and the way out is a single question that the last scene then answers by walking out.
+3. **One small story, then the idea, then the story again with a different ending.**
 
-## References
+## Chosen structure and why
 
-- The napkin-sketch explainers of whiteboard animators: one idea, one marker, no decoration. Take the pace of an
-  idea being drawn as it is said; not the hand cursor and not a separate drawing for every noun.
-- *Thinking, Fast and Slow* (Kahneman), the chapter on sunk costs: the question "would I enter this today?" is the
-  test. Take the question; not the lab results.
-- Picture-book endings that repeat the opening with one thing changed. Take the echo; not the moral.
+The third. The ticket opens the film and the same person closes it, standing up. The idea sits in the middle, with
+its one big example (the Concorde), and the way out is a single question that the last scene then answers by walking
+out. The ending shows the change instead of stating a lesson.
+
+## Beat sheet and time budget
+
+| Beat | Time | Lines | Question, *but* or *therefore* | The viewer feels |
+|---|---|---|---|---|
+| The ticket | 0.5–9.6 s | l01–l02 | fifteen dollars, a bad film: what do you do? Most people stay | the small ache |
+| The pull | 9.8–20.3 s | l03–l04 | not for the film, for the money; *but* the money is gone either way, and staying adds two hours | a jolt |
+| The name | 21.1–41.2 s | l05–l07 | it has a name; governments do it too (the Concorde); *therefore* the more we spend, the more we spend | recognition, then scale |
+| The question | 42.0–58.0 s | l08–l10 | the way out: would I choose this today? If not, the money is the price of a lesson | release |
+| The exit | 58.6–71.0 s | l11–l12 | she walks out into the evening: what you do next is still yours | lightness |
+
+71.0 s in all; the voice speaks for 63.1 s, so 7.9 s (11%) is without voice: held beats after the bill (l04), the
+loop (l07) and the walk out (l11), before the last line.
+
+## First image, last image
+
+First: a wide cinema, one person in a seat before the screen, drawn on as the first line starts. Last: the same
+person, small on a long road toward the sun at dusk, the last line written on the empty paper above her. Seated in
+the first, walking in the last.
+
+## Voice
+
+A calm, slightly wry storyteller (here the system voice Daniel at rate 140, a little slower than the other
+explainers, standing in for the channel's narrator), talking to one person. The weight falls on the marked phrases:
+*you know the movie is bad*, *throwing the fifteen dollars away*, *two more hours*, *So we spend more*, *would I
+choose this*, *the next two hours are hers*. It slows into the held beats: 0.8 s after the bill and after the loop,
+1.2 s before the last line.
+
+## References: learn / do not take
+
+- **The napkin-sketch explainers of whiteboard animators:** one idea, one marker, no decoration. Take the pace of an
+  idea being drawn as it is said; not the hand cursor, and not a separate drawing for every noun.
+- ***Thinking, Fast and Slow* (Kahneman), on sunk costs:** the question "would I enter this today?" is the test. Take
+  the question; not the lab results.
+- **Picture-book endings that repeat the opening with one thing changed:** take the echo; not the moral.
 
 ## Style and techniques
 
@@ -70,9 +107,19 @@ no stings.
 
 ## Music plan
 
-Composed in code (`music compose`, mood **bright**): a light, even pulse that stays under the voice and drops
-out for the held beat before the last line. The music means *an ordinary day, taken back*: it is warm without being
+Composed in code (`music compose`, mood **bright**): a light, even pulse that stays under the voice and drops out
+for the held beat before the last line. The music means *an ordinary day, taken back*: it is warm without being
 cheerful, because the film is about a small loss, not a joke.
+
+## Facts and sources
+
+- The *sunk cost fallacy* is the name behavioural economists give to letting past, unrecoverable spending decide a
+  present choice.
+- The *Concorde fallacy* is the same error, named after the supersonic airliner that the British and French
+  governments kept funding after it was clear it would not recover its costs (Arkes and Ayton, "The sunk cost and
+  Concorde effects: are humans less rational than lower animals?", *Psychological Bulletin*, 1999). The film gives no
+  figures for it.
+- The fifteen dollars and the two hours are an illustration, not a statistic.
 
 ## Risks
 
@@ -81,10 +128,10 @@ cheerful, because the film is about a small loss, not a joke.
   question, and the film never says "quit".
 - A system voice is flat; it is the free path, and `scenedesk voice` can replace it.
 
-## How this film differs from the style's other example
+## How this film differs from the style's example
 
-There is none yet; this is the first example of the style, so it is compared with the ink-wash film instead:
-different structure (a story, an idea, the story again; not three verdicts), a different opening (a question put to
-the viewer, not a scene), a different signature shot (a long line that climbs; the old man's frozen fall), a camera
-that mostly holds, music that is a pulse not a drone, and an ending that echoes the opening rather than closing on
-the saying.
+It is the style's example. A new stick-figure film should not open on a purchase regretted, use a line that climbs
+for its big example, or end with the person walking away down a road. When it was made it was compared with the
+ink-wash fable: a story, an idea and the story again (not three verdicts), a question put to the viewer (not a
+scene), a camera that mostly holds, a pulse rather than a drone, and an ending that echoes the opening rather than
+closing on a saying.

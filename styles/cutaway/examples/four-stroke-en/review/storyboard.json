@@ -4,8 +4,8 @@
    "n": 1,
    "id": "s01",
    "start": 0,
-   "end": 16.6,
-   "duration": 16.6,
+   "end": 16.59,
+   "duration": 16.59,
    "chapter": {
     "id": "c1",
     "title": "One stroke in four"
@@ -21,7 +21,7 @@
     },
     {
      "id": "l02",
-     "text": "In 1876, Nikolaus Otto solved how to make that single spark run smoothly. Cut the cylinder open to watch.",
+     "text": "In 1876, Nikolaus Otto built the first practical engine to run on that cycle. Cut the cylinder open to watch.",
      "continues": false
     }
    ],
@@ -36,7 +36,7 @@
       "why": "the whole place first, so the viewer knows where we are"
      },
      {
-      "t": 16.6,
+      "t": 16.59,
       "why": "then in, toward what the story is about"
      }
     ]
@@ -69,8 +69,8 @@
   {
    "n": 2,
    "id": "s02",
-   "start": 16.6,
-   "end": 25.07,
+   "start": 16.59,
+   "end": 25.06,
    "duration": 8.47,
    "chapter": {
     "id": "c1",
@@ -94,11 +94,11 @@
     "move": "pushes in 2%",
     "why": [
      {
-      "t": 16.6,
+      "t": 16.59,
       "why": "hold on the picture while it is spoken about"
      },
      {
-      "t": 25.07,
+      "t": 25.06,
       "why": "a breath of movement so the picture is alive"
      }
     ]
@@ -107,7 +107,7 @@
     "changes": "steady",
     "why": [
      {
-      "t": 16.6,
+      "t": 16.59,
       "why": "plain daylight: nothing to remark on"
      }
     ]
@@ -138,8 +138,8 @@
   {
    "n": 3,
    "id": "s03",
-   "start": 25.07,
-   "end": 32.02,
+   "start": 25.06,
+   "end": 32.01,
    "duration": 6.95,
    "chapter": {
     "id": "c2",
@@ -162,11 +162,11 @@
     "move": "pans left 50 px, pushes in 4%",
     "why": [
      {
-      "t": 25.07,
+      "t": 25.06,
       "why": "just off the subject"
      },
      {
-      "t": 27.57,
+      "t": 27.56,
       "why": "the eye finds the subject and rests on it"
      }
     ]
@@ -175,7 +175,7 @@
     "changes": "steady",
     "why": [
      {
-      "t": 25.07,
+      "t": 25.06,
       "why": "plain daylight: nothing to remark on"
      }
     ]
@@ -199,9 +199,9 @@
   {
    "n": 4,
    "id": "s04",
-   "start": 32.02,
-   "end": 46.78,
-   "duration": 14.76,
+   "start": 32.01,
+   "end": 46.48,
+   "duration": 14.47,
    "chapter": {
     "id": "c2",
     "title": "The four strokes"
@@ -217,7 +217,7 @@
     },
     {
      "id": "l06",
-     "text": "Stroke four, exhaust: the exhaust valve opens and the piston pushes the hot spent gas out.",
+     "text": "Stroke four, exhaust: the exhaust valve opens and the piston pushes the burnt gas out.",
      "continues": false
     }
    ],
@@ -230,11 +230,11 @@
     "move": "pushes in 2%",
     "why": [
      {
-      "t": 32.02,
+      "t": 32.01,
       "why": "hold on the picture while it is spoken about"
      },
      {
-      "t": 46.78,
+      "t": 46.48,
       "why": "a breath of movement so the picture is alive"
      }
     ]
@@ -243,11 +243,11 @@
     "changes": "changes",
     "why": [
      {
-      "t": 32.02,
+      "t": 32.01,
       "why": "the whole picture"
      },
      {
-      "t": 33.22,
+      "t": 33.21,
       "why": "the light gathers on what matters"
      }
     ]
@@ -271,8 +271,8 @@
   {
    "n": 5,
    "id": "s05",
-   "start": 46.78,
-   "end": 55.7,
+   "start": 46.48,
+   "end": 55.4,
    "duration": 8.92,
    "chapter": {
     "id": "c2",
@@ -295,11 +295,11 @@
     "move": "pans left 38 px, tilts down 22 px, pushes in 6%",
     "why": [
      {
-      "t": 46.78,
+      "t": 46.48,
       "why": "the subject small in its world"
      },
      {
-      "t": 55.7,
+      "t": 55.4,
       "why": "in on the small thing that will matter"
      }
     ]
@@ -308,7 +308,7 @@
     "changes": "steady",
     "why": [
      {
-      "t": 46.78,
+      "t": 46.48,
       "why": "plain daylight: nothing to remark on"
      }
     ]
@@ -338,8 +338,8 @@
   {
    "n": 6,
    "id": "s06",
-   "start": 55.7,
-   "end": 63.65,
+   "start": 55.4,
+   "end": 63.35,
    "duration": 7.95,
    "chapter": {
     "id": "c3",
@@ -366,11 +366,11 @@
     "move": "pushes in 2%",
     "why": [
      {
-      "t": 55.7,
+      "t": 55.4,
       "why": "hold on the picture while it is spoken about"
      },
      {
-      "t": 63.65,
+      "t": 63.35,
       "why": "a breath of movement so the picture is alive"
      }
     ]
@@ -379,7 +379,7 @@
     "changes": "steady",
     "why": [
      {
-      "t": 55.7,
+      "t": 55.4,
       "why": "plain daylight: nothing to remark on"
      }
     ]
@@ -403,8 +403,8 @@
   {
    "n": 7,
    "id": "s07",
-   "start": 63.65,
-   "end": 72.1,
+   "start": 63.35,
+   "end": 71.8,
    "duration": 8.45,
    "chapter": {
     "id": "c3",
@@ -427,11 +427,11 @@
     "move": "pans right 50 px, pushes in 4%",
     "why": [
      {
-      "t": 63.65,
+      "t": 63.35,
       "why": "just off the subject"
      },
      {
-      "t": 66.15,
+      "t": 65.85,
       "why": "the eye finds the subject and rests on it"
      }
     ]
@@ -440,7 +440,7 @@
     "changes": "steady",
     "why": [
      {
-      "t": 63.65,
+      "t": 63.35,
       "why": "plain daylight: nothing to remark on"
      }
     ]
@@ -465,8 +465,8 @@
   {
    "n": 8,
    "id": "s08",
-   "start": 72.1,
-   "end": 80.47,
+   "start": 71.8,
+   "end": 80.17,
    "duration": 8.37,
    "chapter": {
     "id": "c3",
@@ -489,11 +489,11 @@
     "move": "tilts up 4 px, pulls out 6%",
     "why": [
      {
-      "t": 72.1,
+      "t": 71.8,
       "why": "close on the detail, before we know what it is part of"
      },
      {
-      "t": 80.47,
+      "t": 80.17,
       "why": "pull back: now we see what it belongs to"
      }
     ]
@@ -502,7 +502,7 @@
     "changes": "steady",
     "why": [
      {
-      "t": 72.1,
+      "t": 71.8,
       "why": "plain daylight: nothing to remark on"
      }
     ]
@@ -524,10 +524,10 @@
  ],
  "summary": {
   "shots": 8,
-  "duration": 80.47,
-  "meanShot": 10.06,
+  "duration": 80.17,
+  "meanShot": 10.02,
   "shortest": 6.95,
-  "longest": 16.6,
+  "longest": 16.59,
   "sizes": {
    "wide": 3,
    "medium": 4,
@@ -537,7 +537,7 @@
    "high": 8
   },
   "transitions": 2,
-  "transitionsPerMinute": 1.49,
+  "transitionsPerMinute": 1.5,
   "unnarrated": [],
   "unreasoned": []
  }

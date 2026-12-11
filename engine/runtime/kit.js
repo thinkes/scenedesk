@@ -10,7 +10,7 @@
 //   kit.camera                  { state, project(z) }, read-only
 //   kit.light                   the light state, read-only
 //   kit.stroke(points, { width, tone, progress, dry, key, z, color, sound })
-//   kit.text(id, str, { x, y, size, role, align, family, z, color, alpha, reveal, p, weight, maxWidth, vertical, flow, rotate })
+//   kit.text(id, str, { x, y, size, role, align, family, z, color, alpha, reveal, p, sound, weight, maxWidth, vertical, flow, rotate })
 //     vertical: true writes a CJK column, one character under the next; its `write` reveal then runs down the
 //     column (flow 'down'; 'across' otherwise). Several columns are several calls, laid out right to left.
 //   kit.asset(name, { x, y, h, w, alpha, reveal, p, key, pose, z, flip, anchor, rotate })
@@ -129,7 +129,9 @@ export function createKit(painter, env) {
     text(id, str, opts = {}) {
       calls++;
       const p = opts.p;
-      if (opts.reveal && opts.reveal !== 'none') report('write', p, `text:${id}`);
+      // a revealed text sounds as it is written; `sound` names another cue, and `sound: null` keeps it silent (a word
+      // that is part of a thing already heard, such as a node's name or a document's second line)
+      if (opts.reveal && opts.reveal !== 'none' && opts.sound !== null) report(opts.sound ?? 'write', p, `text:${id}`);
       if (mode === 'events') return null;
       const z = opts.z ?? 1;
       const role = opts.role ?? 'label';

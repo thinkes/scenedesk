@@ -151,6 +151,16 @@ test('a composed score knows the timeline it was made to: a moved line, a new mo
   assert.notEqual(scoreBasis(moved, 'calm', 7), basis);
   assert.notEqual(scoreBasis(tl, 'wonder', 7), basis);
   assert.notEqual(scoreBasis(tl, 'calm', 8), basis);
+  // a step the music rings on, moved, is another basis; a mark the music does not follow is not
+  const stepped = { ...structuredClone(tl), marks: [{ kind: 'step', name: 'milestone-1989', start: 9.12, end: 9.77 }] };
+  const steppedBasis = scoreBasis(stepped, 'calm', 7);
+  assert.notEqual(steppedBasis, basis);
+  const later = structuredClone(stepped);
+  later.marks[0].start = 10.99;
+  assert.notEqual(scoreBasis(later, 'calm', 7), steppedBasis);
+  const hooked = structuredClone(stepped);
+  hooked.marks.push({ kind: 'hook', phrase: 'one street', start: 0.5, end: 2 });
+  assert.equal(scoreBasis(hooked, 'calm', 7), steppedBasis);
 });
 
 test('a composed score: the timeline’s length, one section per chapter, the same for the same seed', () => {

@@ -131,12 +131,14 @@ export function document(kit, o = {}) {
   // the words that matter, typed on the document; and its title across the top
   const size = o.size ?? Math.min(h * 0.07, kit.size.h * 0.045);
   if (o.title) kit.text(`${key}:title`, o.title, { x: at(0, -h / 2 + m + size * 0.6)[0], y: at(0, -h / 2 + m + size * 0.6)[1], size: size * 1.15, role: 'label', align: 'center', rotate: pl.angle, z, alpha, weight: 700 });
-  // `typed` (0 → 1) types the lines one after another
+  // `typed` (0 → 1) types the lines one after another. The document sounds once: as it lands, when it is laid in this
+  // shot (its typing is part of that movement), or as its first line starts, when it was already lying there
   const text = [].concat(o.text ?? []);
+  const typingHeard = o.p === undefined;
   for (const [i, line] of text.entries()) {
     const [tx, ty] = at(-w / 2 + m, -h / 2 + m + h * 0.2 + i * size * 1.5);
     const typing = o.typed !== undefined && o.typed < 1;
-    kit.text(`${key}:t${i}`, line, { x: tx, y: ty, size, role: 'label', align: 'left', rotate: pl.angle, z, alpha, reveal: typing ? 'write' : undefined, p: typing ? clamp01(o.typed * text.length - i) : undefined });
+    kit.text(`${key}:t${i}`, line, { x: tx, y: ty, size, role: 'label', align: 'left', rotate: pl.angle, z, alpha, reveal: typing ? 'write' : undefined, sound: i === 0 && typingHeard ? undefined : null, p: typing ? clamp01(o.typed * text.length - i) : undefined });
   }
   return { x: pl.cx, y: pl.cy, w, h, angle: pl.angle, at };
 }

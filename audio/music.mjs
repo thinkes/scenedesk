@@ -89,9 +89,12 @@ async function saveCue(film, cue, licence) {
   await writeFile(join(dir, 'licenses.json'), `${JSON.stringify(licences, null, 2)}\n`);
 }
 
+const SCORE_MARKS = new Set(['pause', 'phase', 'portal', 'step']);
+
 /**
- * What a composed score was made to: the timeline's length, lines, chapters and beat grid, with the mood and the
- * seed. A build composes the score again when this changes (a line said again moves what follows it).
+ * What a composed score was made to: the timeline's length, lines, chapters, beat grid and the marks the music
+ * follows, with the mood and the seed. A build composes the score again when this changes (a line said again moves
+ * what follows it; a milestone moved in the data moves its chime).
  */
 export function scoreBasis(timeline, mood, seed, world = 'pentatonic') {
   return sha256(canonicalJson({
@@ -99,7 +102,9 @@ export function scoreBasis(timeline, mood, seed, world = 'pentatonic') {
     lines: (timeline.lines ?? []).map((l) => [l.id, l.start, l.end, l.chapter ?? null]),
     chapters: (timeline.chapters ?? []).map((c) => [c.id, c.start, c.end]),
     grid: [timeline.bpm ?? null, timeline.beatsPerBar ?? null, timeline.beats ?? null],
-    marks: (timeline.marks ?? []).filter((m) => m.kind === 'pause').map((m) => [m.start, m.end]),
+    // the marks a world follows: a pause (silence), a phase (an act of the anthem), a portal or a step (the arc and
+    // the chimes of chrono-pulse); a pause keeps its old form, so a score composed before steps counted stays valid
+    marks: (timeline.marks ?? []).filter((m) => SCORE_MARKS.has(m.kind)).map((m) => (m.kind === 'pause' ? [m.start, m.end] : [m.kind, m.name ?? null, m.start, m.end])),
     mood,
     world,
     seed,

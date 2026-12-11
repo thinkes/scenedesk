@@ -4,7 +4,7 @@ export function draw(f) {
   const { w, h } = k.size;
   const s = k.safe;
   const u = h / 1080;
-  k.titleBlock({ key: 's1-tb', title: 'Four-Stroke Cycle', sub: 'Otto, 1876 · Section A–A', n: '1/4', w: s.w * 0.36, p: f.between(0.35, 1.5) });
+  k.titleBlock({ key: 's1-tb', title: 'Four-Stroke Cycle', sub: 'Otto cycle · Section A–A', n: '1/4', w: s.w * 0.36, p: f.between(0.35, 1.5) });
   const m = k.machine({
     key: 's1-eng', x: w * 0.48, y: h * 0.58, scale: u * 2.5, yaw: -28, pitch: 20,
     p: f.between(0.4, 2.8), cut: f.between(10.8, 12.8), hidden: true,

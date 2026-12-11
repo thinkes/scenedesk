@@ -3,7 +3,7 @@ export function draw(f) {
   const k = f.kit;
   const { w, h } = k.size;
   const s = k.safe;
-  const map = k.document({ key: 's6-map', kind: 'map', x: w * 0.28, y: h * 0.52, w: s.w * 0.36, h: s.h * 0.58, rotate: -2, title: 'BROAD ST. PUMP', p: f.between(0.2, 1.0) });
+  const map = k.document({ key: 's6-map', kind: 'map', x: w * 0.28, y: h * 0.52, w: s.w * 0.36, h: s.h * 0.58, rotate: -2, title: 'BROAD ST. PUMP', p: f.between(0, 1.0) });
   const rec = k.document({
     key: 's6-rec', kind: 'letter', x: w * 0.72, y: h * 0.5, w: s.w * 0.38, h: s.h * 0.62, rotate: 2,
     title: 'HAMPSTEAD · 2 SEP 1854',

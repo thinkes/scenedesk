@@ -5,6 +5,7 @@ import { mkdir } from 'node:fs/promises';
 import { dirname, join, resolve } from 'node:path';
 import { withFilmPage } from '../../engine/render/open.mjs';
 import { loadFilm } from '../../lib/film.mjs';
+import { madeSources, recordMade } from '../../lib/made.mjs';
 import { command, UsageError } from '../command.mjs';
 
 const USAGE = 'usage: scenedesk still <film> --at <seconds|anchor>[,…] [--out file.png | --dir folder] [--raster gpu|software]';
@@ -32,5 +33,7 @@ export const run = command('still', USAGE, { positionals: [1, 1], options: { at:
       stdout.write(`${t.toFixed(3)} s → ${file}\n`);
     }
   }, { raster: values.raster });
+  // frames looked at where the film keeps them count, for `scenedesk status`, as made from these shots
+  if (!values.out && !values.dir) recordMade(film.dir, 'review/stills', madeSources(film)['review/stills']);
   return 0;
 });

@@ -17,7 +17,7 @@ export function draw(f) {
     size,
     text: LINES,
     typed: f.between(1.2, 5.0),
-    p: f.between(0.2, 1.1),
+    p: f.between(0, 1.1),
   });
   // 7 dots (10 workers each), 0 highlighted in red: counted from "seventy", the label written on "not one of them died"
   countGrid(k, f, {

@@ -4,8 +4,11 @@ import { pageFactsFor } from './page.mjs';
 
 const JUMP_THRESHOLD = 0.55; // fraction of frame diagonal
 
-function subjectCenter(frame, textSamples, textHz) {
-  const assets = (frame?.assets ?? []).filter((a) => typeof a.x === 'number' && typeof a.y === 'number'); // measured ones
+/** Whether a box's centre is inside the frame: a picture or a word still sliding in from outside is not yet seen. */
+const inFrame = (x, y, w, h, size) => x + w / 2 >= 0 && x + w / 2 <= size.w && y + h / 2 >= 0 && y + h / 2 <= size.h;
+
+function subjectCenter(frame, textSamples, textHz, size = { w: 1920, h: 1080 }) {
+  const assets = (frame?.assets ?? []).filter((a) => typeof a.x === 'number' && typeof a.y === 'number' && inFrame(a.x, a.y, a.w ?? 0, a.h ?? 0, size)); // measured, and on screen
   if (assets.length > 0) {
     let best = assets[0];
     let bestArea = (best.w ?? 0) * (best.h ?? 0);
@@ -32,7 +35,9 @@ function subjectCenter(frame, textSamples, textHz) {
         sample = s;
       }
     }
-    const items = bestDiff <= tol ? (sample?.items ?? []).filter((it) => it.role !== 'subtitle' && it.box) : [];
+    // the words a viewer can see: not subtitles, not invisible, not still outside the frame
+    const seen = (it) => it.role !== 'subtitle' && it.box && (it.alpha ?? 1) > 0.05 && inFrame(it.box.x, it.box.y, it.box.w, it.box.h, size);
+    const items = bestDiff <= tol ? (sample?.items ?? []).filter(seen) : [];
     if (items.length > 0) {
       let best = items[0];
       for (const it of items.slice(1)) {
@@ -61,8 +66,8 @@ export function eyeTraceCheck(film, facts) {
     if ((b.cut ?? tr)?.means === 'contrast') continue;
     const before = [...(facts.frames ?? [])].reverse().find((f) => f.shot === a.id);
     const after = (facts.frames ?? []).find((f) => f.shot === b.id);
-    const ca = subjectCenter(before, facts.texts, facts.textHz);
-    const cb = subjectCenter(after, facts.texts, facts.textHz);
+    const ca = subjectCenter(before, facts.texts, facts.textHz, size);
+    const cb = subjectCenter(after, facts.texts, facts.textHz, size);
     if (!ca || !cb) continue;
     checked++;
     const jump = Math.hypot(cb.x - ca.x, cb.y - ca.y) / diag;

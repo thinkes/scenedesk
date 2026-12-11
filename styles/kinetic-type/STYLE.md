@@ -72,6 +72,7 @@ for its entrance:
 | `kit.pill({ key, text, x, y, fill, color, p })` | a rounded badge or button |
 | `kit.rule({ key, x, y, w, color, p })` | a hairline rule drawn across |
 | `kit.cta({ key, title, action, url, x, y, p })` | the closing lockup: the brand, the action, where |
+| `kit.stomp({ key, text, theme, accentBar, p })` | one word filling the board on one beat, the board dark, light or the accent (`theme`) |
 
 The shared techniques work here: side by side (two claims, or before and after), counting (a share of a whole) and the
 relationship map. The commercial recipes fit this style best: `hero-reveal`, `problem-solution`, `proof-number`,
@@ -101,9 +102,10 @@ style they bite here:
 
 Read them only after your treatment is written (see docs/directing.md, "Comparing with the example").
 
-- `examples/scenedesk-spot/`: *One Sentence In*, a 20-second voiceless spot for scenedesk itself, cut on a 120-beat
-  grid: a week of film-making struck out in three beats, the one sentence that replaces it, three numbers anyone can
-  check in this repository, and the lockup with the one thing to do.
+- `examples/scenedesk-spot/`: *One Sentence In*, a 23-second voiceless spot for scenedesk itself, cut on a 126-beat
+  grid: a film-maker's call and a promise in three pairs of words, the chores it does away with, two numbers anyone
+  can count in this repository, a silence that asks the doubter's question, eight beats that answer it, and the
+  lockup.
 
 It was made in one-sentence mode: no person has watched it yet. It rebuilds from its folder with
 `sh build.sh --offline`.

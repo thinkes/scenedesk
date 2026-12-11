@@ -19,3 +19,6 @@
 | flashes | pass | no more than three flashes in any second |
 | cover | pass | the cover is inside the safe area in 16:9 |
 | speech | info | no narration to check yet |
+| layout | pass | 5 text(s), each inside the frame, none on another |
+| story | info | no narration: a voiceless film is told by its pictures |
+| stillness | pass | the picture never stands still for more than 3 s before the last image |

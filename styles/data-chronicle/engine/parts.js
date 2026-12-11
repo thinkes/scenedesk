@@ -3,10 +3,10 @@
 //   barRace      silky 30fps horizontal bar chart race with smooth ranks, dynamic ticks, region legend,
 //                giant watermark year, live aggregate counter, milestone ticker & lead-change glow
 //   bumpChart    animated cubic-bezier rank-trajectory ribbons (perfect for Act III rise/fall recap!)
-//   bubbleDrift  Hans Rosling 2D quadrant bubble drift with glowing motion trails
+//   bubbleDrift  2D quadrant bubble drift (two axes, area, time) with glowing motion trails
 //   streamShare  100% stacked composition stream flow over time
 import { fontString } from '../../../engine/runtime/text.js';
-import { dynamicTicks, formatParts, formatValue, smoothRankingAtYear, snapshotAtYear, valueAtYear } from './series.js';
+import { dynamicTicks, formatParts, formatValue, interpolatedYear, interpolationNote, smoothRankingAtYear, snapshotAtYear, valueAtYear } from './series.js';
 
 const clamp01 = (x) => (x <= 0 ? 0 : x >= 1 ? 1 : x);
 const easeOutCubic = (t) => 1 - (1 - clamp01(t)) ** 3;
@@ -94,24 +94,33 @@ function fillTabular(ctx, str, x, y, align = 'left') {
 }
 
 /** Draw a numeric value with uniform tabular Barlow digits + localized CJK unit, preventing horizontal jitter. */
-function drawNumberUnit(ctx, parts, x, y, { numSize, unitSize, familyNum, familyText, color, align = 'left', weight = 600 }) {
+// A number and its unit; `prefix` (约, ~) goes before the number in the text face, marking an estimate.
+function drawNumberUnit(ctx, parts, x, y, { numSize, unitSize, familyNum, familyText, color, align = 'left', weight = 600, prefix = '' }) {
   ctx.save();
   ctx.fillStyle = color;
   ctx.textBaseline = 'middle';
+  const textFont = fontString(unitSize ?? Math.round(numSize * 0.84), familyText, 500);
+  ctx.font = textFont;
+  const pw = prefix ? ctx.measureText(prefix).width + Math.round(numSize * 0.12) : 0;
   ctx.font = fontString(numSize, familyNum, weight);
   const { w: nw } = measureTabular(ctx, parts.num);
   const gap = parts.unit ? Math.round(numSize * 0.22) : 0;
-  ctx.font = fontString(unitSize ?? Math.round(numSize * 0.84), familyText, 500);
+  ctx.font = textFont;
   const uw = parts.unit ? ctx.measureText(parts.unit).width : 0;
-  const totalW = nw + gap + uw;
+  const totalW = pw + nw + gap + uw;
   const startX = align === 'right' ? x - totalW : align === 'center' ? x - totalW / 2 : x;
 
+  if (prefix) {
+    ctx.textAlign = 'left';
+    ctx.font = textFont;
+    ctx.fillText(prefix, startX, y + 1);
+  }
   ctx.font = fontString(numSize, familyNum, weight);
-  fillTabular(ctx, parts.num, startX, y, 'left');
+  fillTabular(ctx, parts.num, startX + pw, y, 'left');
   if (parts.unit) {
     ctx.textAlign = 'left';
-    ctx.font = fontString(unitSize ?? Math.round(numSize * 0.84), familyText, 500);
-    ctx.fillText(parts.unit, startX + nw + gap, y + 1);
+    ctx.font = textFont;
+    ctx.fillText(parts.unit, startX + pw + nw + gap, y + 1);
   }
   ctx.restore();
   return totalW;
@@ -391,6 +400,10 @@ export function barRace(kit, o = {}) {
   const totalVal = data.totals
     ? valueAtYear(data.years, data.totals, year, 'log')
     : rows.reduce((acc, r) => acc + r.value, 0);
+  // Between data years more than a year apart the values are interpolated, not data: they are marked as estimates,
+  // and the source line names those years, so no number on screen passes for a statistic it is not.
+  const estimate = interpolatedYear(data.years, year) ? (lang === 'zh' ? '约' : '~') : '';
+  const gapNote = interpolationNote(data.years, lang);
 
   kit.raw((ctx) => {
     ctx.save();
@@ -505,7 +518,7 @@ export function barRace(kit, o = {}) {
     // Live total readout right beneath watermark year (crisp tabular Barlow digits + localized label/unit)
     const totPrefix = data.totalLabel ?? (lang === 'zh' ? '合计' : 'Total');
     const totParts = formatParts(totalVal, { unit: data.unit ?? '', lang, compactWan: true });
-    const totalLabel = `${totPrefix}  ${totParts.num}${totParts.unit ? ` ${totParts.unit}` : ''}`;
+    const totalLabel = `${totPrefix}  ${estimate}${totParts.num}${totParts.unit ? ` ${totParts.unit}` : ''}`;
     const totS = Math.round(h * 0.026);
     const totNumS = Math.round(h * 0.032);
     ctx.font = fontString(totS, familyTitle, 600);
@@ -514,7 +527,8 @@ export function barRace(kit, o = {}) {
     const numW = ctx.measureText(totParts.num).width;
     ctx.font = fontString(totS, familyTitle, 500);
     const uniW = totParts.unit ? ctx.measureText(` ${totParts.unit}`).width : 0;
-    const totW = preW + numW + uniW;
+    const estW = estimate ? ctx.measureText(estimate).width + Math.round(totNumS * 0.12) : 0;
+    const totW = preW + estW + numW + uniW;
     const totY = h * 0.842;
     logText(ctx, 'br-total', totalLabel, yrX - totW, totY - totNumS * 0.55, totW, totNumS * 1.1, totS, 'label', '#e2e8f0', familyTitle, 1);
     if (!isHidden('br-total') && !loggingOnly) {
@@ -527,6 +541,7 @@ export function barRace(kit, o = {}) {
         color: '#f1f5f9',
         align: 'right',
         weight: 700,
+        prefix: estimate,
       });
       ctx.font = fontString(totS, familyTitle, 600);
       ctx.textAlign = 'right';
@@ -635,6 +650,7 @@ export function barRace(kit, o = {}) {
             color: isLeader ? '#fef08a' : '#dbeafe',
             align: 'left',
             weight: isLeader ? 700 : 600,
+            prefix: estimate,
           });
         }
         ctx.restore();
@@ -691,8 +707,8 @@ export function barRace(kit, o = {}) {
       ctx.restore();
     }
 
-    // 5. Honest Data Source Footer
-    const src = o.source ?? data.source ?? '';
+    // 5. Honest Data Source Footer, naming the years that are interpolated
+    const src = [o.source ?? data.source ?? '', gapNote].filter(Boolean).join(lang === 'zh' ? '；' : '; ');
     if (src) {
       const sS = Math.round(h * 0.018);
       ctx.font = fontString(sS, familyTitle, 400);
@@ -972,7 +988,7 @@ export function bumpChart(kit, o = {}) {
 // --------------------------------------------------------------------------------------- 4. bubbleDrift
 
 /**
- * Hans Rosling 2D Quadrant Bubble Drift (`bubbleDrift`):
+ * 2D Quadrant Bubble Drift (`bubbleDrift`): a scatter that moves through time:
  * Plots entities with { xValues, yValues, sizeValues, color, name } gliding over time with glowing trails.
  */
 export function bubbleDrift(kit, o = {}) {

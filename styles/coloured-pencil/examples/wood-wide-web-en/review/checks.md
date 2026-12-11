@@ -7,14 +7,14 @@
 | framing | pass | 0 cut(s) within a scene, none a jump |
 | transitions | pass | 2 transition(s), at most 3 allowed, none over the hook or a key phrase |
 | subtitles | pass | 18 cues; no overlaps, none empty, every line within the limit |
-| speech | warn | listen to 1 line(s): l01 expected "fir", heard "fur" |
+| speech | pass | 10 line(s) heard as written; written otherwise but sounding as written: l01 "fir" as "fur" |
 | credits | pass | nothing on screen names a tool, and the credits name everything used |
 | render | pass | all 10 pre-render checks pass (gpu) |
 | loudness | pass | -14.1 LUFS (target -14), true peak -2.3 dBTP (ceiling -1), range 2.0 LU |
 | black | pass | no black spans of 0.2 s or more |
 | colour | pass | BT.709, limited range, 4:2:0 |
 | images | info | no pictures in art/manifest.json |
-| sound | warn | 10 sounds in the 10 s from 17.7 s: crowded |
+| sound | pass | 42 placed sound(s) in sync; 0 sting(s) |
 | flashes | pass | no more than three flashes in any second |
 | cover | pass | the cover is inside the safe area in 16:9 |
 | reconstruction | pass | not a factual film |

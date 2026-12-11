@@ -209,6 +209,35 @@ export function pacedYear(p, startYear, endYear, { startHold = 0.015, endHold = 
   return startYear + eased * (endYear - startYear);
 }
 
+/**
+ * The years a series has no value for, between data years more than a year apart: [[2016, 2019], ...]. What a race
+ * draws for them is interpolated, not data, and is marked as such.
+ */
+export function missingYearRuns(years) {
+  const runs = [];
+  for (let i = 1; i < years.length; i++) {
+    const a = Math.round(years[i - 1]);
+    const b = Math.round(years[i]);
+    if (b - a > 1) runs.push([a + 1, b - 1]);
+  }
+  return runs;
+}
+
+/** Whether the clock stands between two data years more than a year apart (more than `margin` from either). */
+export function interpolatedYear(years, y, margin = 0.5) {
+  for (let i = 1; i < years.length; i++) {
+    if (y > years[i - 1] && y < years[i]) return years[i] - years[i - 1] > 1 && y - years[i - 1] > margin && years[i] - y > margin;
+  }
+  return false;
+}
+
+/** The note a source line carries when a series has years without data: '2016–2019 年为插值估算（数值前标“约”）'. */
+export function interpolationNote(years, lang = 'zh') {
+  const runs = missingYearRuns(years).map(([a, b]) => (a === b ? `${a}` : `${a}–${b}`));
+  if (!runs.length) return '';
+  return lang === 'zh' ? `${runs.join('、')} 年为插值估算（数值前标“约”）` : `${runs.join(', ')}: interpolated (values marked ~)`;
+}
+
 /** Clean dynamic gridline ticks with smooth fade-in/out as scale expands orders of magnitude. */
 export function dynamicTicks(maxVal, targetCount = 4) {
   if (!(maxVal > 0)) return [];

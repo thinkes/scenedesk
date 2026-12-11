@@ -7,8 +7,8 @@
       "id": "s1-led:title",
       "text": "DEATH REGISTER · 1854",
       "role": "label",
-      "t": 4.33,
-      "ratio": 6.2,
+      "t": 4.69,
+      "ratio": 6.19,
       "need": 4.5,
       "status": "pass"
     },
@@ -16,8 +16,8 @@
       "id": "s1-led:t0",
       "text": "SOHO, ST JAMES",
       "role": "label",
-      "t": 5.58,
-      "ratio": 6.02,
+      "t": 5.94,
+      "ratio": 5.78,
       "need": 4.5,
       "status": "pass"
     },
@@ -25,8 +25,8 @@
       "id": "s1-led:t1",
       "text": "10 DAYS: 500+ FATAL",
       "role": "label",
-      "t": 5.75,
-      "ratio": 6.01,
+      "t": 6.1,
+      "ratio": 6.04,
       "need": 4.5,
       "status": "pass"
     },
@@ -34,8 +34,8 @@
       "id": "s1-led:t2",
       "text": "BROAD STREET AREA",
       "role": "label",
-      "t": 6.19,
-      "ratio": 6.02,
+      "t": 6.54,
+      "ratio": 5.98,
       "need": 4.5,
       "status": "pass"
     },
@@ -43,8 +43,8 @@
       "id": "s1-tag:ref",
       "text": "GRO Return, Sep 1854",
       "role": "label",
-      "t": 6.83,
-      "ratio": 5,
+      "t": 7.19,
+      "ratio": 5.02,
       "need": 4.5,
       "status": "pass"
     },
@@ -52,8 +52,8 @@
       "id": "side-by-side:left:title",
       "text": "Miasma (Bad Air)",
       "role": "label",
-      "t": 12.65,
-      "ratio": 7.77,
+      "t": 13.25,
+      "ratio": 7.83,
       "need": 4.5,
       "status": "pass"
     },
@@ -61,8 +61,8 @@
       "id": "s2-l:title",
       "text": "ORTHODOX VIEW",
       "role": "label",
-      "t": 11.83,
-      "ratio": 6.36,
+      "t": 12.44,
+      "ratio": 6.38,
       "need": 4.5,
       "status": "pass"
     },
@@ -70,8 +70,8 @@
       "id": "s2-l:t0",
       "text": "Blamed night air",
       "role": "label",
-      "t": 11.83,
-      "ratio": 6.12,
+      "t": 12.44,
+      "ratio": 6.28,
       "need": 4.5,
       "status": "pass"
     },
@@ -79,8 +79,8 @@
       "id": "s2-l:t1",
       "text": "No clear map pattern",
       "role": "label",
-      "t": 11.83,
-      "ratio": 6.34,
+      "t": 12.44,
+      "ratio": 6.36,
       "need": 4.5,
       "status": "pass"
     },
@@ -88,7 +88,7 @@
       "id": "side-by-side:right:title",
       "text": "Waterborne",
       "role": "label",
-      "t": 13.08,
+      "t": 13.75,
       "ratio": 7.41,
       "need": 4.5,
       "status": "pass"
@@ -97,8 +97,8 @@
       "id": "s2-r:title",
       "text": "JOHN SNOW, M.D.",
       "role": "label",
-      "t": 12.94,
-      "ratio": 6.16,
+      "t": 13.6,
+      "ratio": 6.17,
       "need": 4.5,
       "status": "pass"
     },
@@ -106,8 +106,8 @@
       "id": "s2-r:t0",
       "text": "Suspected drinking water",
       "role": "label",
-      "t": 12.94,
-      "ratio": 6.52,
+      "t": 13.6,
+      "ratio": 6.51,
       "need": 4.5,
       "status": "pass"
     },
@@ -115,7 +115,7 @@
       "id": "s2-r:t1",
       "text": "Traced every fatal home",
       "role": "label",
-      "t": 12.94,
+      "t": 13.6,
       "ratio": 6.5,
       "need": 4.5,
       "status": "pass"
@@ -124,7 +124,7 @@
       "id": "s3-map:title",
       "text": "SOHO · LONDON · 1854",
       "role": "label",
-      "t": 18.17,
+      "t": 18.83,
       "ratio": 6.62,
       "need": 4.5,
       "status": "pass"
@@ -133,7 +133,7 @@
       "id": "s3-lbl:words",
       "text": "Each bar = one death",
       "role": "label",
-      "t": 20.06,
+      "t": 20.69,
       "ratio": 7.06,
       "need": 4.5,
       "status": "pass"
@@ -142,7 +142,7 @@
       "id": "s3-tag:ref",
       "text": "Snow, 1855 map",
       "role": "label",
-      "t": 20.67,
+      "t": 21.33,
       "ratio": 4.86,
       "need": 4.5,
       "status": "pass"
@@ -151,7 +151,7 @@
       "id": "s4-map:title",
       "text": "BROAD STREET · SOHO",
       "role": "label",
-      "t": 25.27,
+      "t": 25.94,
       "ratio": 6.74,
       "need": 4.5,
       "status": "pass"
@@ -160,8 +160,8 @@
       "id": "s4-lbl:words",
       "text": "BROAD ST. PUMP",
       "role": "label",
-      "t": 26.67,
-      "ratio": 6.98,
+      "t": 27.33,
+      "ratio": 7.01,
       "need": 4.5,
       "status": "pass"
     },
@@ -169,8 +169,8 @@
       "id": "s5-card:title",
       "text": "LION BREWERY",
       "role": "label",
-      "t": 36.06,
-      "ratio": 6.78,
+      "t": 36.46,
+      "ratio": 6.87,
       "need": 4.5,
       "status": "pass"
     },
@@ -178,8 +178,8 @@
       "id": "s5-card:t0",
       "text": "Over 70 workers",
       "role": "label",
-      "t": 37.5,
-      "ratio": 6.87,
+      "t": 37.9,
+      "ratio": 6.91,
       "need": 4.5,
       "status": "pass"
     },
@@ -187,8 +187,8 @@
       "id": "s5-card:t1",
       "text": "Daily malt beer ration",
       "role": "label",
-      "t": 37.71,
-      "ratio": 7.07,
+      "t": 38.1,
+      "ratio": 6.93,
       "need": 4.5,
       "status": "pass"
     },
@@ -196,8 +196,8 @@
       "id": "s5-card:t2",
       "text": "Never used the pump",
       "role": "label",
-      "t": 38.46,
-      "ratio": 7.09,
+      "t": 38.85,
+      "ratio": 7.01,
       "need": 4.5,
       "status": "pass"
     },
@@ -205,8 +205,8 @@
       "id": "count:label",
       "text": "70+ workers · 0 deaths",
       "role": "label",
-      "t": 42.21,
-      "ratio": 7.9,
+      "t": 42.25,
+      "ratio": 7.61,
       "need": 4.5,
       "status": "pass"
     },
@@ -214,8 +214,8 @@
       "id": "s5-st:words",
       "text": "0 DEATHS",
       "role": "title",
-      "t": 42.21,
-      "ratio": 3.52,
+      "t": 42.29,
+      "ratio": 3.49,
       "need": 3,
       "status": "pass"
     },
@@ -223,7 +223,7 @@
       "id": "s6-map:title",
       "text": "BROAD ST. PUMP",
       "role": "label",
-      "t": 48.77,
+      "t": 48.88,
       "ratio": 6.27,
       "need": 4.5,
       "status": "pass"
@@ -232,7 +232,7 @@
       "id": "s6-rec:title",
       "text": "HAMPSTEAD · 2 SEP 1854",
       "role": "label",
-      "t": 48.77,
+      "t": 48.88,
       "ratio": 6,
       "need": 4.5,
       "status": "pass"
@@ -241,8 +241,8 @@
       "id": "s6-rec:t0",
       "text": "Susannah Eley (widow)",
       "role": "label",
-      "t": 50.31,
-      "ratio": 5.91,
+      "t": 50.44,
+      "ratio": 5.89,
       "need": 4.5,
       "status": "pass"
     },
@@ -250,7 +250,7 @@
       "id": "s6-rec:t1",
       "text": "Miles from Soho",
       "role": "label",
-      "t": 50.52,
+      "t": 50.63,
       "ratio": 5.85,
       "need": 4.5,
       "status": "pass"
@@ -259,7 +259,7 @@
       "id": "s6-rec:t2",
       "text": "Daily water cart from",
       "role": "label",
-      "t": 50.71,
+      "t": 50.83,
       "ratio": 6,
       "need": 4.5,
       "status": "pass"
@@ -268,7 +268,7 @@
       "id": "s6-rec:t3",
       "text": "Broad Street pump",
       "role": "label",
-      "t": 51.38,
+      "t": 51.48,
       "ratio": 5.94,
       "need": 4.5,
       "status": "pass"
@@ -277,7 +277,7 @@
       "id": "s6-tag:ref",
       "text": "Snow, 1855, p. 44",
       "role": "label",
-      "t": 52.02,
+      "t": 52.13,
       "ratio": 4.91,
       "need": 4.5,
       "status": "pass"
@@ -287,7 +287,7 @@
       "text": "ST JAMES PARISH BOARD",
       "role": "label",
       "t": 61.42,
-      "ratio": 6.8,
+      "ratio": 6.81,
       "need": 4.5,
       "status": "pass"
     },
@@ -296,7 +296,7 @@
       "text": "7 Sep 1854: Evidence heard",
       "role": "label",
       "t": 62.5,
-      "ratio": 6.59,
+      "ratio": 6.55,
       "need": 4.5,
       "status": "pass"
     },
@@ -305,7 +305,7 @@
       "text": "8 Sep 1854: Order carried out",
       "role": "label",
       "t": 62.75,
-      "ratio": 6.91,
+      "ratio": 6.9,
       "need": 4.5,
       "status": "pass"
     },
@@ -314,7 +314,7 @@
       "text": "Broad Street pump handle",
       "role": "label",
       "t": 63,
-      "ratio": 6.6,
+      "ratio": 6.58,
       "need": 4.5,
       "status": "pass"
     },
@@ -322,8 +322,8 @@
       "id": "s7-ord:t3",
       "text": "unscrewed and removed",
       "role": "label",
-      "t": 63.83,
-      "ratio": 6.69,
+      "t": 63.85,
+      "ratio": 6.67,
       "need": 4.5,
       "status": "pass"
     },
@@ -332,7 +332,7 @@
       "text": "8 September 1854",
       "role": "label",
       "t": 64.79,
-      "ratio": 7.7,
+      "ratio": 7.63,
       "need": 4.5,
       "status": "pass"
     },
@@ -340,7 +340,7 @@
       "id": "s7-st:words",
       "text": "HANDLE REMOVED",
       "role": "title",
-      "t": 65.19,
+      "t": 65.21,
       "ratio": 3.36,
       "need": 3,
       "status": "pass"
@@ -349,8 +349,8 @@
       "id": "s8-led:title",
       "text": "REGISTER",
       "role": "label",
-      "t": 72.75,
-      "ratio": 6.08,
+      "t": 72.69,
+      "ratio": 6.13,
       "need": 4.5,
       "status": "pass"
     },
@@ -358,7 +358,7 @@
       "id": "s8-map:title",
       "text": "SOHO · 1854",
       "role": "label",
-      "t": 72.75,
+      "t": 72.69,
       "ratio": 6.06,
       "need": 4.5,
       "status": "pass"
@@ -367,8 +367,8 @@
       "id": "s8-card:title",
       "text": "RECORDS",
       "role": "label",
-      "t": 72.75,
-      "ratio": 6.48,
+      "t": 72.69,
+      "ratio": 6.44,
       "need": 4.5,
       "status": "pass"
     },

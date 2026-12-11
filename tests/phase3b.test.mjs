@@ -2,13 +2,15 @@
 // every helper draws cleanly, passes pre-render checks (contrast, reading, camera, framing, transitions, flashes),
 // each transition changes the frame, and every frame is deterministic across loads.
 import assert from 'node:assert/strict';
-import { mkdirSync, writeFileSync } from 'node:fs';
+import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
+import { pathToFileURL } from 'node:url';
 import { test } from 'node:test';
 import { prerenderChecks } from '../engine/render/prerender.mjs';
 import { GRADE_PRESETS } from '../engine/runtime/grade.js';
 import { newFilm } from '../lib/film.mjs';
 import { sha256 } from '../lib/hash.mjs';
+import { libRoot } from '../lib/home.mjs';
 import { tmpDir } from './helpers/index.mjs';
 import { openFilm } from './helpers/page.mjs';
 
@@ -197,4 +199,33 @@ defineFilm({
   }
   assert.deepEqual(hashes[0], hashes[1]);
   assert.equal(new Set(hashes[0]).size, 5);
+});
+
+test('the data-chronicle example rings each milestone when its race reaches that year', async () => {
+  // the music lands a chime on each `step` mark; a milestone moved in the data and not in the timeline rings early
+  // or late, so the marks are held to the years the race shows
+  const dir = join(libRoot(), 'styles', 'data-chronicle', 'examples', 'china-gdp-zh');
+  const { pacedYear } = await import(pathToFileURL(join(libRoot(), 'styles', 'data-chronicle', 'engine', 'series.js')).href);
+  const { CHINA_GDP } = await import(pathToFileURL(join(dir, 'shots', 'series.js')).href);
+  const timeline = JSON.parse(readFileSync(join(dir, 'timeline.json'), 'utf8'));
+  const race = { from: 3.2, to: 27.2 };
+  const [first, last] = [CHINA_GDP.years[0], CHINA_GDP.years.at(-1)];
+  const reaches = (year) => {
+    let lo = 0;
+    let hi = 1;
+    for (let i = 0; i < 50; i++) {
+      const mid = (lo + hi) / 2;
+      if (pacedYear(mid, first, last, { startHold: 0.015, endHold: 0.045 }) < year) lo = mid;
+      else hi = mid;
+    }
+    return race.from + lo * (race.to - race.from);
+  };
+  const steps = timeline.marks.filter((m) => m.kind === 'step');
+  const later = CHINA_GDP.milestones.filter((m) => m.year > first);
+  assert.equal(steps.length, later.length, 'one step mark for each milestone after the first year');
+  for (const m of later) {
+    const mark = steps.find((s) => s.name === `milestone-${m.year}`);
+    assert.ok(mark, `a step mark for ${m.year}`);
+    assert.ok(Math.abs(mark.start - reaches(m.year)) < 0.05, `${m.year}: mark at ${mark.start} s, the race reaches it at ${reaches(m.year).toFixed(2)} s`);
+  }
 });

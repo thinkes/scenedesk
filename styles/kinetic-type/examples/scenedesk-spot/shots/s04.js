@@ -1,4 +1,4 @@
-// Bars 7–8 (11.43–14.29 s): Apple's signature dead-silence pause — calm lit studio breath before the final drop.
+// Bars 7–8 (11.43–14.29 s): the music stops dead; one quiet question holds the screen before the beat drops back in.
 export function draw(f) {
   const k = f.kit;
   const { w, h } = k.size;

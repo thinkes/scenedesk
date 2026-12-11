@@ -11,7 +11,7 @@
 | camera | pass | 2 move(s), all within 1080 px/s |
 | transitions | pass | 1 transition(s), at most 9 allowed, none over the hook or a key phrase |
 | contrast | pass | 48 text(s), each with enough contrast |
-| loudness | pass | -14.0 LUFS (target -14), true peak -2.5 dBTP (ceiling -1), range 2.1 LU |
+| loudness | pass | -14.1 LUFS (target -14), true peak -2.4 dBTP (ceiling -1), range 4.1 LU |
 | black | pass | no black spans of 0.2 s or more |
 | colour | pass | BT.709, limited range, 4:2:0 |
 | images | info | no pictures in art/manifest.json |

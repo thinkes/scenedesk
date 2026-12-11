@@ -1,6 +1,6 @@
 // Task 6: text drawing, per-film font subsets, the glyph coverage check.
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { readdirSync, readFileSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { test } from 'node:test';
 import { fontFile, glyphCheck, subsetFonts } from '../lib/fonts.mjs';
@@ -28,8 +28,12 @@ test('subsetFonts writes a subset per family from the film text, and reuses it',
   assert.ok(first['EB Garamond'].codepoints > 90);
   // 印 comes from the ink-wash engine (a seal's default character, drawn in the seal hand, not in EB Garamond)
   assert.deepEqual(first['EB Garamond'].missing.sort(), ['🐎', '印', '龘'].sort());
+  const files = readdirSync(join(d, 'fonts')).sort();
+  const times = files.map((f) => statSync(join(d, 'fonts', f)).mtimeMs);
   const again = await subsetFonts(film);
   assert.deepEqual(again, first);
+  // nothing is written again: the render cache keys on the times of the files in fonts/
+  assert.deepEqual(files.map((f) => statSync(join(d, 'fonts', f)).mtimeMs), times);
 });
 
 test('a subset holds what the style\'s helpers draw on their own, such as a seal\'s default character', async () => {

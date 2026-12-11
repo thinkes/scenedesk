@@ -76,8 +76,10 @@ the table (a tag or a label: *reconstruction*). Never generate a photograph, a d
 ## 7. Sound
 
 Paper is the main sound: a document slid on, a page turned, a tag hung. A pin, a slide set down and the loupe are
-a soft tap; a stamp is a thump; typing is a faint tap as it starts. Under everything, room tone; music calm and
-spare (`music.mood`). No comic sounds and at most two stings in a film.
+a soft tap; a stamp is a thump; typing is a faint tap as it starts, on a document already lying there. Each thing is
+heard once, as it lands: a document laid and typed in one movement, a tag's reference and a label's words are part
+of it, and strings (a tag's, the red thread) are quiet. Under everything, room tone; music calm and spare
+(`music.mood`). No comic sounds and at most two stings in a film.
 
 ## 8. What to avoid
 
@@ -95,3 +97,16 @@ style:
 - The images check reads the credits of every found picture; a generated reconstruction must be labelled on screen,
   which only a person can confirm (`out/LISTENING.md` asks).
 - The light-dim transition darkens the frame slowly; the flash check confirms it never flashes.
+
+## 10. Example films
+
+Read them only after your treatment is written (see docs/directing.md, "Comparing with the example").
+
+- `examples/broad-street-pump-en/`: *The Evidence on Broad Street*, a 77-second narrated explainer in English for
+  viewers who like a historical mystery. It opens on the death register and a newspaper of 1854, sets the two
+  theories side by side (bad air, bad water), plots the deaths as bars on the Soho map, finds the pump under a loupe,
+  tests it against the brewery where no one died and the widow in Hampstead who did, and ends with the handle
+  removed on 8 September and the register, map and records pinned together under one word: proven.
+
+It was made in one-sentence mode: no person has watched or listened to it yet. It rebuilds from its folder with
+`sh build.sh --offline`.

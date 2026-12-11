@@ -41,10 +41,10 @@
     },
     {
       "id": "dh-line1",
-      "text": "1978 年中国 GDP 第一省",
+      "text": "1978 年省级 GDP 第一名",
       "role": "title",
       "t": 1.59,
-      "ratio": 17.35,
+      "ratio": 17.34,
       "need": 3,
       "status": "pass"
     },
@@ -122,10 +122,10 @@
     },
     {
       "id": "dh-st-v-0",
-      "text": "1,713 亿",
+      "text": "1,714 亿",
       "role": "title",
       "t": 0.2,
-      "ratio": 8.36,
+      "ratio": 8.35,
       "need": 3,
       "status": "pass"
     },
@@ -149,10 +149,10 @@
     },
     {
       "id": "dh-st-v-0",
-      "text": "1,941 亿",
+      "text": "1,943 亿",
       "role": "title",
       "t": 0.3,
-      "ratio": 10.07,
+      "ratio": 10.09,
       "need": 3,
       "status": "pass"
     },
@@ -176,10 +176,10 @@
     },
     {
       "id": "dh-st-v-0",
-      "text": "2,150 亿",
+      "text": "2,152 亿",
       "role": "title",
       "t": 0.4,
-      "ratio": 11.81,
+      "ratio": 11.82,
       "need": 3,
       "status": "pass"
     },
@@ -194,19 +194,19 @@
     },
     {
       "id": "dh-st-v-2",
-      "text": "约 208 倍",
+      "text": "约 207 倍",
       "role": "title",
       "t": 0.4,
-      "ratio": 11.69,
+      "ratio": 11.67,
       "need": 3,
       "status": "pass"
     },
     {
       "id": "dh-st-v-0",
-      "text": "2,342 亿",
+      "text": "2,345 亿",
       "role": "title",
       "t": 0.5,
-      "ratio": 13.19,
+      "ratio": 13.18,
       "need": 3,
       "status": "pass"
     },
@@ -230,10 +230,10 @@
     },
     {
       "id": "dh-st-v-0",
-      "text": "2,517 亿",
+      "text": "2,520 亿",
       "role": "title",
       "t": 0.6,
-      "ratio": 14.41,
+      "ratio": 14.45,
       "need": 3,
       "status": "pass"
     },
@@ -257,10 +257,10 @@
     },
     {
       "id": "dh-st-v-0",
-      "text": "2,676 亿",
+      "text": "2,680 亿",
       "role": "title",
       "t": 0.7,
-      "ratio": 15.38,
+      "ratio": 15.42,
       "need": 3,
       "status": "pass"
     },
@@ -284,10 +284,10 @@
     },
     {
       "id": "dh-st-v-0",
-      "text": "2,820 亿",
+      "text": "2,824 亿",
       "role": "title",
       "t": 0.8,
-      "ratio": 16.21,
+      "ratio": 16.19,
       "need": 3,
       "status": "pass"
     },
@@ -302,19 +302,19 @@
     },
     {
       "id": "dh-st-v-2",
-      "text": "约 284 倍",
+      "text": "约 283 倍",
       "role": "title",
       "t": 0.8,
-      "ratio": 16.06,
+      "ratio": 16.08,
       "need": 3,
       "status": "pass"
     },
     {
       "id": "dh-st-v-0",
-      "text": "2,949 亿",
+      "text": "2,954 亿",
       "role": "title",
       "t": 0.9,
-      "ratio": 16.78,
+      "ratio": 16.77,
       "need": 3,
       "status": "pass"
     },
@@ -338,10 +338,10 @@
     },
     {
       "id": "dh-st-v-0",
-      "text": "3,065 亿",
+      "text": "3,070 亿",
       "role": "title",
       "t": 1,
-      "ratio": 17.06,
+      "ratio": 17.09,
       "need": 3,
       "status": "pass"
     },
@@ -365,7 +365,7 @@
     },
     {
       "id": "dh-st-v-0",
-      "text": "3,168 亿",
+      "text": "3,173 亿",
       "role": "title",
       "t": 1.1,
       "ratio": 17.34,
@@ -383,19 +383,19 @@
     },
     {
       "id": "dh-st-v-2",
-      "text": "约 323 倍",
+      "text": "约 322 倍",
       "role": "title",
       "t": 1.1,
-      "ratio": 17.25,
+      "ratio": 17.26,
       "need": 3,
       "status": "pass"
     },
     {
       "id": "dh-st-v-0",
-      "text": "3,258 亿",
+      "text": "3,263 亿",
       "role": "title",
       "t": 1.2,
-      "ratio": 17.44,
+      "ratio": 17.42,
       "need": 3,
       "status": "pass"
     },
@@ -419,10 +419,10 @@
     },
     {
       "id": "dh-st-v-0",
-      "text": "3,338 亿",
+      "text": "3,343 亿",
       "role": "title",
       "t": 1.3,
-      "ratio": 17.44,
+      "ratio": 17.4,
       "need": 3,
       "status": "pass"
     },
@@ -437,16 +437,16 @@
     },
     {
       "id": "dh-st-v-2",
-      "text": "约 342 倍",
+      "text": "约 341 倍",
       "role": "title",
       "t": 1.3,
-      "ratio": 17.32,
+      "ratio": 17.29,
       "need": 3,
       "status": "pass"
     },
     {
       "id": "dh-st-v-0",
-      "text": "3,406 亿",
+      "text": "3,412 亿",
       "role": "title",
       "t": 1.4,
       "ratio": 17.39,
@@ -464,19 +464,19 @@
     },
     {
       "id": "dh-st-v-2",
-      "text": "约 350 倍",
+      "text": "约 349 倍",
       "role": "title",
       "t": 1.4,
-      "ratio": 17.33,
+      "ratio": 17.31,
       "need": 3,
       "status": "pass"
     },
     {
       "id": "dh-st-v-0",
-      "text": "3,465 亿",
+      "text": "3,470 亿",
       "role": "title",
       "t": 1.5,
-      "ratio": 17.38,
+      "ratio": 17.41,
       "need": 3,
       "status": "pass"
     },
@@ -491,19 +491,19 @@
     },
     {
       "id": "dh-st-v-2",
-      "text": "约 357 倍",
+      "text": "约 356 倍",
       "role": "title",
       "t": 1.5,
-      "ratio": 17.32,
+      "ratio": 17.31,
       "need": 3,
       "status": "pass"
     },
     {
       "id": "dh-st-v-0",
-      "text": "3,515 亿",
+      "text": "3,520 亿",
       "role": "title",
       "t": 1.6,
-      "ratio": 17.38,
+      "ratio": 17.43,
       "need": 3,
       "status": "pass"
     },
@@ -518,19 +518,19 @@
     },
     {
       "id": "dh-st-v-2",
-      "text": "约 362 倍",
+      "text": "约 361 倍",
       "role": "title",
       "t": 1.6,
-      "ratio": 17.32,
+      "ratio": 17.3,
       "need": 3,
       "status": "pass"
     },
     {
       "id": "dh-st-v-0",
-      "text": "3,556 亿",
+      "text": "3,562 亿",
       "role": "title",
       "t": 1.7,
-      "ratio": 17.39,
+      "ratio": 17.41,
       "need": 3,
       "status": "pass"
     },
@@ -545,19 +545,19 @@
     },
     {
       "id": "dh-st-v-2",
-      "text": "约 367 倍",
+      "text": "约 366 倍",
       "role": "title",
       "t": 1.7,
-      "ratio": 17.32,
+      "ratio": 17.31,
       "need": 3,
       "status": "pass"
     },
     {
       "id": "dh-st-v-0",
-      "text": "3,590 亿",
+      "text": "3,595 亿",
       "role": "title",
       "t": 1.8,
-      "ratio": 17.42,
+      "ratio": 17.4,
       "need": 3,
       "status": "pass"
     },
@@ -572,19 +572,19 @@
     },
     {
       "id": "dh-st-v-2",
-      "text": "约 371 倍",
+      "text": "约 370 倍",
       "role": "title",
       "t": 1.8,
-      "ratio": 17.31,
+      "ratio": 17.34,
       "need": 3,
       "status": "pass"
     },
     {
       "id": "dh-st-v-0",
-      "text": "3,617 亿",
+      "text": "3,622 亿",
       "role": "title",
       "t": 1.9,
-      "ratio": 17.38,
+      "ratio": 17.43,
       "need": 3,
       "status": "pass"
     },
@@ -599,19 +599,19 @@
     },
     {
       "id": "dh-st-v-2",
-      "text": "约 374 倍",
+      "text": "约 373 倍",
       "role": "title",
       "t": 1.9,
-      "ratio": 17.31,
+      "ratio": 17.33,
       "need": 3,
       "status": "pass"
     },
     {
       "id": "dh-st-v-0",
-      "text": "3,637 亿",
+      "text": "3,643 亿",
       "role": "title",
       "t": 2,
-      "ratio": 17.41,
+      "ratio": 17.39,
       "need": 3,
       "status": "pass"
     },
@@ -626,7 +626,7 @@
     },
     {
       "id": "dh-st-v-2",
-      "text": "约 376 倍",
+      "text": "约 375 倍",
       "role": "title",
       "t": 2,
       "ratio": 17.32,
@@ -635,7 +635,7 @@
     },
     {
       "id": "dh-st-v-0",
-      "text": "3,653 亿",
+      "text": "3,659 亿",
       "role": "title",
       "t": 2.1,
       "ratio": 17.4,
@@ -653,19 +653,19 @@
     },
     {
       "id": "dh-st-v-2",
-      "text": "约 378 倍",
+      "text": "约 377 倍",
       "role": "title",
       "t": 2.1,
-      "ratio": 17.34,
+      "ratio": 17.33,
       "need": 3,
       "status": "pass"
     },
     {
       "id": "dh-st-v-0",
-      "text": "3,664 亿",
+      "text": "3,670 亿",
       "role": "title",
       "t": 2.2,
-      "ratio": 17.37,
+      "ratio": 17.41,
       "need": 3,
       "status": "pass"
     },
@@ -680,19 +680,19 @@
     },
     {
       "id": "dh-st-v-2",
-      "text": "约 379 倍",
+      "text": "约 378 倍",
       "role": "title",
       "t": 2.2,
-      "ratio": 17.33,
+      "ratio": 17.35,
       "need": 3,
       "status": "pass"
     },
     {
       "id": "dh-st-v-0",
-      "text": "3,672 亿",
+      "text": "3,678 亿",
       "role": "title",
       "t": 2.3,
-      "ratio": 17.42,
+      "ratio": 17.43,
       "need": 3,
       "status": "pass"
     },
@@ -707,19 +707,19 @@
     },
     {
       "id": "dh-st-v-2",
-      "text": "约 380 倍",
+      "text": "约 379 倍",
       "role": "title",
       "t": 2.3,
-      "ratio": 17.35,
+      "ratio": 17.33,
       "need": 3,
       "status": "pass"
     },
     {
       "id": "dh-st-v-0",
-      "text": "3,676 亿",
+      "text": "3,682 亿",
       "role": "title",
       "t": 2.4,
-      "ratio": 17.4,
+      "ratio": 17.44,
       "need": 3,
       "status": "pass"
     },
@@ -734,19 +734,19 @@
     },
     {
       "id": "dh-st-v-2",
-      "text": "约 381 倍",
+      "text": "约 380 倍",
       "role": "title",
       "t": 2.79,
-      "ratio": 17.33,
+      "ratio": 17.35,
       "need": 3,
       "status": "pass"
     },
     {
       "id": "dh-st-v-0",
-      "text": "3,678 亿",
+      "text": "3,684 亿",
       "role": "title",
       "t": 2.5,
-      "ratio": 17.43,
+      "ratio": 17.41,
       "need": 3,
       "status": "pass"
     },
@@ -761,16 +761,16 @@
     },
     {
       "id": "dh-st-v-0",
-      "text": "3,679 亿",
+      "text": "3,685 亿",
       "role": "title",
       "t": 2.89,
-      "ratio": 17.41,
+      "ratio": 17.42,
       "need": 3,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  3,679 亿元",
+      "text": "全国总量  3,685 亿元",
       "role": "label",
       "t": 3.35,
       "ratio": null,
@@ -782,7 +782,7 @@
       "text": "1978",
       "role": "title",
       "t": 3.78,
-      "ratio": 3.93,
+      "ratio": 3.96,
       "need": 3,
       "status": "pass"
     },
@@ -806,16 +806,16 @@
     },
     {
       "id": "br-source",
-      "text": "数据来源：国家统计局历年统计年鉴及各省 2025 年统计公报",
+      "text": "数据来源：国家统计局分省年度数据（四川为现行辖区）及 2025 年统计公报；2016–2019 年为插值估算（数值前标“约”）",
       "role": "label",
       "t": 15.47,
-      "ratio": 6.46,
+      "ratio": 6.6,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  3,711 亿元",
+      "text": "全国总量  3,714 亿元",
       "role": "label",
       "t": 3.6,
       "ratio": 10.59,
@@ -824,28 +824,28 @@
     },
     {
       "id": "br-total",
-      "text": "全国总量  3,793 亿元",
+      "text": "全国总量  3,788 亿元",
       "role": "label",
       "t": 3.7,
-      "ratio": 13.46,
+      "ratio": 13.38,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  3,877 亿元",
+      "text": "全国总量  3,864 亿元",
       "role": "label",
       "t": 3.8,
-      "ratio": 13.81,
+      "ratio": 13.79,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  3,963 亿元",
+      "text": "全国总量  3,942 亿元",
       "role": "label",
       "t": 3.9,
-      "ratio": 13.76,
+      "ratio": 13.74,
       "need": 4.5,
       "status": "pass"
     },
@@ -854,13 +854,13 @@
       "text": "1979",
       "role": "title",
       "t": 4.1,
-      "ratio": 3.92,
+      "ratio": 3.93,
       "need": 3,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  4,053 亿元",
+      "text": "全国总量  4,023 亿元",
       "role": "label",
       "t": 4,
       "ratio": 13.77,
@@ -869,37 +869,37 @@
     },
     {
       "id": "br-total",
-      "text": "全国总量  4,145 亿元",
+      "text": "全国总量  4,106 亿元",
       "role": "label",
       "t": 4.1,
-      "ratio": 13.66,
+      "ratio": 13.62,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  4,240 亿元",
+      "text": "全国总量  4,195 亿元",
       "role": "label",
       "t": 4.2,
-      "ratio": 13.69,
+      "ratio": 13.68,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  4,338 亿元",
+      "text": "全国总量  4,290 亿元",
       "role": "label",
       "t": 4.3,
-      "ratio": 13.77,
+      "ratio": 13.71,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  4,439 亿元",
+      "text": "全国总量  4,387 亿元",
       "role": "label",
       "t": 4.4,
-      "ratio": 13.76,
+      "ratio": 13.74,
       "need": 4.5,
       "status": "pass"
     },
@@ -908,52 +908,52 @@
       "text": "1980",
       "role": "title",
       "t": 4.6,
-      "ratio": 3.97,
+      "ratio": 3.95,
       "need": 3,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  4,543 亿元",
+      "text": "全国总量  4,482 亿元",
       "role": "label",
       "t": 4.5,
+      "ratio": 13.72,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "br-total",
+      "text": "全国总量  4,569 亿元",
+      "role": "label",
+      "t": 4.6,
       "ratio": 13.76,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  4,650 亿元",
+      "text": "全国总量  4,645 亿元",
       "role": "label",
-      "t": 4.6,
+      "t": 4.7,
+      "ratio": 13.71,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "br-total",
+      "text": "全国总量  4,712 亿元",
+      "role": "label",
+      "t": 4.8,
       "ratio": 13.7,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  4,761 亿元",
-      "role": "label",
-      "t": 4.7,
-      "ratio": 13.73,
-      "need": 4.5,
-      "status": "pass"
-    },
-    {
-      "id": "br-total",
-      "text": "全国总量  4,875 亿元",
-      "role": "label",
-      "t": 4.8,
-      "ratio": 13.77,
-      "need": 4.5,
-      "status": "pass"
-    },
-    {
-      "id": "br-total",
-      "text": "全国总量  4,993 亿元",
+      "text": "全国总量  4,775 亿元",
       "role": "label",
       "t": 4.9,
-      "ratio": 13.72,
+      "ratio": 13.76,
       "need": 4.5,
       "status": "pass"
     },
@@ -962,61 +962,61 @@
       "text": "1981",
       "role": "title",
       "t": 5.15,
-      "ratio": 3.99,
+      "ratio": 4.01,
       "need": 3,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  5,114 亿元",
+      "text": "全国总量  4,837 亿元",
       "role": "label",
       "t": 5,
+      "ratio": 13.79,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "br-total",
+      "text": "全国总量  4,903 亿元",
+      "role": "label",
+      "t": 5.1,
       "ratio": 13.69,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  5,239 亿元",
-      "role": "label",
-      "t": 5.1,
-      "ratio": 13.81,
-      "need": 4.5,
-      "status": "pass"
-    },
-    {
-      "id": "br-total",
-      "text": "全国总量  5,369 亿元",
+      "text": "全国总量  4,976 亿元",
       "role": "label",
       "t": 5.2,
-      "ratio": 13.8,
+      "ratio": 13.71,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  5,502 亿元",
+      "text": "全国总量  5,053 亿元",
       "role": "label",
       "t": 5.3,
-      "ratio": 13.78,
+      "ratio": 13.84,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  5,640 亿元",
+      "text": "全国总量  5,133 亿元",
       "role": "label",
       "t": 5.4,
-      "ratio": 13.74,
+      "ratio": 13.76,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  5,782 亿元",
+      "text": "全国总量  5,218 亿元",
       "role": "label",
       "t": 5.5,
-      "ratio": 13.79,
+      "ratio": 13.78,
       "need": 4.5,
       "status": "pass"
     },
@@ -1031,16 +1031,16 @@
     },
     {
       "id": "br-total",
-      "text": "全国总量  5,929 亿元",
+      "text": "全国总量  5,309 亿元",
       "role": "label",
       "t": 5.6,
-      "ratio": 13.78,
+      "ratio": 13.77,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  6,080 亿元",
+      "text": "全国总量  5,409 亿元",
       "role": "label",
       "t": 5.7,
       "ratio": 13.76,
@@ -1049,28 +1049,28 @@
     },
     {
       "id": "br-total",
-      "text": "全国总量  6,236 亿元",
+      "text": "全国总量  5,515 亿元",
       "role": "label",
       "t": 5.8,
-      "ratio": 13.79,
+      "ratio": 13.81,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  6,398 亿元",
+      "text": "全国总量  5,629 亿元",
       "role": "label",
       "t": 5.9,
-      "ratio": 13.8,
+      "ratio": 13.77,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  6,565 亿元",
+      "text": "全国总量  5,755 亿元",
       "role": "label",
       "t": 6,
-      "ratio": 13.81,
+      "ratio": 13.84,
       "need": 4.5,
       "status": "pass"
     },
@@ -1079,52 +1079,52 @@
       "text": "1983",
       "role": "title",
       "t": 6.2,
-      "ratio": 3.95,
+      "ratio": 3.98,
       "need": 3,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  6,737 亿元",
+      "text": "全国总量  5,896 亿元",
       "role": "label",
       "t": 6.1,
+      "ratio": 13.8,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "br-total",
+      "text": "全国总量  6,057 亿元",
+      "role": "label",
+      "t": 6.2,
       "ratio": 13.83,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  6,915 亿元",
-      "role": "label",
-      "t": 6.2,
-      "ratio": 13.74,
-      "need": 4.5,
-      "status": "pass"
-    },
-    {
-      "id": "br-total",
-      "text": "全国总量  7,098 亿元",
+      "text": "全国总量  6,253 亿元",
       "role": "label",
       "t": 6.3,
-      "ratio": 13.76,
+      "ratio": 13.79,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  7,288 亿元",
+      "text": "全国总量  6,484 亿元",
       "role": "label",
       "t": 6.4,
-      "ratio": 13.71,
+      "ratio": 13.77,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  7,484 亿元",
+      "text": "全国总量  6,746 亿元",
       "role": "label",
       "t": 6.5,
-      "ratio": 13.71,
+      "ratio": 13.77,
       "need": 4.5,
       "status": "pass"
     },
@@ -1133,52 +1133,52 @@
       "text": "1984",
       "role": "title",
       "t": 6.7,
-      "ratio": 3.96,
+      "ratio": 3.98,
       "need": 3,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  7,686 亿元",
+      "text": "全国总量  7,029 亿元",
       "role": "label",
       "t": 6.6,
-      "ratio": 13.67,
-      "need": 4.5,
-      "status": "pass"
-    },
-    {
-      "id": "br-total",
-      "text": "全国总量  7,895 亿元",
-      "role": "label",
-      "t": 6.7,
       "ratio": 13.75,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  8,111 亿元",
+      "text": "全国总量  7,326 亿元",
+      "role": "label",
+      "t": 6.7,
+      "ratio": 13.72,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "br-total",
+      "text": "全国总量  7,662 亿元",
       "role": "label",
       "t": 6.8,
-      "ratio": 13.65,
+      "ratio": 13.69,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  8,335 亿元",
+      "text": "全国总量  8,042 亿元",
       "role": "label",
       "t": 6.9,
-      "ratio": 13.83,
+      "ratio": 13.79,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  8,566 亿元",
+      "text": "全国总量  8,440 亿元",
       "role": "label",
       "t": 7,
-      "ratio": 13.8,
+      "ratio": 13.75,
       "need": 4.5,
       "status": "pass"
     },
@@ -1187,52 +1187,52 @@
       "text": "1985",
       "role": "title",
       "t": 7.2,
-      "ratio": 3.99,
+      "ratio": 3.98,
       "need": 3,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  8,804 亿元",
+      "text": "全国总量  8,825 亿元",
       "role": "label",
       "t": 7.1,
+      "ratio": 13.82,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "br-total",
+      "text": "全国总量  9,157 亿元",
+      "role": "label",
+      "t": 7.2,
+      "ratio": 13.75,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "br-total",
+      "text": "全国总量  9,435 亿元",
+      "role": "label",
+      "t": 7.3,
+      "ratio": 13.84,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "br-total",
+      "text": "全国总量  9,683 亿元",
+      "role": "label",
+      "t": 7.4,
       "ratio": 13.76,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  9,050 亿元",
-      "role": "label",
-      "t": 7.2,
-      "ratio": 13.81,
-      "need": 4.5,
-      "status": "pass"
-    },
-    {
-      "id": "br-total",
-      "text": "全国总量  9,303 亿元",
-      "role": "label",
-      "t": 7.3,
-      "ratio": 13.78,
-      "need": 4.5,
-      "status": "pass"
-    },
-    {
-      "id": "br-total",
-      "text": "全国总量  9,562 亿元",
-      "role": "label",
-      "t": 7.4,
-      "ratio": 13.81,
-      "need": 4.5,
-      "status": "pass"
-    },
-    {
-      "id": "br-total",
-      "text": "全国总量  9,826 亿元",
+      "text": "全国总量  9,921 亿元",
       "role": "label",
       "t": 7.5,
-      "ratio": 13.8,
+      "ratio": 13.77,
       "need": 4.5,
       "status": "pass"
     },
@@ -1247,46 +1247,46 @@
     },
     {
       "id": "br-total",
-      "text": "全国总量  1.01 万亿",
+      "text": "全国总量  1.02 万亿",
       "role": "label",
       "t": 7.6,
-      "ratio": 13.42,
+      "ratio": 13.45,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  1.04 万亿",
+      "text": "全国总量  1.05 万亿",
       "role": "label",
       "t": 7.7,
-      "ratio": 13.43,
+      "ratio": 13.49,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  1.07 万亿",
+      "text": "全国总量  1.08 万亿",
       "role": "label",
       "t": 7.8,
-      "ratio": 13.46,
+      "ratio": 13.47,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  1.10 万亿",
+      "text": "全国总量  1.11 万亿",
       "role": "label",
       "t": 7.9,
-      "ratio": 13.4,
+      "ratio": 13.37,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  1.13 万亿",
+      "text": "全国总量  1.15 万亿",
       "role": "label",
       "t": 8,
-      "ratio": 13.43,
+      "ratio": 13.45,
       "need": 4.5,
       "status": "pass"
     },
@@ -1295,13 +1295,13 @@
       "text": "1987",
       "role": "title",
       "t": 8.2,
-      "ratio": 4,
+      "ratio": 3.95,
       "need": 3,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  1.16 万亿",
+      "text": "全国总量  1.19 万亿",
       "role": "label",
       "t": 8.1,
       "ratio": 13.43,
@@ -1310,28 +1310,10 @@
     },
     {
       "id": "br-total",
-      "text": "全国总量  1.19 万亿",
+      "text": "全国总量  1.24 万亿",
       "role": "label",
       "t": 8.2,
-      "ratio": 13.43,
-      "need": 4.5,
-      "status": "pass"
-    },
-    {
-      "id": "br-total",
-      "text": "全国总量  1.23 万亿",
-      "role": "label",
-      "t": 8.3,
-      "ratio": 13.51,
-      "need": 4.5,
-      "status": "pass"
-    },
-    {
-      "id": "br-total",
-      "text": "全国总量  1.26 万亿",
-      "role": "label",
-      "t": 8.4,
-      "ratio": 13.5,
+      "ratio": 13.46,
       "need": 4.5,
       "status": "pass"
     },
@@ -1339,8 +1321,26 @@
       "id": "br-total",
       "text": "全国总量  1.30 万亿",
       "role": "label",
-      "t": 8.5,
+      "t": 8.3,
       "ratio": 13.5,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "br-total",
+      "text": "全国总量  1.36 万亿",
+      "role": "label",
+      "t": 8.4,
+      "ratio": 13.52,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "br-total",
+      "text": "全国总量  1.43 万亿",
+      "role": "label",
+      "t": 8.5,
+      "ratio": 13.49,
       "need": 4.5,
       "status": "pass"
     },
@@ -1355,7 +1355,7 @@
     },
     {
       "id": "br-total",
-      "text": "全国总量  1.34 万亿",
+      "text": "全国总量  1.50 万亿",
       "role": "label",
       "t": 8.6,
       "ratio": 13.49,
@@ -1364,28 +1364,28 @@
     },
     {
       "id": "br-total",
-      "text": "全国总量  1.38 万亿",
+      "text": "全国总量  1.55 万亿",
       "role": "label",
       "t": 8.7,
-      "ratio": 13.53,
+      "ratio": 13.54,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  1.42 万亿",
+      "text": "全国总量  1.59 万亿",
       "role": "label",
       "t": 8.8,
-      "ratio": 13.46,
+      "ratio": 13.52,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  1.47 万亿",
+      "text": "全国总量  1.63 万亿",
       "role": "label",
       "t": 8.9,
-      "ratio": 13.47,
+      "ratio": 13.52,
       "need": 4.5,
       "status": "pass"
     },
@@ -1400,46 +1400,46 @@
     },
     {
       "id": "br-total",
-      "text": "全国总量  1.51 万亿",
+      "text": "全国总量  1.67 万亿",
       "role": "label",
       "t": 9,
-      "ratio": 13.48,
+      "ratio": 13.51,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  1.57 万亿",
+      "text": "全国总量  1.71 万亿",
       "role": "label",
       "t": 9.1,
-      "ratio": 13.52,
+      "ratio": 13.44,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  1.62 万亿",
+      "text": "全国总量  1.75 万亿",
       "role": "label",
       "t": 9.2,
+      "ratio": 13.51,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "br-total",
+      "text": "全国总量  1.78 万亿",
+      "role": "label",
+      "t": 9.3,
       "ratio": 13.5,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  1.68 万亿",
-      "role": "label",
-      "t": 9.3,
-      "ratio": 13.52,
-      "need": 4.5,
-      "status": "pass"
-    },
-    {
-      "id": "br-total",
-      "text": "全国总量  1.74 万亿",
+      "text": "全国总量  1.82 万亿",
       "role": "label",
       "t": 9.4,
-      "ratio": 13.45,
+      "ratio": 13.47,
       "need": 4.5,
       "status": "pass"
     },
@@ -1454,19 +1454,19 @@
     },
     {
       "id": "br-total",
-      "text": "全国总量  1.80 万亿",
+      "text": "全国总量  1.85 万亿",
       "role": "label",
       "t": 9.5,
-      "ratio": 13.46,
+      "ratio": 13.51,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  1.87 万亿",
+      "text": "全国总量  1.89 万亿",
       "role": "label",
       "t": 9.6,
-      "ratio": 13.48,
+      "ratio": 13.49,
       "need": 4.5,
       "status": "pass"
     },
@@ -1481,7 +1481,7 @@
     },
     {
       "id": "br-total",
-      "text": "全国总量  2.04 万亿",
+      "text": "全国总量  2.01 万亿",
       "role": "label",
       "t": 9.8,
       "ratio": 13.5,
@@ -1490,10 +1490,10 @@
     },
     {
       "id": "br-total",
-      "text": "全国总量  2.13 万亿",
+      "text": "全国总量  2.08 万亿",
       "role": "label",
       "t": 9.9,
-      "ratio": 13.51,
+      "ratio": 13.54,
       "need": 4.5,
       "status": "pass"
     },
@@ -1502,43 +1502,43 @@
       "text": "1991",
       "role": "title",
       "t": 10.05,
-      "ratio": 3.99,
+      "ratio": 3.98,
       "need": 3,
+      "status": "pass"
+    },
+    {
+      "id": "br-total",
+      "text": "全国总量  2.16 万亿",
+      "role": "label",
+      "t": 10,
+      "ratio": 13.5,
+      "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
       "text": "全国总量  2.24 万亿",
       "role": "label",
-      "t": 10,
+      "t": 10.1,
       "ratio": 13.54,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  2.36 万亿",
-      "role": "label",
-      "t": 10.1,
-      "ratio": 13.59,
-      "need": 4.5,
-      "status": "pass"
-    },
-    {
-      "id": "br-total",
-      "text": "全国总量  2.50 万亿",
+      "text": "全国总量  2.33 万亿",
       "role": "label",
       "t": 10.2,
-      "ratio": 13.56,
+      "ratio": 13.6,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  2.64 万亿",
+      "text": "全国总量  2.44 万亿",
       "role": "label",
       "t": 10.3,
-      "ratio": 13.55,
+      "ratio": 13.52,
       "need": 4.5,
       "status": "pass"
     },
@@ -1553,46 +1553,46 @@
     },
     {
       "id": "br-total",
-      "text": "全国总量  2.80 万亿",
+      "text": "全国总量  2.56 万亿",
       "role": "label",
       "t": 10.4,
-      "ratio": 13.53,
+      "ratio": 13.58,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  2.96 万亿",
+      "text": "全国总量  2.69 万亿",
       "role": "label",
       "t": 10.5,
-      "ratio": 13.56,
-      "need": 4.5,
-      "status": "pass"
-    },
-    {
-      "id": "br-total",
-      "text": "全国总量  3.15 万亿",
-      "role": "label",
-      "t": 10.6,
       "ratio": 13.57,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  3.34 万亿",
+      "text": "全国总量  2.84 万亿",
       "role": "label",
-      "t": 10.7,
-      "ratio": 13.6,
+      "t": 10.6,
+      "ratio": 13.52,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  3.54 万亿",
+      "text": "全国总量  3.00 万亿",
+      "role": "label",
+      "t": 10.7,
+      "ratio": 13.55,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "br-total",
+      "text": "全国总量  3.18 万亿",
       "role": "label",
       "t": 10.8,
-      "ratio": 13.59,
+      "ratio": 13.55,
       "need": 4.5,
       "status": "pass"
     },
@@ -1607,46 +1607,46 @@
     },
     {
       "id": "br-total",
-      "text": "全国总量  3.76 万亿",
+      "text": "全国总量  3.39 万亿",
       "role": "label",
       "t": 10.9,
-      "ratio": 13.6,
+      "ratio": 13.63,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  3.98 万亿",
+      "text": "全国总量  3.61 万亿",
       "role": "label",
       "t": 11,
-      "ratio": 13.61,
+      "ratio": 13.58,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  4.22 万亿",
+      "text": "全国总量  3.86 万亿",
       "role": "label",
       "t": 11.1,
-      "ratio": 13.51,
+      "ratio": 13.58,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  4.46 万亿",
+      "text": "全国总量  4.14 万亿",
       "role": "label",
       "t": 11.2,
-      "ratio": 13.5,
+      "ratio": 13.41,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  4.70 万亿",
+      "text": "全国总量  4.44 万亿",
       "role": "label",
       "t": 11.3,
-      "ratio": 13.49,
+      "ratio": 13.46,
       "need": 4.5,
       "status": "pass"
     },
@@ -1655,43 +1655,43 @@
       "text": "1994",
       "role": "title",
       "t": 11.45,
-      "ratio": 3.96,
+      "ratio": 3.95,
       "need": 3,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  4.95 万亿",
+      "text": "全国总量  4.74 万亿",
       "role": "label",
       "t": 11.4,
-      "ratio": 13.54,
+      "ratio": 13.48,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  5.19 万亿",
+      "text": "全国总量  5.03 万亿",
       "role": "label",
       "t": 11.5,
-      "ratio": 13.56,
+      "ratio": 13.59,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  5.43 万亿",
+      "text": "全国总量  5.32 万亿",
       "role": "label",
       "t": 11.6,
-      "ratio": 13.61,
+      "ratio": 13.63,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  5.66 万亿",
+      "text": "全国总量  5.61 万亿",
       "role": "label",
       "t": 11.7,
-      "ratio": 13.62,
+      "ratio": 13.59,
       "need": 4.5,
       "status": "pass"
     },
@@ -1700,13 +1700,13 @@
       "text": "1995",
       "role": "title",
       "t": 11.9,
-      "ratio": 3.94,
+      "ratio": 3.95,
       "need": 3,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  5.87 万亿",
+      "text": "全国总量  5.89 万亿",
       "role": "label",
       "t": 11.8,
       "ratio": 13.6,
@@ -1715,7 +1715,7 @@
     },
     {
       "id": "br-total",
-      "text": "全国总量  6.07 万亿",
+      "text": "全国总量  6.15 万亿",
       "role": "label",
       "t": 11.9,
       "ratio": 13.58,
@@ -1724,28 +1724,28 @@
     },
     {
       "id": "br-total",
-      "text": "全国总量  6.25 万亿",
+      "text": "全国总量  6.40 万亿",
       "role": "label",
       "t": 12,
+      "ratio": 13.57,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "br-total",
+      "text": "全国总量  6.65 万亿",
+      "role": "label",
+      "t": 12.1,
       "ratio": 13.63,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  6.43 万亿",
-      "role": "label",
-      "t": 12.1,
-      "ratio": 13.6,
-      "need": 4.5,
-      "status": "pass"
-    },
-    {
-      "id": "br-total",
-      "text": "全国总量  6.60 万亿",
+      "text": "全国总量  6.88 万亿",
       "role": "label",
       "t": 12.2,
-      "ratio": 13.59,
+      "ratio": 13.6,
       "need": 4.5,
       "status": "pass"
     },
@@ -1754,43 +1754,43 @@
       "text": "1996",
       "role": "title",
       "t": 12.35,
-      "ratio": 3.95,
+      "ratio": 3.94,
       "need": 3,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  6.77 万亿",
+      "text": "全国总量  7.10 万亿",
       "role": "label",
       "t": 12.3,
-      "ratio": 13.61,
+      "ratio": 13.48,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  6.93 万亿",
+      "text": "全国总量  7.30 万亿",
       "role": "label",
       "t": 12.4,
-      "ratio": 13.62,
+      "ratio": 13.57,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  7.09 万亿",
+      "text": "全国总量  7.49 万亿",
       "role": "label",
       "t": 12.5,
-      "ratio": 13.54,
+      "ratio": 13.56,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  7.25 万亿",
+      "text": "全国总量  7.68 万亿",
       "role": "label",
       "t": 12.6,
-      "ratio": 13.59,
+      "ratio": 13.58,
       "need": 4.5,
       "status": "pass"
     },
@@ -1799,42 +1799,15 @@
       "text": "1997",
       "role": "title",
       "t": 12.8,
-      "ratio": 3.98,
+      "ratio": 3.96,
       "need": 3,
-      "status": "pass"
-    },
-    {
-      "id": "br-total",
-      "text": "全国总量  7.40 万亿",
-      "role": "label",
-      "t": 12.7,
-      "ratio": 13.53,
-      "need": 4.5,
-      "status": "pass"
-    },
-    {
-      "id": "br-total",
-      "text": "全国总量  7.55 万亿",
-      "role": "label",
-      "t": 12.8,
-      "ratio": 13.61,
-      "need": 4.5,
-      "status": "pass"
-    },
-    {
-      "id": "br-total",
-      "text": "全国总量  7.70 万亿",
-      "role": "label",
-      "t": 12.9,
-      "ratio": 13.54,
-      "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
       "text": "全国总量  7.85 万亿",
       "role": "label",
-      "t": 13,
+      "t": 12.7,
       "ratio": 13.57,
       "need": 4.5,
       "status": "pass"
@@ -1843,8 +1816,35 @@
       "id": "br-total",
       "text": "全国总量  8.00 万亿",
       "role": "label",
-      "t": 13.1,
+      "t": 12.8,
       "ratio": 13.53,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "br-total",
+      "text": "全国总量  8.14 万亿",
+      "role": "label",
+      "t": 12.9,
+      "ratio": 13.5,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "br-total",
+      "text": "全国总量  8.27 万亿",
+      "role": "label",
+      "t": 13,
+      "ratio": 13.59,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "br-total",
+      "text": "全国总量  8.39 万亿",
+      "role": "label",
+      "t": 13.1,
+      "ratio": 13.61,
       "need": 4.5,
       "status": "pass"
     },
@@ -1853,40 +1853,40 @@
       "text": "1998",
       "role": "title",
       "t": 13.25,
-      "ratio": 3.95,
+      "ratio": 3.94,
       "need": 3,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  8.15 万亿",
+      "text": "全国总量  8.51 万亿",
       "role": "label",
       "t": 13.2,
-      "ratio": 13.55,
-      "need": 4.5,
-      "status": "pass"
-    },
-    {
-      "id": "br-total",
-      "text": "全国总量  8.30 万亿",
-      "role": "label",
-      "t": 13.3,
-      "ratio": 13.59,
-      "need": 4.5,
-      "status": "pass"
-    },
-    {
-      "id": "br-total",
-      "text": "全国总量  8.46 万亿",
-      "role": "label",
-      "t": 13.4,
       "ratio": 13.57,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  8.62 万亿",
+      "text": "全国总量  8.63 万亿",
+      "role": "label",
+      "t": 13.3,
+      "ratio": 13.6,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "br-total",
+      "text": "全国总量  8.74 万亿",
+      "role": "label",
+      "t": 13.4,
+      "ratio": 13.56,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "br-total",
+      "text": "全国总量  8.85 万亿",
       "role": "label",
       "t": 13.5,
       "ratio": 13.59,
@@ -1904,7 +1904,7 @@
     },
     {
       "id": "br-total",
-      "text": "全国总量  8.78 万亿",
+      "text": "全国总量  8.97 万亿",
       "role": "label",
       "t": 13.6,
       "ratio": 13.59,
@@ -1913,37 +1913,37 @@
     },
     {
       "id": "br-total",
-      "text": "全国总量  8.96 万亿",
+      "text": "全国总量  9.11 万亿",
       "role": "label",
       "t": 13.7,
-      "ratio": 13.58,
+      "ratio": 13.5,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  9.14 万亿",
+      "text": "全国总量  9.29 万亿",
       "role": "label",
       "t": 13.8,
-      "ratio": 13.51,
-      "need": 4.5,
-      "status": "pass"
-    },
-    {
-      "id": "br-total",
-      "text": "全国总量  9.34 万亿",
-      "role": "label",
-      "t": 13.9,
       "ratio": 13.6,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  9.54 万亿",
+      "text": "全国总量  9.50 万亿",
+      "role": "label",
+      "t": 13.9,
+      "ratio": 13.59,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "br-total",
+      "text": "全国总量  9.73 万亿",
       "role": "label",
       "t": 14,
-      "ratio": 13.59,
+      "ratio": 13.61,
       "need": 4.5,
       "status": "pass"
     },
@@ -1958,7 +1958,7 @@
     },
     {
       "id": "br-total",
-      "text": "全国总量  9.77 万亿",
+      "text": "全国总量  9.97 万亿",
       "role": "label",
       "t": 14.1,
       "ratio": 13.6,
@@ -1967,28 +1967,28 @@
     },
     {
       "id": "br-total",
-      "text": "全国总量  10.00 万亿",
+      "text": "全国总量  10.21 万亿",
       "role": "label",
       "t": 14.2,
-      "ratio": 13.58,
+      "ratio": 13.61,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  10.25 万亿",
+      "text": "全国总量  10.45 万亿",
       "role": "label",
       "t": 14.3,
-      "ratio": 13.66,
+      "ratio": 13.64,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  10.51 万亿",
+      "text": "全国总量  10.69 万亿",
       "role": "label",
       "t": 14.4,
-      "ratio": 13.63,
+      "ratio": 13.64,
       "need": 4.5,
       "status": "pass"
     },
@@ -2003,16 +2003,16 @@
     },
     {
       "id": "br-total",
-      "text": "全国总量  10.78 万亿",
+      "text": "全国总量  10.93 万亿",
       "role": "label",
       "t": 14.5,
-      "ratio": 13.64,
+      "ratio": 13.65,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  11.06 万亿",
+      "text": "全国总量  11.18 万亿",
       "role": "label",
       "t": 14.6,
       "ratio": 13.54,
@@ -2021,28 +2021,28 @@
     },
     {
       "id": "br-total",
-      "text": "全国总量  11.35 万亿",
+      "text": "全国总量  11.42 万亿",
       "role": "label",
       "t": 14.7,
-      "ratio": 13.63,
+      "ratio": 13.56,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  11.66 万亿",
+      "text": "全国总量  11.65 万亿",
       "role": "label",
       "t": 14.8,
-      "ratio": 13.58,
+      "ratio": 13.61,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  11.97 万亿",
+      "text": "全国总量  11.89 万亿",
       "role": "label",
       "t": 14.9,
-      "ratio": 13.59,
+      "ratio": 13.57,
       "need": 4.5,
       "status": "pass"
     },
@@ -2057,25 +2057,25 @@
     },
     {
       "id": "br-total",
-      "text": "全国总量  12.29 万亿",
+      "text": "全国总量  12.15 万亿",
       "role": "label",
       "t": 15,
-      "ratio": 13.65,
+      "ratio": 13.63,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  12.63 万亿",
+      "text": "全国总量  12.44 万亿",
       "role": "label",
       "t": 15.1,
-      "ratio": 13.66,
+      "ratio": 13.63,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  12.98 万亿",
+      "text": "全国总量  12.75 万亿",
       "role": "label",
       "t": 15.2,
       "ratio": 13.67,
@@ -2084,10 +2084,10 @@
     },
     {
       "id": "br-total",
-      "text": "全国总量  13.35 万亿",
+      "text": "全国总量  13.09 万亿",
       "role": "label",
       "t": 15.3,
-      "ratio": 13.73,
+      "ratio": 13.64,
       "need": 4.5,
       "status": "pass"
     },
@@ -2096,31 +2096,31 @@
       "text": "2003",
       "role": "title",
       "t": 15.5,
-      "ratio": 3.94,
+      "ratio": 3.95,
       "need": 3,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  13.73 万亿",
+      "text": "全国总量  13.47 万亿",
       "role": "label",
       "t": 15.4,
-      "ratio": 13.69,
+      "ratio": 13.68,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  14.12 万亿",
+      "text": "全国总量  13.88 万亿",
       "role": "label",
       "t": 15.5,
-      "ratio": 13.55,
+      "ratio": 13.68,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  14.53 万亿",
+      "text": "全国总量  14.34 万亿",
       "role": "label",
       "t": 15.6,
       "ratio": 13.62,
@@ -2129,19 +2129,19 @@
     },
     {
       "id": "br-total",
-      "text": "全国总量  14.95 万亿",
+      "text": "全国总量  14.88 万亿",
       "role": "label",
       "t": 15.7,
-      "ratio": 13.63,
+      "ratio": 13.6,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  15.39 万亿",
+      "text": "全国总量  15.46 万亿",
       "role": "label",
       "t": 15.8,
-      "ratio": 13.7,
+      "ratio": 13.65,
       "need": 4.5,
       "status": "pass"
     },
@@ -2156,37 +2156,37 @@
     },
     {
       "id": "br-total",
-      "text": "全国总量  15.85 万亿",
+      "text": "全国总量  16.05 万亿",
       "role": "label",
       "t": 15.9,
-      "ratio": 13.68,
+      "ratio": 13.66,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  16.32 万亿",
+      "text": "全国总量  16.62 万亿",
       "role": "label",
       "t": 16,
-      "ratio": 13.69,
+      "ratio": 13.67,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  16.82 万亿",
+      "text": "全国总量  17.18 万亿",
       "role": "label",
       "t": 16.1,
-      "ratio": 13.65,
+      "ratio": 13.61,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  17.33 万亿",
+      "text": "全国总量  17.73 万亿",
       "role": "label",
       "t": 16.2,
-      "ratio": 13.68,
+      "ratio": 13.65,
       "need": 4.5,
       "status": "pass"
     },
@@ -2195,52 +2195,52 @@
       "text": "2005",
       "role": "title",
       "t": 16.4,
-      "ratio": 3.97,
+      "ratio": 3.94,
       "need": 3,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  17.86 万亿",
+      "text": "全国总量  18.29 万亿",
       "role": "label",
       "t": 16.3,
-      "ratio": 13.62,
-      "need": 4.5,
-      "status": "pass"
-    },
-    {
-      "id": "br-total",
-      "text": "全国总量  18.41 万亿",
-      "role": "label",
-      "t": 16.4,
-      "ratio": 13.62,
-      "need": 4.5,
-      "status": "pass"
-    },
-    {
-      "id": "br-total",
-      "text": "全国总量  18.99 万亿",
-      "role": "label",
-      "t": 16.5,
       "ratio": 13.66,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  19.61 万亿",
+      "text": "全国总量  18.90 万亿",
       "role": "label",
-      "t": 16.6,
+      "t": 16.4,
       "ratio": 13.64,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  20.27 万亿",
+      "text": "全国总量  19.54 万亿",
+      "role": "label",
+      "t": 16.5,
+      "ratio": 13.67,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "br-total",
+      "text": "全国总量  20.21 万亿",
+      "role": "label",
+      "t": 16.6,
+      "ratio": 13.72,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "br-total",
+      "text": "全国总量  20.92 万亿",
       "role": "label",
       "t": 16.7,
-      "ratio": 13.75,
+      "ratio": 13.73,
       "need": 4.5,
       "status": "pass"
     },
@@ -2249,43 +2249,43 @@
       "text": "2006",
       "role": "title",
       "t": 16.85,
-      "ratio": 3.96,
+      "ratio": 3.94,
       "need": 3,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  20.97 万亿",
+      "text": "全国总量  21.69 万亿",
       "role": "label",
       "t": 16.8,
-      "ratio": 13.75,
+      "ratio": 13.69,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  21.71 万亿",
+      "text": "全国总量  22.57 万亿",
       "role": "label",
       "t": 16.9,
-      "ratio": 13.67,
+      "ratio": 13.78,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  22.49 万亿",
+      "text": "全国总量  23.61 万亿",
       "role": "label",
       "t": 17,
-      "ratio": 13.74,
+      "ratio": 13.77,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  23.31 万亿",
+      "text": "全国总量  24.77 万亿",
       "role": "label",
       "t": 17.1,
-      "ratio": 13.79,
+      "ratio": 13.72,
       "need": 4.5,
       "status": "pass"
     },
@@ -2300,16 +2300,16 @@
     },
     {
       "id": "br-total",
-      "text": "全国总量  24.16 万亿",
+      "text": "全国总量  26.00 万亿",
       "role": "label",
       "t": 17.2,
-      "ratio": 13.66,
+      "ratio": 13.71,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  25.06 万亿",
+      "text": "全国总量  27.20 万亿",
       "role": "label",
       "t": 17.3,
       "ratio": 13.73,
@@ -2318,28 +2318,28 @@
     },
     {
       "id": "br-total",
-      "text": "全国总量  25.99 万亿",
+      "text": "全国总量  28.35 万亿",
       "role": "label",
       "t": 17.4,
-      "ratio": 13.77,
+      "ratio": 13.8,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  26.96 万亿",
+      "text": "全国总量  29.53 万亿",
       "role": "label",
       "t": 17.5,
-      "ratio": 13.76,
+      "ratio": 13.78,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  27.96 万亿",
+      "text": "全国总量  30.69 万亿",
       "role": "label",
       "t": 17.6,
-      "ratio": 13.74,
+      "ratio": 13.75,
       "need": 4.5,
       "status": "pass"
     },
@@ -2354,46 +2354,46 @@
     },
     {
       "id": "br-total",
-      "text": "全国总量  28.99 万亿",
+      "text": "全国总量  31.76 万亿",
       "role": "label",
       "t": 17.7,
-      "ratio": 13.76,
+      "ratio": 13.7,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  30.06 万亿",
+      "text": "全国总量  32.64 万亿",
       "role": "label",
       "t": 17.8,
-      "ratio": 13.71,
+      "ratio": 13.77,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  31.14 万亿",
+      "text": "全国总量  33.32 万亿",
       "role": "label",
       "t": 17.9,
-      "ratio": 13.67,
+      "ratio": 13.82,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  32.25 万亿",
+      "text": "全国总量  33.89 万亿",
       "role": "label",
       "t": 18,
-      "ratio": 13.79,
+      "ratio": 13.77,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  33.38 万亿",
+      "text": "全国总量  34.48 万亿",
       "role": "label",
       "t": 18.1,
-      "ratio": 13.83,
+      "ratio": 13.72,
       "need": 4.5,
       "status": "pass"
     },
@@ -2402,43 +2402,43 @@
       "text": "2009",
       "role": "title",
       "t": 18.25,
-      "ratio": 3.94,
+      "ratio": 3.95,
       "need": 3,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  34.52 万亿",
+      "text": "全国总量  35.18 万亿",
       "role": "label",
       "t": 18.2,
-      "ratio": 13.73,
-      "need": 4.5,
-      "status": "pass"
-    },
-    {
-      "id": "br-total",
-      "text": "全国总量  35.67 万亿",
-      "role": "label",
-      "t": 18.3,
-      "ratio": 13.8,
-      "need": 4.5,
-      "status": "pass"
-    },
-    {
-      "id": "br-total",
-      "text": "全国总量  36.82 万亿",
-      "role": "label",
-      "t": 18.4,
       "ratio": 13.77,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  37.97 万亿",
+      "text": "全国总量  36.15 万亿",
+      "role": "label",
+      "t": 18.3,
+      "ratio": 13.77,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "br-total",
+      "text": "全国总量  37.43 万亿",
+      "role": "label",
+      "t": 18.4,
+      "ratio": 13.76,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "br-total",
+      "text": "全国总量  38.91 万亿",
       "role": "label",
       "t": 18.5,
-      "ratio": 13.78,
+      "ratio": 13.76,
       "need": 4.5,
       "status": "pass"
     },
@@ -2453,34 +2453,34 @@
     },
     {
       "id": "br-total",
-      "text": "全国总量  39.11 万亿",
+      "text": "全国总量  40.50 万亿",
       "role": "label",
       "t": 18.6,
-      "ratio": 13.73,
-      "need": 4.5,
-      "status": "pass"
-    },
-    {
-      "id": "br-total",
-      "text": "全国总量  40.23 万亿",
-      "role": "label",
-      "t": 18.7,
-      "ratio": 13.74,
-      "need": 4.5,
-      "status": "pass"
-    },
-    {
-      "id": "br-total",
-      "text": "全国总量  41.34 万亿",
-      "role": "label",
-      "t": 18.8,
       "ratio": 13.72,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  42.47 万亿",
+      "text": "全国总量  42.07 万亿",
+      "role": "label",
+      "t": 18.7,
+      "ratio": 13.73,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "br-total",
+      "text": "全国总量  43.71 万亿",
+      "role": "label",
+      "t": 18.8,
+      "ratio": 13.77,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "br-total",
+      "text": "全国总量  45.46 万亿",
       "role": "label",
       "t": 18.9,
       "ratio": 13.75,
@@ -2489,10 +2489,10 @@
     },
     {
       "id": "br-total",
-      "text": "全国总量  43.62 万亿",
+      "text": "全国总量  47.21 万亿",
       "role": "label",
       "t": 19,
-      "ratio": 13.77,
+      "ratio": 13.74,
       "need": 4.5,
       "status": "pass"
     },
@@ -2501,40 +2501,40 @@
       "text": "2011",
       "role": "title",
       "t": 19.15,
-      "ratio": 3.98,
+      "ratio": 3.96,
       "need": 3,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  44.77 万亿",
+      "text": "全国总量  48.82 万亿",
       "role": "label",
       "t": 19.1,
-      "ratio": 13.72,
+      "ratio": 13.73,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  45.94 万亿",
+      "text": "全国总量  50.18 万亿",
       "role": "label",
       "t": 19.2,
-      "ratio": 13.77,
+      "ratio": 13.74,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  47.12 万亿",
+      "text": "全国总量  51.36 万亿",
       "role": "label",
       "t": 19.3,
-      "ratio": 13.71,
+      "ratio": 13.74,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  48.31 万亿",
+      "text": "全国总量  52.43 万亿",
       "role": "label",
       "t": 19.4,
       "ratio": 13.77,
@@ -2546,40 +2546,40 @@
       "text": "2012",
       "role": "title",
       "t": 19.6,
-      "ratio": 3.96,
+      "ratio": 3.94,
       "need": 3,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  49.51 万亿",
+      "text": "全国总量  53.47 万亿",
       "role": "label",
       "t": 19.5,
-      "ratio": 13.75,
+      "ratio": 13.8,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  50.72 万亿",
+      "text": "全国总量  54.55 万亿",
       "role": "label",
       "t": 19.6,
-      "ratio": 13.75,
+      "ratio": 13.76,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  51.94 万亿",
+      "text": "全国总量  55.72 万亿",
       "role": "label",
       "t": 19.7,
-      "ratio": 13.72,
+      "ratio": 13.79,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  53.17 万亿",
+      "text": "全国总量  56.92 万亿",
       "role": "label",
       "t": 19.8,
       "ratio": 13.79,
@@ -2588,10 +2588,10 @@
     },
     {
       "id": "br-total",
-      "text": "全国总量  54.41 万亿",
+      "text": "全国总量  58.14 万亿",
       "role": "label",
       "t": 19.9,
-      "ratio": 13.7,
+      "ratio": 13.75,
       "need": 4.5,
       "status": "pass"
     },
@@ -2600,52 +2600,52 @@
       "text": "2013",
       "role": "title",
       "t": 20.1,
-      "ratio": 3.98,
+      "ratio": 3.94,
       "need": 3,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  55.65 万亿",
+      "text": "全国总量  59.35 万亿",
       "role": "label",
       "t": 20,
-      "ratio": 13.81,
+      "ratio": 13.82,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  56.91 万亿",
+      "text": "全国总量  60.52 万亿",
       "role": "label",
       "t": 20.1,
-      "ratio": 13.78,
+      "ratio": 13.73,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  58.17 万亿",
+      "text": "全国总量  61.66 万亿",
       "role": "label",
       "t": 20.2,
-      "ratio": 13.76,
+      "ratio": 13.68,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  59.44 万亿",
+      "text": "全国总量  62.79 万亿",
       "role": "label",
       "t": 20.3,
-      "ratio": 13.77,
+      "ratio": 13.74,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  60.71 万亿",
+      "text": "全国总量  63.89 万亿",
       "role": "label",
       "t": 20.4,
-      "ratio": 13.71,
+      "ratio": 13.75,
       "need": 4.5,
       "status": "pass"
     },
@@ -2660,37 +2660,37 @@
     },
     {
       "id": "br-total",
-      "text": "全国总量  61.99 万亿",
+      "text": "全国总量  64.96 万亿",
       "role": "label",
       "t": 20.5,
-      "ratio": 13.68,
+      "ratio": 13.69,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  63.27 万亿",
+      "text": "全国总量  66.00 万亿",
       "role": "label",
       "t": 20.6,
-      "ratio": 13.78,
-      "need": 4.5,
-      "status": "pass"
-    },
-    {
-      "id": "br-total",
-      "text": "全国总量  64.56 万亿",
-      "role": "label",
-      "t": 20.7,
       "ratio": 13.7,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  65.85 万亿",
+      "text": "全国总量  66.98 万亿",
+      "role": "label",
+      "t": 20.7,
+      "ratio": 13.77,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "br-total",
+      "text": "全国总量  67.94 万亿",
       "role": "label",
       "t": 20.8,
-      "ratio": 13.76,
+      "ratio": 13.74,
       "need": 4.5,
       "status": "pass"
     },
@@ -2705,46 +2705,46 @@
     },
     {
       "id": "br-total",
-      "text": "全国总量  67.15 万亿",
+      "text": "全国总量  68.89 万亿",
       "role": "label",
       "t": 20.9,
-      "ratio": 13.72,
+      "ratio": 13.73,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  68.45 万亿",
+      "text": "全国总量  69.88 万亿",
       "role": "label",
       "t": 21,
-      "ratio": 13.75,
+      "ratio": 13.74,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  69.75 万亿",
+      "text": "全国总量  70.93 万亿",
       "role": "label",
       "t": 21.1,
-      "ratio": 13.76,
+      "ratio": 13.73,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  71.05 万亿",
+      "text": "全国总量  71.99 万亿",
       "role": "label",
       "t": 21.2,
-      "ratio": 13.67,
+      "ratio": 13.68,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  72.35 万亿",
+      "text": "全国总量  约73.05 万亿",
       "role": "label",
       "t": 21.3,
-      "ratio": 13.78,
+      "ratio": 13.75,
       "need": 4.5,
       "status": "pass"
     },
@@ -2753,31 +2753,31 @@
       "text": "2016",
       "role": "title",
       "t": 21.5,
-      "ratio": 3.94,
+      "ratio": 3.93,
       "need": 3,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  73.65 万亿",
+      "text": "全国总量  约74.11 万亿",
       "role": "label",
       "t": 21.4,
-      "ratio": 13.79,
+      "ratio": 13.63,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  74.95 万亿",
+      "text": "全国总量  约75.18 万亿",
       "role": "label",
       "t": 21.5,
-      "ratio": 13.72,
+      "ratio": 13.75,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  76.26 万亿",
+      "text": "全国总量  约76.26 万亿",
       "role": "label",
       "t": 21.6,
       "ratio": 13.76,
@@ -2786,19 +2786,19 @@
     },
     {
       "id": "br-total",
-      "text": "全国总量  77.56 万亿",
+      "text": "全国总量  约77.35 万亿",
       "role": "label",
       "t": 21.7,
-      "ratio": 13.74,
+      "ratio": 13.78,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  78.86 万亿",
+      "text": "全国总量  约78.46 万亿",
       "role": "label",
       "t": 21.8,
-      "ratio": 13.73,
+      "ratio": 13.89,
       "need": 4.5,
       "status": "pass"
     },
@@ -2813,46 +2813,46 @@
     },
     {
       "id": "br-total",
-      "text": "全国总量  80.17 万亿",
+      "text": "全国总量  约79.59 万亿",
       "role": "label",
       "t": 21.9,
-      "ratio": 13.75,
+      "ratio": 13.76,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  81.48 万亿",
+      "text": "全国总量  约80.74 万亿",
       "role": "label",
       "t": 22,
+      "ratio": 13.77,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "br-total",
+      "text": "全国总量  约81.92 万亿",
+      "role": "label",
+      "t": 22.1,
       "ratio": 13.73,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  82.79 万亿",
-      "role": "label",
-      "t": 22.1,
-      "ratio": 13.78,
-      "need": 4.5,
-      "status": "pass"
-    },
-    {
-      "id": "br-total",
-      "text": "全国总量  84.10 万亿",
+      "text": "全国总量  约83.13 万亿",
       "role": "label",
       "t": 22.2,
-      "ratio": 13.68,
+      "ratio": 13.79,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  85.42 万亿",
+      "text": "全国总量  约84.37 万亿",
       "role": "label",
       "t": 22.3,
-      "ratio": 13.79,
+      "ratio": 13.78,
       "need": 4.5,
       "status": "pass"
     },
@@ -2867,43 +2867,43 @@
     },
     {
       "id": "br-total",
-      "text": "全国总量  86.73 万亿",
+      "text": "全国总量  约85.65 万亿",
       "role": "label",
       "t": 22.4,
-      "ratio": 13.81,
+      "ratio": 13.82,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  88.06 万亿",
+      "text": "全国总量  约86.98 万亿",
       "role": "label",
       "t": 22.5,
-      "ratio": 13.75,
-      "need": 4.5,
-      "status": "pass"
-    },
-    {
-      "id": "br-total",
-      "text": "全国总量  89.39 万亿",
-      "role": "label",
-      "t": 22.6,
       "ratio": 13.81,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  90.72 万亿",
+      "text": "全国总量  约88.35 万亿",
       "role": "label",
-      "t": 22.7,
-      "ratio": 13.76,
+      "t": 22.6,
+      "ratio": 13.83,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  92.06 万亿",
+      "text": "全国总量  约89.77 万亿",
+      "role": "label",
+      "t": 22.7,
+      "ratio": 13.8,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "br-total",
+      "text": "全国总量  约91.24 万亿",
       "role": "label",
       "t": 22.8,
       "ratio": 13.74,
@@ -2915,52 +2915,52 @@
       "text": "2019",
       "role": "title",
       "t": 23,
-      "ratio": 3.94,
+      "ratio": 3.97,
       "need": 3,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  93.41 万亿",
+      "text": "全国总量  约92.78 万亿",
       "role": "label",
       "t": 22.9,
-      "ratio": 13.79,
+      "ratio": 13.8,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  94.76 万亿",
+      "text": "全国总量  约94.39 万亿",
       "role": "label",
       "t": 23,
-      "ratio": 13.73,
+      "ratio": 13.76,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  96.12 万亿",
+      "text": "全国总量  约96.06 万亿",
       "role": "label",
       "t": 23.1,
-      "ratio": 13.77,
+      "ratio": 13.76,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  97.49 万亿",
+      "text": "全国总量  约97.81 万亿",
       "role": "label",
       "t": 23.2,
-      "ratio": 13.77,
+      "ratio": 13.75,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  98.88 万亿",
+      "text": "全国总量  99.65 万亿",
       "role": "label",
       "t": 23.3,
-      "ratio": 13.79,
+      "ratio": 13.8,
       "need": 4.5,
       "status": "pass"
     },
@@ -2969,52 +2969,52 @@
       "text": "2020",
       "role": "title",
       "t": 23.5,
-      "ratio": 3.94,
+      "ratio": 3.96,
       "need": 3,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  100.27 万亿",
+      "text": "全国总量  101.58 万亿",
       "role": "label",
       "t": 23.4,
+      "ratio": 13.57,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "br-total",
+      "text": "全国总量  103.60 万亿",
+      "role": "label",
+      "t": 23.5,
+      "ratio": 13.67,
+      "need": 4.5,
+      "status": "pass"
+    },
+    {
+      "id": "br-total",
+      "text": "全国总量  106.09 万亿",
+      "role": "label",
+      "t": 23.6,
       "ratio": 13.6,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  101.68 万亿",
-      "role": "label",
-      "t": 23.5,
-      "ratio": 13.57,
-      "need": 4.5,
-      "status": "pass"
-    },
-    {
-      "id": "br-total",
-      "text": "全国总量  103.09 万亿",
-      "role": "label",
-      "t": 23.6,
-      "ratio": 13.66,
-      "need": 4.5,
-      "status": "pass"
-    },
-    {
-      "id": "br-total",
-      "text": "全国总量  104.52 万亿",
+      "text": "全国总量  109.09 万亿",
       "role": "label",
       "t": 23.7,
-      "ratio": 13.57,
+      "ratio": 13.58,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  105.95 万亿",
+      "text": "全国总量  112.24 万亿",
       "role": "label",
       "t": 23.8,
-      "ratio": 13.64,
+      "ratio": 13.45,
       "need": 4.5,
       "status": "pass"
     },
@@ -3029,25 +3029,25 @@
     },
     {
       "id": "br-total",
-      "text": "全国总量  107.38 万亿",
+      "text": "全国总量  115.12 万亿",
       "role": "label",
       "t": 23.9,
-      "ratio": 13.63,
+      "ratio": 13.43,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  108.82 万亿",
+      "text": "全国总量  117.31 万亿",
       "role": "label",
       "t": 24,
-      "ratio": 13.6,
+      "ratio": 13.43,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  110.27 万亿",
+      "text": "全国总量  118.80 万亿",
       "role": "label",
       "t": 24.1,
       "ratio": 13.45,
@@ -3056,19 +3056,19 @@
     },
     {
       "id": "br-total",
-      "text": "全国总量  111.73 万亿",
+      "text": "全国总量  120.02 万亿",
       "role": "label",
       "t": 24.2,
-      "ratio": 13.4,
+      "ratio": 13.52,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  113.19 万亿",
+      "text": "全国总量  121.09 万亿",
       "role": "label",
       "t": 24.3,
-      "ratio": 13.44,
+      "ratio": 13.48,
       "need": 4.5,
       "status": "pass"
     },
@@ -3083,46 +3083,46 @@
     },
     {
       "id": "br-total",
-      "text": "全国总量  114.65 万亿",
+      "text": "全国总量  122.10 万亿",
       "role": "label",
       "t": 24.4,
-      "ratio": 13.44,
+      "ratio": 13.5,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  116.12 万亿",
+      "text": "全国总量  123.16 万亿",
       "role": "label",
       "t": 24.5,
-      "ratio": 13.43,
+      "ratio": 13.55,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  117.59 万亿",
+      "text": "全国总量  124.31 万亿",
       "role": "label",
       "t": 24.6,
-      "ratio": 13.47,
+      "ratio": 13.52,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  119.06 万亿",
+      "text": "全国总量  125.48 万亿",
       "role": "label",
       "t": 24.7,
-      "ratio": 13.45,
+      "ratio": 13.59,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  120.54 万亿",
+      "text": "全国总量  126.65 万亿",
       "role": "label",
       "t": 24.8,
-      "ratio": 13.57,
+      "ratio": 13.61,
       "need": 4.5,
       "status": "pass"
     },
@@ -3131,13 +3131,13 @@
       "text": "2023",
       "role": "title",
       "t": 25.05,
-      "ratio": 3.99,
+      "ratio": 3.95,
       "need": 3,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  122.02 万亿",
+      "text": "全国总量  127.80 万亿",
       "role": "label",
       "t": 24.9,
       "ratio": 13.53,
@@ -3146,7 +3146,7 @@
     },
     {
       "id": "br-total",
-      "text": "全国总量  123.51 万亿",
+      "text": "全国总量  128.92 万亿",
       "role": "label",
       "t": 25,
       "ratio": 13.58,
@@ -3155,37 +3155,37 @@
     },
     {
       "id": "br-total",
-      "text": "全国总量  125.00 万亿",
+      "text": "全国总量  130.01 万亿",
       "role": "label",
       "t": 25.1,
-      "ratio": 13.55,
+      "ratio": 13.52,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  126.48 万亿",
+      "text": "全国总量  131.06 万亿",
       "role": "label",
       "t": 25.2,
-      "ratio": 13.59,
+      "ratio": 13.49,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  127.97 万亿",
+      "text": "全国总量  132.10 万亿",
       "role": "label",
       "t": 25.3,
-      "ratio": 13.57,
+      "ratio": 13.52,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  129.46 万亿",
+      "text": "全国总量  133.11 万亿",
       "role": "label",
       "t": 25.4,
-      "ratio": 13.56,
+      "ratio": 13.54,
       "need": 4.5,
       "status": "pass"
     },
@@ -3194,52 +3194,52 @@
       "text": "2024",
       "role": "title",
       "t": 25.6,
-      "ratio": 3.97,
+      "ratio": 3.96,
       "need": 3,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  130.96 万亿",
+      "text": "全国总量  134.12 万亿",
       "role": "label",
       "t": 25.5,
-      "ratio": 13.57,
+      "ratio": 13.49,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  132.45 万亿",
+      "text": "全国总量  135.12 万亿",
       "role": "label",
       "t": 25.6,
-      "ratio": 13.59,
+      "ratio": 13.56,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  133.94 万亿",
+      "text": "全国总量  136.12 万亿",
       "role": "label",
       "t": 25.7,
-      "ratio": 13.83,
+      "ratio": 13.56,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  135.43 万亿",
+      "text": "全国总量  137.10 万亿",
       "role": "label",
       "t": 25.8,
-      "ratio": 13.6,
+      "ratio": 13.51,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "br-total",
-      "text": "全国总量  136.92 万亿",
+      "text": "全国总量  138.08 万亿",
       "role": "label",
       "t": 25.9,
-      "ratio": 13.61,
+      "ratio": 13.58,
       "need": 4.5,
       "status": "pass"
     },
@@ -3254,7 +3254,7 @@
     },
     {
       "id": "br-total",
-      "text": "全国总量  138.41 万亿",
+      "text": "全国总量  139.04 万亿",
       "role": "label",
       "t": 26,
       "ratio": 13.56,
@@ -3263,10 +3263,10 @@
     },
     {
       "id": "br-total",
-      "text": "全国总量  139.89 万亿",
+      "text": "全国总量  140.00 万亿",
       "role": "label",
       "t": 26.1,
-      "ratio": 13.59,
+      "ratio": 13.51,
       "need": 4.5,
       "status": "pass"
     },
@@ -3290,28 +3290,28 @@
     },
     {
       "id": "bc-sub",
-      "text": "8 个代表省份排位轨迹 · 绿色为跃升 · 红色为回落",
+      "text": "8 省在所列 15 省中的排位 · 绿色为跃升 · 红色为回落",
       "role": "label",
       "t": 30.83,
-      "ratio": 6.37,
+      "ratio": 6.43,
       "need": 4.5,
       "status": "pass"
     },
     {
       "id": "bc-insight",
-      "text": "47 年重心南移：浙闽跃升 7–8 位，粤苏破 14 万亿，山东破 10 万亿",
+      "text": "47 年重心南移：浙闽跃升 7–8 位，粤苏均超 14 万亿，山东破 10 万亿",
       "role": "title",
       "t": 30.83,
-      "ratio": 16.15,
+      "ratio": 16.16,
       "need": 3,
       "status": "pass"
     },
     {
       "id": "bc-source",
-      "text": "注：1997 年前四川含重庆 · 数据来源：国家统计局及各省统计公报",
+      "text": "注：四川为现行辖区（不含重庆）；2016–2019 年为插值 · 数据来源：国家统计局及 2025 年统计公报",
       "role": "label",
       "t": 30.83,
-      "ratio": 6.64,
+      "ratio": 6.65,
       "need": 4.5,
       "status": "pass"
     }

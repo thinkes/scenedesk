@@ -1,12 +1,12 @@
 {
   "name": "hook",
   "status": "pass",
-  "summary": "hook ends at 6.5 s (within the 8 s suggested for this genre)",
+  "summary": "hook ends at 7.1 s (within the 8 s suggested for this genre)",
   "items": [
     {
       "line": "l01",
       "phrase": "more than five hundred people",
-      "ends": 6.5,
+      "ends": 7.1,
       "maxSeconds": 8,
       "warnOnly": true
     }

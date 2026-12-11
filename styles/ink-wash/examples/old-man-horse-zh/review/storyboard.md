@@ -139,7 +139,7 @@ Sizes: wide 6, medium 4, detail 2. Angles: eye 10, low 1, high 1.
 - on screen: 保命
 - camera holds
 - light: plain paper: the chain of events
-- sound: brush ×7, write ×4
+- sound: brush ×7
 - music: score
 
 ### 12. s12 · 01:12.1–01:21.2 (9.1 s) · wide, eye · frontier

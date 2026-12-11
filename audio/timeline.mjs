@@ -13,6 +13,7 @@ import { mkdir, rm, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { assignTimes } from '../lib/align.mjs';
 import { libRoot } from '../lib/home.mjs';
+import { madeSources, recordMade } from '../lib/made.mjs';
 import { runPython } from '../lib/py.mjs';
 import { loadScript } from '../lib/script.mjs';
 import { baseLanguage, spoken, tokenize } from '../lib/text.mjs';
@@ -177,6 +178,8 @@ export async function makeTimeline(film, { estimate = false, model = 'small', on
   const timeline = buildTimeline(script, voices, film.settings.gaps, { cards, language });
   if (estimate) timeline.draft = 'estimated from reading speed; no voice yet';
   await writeFile(join(film.dir, 'timeline.json'), `${JSON.stringify(timeline, null, 2)}\n`);
+  // a timeline drawn from the voice (not an estimate) is recorded as made from the script and the voice index
+  if (!estimate) recordMade(film.dir, 'timeline.json', madeSources(film)['timeline.json']);
   if (!estimate) await writeVoiceStem(film, timeline, pcmByLine);
   return timeline;
 }

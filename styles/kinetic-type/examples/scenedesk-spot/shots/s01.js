@@ -1,8 +1,9 @@
-// Bars 1–2 (0–3.81 s): 8 beat-locked stomp words anchored dead-center (Apple "Don't Blink" opening).
+// Bars 1–2 (0–3.81 s): eight words, one a beat, dead centre: the call that starts a take, then the promise in three
+// pairs.
 const BEAT = 60 / 126;
 const CARDS = [
-  { t0: 0, t1: 1, text: "DON'T", theme: 'dark' },
-  { t0: 1, t1: 2, text: 'BLINK.', theme: 'dark', accentBar: true },
+  { t0: 0, t1: 1, text: 'ROLL', theme: 'dark' },
+  { t0: 1, t1: 2, text: 'CAMERA.', theme: 'dark', accentBar: true },
   { t0: 2, t1: 3, text: 'ONE', theme: 'light' },
   { t0: 3, t1: 4, text: 'SENTENCE.', theme: 'light', accentBar: true },
   { t0: 4, t1: 5, text: 'TEN', theme: 'accent' },

@@ -18,8 +18,8 @@
   ],
   "licence": "MIT",
   "author": "scenedesk",
-  "purpose": "punch rapidly straight into a symmetrical subject or prop for deadpan Wes Anderson comedy or kinetic emphasis",
-  "avoid": "avoid in contemplative documentary or melancholic romance where sudden zoom breaks the spell",
+  "purpose": "a sudden punch-in that says 'look at this, now': a deadpan beat on a prop or a face, or an accent landing on the beat",
+  "avoid": "contemplative or grieving passages, where a sudden zoom breaks the spell; more than one or two in a film, when it turns into a tic",
   "params": {
     "push": {
       "type": "number",

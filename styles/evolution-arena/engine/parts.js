@@ -1,5 +1,5 @@
 // Evolution arena kit helpers:
-//   coldOpen3D   16:9 Apple-Keynote split-hero opening (left dual-line aurora title + neutral faction pills;
+//   coldOpen3D   16:9 split-hero opening (left dual-line aurora title + neutral faction pills;
 //                right CSS-3D-tilted frosted glass code/blueprint window running a live self-drawing canvas)
 //   timelineBar  minimal evenly-spaced milestone header strip (zero micro-text clutter)
 //   arenaLanes   clean 2/3/4-lane synchronous evolution arena with 3D spring-flip version headers,

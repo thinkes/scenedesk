@@ -18,20 +18,20 @@
 **l04** Under the leaf litter and dark topsoil, «key: microscopic fungal threads» wrap around the root tips of almost every tree.
   - on screen: fungal threads
 
-**l05** Eight to nine out of every ten land plant species share this «key: ancient partnership» with root fungi.
+**l05** Among all land plants, eight to nine in ten share this «key: ancient partnership» with root fungi.
   - on screen: 9 in 10 land plants
 
 **l06** It is a trade. The tree sends «key: carbon sugars down» from its sunlit leaves. The fungi bring water and phosphorus up from the soil. *(pause 0.5 s)*
   - on screen: Carbon sugars
   - on screen: Water & minerals
 
-**l07** In nineteen ninety seven, ecologist Suzanne Simard tracked carbon in a Canadian forest. Sugars moved through shared fungi «key: from sunlit birch to shaded fir». *(pause 0.6 s)*
+**l07** In 1997, ecologist Suzanne Simard tracked carbon in a Canadian forest. Sugars moved through shared fungi «key: from sunlit birch to shaded fir». *(pause 0.6 s)*
   - on screen: Paper birch
   - on screen: Douglas fir
 
 ## One living system
 
-**l08** Inside each green leaf cell, sunlight turns carbon dioxide and water into the fuel that «key: feeds both canopy and soil».
+**l08** Inside each green leaf cell, sunlight turns carbon dioxide and water into sugar. That fuel «key: feeds both canopy and soil».
   - on screen: plant cell
   - on screen: chloroplast
 
@@ -42,4 +42,4 @@
 
 ---
 
-10 lines, about 190 words: roughly 1.3 minutes spoken.
+10 lines, about 187 words: roughly 1.2 minutes spoken.

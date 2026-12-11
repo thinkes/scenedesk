@@ -7,63 +7,63 @@
       "kind": "move",
       "shot": "s01",
       "from": 0.96,
-      "to": 8.71,
+      "to": 9.42,
       "why": "then in, toward what the story is about"
     },
     {
       "kind": "move",
       "shot": "s02",
-      "from": 8.71,
-      "to": 14.75,
+      "from": 9.42,
+      "to": 15.46,
       "why": "a breath of movement so the picture is alive"
     },
     {
       "kind": "move",
       "shot": "s03",
-      "from": 14.75,
-      "to": 17.25,
+      "from": 15.46,
+      "to": 17.96,
       "why": "the eye finds the subject and rests on it"
     },
     {
       "kind": "move",
       "shot": "s04",
-      "from": 21.5,
-      "to": 28.04,
+      "from": 22.17,
+      "to": 28.71,
       "why": "a breath of movement so the picture is alive"
     },
     {
       "kind": "move",
       "shot": "s05",
-      "from": 28.04,
-      "to": 30.54,
+      "from": 28.75,
+      "to": 31.21,
       "why": "the eye finds the subject and rests on it"
     },
     {
       "kind": "move",
       "shot": "s05",
-      "from": 35.79,
-      "to": 44,
+      "from": 36.17,
+      "to": 44.13,
       "why": "push in a little to read the count while it is spoken"
     },
     {
       "kind": "move",
       "shot": "s06",
-      "from": 44,
-      "to": 53.42,
+      "from": 44.13,
+      "to": 53.54,
       "why": "a breath of movement so the picture is alive"
     },
     {
       "kind": "move",
       "shot": "s07",
-      "from": 53.42,
-      "to": 68.21,
+      "from": 53.54,
+      "to": 68.17,
       "why": "in on the small thing that will matter"
     },
     {
       "kind": "move",
       "shot": "s08",
-      "from": 69.21,
-      "to": 77.25,
+      "from": 69.17,
+      "to": 77.21,
       "why": "pull back: now we see what it belongs to"
     }
   ]

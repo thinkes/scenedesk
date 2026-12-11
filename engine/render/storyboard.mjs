@@ -2,6 +2,7 @@
 import { mkdir, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { resolveAnchor } from '../runtime/anchors.js';
+import { madeSources, recordMade } from '../../lib/made.mjs';
 import { musicRanges, pageStoryboardFacts, storyboardRows, writeStoryboard } from '../../lib/storyboard.mjs';
 import { withFilmPage } from './open.mjs';
 
@@ -106,5 +107,8 @@ export async function makeStoryboard(film, { stills = false, contact, raster } =
   const music = musicRanges(film, (spec) => (typeof spec === 'number' ? spec : resolveAnchor(spec, film.timeline)));
   const board = storyboardRows({ ...facts, timeline: film.timeline, script: film.script, music });
   const file = await writeStoryboard(film, board, { stills: pictures, contactSheet: contactFile ? 'contact-sheet.png' : undefined });
+  const sources = madeSources(film);
+  recordMade(film.dir, 'review/storyboard.md', sources['review/storyboard.md']);
+  if (stills) recordMade(film.dir, 'review/storyboard', sources['review/storyboard']);
   return { file, board, ...(contactFile ? { contactFile, contactFrames } : {}) };
 }

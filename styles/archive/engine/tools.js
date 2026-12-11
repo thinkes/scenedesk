@@ -1,6 +1,7 @@
 // The archivist's tools on the light table: the loupe that magnifies what is under it, push pins, reference tags on
 // a string, tape, rubber stamps, redaction bars, the red thread between pinned things, and typed labels. All draw
-// through the kit; the loupe magnifies the shot's own drawing after it is painted (applyLenses).
+// through the kit; the loupe magnifies the shot's own drawing after it is painted (applyLenses). Each sounds once,
+// as it lands: a tag's or a label's words are part of it, and strings (a tag's, the red thread) are quiet.
 //
 //   kit.loupe({ key, x, y, r, zoom, p, z })            pressed down over a detail; p 0 → 1 brings it in and down
 //   kit.pin({ key, x, y, color, p, z })                a push pin
@@ -131,7 +132,8 @@ export function tag(kit, o = {}) {
   }
   if (text) {
     const [tx, ty] = at(-w / 2 + h * 0.85, 0);
-    kit.text(`${key}:ref`, text, { x: tx, y: ty, size, role: 'label', align: 'left', rotate: angle, z, reveal: p < 1 ? 'write' : undefined, p: p < 1 ? span(p, 0.4, 1) : undefined });
+    // the reference is part of the tag, heard as it hung
+    kit.text(`${key}:ref`, text, { x: tx, y: ty, size, role: 'label', align: 'left', rotate: angle, z, reveal: p < 1 ? 'write' : undefined, p: p < 1 ? span(p, 0.4, 1) : undefined, sound: null });
   }
   return { x, y, w, h, hole: { x: hole[0], y: hole[1] } };
 }
@@ -209,7 +211,8 @@ export function thread(kit, o = {}) {
   const sag = o.sag ?? 0.08;
   const len = Math.hypot(to.x - from.x, to.y - from.y);
   const mid = [(from.x + to.x) / 2, (from.y + to.y) / 2 + len * sag];
-  kit.stroke(curve([from.x, from.y], mid, [to.x, to.y], 18), { key: `${key}:thread`, width: o.width ?? Math.max(2, kit.size.h * 0.0028), color: o.color ? kit.tokens[o.color] ?? o.color : kit.tokens.accent, z, progress: p < 1 ? p : undefined, wobble: 0, sound: 'tap' });
+  // a string, quiet like a tag's: the pins at its ends are what is heard
+  kit.stroke(curve([from.x, from.y], mid, [to.x, to.y], 18), { key: `${key}:thread`, width: o.width ?? Math.max(2, kit.size.h * 0.0028), color: o.color ? kit.tokens[o.color] ?? o.color : kit.tokens.accent, z, progress: p < 1 ? p : undefined, wobble: 0, sound: QUIET });
 }
 
 /** A typed label: a strip of paper and the words, typed in as p goes. */
@@ -229,6 +232,7 @@ export function label(kit, o = {}) {
   const box = [at(-w / 2, -h / 2), at(w / 2, -h / 2), at(w / 2, h / 2), at(-w / 2, h / 2)];
   kit.path(box.map(([px, py]) => [px + 2, py + 3]), { key: `${key}:shadow`, fill: true, color: kit.tokens.ink, alpha: 0.12 * show, z });
   kit.path(box, { key: `${key}:strip`, fill: true, color: kit.tokens.print, alpha: show, z });
-  kit.text(`${key}:words`, text, { x, y, size, role: 'label', align: 'center', rotate: angle, z, reveal: p < 1 ? 'write' : undefined, p: p < 1 ? span(p, 0.2, 1) : undefined });
+  // the words are part of the strip, heard as it was laid
+  kit.text(`${key}:words`, text, { x, y, size, role: 'label', align: 'center', rotate: angle, z, reveal: p < 1 ? 'write' : undefined, p: p < 1 ? span(p, 0.2, 1) : undefined, sound: null });
   return { x, y, w, h };
 }

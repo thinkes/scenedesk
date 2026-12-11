@@ -57,10 +57,16 @@ it time on screen before the cut.
 **speech.** Each line is cut from the master, transcribed offline and compared with the script; a difference is a
 warning for a person to listen to: a misread name or number, a word the music covers. Numbers count the same written
 in words, in Chinese numerals or in digits (a year said in pairs and a number read digit by digit too: "nineteen
-fifty-six" is 1956, "four oh nine" 409; "97%" and "$5.83" are the words said), and Chinese is compared by sound, so a homophone the recogniser chose
+fifty-six" is 1956, "four oh nine" 409; "97%" and "$5.83" are the words said; "September 7" and "the 7th of
+September" are one date), and Chinese is compared by sound, so a homophone the recogniser chose
 (another character with the same syllable) is not a difference; without pypinyin in the Python environment, Chinese
-is compared by characters and the check says so (`scenedesk setup`). The script is never edited to match what was heard. *Fix:* add the name to the profile's
-lexicon, write the number as it should be said, or lower the music there.
+is compared by characters and the check says so (`scenedesk setup`). The last pass weighs each difference against
+the audio: a word or two that the recogniser itself finds nearly as likely with the script's words put back (at most
+e⁴, about 55 times, less: "fir" written "fur", "if I were starting" heard as "was starting") sounds as written. It is
+listed in the summary, and in `out/LISTENING.md` for a person to hear once, instead of warned about; a word missing
+or added, or a longer change, is always a warning, and a rare spelling of a name may still be one. The script is never
+edited to match what was heard. *Fix:* add the name to the profile's lexicon, write the number as it should be said,
+or lower the music there.
 
 **credits.** No tool or vendor name appears on screen as if it were part of the film (subtitles aside; a film about a
 tool, such as its commercial, names it in film.json's `checks.credits.allow`), and `out/CREDITS.md` names every
@@ -89,7 +95,8 @@ no picture on screen to measure, the shots' declared sizes are compared, as a wa
 join them with a meaningful transition.
 
 **eye-trace.** Warns when, across a hard cut that does not mean `contrast`, the main subject jumps more than 55% of
-the frame diagonal. *Fix:* place the arriving subject near where the eye left the previous shot, or, when the jump
+the frame diagonal. The subject is the largest picture, or else the largest word, that is seen: inside the frame and
+not faded out. *Fix:* place the arriving subject near where the eye left the previous shot, or, when the jump
 is the point, give the cut its meaning: `transition: { kind: 'cut', means: 'contrast', why }`.
 
 **camera.** The subject plane pans at most the genre's share of the frame width a second (a seventh in an explainer,
@@ -118,8 +125,12 @@ and master with scenedesk; another encoder may drop the tags.
 ## Sound
 
 **sound.** Each foley or transition sound peaks between its event and two frames after it, never before what is
-seen. More than eight in ten seconds is crowded (a warning). Stings follow the style (ink wash: at most two in a
-film, no comic sounds), and none lands on the hook or a key phrase; lightning with its thunder is one sting. *Fix:*
+seen. More than eight sound events in ten seconds is crowded (a warning), counted as an ear groups them: sounds
+layered within 60 ms, or placed for one moment, are one event; a run of one sound, followed through the others, is
+one when it is quick (each within 0.3 s of the last: a roll, a count that speeds up) or steady (a beat, a ticking
+clock); the warning names the densest ten seconds and what fills them. Stings follow the style (ink wash: at most
+two in a film, no comic sounds), and none lands on the hook or a key phrase; lightning with its thunder is one
+sting. *Fix:*
 fewer drawn events in a burst (a drawn person or icon should sound once, not once per stroke); take a sting off the
 phrase or out of the film; a sound at 0 s has no room before it for its attack, so start the first drawing a few
 tenths of a second in (`film.start+0.3`).

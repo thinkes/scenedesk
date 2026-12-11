@@ -24,17 +24,17 @@
         {
           "section": "race",
           "from": 2.2222222222222223,
-          "to": 65.9854,
+          "to": 65.7394,
           "lead": "bright piano motif, wooden claves, breathing cello & climax violins"
         },
         {
           "section": "recap",
-          "from": 65.9854,
-          "to": 80.47,
+          "from": 65.7394,
+          "to": 80.17,
           "lead": "open piano, harp & soft violins resolution"
         }
       ],
-      "basis": "c8bf609d002999b0598ea569c6f116c588a278d2294fe729dadb96a88581215c"
+      "basis": "3820b74ad2f0dc5d81dfdeb3dc90f1662c64b46f941fdc42450a613043ddca4f"
     }
   }
 ]

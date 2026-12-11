@@ -1004,154 +1004,160 @@
     }
   },
   "l09": {
-    "key": "c602389a5fa7d92be1fe34d7a7ba92442ddadb67438fe15d4c87d6e255976ad6",
+    "key": "89341eb73613d74a9ddd0bb10e7f5e16eb9b905c60e1360c999076cf333aee9c",
     "provider": "system",
     "model": "say:Daniel",
     "voice": "Daniel",
     "words": null,
     "sampleRate": 48000,
-    "duration": 7.908604166666667,
-    "text": "At college, Feynman kept a notebook called Things I Do Not Know About. Every gap was a map of what to learn next.",
+    "duration": 7.966666666666667,
+    "text": "As a student, Feynman kept a notebook called Things I Do Not Know About. Every gap was a map of what to learn next.",
     "aligned": {
       "model": "small",
       "in": 0,
       "words": [
         {
-          "text": "At",
+          "text": "As",
           "start": 0,
-          "end": 0.14,
-          "prob": 0.395
-        },
-        {
-          "text": "college,",
-          "start": 0.14,
-          "end": 0.6,
-          "prob": 0.944
-        },
-        {
-          "text": "Feynman",
-          "start": 1.04,
-          "end": 1.54,
-          "prob": 0.986
-        },
-        {
-          "text": "kept",
-          "start": 1.54,
-          "end": 1.84,
-          "prob": 0.997
+          "end": 0.16,
+          "prob": 0.819
         },
         {
           "text": "a",
-          "start": 1.84,
-          "end": 2.06,
-          "prob": 0.995
+          "start": 0.16,
+          "end": 0.26,
+          "prob": 0.996
         },
         {
-          "text": "notebook",
-          "start": 2.06,
-          "end": 2.32,
-          "prob": 0.96
+          "text": "student,",
+          "start": 0.26,
+          "end": 0.68,
+          "prob": 0.998
         },
         {
-          "text": "called",
-          "start": 2.32,
-          "end": 2.8,
-          "prob": 0.99
+          "text": "Feynman",
+          "start": 1.12,
+          "end": 1.6,
+          "prob": 0.989
         },
         {
-          "text": "Things",
-          "start": 2.8,
-          "end": 3.18,
-          "prob": 0.273
-        },
-        {
-          "text": "I",
-          "start": 3.18,
-          "end": 3.48,
-          "prob": 0.967
-        },
-        {
-          "text": "Do",
-          "start": 3.48,
-          "end": 3.68,
-          "prob": 0.591
-        },
-        {
-          "text": "Not",
-          "start": 3.68,
-          "end": 3.88,
-          "prob": 0.958
-        },
-        {
-          "text": "Know",
-          "start": 3.88,
-          "end": 4.16,
-          "prob": 0.995
-        },
-        {
-          "text": "About.",
-          "start": 4.16,
-          "end": 4.48,
-          "prob": 0.981
-        },
-        {
-          "text": "Every",
-          "start": 4.94,
-          "end": 5.22,
-          "prob": 0.96
-        },
-        {
-          "text": "gap",
-          "start": 5.22,
-          "end": 5.54,
-          "prob": 0.461
-        },
-        {
-          "text": "was",
-          "start": 5.54,
-          "end": 5.8,
+          "text": "kept",
+          "start": 1.6,
+          "end": 1.9,
           "prob": 0.998
         },
         {
           "text": "a",
-          "start": 5.8,
-          "end": 5.92,
-          "prob": 0.997
-        },
-        {
-          "text": "map",
-          "start": 5.92,
-          "end": 6.1,
+          "start": 1.9,
+          "end": 2.12,
           "prob": 0.994
         },
         {
+          "text": "notebook",
+          "start": 2.12,
+          "end": 2.4,
+          "prob": 0.98
+        },
+        {
+          "text": "called",
+          "start": 2.4,
+          "end": 2.86,
+          "prob": 0.993
+        },
+        {
+          "text": "Things",
+          "start": 2.86,
+          "end": 3.26,
+          "prob": 0.27
+        },
+        {
+          "text": "I",
+          "start": 3.26,
+          "end": 3.54,
+          "prob": 0.968
+        },
+        {
+          "text": "Do",
+          "start": 3.54,
+          "end": 3.74,
+          "prob": 0.637
+        },
+        {
+          "text": "Not",
+          "start": 3.74,
+          "end": 3.96,
+          "prob": 0.968
+        },
+        {
+          "text": "Know",
+          "start": 3.96,
+          "end": 4.22,
+          "prob": 0.994
+        },
+        {
+          "text": "About.",
+          "start": 4.22,
+          "end": 4.56,
+          "prob": 0.983
+        },
+        {
+          "text": "Every",
+          "start": 5,
+          "end": 5.28,
+          "prob": 0.958
+        },
+        {
+          "text": "gap",
+          "start": 5.28,
+          "end": 5.62,
+          "prob": 0.433
+        },
+        {
+          "text": "was",
+          "start": 5.62,
+          "end": 5.86,
+          "prob": 0.998
+        },
+        {
+          "text": "a",
+          "start": 5.86,
+          "end": 5.98,
+          "prob": 0.998
+        },
+        {
+          "text": "map",
+          "start": 5.98,
+          "end": 6.16,
+          "prob": 0.997
+        },
+        {
           "text": "of",
-          "start": 6.1,
-          "end": 6.3,
+          "start": 6.16,
+          "end": 6.38,
           "prob": 0.999
         },
         {
           "text": "what",
-          "start": 6.3,
-          "end": 6.5,
-          "prob": 0.98
+          "start": 6.38,
+          "end": 6.56,
+          "prob": 0.983
         },
         {
           "text": "to",
-          "start": 6.5,
-          "end": 6.7,
+          "start": 6.56,
+          "end": 6.76,
           "prob": 0
         },
         {
           "text": "learn",
-          "start": 6.7,
-          "end": 6.94,
-          "prob": 0.993
+          "start": 6.76,
+          "end": 7,
+          "prob": 0.995
         },
         {
           "text": "next.",
-          "start": 6.94,
-          "end": 7.38,
+          "start": 7,
+          "end": 7.48,
           "prob": 0.984
         }
       ]

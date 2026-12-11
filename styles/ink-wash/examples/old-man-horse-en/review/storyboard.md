@@ -134,7 +134,7 @@ Sizes: wide 6, medium 4, detail 2. Angles: eye 10, low 1, high 1.
 - on screen: a life
 - camera holds
 - light: plain paper: the chain of events
-- sound: brush ×7, write ×4
+- sound: brush ×7
 - music: score
 
 ### 12. s12 · 01:00.5–01:16.2 (15.6 s) · wide, eye · frontier

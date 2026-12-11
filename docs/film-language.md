@@ -108,7 +108,8 @@ Under the voice and the music lie three layers, plus accents:
 
 Rules, *checked* (`sound`): every foley and transition sound comes from a picture event and peaks 0–2 frames after
 it (viewers notice sound about 45 ms early or 125 ms late, ITU-R BT.1359); variants rotate; sounds of one type keep
-a minimum spacing; more than eight in ten seconds is crowded; no sting lands on the hook or a key phrase. The music
+a minimum spacing; more than eight sound events in ten seconds is crowded (a quick run or a steady beat of one
+sound is one event); no sting lands on the hook or a key phrase. The music
 ducks under every line by the genre's depth (12 dB, 10 in cinema, 9 in a commercial) and the beds 6 dB, and the final
 mix is mastered to −14 LUFS with a true peak at or under −1 dBTP (`loudness`).
 

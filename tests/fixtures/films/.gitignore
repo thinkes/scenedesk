@@ -1,0 +1,3 @@
+# font subsets a command writes when a test opens a fixture film's page (it subsets the fonts first); generated,
+# and font files are never committed
+/*/fonts/

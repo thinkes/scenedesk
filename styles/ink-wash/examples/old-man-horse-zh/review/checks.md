@@ -10,15 +10,15 @@
 | camera | pass | 11 move(s), all within 274 px/s |
 | transitions | pass | 3 transition(s), at most 3 allowed, none over the hook or a key phrase |
 | contrast | pass | 20 text(s), each with enough contrast |
-| loudness | pass | -14.0 LUFS (target -14), true peak -2.1 dBTP (ceiling -1), range 2.3 LU |
-| speech | warn | listen to 1 line(s): z17 expected "骏 / 骏", heard "巨 / 巨" |
+| loudness | pass | -14.0 LUFS (target -14), true peak -2.4 dBTP (ceiling -1), range 2.3 LU |
+| speech | pass | 18 line(s) heard as written; written otherwise but sounding as written: z17 "骏" as "巨" |
 | black | pass | no black spans of 0.2 s or more |
 | colour | pass | BT.709, limited range, 4:2:0 |
 | images | info | no pictures in art/manifest.json |
-| sound | warn | 10 sounds in the 10 s from 39.6 s: crowded |
+| sound | pass | 41 placed sound(s) in sync; 1 sting(s) |
 | flashes | pass | no more than three flashes in any second |
 | reconstruction | pass | not a factual film |
-| eye-trace | pass | 2 hard cut(s) checked, eye trace holds |
+| eye-trace | pass | 1 hard cut(s) checked, eye trace holds |
 | layout | pass | 20 text(s), each inside the frame, none on another |
 | story | pass | 18 lines: the hook is marked and early, no line runs past a breath, the ending does not sum up |
 | stillness | pass | the picture never stands still for more than 6 s before the last image |

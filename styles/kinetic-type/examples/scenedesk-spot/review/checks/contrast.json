@@ -5,19 +5,19 @@
   "items": [
     {
       "id": "s1-0:t",
-      "text": "DON'T",
+      "text": "ROLL",
       "role": "flash",
       "t": 0.19,
-      "ratio": 13.78,
+      "ratio": 13.73,
       "need": 3,
       "status": "pass"
     },
     {
       "id": "s1-1:t",
-      "text": "BLINK.",
+      "text": "CAMERA.",
       "role": "flash",
       "t": 0.69,
-      "ratio": 13.86,
+      "ratio": 13.95,
       "need": 3,
       "status": "pass"
     },
@@ -422,7 +422,7 @@
       "text": "10 FILM STYLES · ONE CLI",
       "role": "label",
       "t": 20.6,
-      "ratio": 9.98,
+      "ratio": 10.06,
       "need": 4.5,
       "status": "pass"
     }

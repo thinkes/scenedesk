@@ -1,7 +1,7 @@
 // `scenedesk style`: list, inspect, and fork styles into <user data>/styles/<new-slug>/.
 import { existsSync } from 'node:fs';
 import { cp, mkdir, readFile, rm, writeFile } from 'node:fs/promises';
-import { join } from 'node:path';
+import { basename, join, sep } from 'node:path';
 import { parseArgs } from 'node:util';
 import { listStyleInfos, loadStyle } from '../../lib/film.mjs';
 import { home, libRoot, redact } from '../../lib/home.mjs';
@@ -41,7 +41,17 @@ export async function forkStyle(baseSlug, newSlug, opts = {}) {
   }
 
   await mkdir(home().styles, { recursive: true });
-  await cp(base.dir, targetDir, { recursive: true });
+  // the style, not its example films: they were made in the base style (with their renders, gigabytes of them) and
+  // stay with it; the fork's guide points at them
+  const examples = join(base.dir, 'examples');
+  await cp(base.dir, targetDir, { recursive: true, filter: (src) => src !== examples && !src.startsWith(`${examples}${sep}`) && basename(src) !== '.DS_Store' });
+  const guide = join(targetDir, 'STYLE.md');
+  if (existsSync(guide) && existsSync(examples)) {
+    const text = await readFile(guide, 'utf8');
+    const note = `This style is a fork of \`${base.slug}\`; its example films are the base style's, in \`${examples}\`.`;
+    const updated = text.replace(/^(## (?:\d+\.\s*)?Example films\s*\n)/m, `$1\n${note}\n`);
+    if (updated !== text) await writeFile(guide, updated);
+  }
 
   const json = structuredClone(base.json);
   json.slug = newSlug;

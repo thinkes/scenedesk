@@ -1,5 +1,5 @@
 {
-  "title": "The Map That Stopped a Plague",
+  "title": "The Evidence on Broad Street",
   "language": "en",
   "chapters": [
     { "id": "c1", "title": "The register" },
@@ -7,14 +7,14 @@
     { "id": "c3", "title": "The handle" }
   ],
   "lines": [
-    { "id": "l01", "chapter": "c1", "text": "In ten days of September 1854, cholera killed more than five hundred people on one street in London.", "marks": [{ "kind": "hook", "phrase": "more than five hundred people" }], "screen": ["SEP 1854 · SOHO"], "pauseAfter": 0.5 },
+    { "id": "l01", "chapter": "c1", "text": "In ten days at the turn of September 1854, cholera killed more than five hundred people in a few streets of London.", "marks": [{ "kind": "hook", "phrase": "more than five hundred people" }], "screen": ["SEP 1854 · SOHO"], "pauseAfter": 0.5 },
     { "id": "l02", "chapter": "c1", "text": "Almost every doctor blamed the foul night air. Physician John Snow suspected the water.", "marks": [{ "kind": "key", "phrase": "suspected the water" }], "screen": ["Bad Air", "Water"] },
     { "id": "l03", "chapter": "c1", "text": "He took the weekly death register, and marked every fatal home as a black bar on a map of Soho.", "marks": [{ "kind": "key", "phrase": "black bar on a map" }], "screen": ["SOHO · 1854"], "pauseAfter": 0.6 },
     { "id": "l04", "chapter": "c2", "text": "Look closely at the cluster. Almost every mark surrounded one iron water pump on Broad Street.", "marks": [{ "kind": "key", "phrase": "one iron water pump" }], "screen": ["BROAD ST. PUMP"] },
-    { "id": "l05", "chapter": "c2", "text": "Still, the air theory only broke on two strange records. First: the Lion Brewery right on Broad Street." },
-    { "id": "l06", "chapter": "c2", "text": "More than seventy workers lived beside that pump, and not one of them died. They drank boiled beer instead of pump water.", "marks": [{ "kind": "key", "phrase": "not one of them died" }], "screen": ["70+ workers · 0 deaths"], "pauseAfter": 0.5 },
+    { "id": "l05", "chapter": "c2", "text": "Still, two strange records did not fit the air theory. First: the Lion Brewery right on Broad Street." },
+    { "id": "l06", "chapter": "c2", "text": "More than seventy men worked beside that pump. Not one of them died. They drank boiled beer instead of pump water.", "marks": [{ "kind": "key", "phrase": "Not one of them died" }], "screen": ["70+ workers · 0 deaths"], "pauseAfter": 0.5 },
     { "id": "l07", "chapter": "c2", "text": "Second: a widow named Susannah Eley died miles away in Hampstead. She loved Broad Street water so much she had a cart bring it daily.", "marks": [{ "kind": "key", "phrase": "cart bring it daily" }], "screen": ["Hampstead · 2 Sep 1854"], "pauseAfter": 0.6 },
-    { "id": "l08", "chapter": "c3", "text": "On the evening of September 7, Snow laid his map and records before the parish guardians." },
+    { "id": "l08", "chapter": "c3", "text": "On the evening of September 7, Snow laid what he had found before the parish guardians." },
     { "id": "l09", "chapter": "c3", "text": "The next morning, September 8, 1854, workers unscrewed the handle of the Broad Street pump.", "marks": [{ "kind": "key", "phrase": "unscrewed the handle" }], "screen": ["REMOVED · 8 SEP 1854"], "pauseAfter": 0.6 },
     { "id": "l10", "chapter": "c3", "text": "Modern epidemiology began right there: not from a theory in the air, but from evidence laid out on a table.", "marks": [{ "kind": "key", "phrase": "evidence laid out on a table" }], "screen": ["PROVEN"] }
   ]

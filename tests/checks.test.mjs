@@ -14,7 +14,7 @@ import { framingCheck } from '../checks/framing.mjs';
 import { licenceCheck } from '../checks/licence.mjs';
 import { privateCheck } from '../checks/private.mjs';
 import { readingCheck, requiredSeconds } from '../checks/reading.mjs';
-import { soundFindings } from '../checks/sound.mjs';
+import { soundFindings, soundGestures } from '../checks/sound.mjs';
 import { speechCheck } from '../checks/speech.mjs';
 import { transitionsCheck } from '../checks/transitions.mjs';
 import { bestVoice, synthesize } from '../audio/voice/system.mjs';
@@ -135,6 +135,32 @@ test('a foley peak two frames early fails sound; in sync passes', () => {
   assert.equal(soundFindings({ placed, foley: stem([2 - 2 / 24]), fps: 24, duration: 10 }).status, 'fail');
 });
 
+test('crowded is counted as an ear groups sounds: a steady count or beat is one event, layered hits are one', () => {
+  const at = (t, type) => ({ t, type, start: t, layer: 'foley' });
+  const measure = (p) => ({ peak: p.start, onset: p.start });
+  const density = (placed) => soundFindings({ placed, measure, fps: 24, duration: 12 }).items.find((i) => i.kind === 'density');
+  const labels = (placed) => soundGestures([...placed].sort((a, b) => a.start - b.start)).map((g) => `${g.label}×${g.size}`);
+  // twelve taps on a 0.48 s beat, a brush and a transition layered on one of them: one event, not fourteen
+  const beat = Array.from({ length: 12 }, (_, i) => at(i * 0.48, 'tap'));
+  assert.equal(density([...beat, at(0.48, 'brush'), at(0.5, 'transition:wipe')]), undefined);
+  assert.deepEqual(labels([...beat, at(0.48, 'brush'), at(0.5, 'transition:wipe')]), ['tap pulse×12']);
+  // ten different strokes in ten seconds are ten events: crowded
+  const strokes = ['brush', 'paper', 'tap', 'write', 'seal', 'brush', 'paper', 'tap', 'write', 'seal'].map((type, i) => at(0.2 + i * 0.97, type));
+  const crowded = density(strokes);
+  assert.equal(crowded.count, 10);
+  assert.match(crowded.message, /^10 sound events in the 10 s from 0\.2 s \(2 brush, 2 paper, .*\): crowded$/);
+  // a count that speeds up: its slow first taps are heard one by one, its quick tail (each within 0.3 s) as one flurry
+  const accelerating = [0, 0.8, 1.35, 1.73, 1.99, 2.17, 2.29].map((t) => at(t, 'tap'));
+  assert.deepEqual(labels(accelerating), ['tap×1', 'tap×1', 'tap×1', 'tap flurry×4']);
+  // the ear follows the taps through a sound of another kind between them, and a sound on one of them joins it
+  assert.deepEqual(labels([...[3, 3.25, 3.4, 3.5].map((t) => at(t, 'tap')), at(3.32, 'paper'), at(3.42, 'colour')]), ['tap flurry×4', 'paper×1']);
+  // sounds placed for one moment are one hit, even with their attacks 70 ms apart; other moments stay apart
+  assert.deepEqual(labels([{ ...at(1, 'write'), start: 0.95 }, { ...at(1, 'brush'), start: 1.02 }, at(2, 'brush')]), ['write×1', 'brush×1']);
+  // slow taps at an uneven pace stay single events, and nine of them in ten seconds are crowded
+  const uneven = [0, 1.3, 2.1, 3.6, 4.3, 5.9, 6.8, 8.1, 9.2].map((t) => at(t, 'tap'));
+  assert.equal(density(uneven).count, 9);
+});
+
 test('a third sting, or any comic sound, in an ink-wash film fails sound; lightning with its thunder is one sting', () => {
   const stings = { perFilm: 2, comic: false };
   const sting = (t) => ({ t, type: 'lightning', start: t, layer: 'sting' });
@@ -218,6 +244,42 @@ test('speech reports exactly the planted difference', async (t) => {
   const r = await speechCheck({ dir: tmpDir('f'), json: { language: 'en' }, timeline: { marks: [], lines: [{ id: 'l01', start: 0.5, end, audio: 'voice/l01.wav', text: 'The old man lost his horse at the frontier.' }] } }, { audio, models: ['small'] });
   assert.equal(r.status, 'warn');
   assert.deepEqual(r.items.map((i) => i.expected), ['horse']);
+});
+
+test('speech: a difference that sounds as written is listed, not warned about; the last pass weighs it', async () => {
+  const audio = join(tmpDir('speech-alike'), 'master.wav');
+  writeWav(audio, [new Float32Array(48000 * 4)]);
+  const lines = [
+    { id: 'l01', start: 0.2, end: 1.8, audio: 'voice/l01.wav', text: 'Look down at a tiny fir sapling.' },
+    { id: 'l02', start: 2.0, end: 3.8, audio: 'voice/l02.wav', text: 'More than seventy men worked there.' },
+  ];
+  const film = { dir: tmpDir('f'), json: { language: 'en' }, timeline: { marks: [], lines } };
+  const asked = [];
+  const answers = {
+    small: [{ differences: [{ expected: 'fir', heard: 'fur' }] }, { differences: [{ expected: '70', heard: '17' }] }],
+    medium: [
+      { differences: [{ expected: 'fir', heard: 'fur', gap: -1.25, soundAlike: true }] },
+      { differences: [{ expected: '70', heard: '17', gap: -6.95, soundAlike: false }] },
+    ],
+  };
+  const compare = async (req) => {
+    asked.push({ model: req.model, score: req.score, n: req.items.length });
+    return { results: answers[req.model].slice(0, req.items.length) };
+  };
+  const r = await speechCheck(film, { audio, models: ['small', 'medium'], compare });
+  // small is not asked to weigh, medium (the last pass) is
+  assert.deepEqual(asked, [{ model: 'small', score: false, n: 2 }, { model: 'medium', score: true, n: 2 }]);
+  assert.equal(r.status, 'warn');
+  assert.deepEqual(r.items.map((i) => [i.line, i.expected, i.medium]), [['l02', '70', '17']]);
+  assert.deepEqual(r.soundAlike, [{ line: 'l01', expected: 'fir', heard: 'fur', gap: -1.25 }]);
+  assert.match(r.summary, /sounding as written: l01 "fir" as "fur"/);
+  // with small alone, small is the last pass and weighs
+  asked.length = 0;
+  answers.small = answers.medium;
+  const alone = await speechCheck({ ...film, timeline: { marks: [], lines: [lines[0]] } }, { audio, models: ['small'], compare });
+  assert.deepEqual(asked, [{ model: 'small', score: true, n: 1 }]);
+  assert.equal(alone.status, 'pass');
+  assert.deepEqual(alone.items, []);
 });
 
 test('licence check rejects tracked macOS say audio, font binaries and films/', () => {

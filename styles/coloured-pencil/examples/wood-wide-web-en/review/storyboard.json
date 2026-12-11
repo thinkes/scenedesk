@@ -204,9 +204,7 @@
    "cut": null,
    "sound": {
     "tap": 10,
-    "brush": 1,
     "pen": 8,
-    "colour": 10,
     "write": 1
    },
    "music": [
@@ -273,11 +271,10 @@
    "cut": null,
    "sound": {
     "transition:colour-wash": 1,
-    "pen": 26,
+    "pen": 27,
     "colour": 2,
     "brush": 3,
-    "write": 2,
-    "tap": 1
+    "write": 2
    },
    "music": [
     "score"

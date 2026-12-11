@@ -1,15 +1,15 @@
 {
   "name": "speech",
-  "status": "warn",
-  "summary": "listen to 1 line(s): z17 expected \"骏 / 骏\", heard \"巨 / 巨\"",
+  "status": "pass",
+  "summary": "18 line(s) heard as written; written otherwise but sounding as written: z17 \"骏\" as \"巨\"",
   "compared": "sound",
-  "items": [
+  "items": [],
+  "soundAlike": [
     {
       "line": "z17",
-      "expected": "骏 / 骏",
-      "small": "巨 / 巨",
-      "medium": "巨 / 巨",
-      "inKeyPhrase": false
+      "expected": "骏",
+      "heard": "巨",
+      "gap": -0.62
     }
   ]
 }
